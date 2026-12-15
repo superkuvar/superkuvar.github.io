@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3055
 permalink: /pita-sa-spanaćem-i-prazilukom/
+redirect_from:
+  - /pita-sa-spanacem-i-prazilukom/
 description: >-
   Pita sa spanaćem i prazilukom je sočna slana pita od kora sa sirom,
   spanaćem, prazilukom i kiselim mlekom. Odlična je za porodični ručak,

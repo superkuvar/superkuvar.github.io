@@ -5,6 +5,8 @@ date: 2019-12-31T20:15:07+00:00
 author: dpk
 layout: post
 permalink: /brzi-kolači/
+redirect_from:
+  - /brzi-kolaci/
 description: >-
   Brzi kolači su jednostavna posna poslastica od brašna, oraha, suvog grožđa
   i pekmeza od kajsija sa čokoladnom glazurom. Odlični su uz kafu, kao brzi

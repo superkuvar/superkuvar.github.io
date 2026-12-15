@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3576
 permalink: /mešana-salata-od-svežeg-povrća/
+redirect_from:
+  - /mesana-salata-od-svezeg-povrca/
 published: true
 description: >-
   Mešana salata od svežeg povrća je lagana, osvežavajuća salata od paradajza,

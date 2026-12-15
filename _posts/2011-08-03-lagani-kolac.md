@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1596
 permalink: /lagani-kolač/
+redirect_from:
+  - /lagani-kolac/
 description: >-
   Lagani kolač je jednostavan kolač od jaja, brašna, jabuka i cimeta, sa džemom
   u smesi. Brzo se peče i odličan je za porodični desert ili posluženje uz kafu.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4280
 permalink: /musaka-sa-patlidžanom-i-paprikama/
+redirect_from:
+  - /musaka-sa-patlidzanom-i-paprikama/
 published: true
 description: >-
   Musaka sa patlidžanom i paprikama je pečeno jelo od plavog patlidžana, pečenih crvenih paprika, sira i šunke u bešamel sosu. Odlična je za porodični ručak ili večeru.

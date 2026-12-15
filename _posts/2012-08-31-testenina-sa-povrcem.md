@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4139
 permalink: /testenina-sa-povrćem/
+redirect_from:
+  - /testenina-sa-povrcem/
 description: >-
   Testenina sa povrćem je lagano jelo od rezanaca, plavog patlidžana i paradajza sa belim vinom i začinima. Odlična je za porodični ručak ili laganu večeru.
 prep_time: PT30M

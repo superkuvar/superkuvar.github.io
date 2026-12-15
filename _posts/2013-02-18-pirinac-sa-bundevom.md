@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5280
 permalink: /pirinač-sa-bundevom/
+redirect_from:
+  - /pirinac-sa-bundevom/
 published: true
 description: >-
   Pirinač sa bundevom je toplo jelo od kuvanog pirinča i dinstane bundeve sa

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=337
 permalink: /zapečeni-grašak/
+redirect_from:
+  - /zapeceni-grasak/
 description: Zapečeni grašak je kremasto jelo bez mesa od graška, margarina, jaja i kisele pavlake. Pogodan samostalno ili uz faširane šnicle.
 prep_time: PT15M
 cook_time: PT25M

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6158
 permalink: /bamija-sa-šampinjonima/
+redirect_from:
+  - /bamija-sa-sampinjonima/
 published: true
 description: >-
   Bamija sa šampinjonima je lagano jelo bez mesa od sveže bamije, pečuraka,

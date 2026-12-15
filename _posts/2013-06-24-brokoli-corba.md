@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5815
 permalink: /brokoli-čorba/
+redirect_from:
+  - /brokoli-corba/
 description: >-
   Brokoli čorba je lagana čorba od brokola, pirinča i kisele pavlake, zapržena brašnom i začinjena muskatnim oraščićem. Odlična je za lagan ručak, večeru ili kao predjelo.
 prep_time: PT15M

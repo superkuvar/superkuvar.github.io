@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1739
 permalink: /žuti-čupavci-od-kokosa/
+redirect_from:
+  - /zuti-cupavci-od-kokosa/
 published: true
 description: >-
   Žuti čupavci sa kokosom su sočne kocke žutog biskvita umočene u vanilin

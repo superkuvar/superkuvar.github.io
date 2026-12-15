@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6240
 permalink: /mešana-musaka/
+redirect_from:
+  - /mesana-musaka/
 description: >-
   Mešana musaka je zasitno pečeno jelo od junećeg mlevenog mesa, krompira,
   tikvica, plavog patlidžana, paprika i paradajza, sa prelivom od jaja i

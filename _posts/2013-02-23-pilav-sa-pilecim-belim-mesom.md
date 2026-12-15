@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5325
 permalink: /pilav-sa-pilećim-belim-mesom/
+redirect_from:
+  - /pilav-sa-pilecim-belim-mesom/
 fb_social_plugin_settings_box_like:
   - default
 fb_social_plugin_settings_box_send:

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1056
 permalink: /džigerica-sa-senfom/
+redirect_from:
+  - /dzigerica-sa-senfom/
 published: true
 description: >-
   Džigerica sa senfom je sočno jelo od crne džigerice dinstane sa crnim lukom, brašnom i senfom. Odlična je za porodični ručak ili večeru uz kuvani krompir, pirinač i salatu.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=990
 permalink: /musaka-od-mlevenog-mesa-i-pirinča/
+redirect_from:
+  - /musaka-od-mlevenog-mesa-i-pirinca/
 description: >-
   Musaka od mlevenog mesa i pirinča je zasitno pečeno jelo od junećeg mlevenog mesa, pirinča i preliva od jaja i mleka. Odlična je za porodični ručak ili večeru iz rerne.
 prep_time: PT25M

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5048
 permalink: /domaći-hleb-od-mešanog-brašna/
+redirect_from:
+  - /domaci-hleb-od-mesanog-brasna/
 published: true
 description: >-
   Domaći hleb od mešanog brašna je zasitan hleb od integralnog i belog

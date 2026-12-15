@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4254
 permalink: /kolač-sa-šljivama/
+redirect_from:
+  - /kolac-sa-sljivama/
 published: true
 description: >-
   Kolač sa šljivama je sočan kolač od jaja, margarina, jogurta i brašna sa svežim šljivama i cimetom. Odličan je za jesen, porodični ručak uz kafu ili sezonski desert.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=545
 permalink: /musaka-od-karfiola-i-pirinča/
+redirect_from:
+  - /musaka-od-karfiola-i-pirinca/
 description: >-
   Musaka od karfiola i pirinča je pečeno jelo bez mesa od karfiola, pirinča i
   paradajza sa prelivom od mleka i jaja. Odlična je za porodični ručak ili

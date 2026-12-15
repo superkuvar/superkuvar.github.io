@@ -7,16 +7,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/superkuvar.css' | append: '?v=' | append: site.github.build_revision | relative_url }}">
-  {% if page.title == nil or page.title == "" %}
-  <title>{{ site.title }}</title>
-  {% else %}
-  <title>{{ page.title }} — {{ site.title }}</title>
-  {% endif %}
-  {% if page.description %}
-  <meta name="description" content="{{ page.description }}">
-  {% elsif site.description %}
-  <meta name="description" content="{{ site.description }}">
-  {% endif %}
+  <!-- title i meta description pravi jekyll-seo-tag (seo tag ispod); ne dodavati ih rucno, da ne budu duplirani -->
   {% seo %}
   {% if page.og_image and page.og_image != '' %}
   <meta property="og:image" content="{{ site.url | append: page.og_image }}" />

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2668
 permalink: /jelo-iz-rerne-od-krompira-pirinča/
+redirect_from:
+  - /jelo-iz-rerne-od-krompira-pirinca/
 published: true
 description: >-
   Jelo iz rerne od krompira i pirinča je zasitno pečeno jelo od krompira,

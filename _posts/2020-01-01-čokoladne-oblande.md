@@ -5,6 +5,8 @@ date: 2019-12-31T20:15:07+00:00
 author: dpk
 layout: post
 permalink: /čokoladne-oblande/
+redirect_from:
+  - /cokoladne-oblande/
 published: true
 description: >-
   Čokoladne oblande su klasičan posni kolač bez pečenja: listovi oblandi

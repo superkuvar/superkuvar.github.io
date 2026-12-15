@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1081
 permalink: /šnicle-iz-rerne/
+redirect_from:
+  - /snicle-iz-rerne/
 image: /wp-content/uploads/2011/06/snicle.iz.rerne.hero.jpg
 og_image: /wp-content/uploads/2011/06/snicle.iz.rerne.og.jpg
 card_image: /wp-content/uploads/2011/06/snicle.iz.rerne.kartica.jpg

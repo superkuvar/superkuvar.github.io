@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1715
 permalink: /medeni-kolačići/
+redirect_from:
+  - /medeni-kolacici/
 published: true
 description: >-
   Medeni kolačići su hrskavi kolačići od mlevenih oraha, meda, limuna i cimeta,

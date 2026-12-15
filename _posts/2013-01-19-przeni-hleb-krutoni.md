@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5093
 permalink: /prženi-hleb-krutoni/
+redirect_from:
+  - /przeni-hleb-krutoni/
 published: true
 description: >-
   Prženi hleb (krutoni) je hrskavi prilog od bajatog ili tost hleba prženog

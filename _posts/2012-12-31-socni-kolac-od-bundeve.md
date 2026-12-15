@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4985
 permalink: /sočni-kolač-od-bundeve/
+redirect_from:
+  - /socni-kolac-od-bundeve/
 description: >-
   Sočni kolač od bundeve je mekani domaći kolač od narendane bundeve, griza i
   kokosovog brašna. Odličan je uz kafu, za jesenje dane ili kao porodični desert.

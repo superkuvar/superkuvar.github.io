@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6189
 permalink: /jesenja-prženija/
+redirect_from:
+  - /jesenja-przenija/
 published: true
 description: >-
   Jesenja prženija je jednostavno jelo od svežih paprika, crnog luka i jaja, prženo dok paprike ostanu hrskave. Odlična je za jesenji ručak ili večeru, samostalno ili kao prilog uz meso.

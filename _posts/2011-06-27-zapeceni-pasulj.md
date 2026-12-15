@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1289
 permalink: /zapečeni-pasulj/
+redirect_from:
+  - /zapeceni-pasulj/
 published: true
 description: >-
   Zapečeni pasulj je tradicionalno, zasitno jelo od tetovca sa crnim lukom, šargarepom i suvim paprikama. Odličan je za porodični ručak, hladnije dane ili kao glavno jelo bez mesa.

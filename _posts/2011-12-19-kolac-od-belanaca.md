@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2093
 permalink: /kolač-od-belanaca/
+redirect_from:
+  - /kolac-od-belanaca/
 published: true
 description: >-
   Kolač od belanaca je lagan pečeni kolač od belanaca, šećera, brašna, limuna, oraha i suvog grožđa. Odličan je uz kafu ili kada preostanu belanca od torti.

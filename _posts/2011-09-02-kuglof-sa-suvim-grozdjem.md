@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1809
 permalink: /kuglof-sa-suvim-grožđem/
+redirect_from:
+  - /kuglof-sa-suvim-grozdjem/
 published: true
 description: >-
   Kuglof sa suvim grožđem je klasičan domaći kolač od margarina, jaja, limunove

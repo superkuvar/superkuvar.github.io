@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1827
 permalink: /grčki-ajvar/
+redirect_from:
+  - /grcki-ajvar/
 description: >-
   Grčki ajvar je bogata zimnica od crvenih paprika, plavog patlidžana i
   šargarepe, pržena na zejtinu. Sprema se u jesen za domaće tegle, kao namaz

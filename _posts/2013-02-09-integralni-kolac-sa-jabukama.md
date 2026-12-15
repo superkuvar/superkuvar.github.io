@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5242
 permalink: /integralni-kolač-sa-jabukama/
+redirect_from:
+  - /integralni-kolac-sa-jabukama/
 published: true
 description: >-
   Integralni kolač sa jabukama je sočan domaći kolač od integralnog brašna,

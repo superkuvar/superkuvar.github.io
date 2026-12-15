@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6229
 permalink: /musaka-od-tikvica-sa-kačkavaljem/
+redirect_from:
+  - /musaka-od-tikvica-sa-kackavaljem/
 published: true
 description: >-
   Musaka od tikvica sa kačkavaljem je lagano pečeno jelo od tikvica, jaja, mleka i narendanog kačkavalja sa origanom. Odlična je za porodični ručak ili večeru, samostalno ili kao prilog.

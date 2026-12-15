@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3307
 permalink: /projice-sa-spanaćem/
+redirect_from:
+  - /projice-sa-spanacem/
 published: true
 description: >-
   Projice sa spanaćem su sočne slane pogačice od kukuruznog brašna, griza, belog sira i spanaća. Odlične su kao toplo predjelo, užina ili lagan obrok uz jogurt.

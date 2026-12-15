@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1762
 permalink: /brzi-kolač-sa-šamom-od-belanaca/
+redirect_from:
+  - /brzi-kolac-sa-samom-od-belanaca/
 published: true
 description: >-
   Brzi kolač sa šamom od belanaca je jednostavan čokoladni kolač sa kakao

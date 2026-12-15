@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5668
 permalink: /žuta-reform-torta/
+redirect_from:
+  - /zuta-reform-torta/
 description: Žuta reform torta sa biskvitnim kore od belanaca i oraha i žutim filom od žumanaca — varijanta klasične reform torte, ništa manje ukusna i prepoznatljiva po boji i aromi.
 prep_time: PT50M
 cook_time: PT1H20M

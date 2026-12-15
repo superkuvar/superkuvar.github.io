@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5606
 permalink: /rižoto-na-mamin-način/
+redirect_from:
+  - /rizoto-na-mamin-nacin/
 published: true
 description: >-
   Rižoto na mamin način je kremasti prilog od pirinča, praziluka, šargarepe

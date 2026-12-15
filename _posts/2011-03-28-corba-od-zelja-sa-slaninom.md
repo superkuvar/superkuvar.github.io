@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=284"
 permalink: /čorba-od-zelja-sa-slaninom/
+redirect_from:
+  - /corba-od-zelja-sa-slaninom/
 image: /wp-content/uploads/2011/03/corba.od.zelja.sa.slaninom.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.zelja.sa.slaninom.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.zelja.sa.slaninom.kartica.jpg

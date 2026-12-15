@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3568
 permalink: /salata-od-svežih-paprika/
+redirect_from:
+  - /salata-od-svezih-paprika/
 published: true
 description: >-
   Salata od sveže paprike je lagana, osvežavajuća salata od svežih paprika,

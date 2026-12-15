@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4192
 permalink: /paprike-za-punjenje-u-zamrzivaču/
+redirect_from:
+  - /paprike-za-punjenje-u-zamrzivacu/
 published: true
 description: >-
   Paprike za punjenje u zamrzivaču su praktična zimnica od blanširanih paprika

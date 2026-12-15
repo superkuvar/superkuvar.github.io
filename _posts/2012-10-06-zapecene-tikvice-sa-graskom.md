@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4447
 permalink: /zapečene-tikvice-sa-graškom/
+redirect_from:
+  - /zapecene-tikvice-sa-graskom/
 published: true
 description: >-
   Zapečene tikvice sa graškom su lagano pečeno jelo od tikvica, graška, šargarepe i belog sira sa pavlakom. Odlične su kao ručak ili večera bez mesa, uz salatu ili domaći hleb.

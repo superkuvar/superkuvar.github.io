@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1051
 permalink: /šnicle-od-džigerice-2/
+redirect_from:
+  - /snicle-od-dzigerice-2/
 image: /wp-content/uploads/2011/06/snicle.od.dzigerice.2.hero.jpg
 og_image: /wp-content/uploads/2011/06/snicle.od.dzigerice.2.og.jpg
 card_image: /wp-content/uploads/2011/06/snicle.od.dzigerice.2.kartica.jpg

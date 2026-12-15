@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3279
 permalink: /losos-pečen-u-foliji/
+redirect_from:
+  - /losos-pecen-u-foliji/
 description: Losos pečen u foliji je sočno riblje jelo od fileta lososa u marinadi od limuna, začina i bilja. Pogodno za svečanu večeru ili lagan ručak uz pirinač.
 prep_time: PT15M
 cook_time: PT20M

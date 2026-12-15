@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2067
 permalink: /bakina-čokoladna-torta/
+redirect_from:
+  - /bakina-cokoladna-torta/
 description: Bakina čokoladna torta sa biskvitnom korom od oraha i čokolade i krem filom kuhanim na pari — klasičan domaći desert koji se priprema u dva koraka, testo i fil.
 prep_time: PT40M
 cook_time: PT45M

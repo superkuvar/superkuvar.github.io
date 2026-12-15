@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1270
 permalink: /zapečena-jaja-sa-krompirom/
+redirect_from:
+  - /zapecena-jaja-sa-krompirom/
 published: true
 description: >-
   Zapečena jaja sa krompirom su toplo, zasitno jelo od kuvanog krompira,

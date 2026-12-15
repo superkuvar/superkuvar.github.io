@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5490
 permalink: /pire-od-šargarepe/
+redirect_from:
+  - /pire-od-sargarepe/
 published: true
 description: >-
   Pire od šargarepe je kremast, blago slatkast prilog od propasirane

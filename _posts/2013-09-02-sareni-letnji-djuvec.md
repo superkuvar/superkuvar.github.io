@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6087
 permalink: /šareni-letnji-đuveč/
+redirect_from:
+  - /sareni-letnji-djuvec/
 published: true
 description: >-
   Šareni letnji đuveč je bogato pečeno jelo od pirinča, krompira, graška, paprike, patlidžana i šargarepe sa karijem. Odličan je za porodični ručak ili večeru u letnjoj sezoni.

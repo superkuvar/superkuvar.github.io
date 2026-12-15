@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6044
 permalink: /čorba-od-tikvica-i-paradajza/
+redirect_from:
+  - /corba-od-tikvica-i-paradajza/
 published: true
 description: >-
   Čorba od tikvica i paradajza je lagana, letnja čorba od tikvica, paradajza

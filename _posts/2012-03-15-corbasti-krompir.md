@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2679
 permalink: /čorbasti-krompir/
+redirect_from:
+  - /corbasti-krompir/
 published: true
 description: >-
   Čorbasti krompir je gusto, toplo jelo od krompira, šargarepe, crnog luka i pečene paprike sa paradajzom i karijem. Odličan je za hladnije dane, porodični ručak ili jednostavnu večeru.

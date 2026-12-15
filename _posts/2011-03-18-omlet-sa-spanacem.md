@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: http://superkuvar.com/?p=131
 permalink: /omlet-sa-spanaćem/
+redirect_from:
+  - /omlet-sa-spanacem/
 description: Omlet sa spanaćem je jelo od jaja, spanaća i milerama pečeno u tiganju pa zapečeno u rerni. Pogodno za doručak ili lagan ručak.
 prep_time: PT15M
 cook_time: PT25M

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=924
 permalink: /povrće-kao-prilog/
+redirect_from:
+  - /povrce-kao-prilog/
 published: true
 description: >-
   Povrće kao prilog je šareni prilog od boranije, graška, šargarepe i

@@ -5,6 +5,8 @@ date: 2019-12-31T20:15:07+00:00
 author: dpk
 layout: post
 permalink: /posni-kolači-sa-grizom-i-suvim-grožđem/
+redirect_from:
+  - /posni-kolaci-sa-grizom-i-suvim-grozdjem/
 published: true
 description: >-
   Posni kolači sa grizom i suvim grožđem su sočno posno pecivo od griza,

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3366
 permalink: /dinstana-šargarepa/
+redirect_from:
+  - /dinstana-sargarepa/
 published: true
 description: >-
   Dinstana šargarepa je blago, toplo jelo od šargarepe, crnog luka i sosa od paradajza sa začinima. Odlična je kao prilog uz meso ili lagan samostalan obrok uz pirinač ili testeninu.

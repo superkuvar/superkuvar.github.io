@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1670
 permalink: /kolač-sa-jabukama/
+redirect_from:
+  - /kolac-sa-jabukama/
 published: true
 description: >-
   Kolač sa jabukama je sočan, domaći desert od kiselih jabuka sa cimetom,

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3877
 permalink: /đuveč-sa-piletinom/
+redirect_from:
+  - /djuvec-sa-piletinom/
 published: true
 description: >-
   Đuveč sa piletinom je zasitno pečeno jelo od belog pilećeg mesa, krompira,

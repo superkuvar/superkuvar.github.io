@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=477
 permalink: /zapečeno-povrće/
+redirect_from:
+  - /zapeceno-povrce/
 description: Zapečeno povrće je kremasto jelo bez mesa od graška, šargarepe, tikvica i praziluka preliveno kiselom pavlakom i sirom. Pogodno za lagan ručak ili večeru.
 prep_time: PT25M
 cook_time: PT35M

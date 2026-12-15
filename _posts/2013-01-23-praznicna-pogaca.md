@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5151
 permalink: /praznična-pogača/
+redirect_from:
+  - /praznicna-pogaca/
 published: true
 description: >-
   Praznična pogača je mekana pogača od pšeničnog brašna, kvasca i mleka,

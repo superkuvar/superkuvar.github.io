@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5713
 permalink: /projara-sa-spanaćem-i-ajvarom/
+redirect_from:
+  - /projara-sa-spanacem-i-ajvarom/
 description: Projara sa spanaćem i ajvarom je sočno pečeno jelo od kukuruznog brašna, spanaća, ajvara i sira. Pogodna je za predjelo uz jogurt ili kiselo mleko.
 prep_time: PT15M
 cook_time: PT30M

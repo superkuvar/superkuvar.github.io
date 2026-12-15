@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1743
 permalink: /čokoladni-čupavci-sa-kokosom/
+redirect_from:
+  - /cokoladni-cupavci-sa-kokosom/
 description: >-
   Čokoladni čupavci sa kokosom su sočne kocke biskvita umočene u čokoladni
   preliv i uvaljane u kokos. Odličan su domaći kolač za porodična okupljanja,

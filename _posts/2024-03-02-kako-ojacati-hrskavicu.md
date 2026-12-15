@@ -6,6 +6,8 @@ author: batalex
 layout: article
 article_column: zdravlje
 permalink: /kako-ojačati-hrskavicu/
+redirect_from:
+  - /kako-ojacati-hrskavicu/
 published: true
 description: Saveti za jačanje hrskavice kroz ishranu bogatu kolagenom, vitamine C, D i K, omega-3 masne kiseline i umerenu fizičku aktivnost.
 about: Zdravlje hrskavice i zglobova

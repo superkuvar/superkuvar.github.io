@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4869
 permalink: /sočivo-sa-krompirom/
+redirect_from:
+  - /socivo-sa-krompirom/
 description: >-
   Sočivo sa krompirom je zasitno posno jelo od sočiva, krompira i šargarepe sa zaprškom i paradajzom. Odlično je za hladnije dane, porodični ručak ili kao prilog uz meso.
 prep_time: PT20M

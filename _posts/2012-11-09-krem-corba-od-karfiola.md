@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4654
 permalink: /krem-čorba-od-karfiola/
+redirect_from:
+  - /krem-corba-od-karfiola/
 published: true
 description: >-
   Krem čorba od karfiola je blaga, kremasta čorba sa svetlom zaprškom,

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5405
 permalink: /pasulj-sa-pečurkama/
+redirect_from:
+  - /pasulj-sa-pecurkama/
 published: true
 description: >-
   Pasulj sa pečurkama je gušće vegetarijansko jelo od pasulja, šampinjona,

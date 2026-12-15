@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1000
 permalink: /šnicle-sa-sosom-od-pavlake/
+redirect_from:
+  - /snicle-sa-sosom-od-pavlake/
 published: true
 description: >-
   Šnicle sa sosom od pavlake su sočne pržene svinjske ili juneće šnicle u kremastom sosu od kisele pavlake i crnog luka. Odlične su za porodični ručak ili večeru uz krompir i salatu.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=255"
 permalink: /najbrža-čorba/
+redirect_from:
+  - /najbrza-corba/
 image: /wp-content/uploads/2011/03/najbrza.corba.hero.jpg
 og_image: /wp-content/uploads/2011/03/najbrza.corba.og.jpg
 card_image: /wp-content/uploads/2011/03/najbrza.corba.kartica.jpg

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5387
 permalink: /rezanci-sa-šećerom/
+redirect_from:
+  - /rezanci-sa-secerom/
 description: >-
   Rezanci sa šećerom su brzi slatki obrok od testenine sa proprženim prezlama.
   Odlični su kada zatreba nešto slatko u kratkom roku, za lagan desert ili užinu.

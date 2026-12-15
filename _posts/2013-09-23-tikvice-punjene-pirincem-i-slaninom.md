@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6123
 permalink: /tikvice-punjene-pirinčem-i-slaninom/
+redirect_from:
+  - /tikvice-punjene-pirincem-i-slaninom/
 description: >-
   Tikvice punjene pirinčem i slaninom su zasitno jelo od tikvica, pirinča,
   slanine i paradajza sa svetlom zaprškom. Odlične su za porodični ručak ili

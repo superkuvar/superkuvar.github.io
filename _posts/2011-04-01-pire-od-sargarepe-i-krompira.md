@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=411
 permalink: /pire-od-šargarepe-i-krompira/
+redirect_from:
+  - /pire-od-sargarepe-i-krompira/
 description: Pire od šargarepe i krompira je kremasti prilog od šargarepe, krompira, margarina i kisele pavlake. Pogodan uz meso, pečenje ili kao lagan prilog.
 prep_time: PT15M
 cook_time: PT30M

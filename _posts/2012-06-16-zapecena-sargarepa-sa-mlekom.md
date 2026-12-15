@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3499
 permalink: /zapečena-šargarepa-sa-mlekom/
+redirect_from:
+  - /zapecena-sargarepa-sa-mlekom/
 published: true
 description: >-
   Zapečena šargarepa sa mlekom je toplo jelo od šargarepe i pirinča u smesi

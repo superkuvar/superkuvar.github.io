@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1734
 permalink: /kolač-sa-filom-od-kokosa/
+redirect_from:
+  - /kolac-sa-filom-od-kokosa/
 published: true
 description: >-
   Kolač sa filom od kokosa je sočan kakaov kolač sa prelivom od kokosovog

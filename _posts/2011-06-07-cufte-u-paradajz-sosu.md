@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=974
 permalink: /ćufte-u-paradajz-sosu/
+redirect_from:
+  - /cufte-u-paradajz-sosu/
 published: true
 description: >-
   Ćufte u paradajz sosu su sočne loptice od mešanog mlevenog mesa u umaku od soka kuvanog paradajza. Odlične su za porodični ručak ili večeru uz pire krompir ili barni pirinač.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5877
 permalink: /domaći-voćni-kolač/
+redirect_from:
+  - /domaci-vocni-kolac/
 published: true
 description: >-
   Domaći voćni kolač je sočan kolač sa kora-testom od margarina, fila od jaja i svežih jagoda odozgo. Idealna je letnja poslastica za užinu, goste ili porodični desert.

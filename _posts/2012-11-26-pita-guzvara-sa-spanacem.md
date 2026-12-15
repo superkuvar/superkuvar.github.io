@@ -6,6 +6,9 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4814
 permalink: /pita-gužvara-sa-spanaćem/
+redirect_from:
+  - /pita-guzvara-sa-spanacem/
+  - /pita-gu/
 description: >-
   Pita gužvara sa spanaćem je sočna slana pita od gotovih kora, spanaća, belog sira i jaja. Idealna je za porodični ručak, večeru ili kao toplo predjelo uz kiselo mleko.
 prep_time: PT35M

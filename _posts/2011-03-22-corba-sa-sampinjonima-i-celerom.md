@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: "http://superkuvar.com/?p=199"
 permalink: /čorba-sa-šampinjonima-i-celerom/
+redirect_from:
+  - /corba-sa-sampinjonima-i-celerom/
 image: /wp-content/uploads/2011/03/corba.sa.sampinjonima.i.celerom.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.sa.sampinjonima.i.celerom.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.sa.sampinjonima.i.celerom.kartica.jpg

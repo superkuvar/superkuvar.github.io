@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1186
 permalink: /pržena-jaja-sa-slaninom/
+redirect_from:
+  - /przena-jaja-sa-slaninom/
 description: Pržena jaja sa slaninom su brz i zasitan doručak od jaja i mesnate slanine. Pogodan za jutro kada želite nešto kalorično i ukusno.
 prep_time: PT5M
 cook_time: PT10M

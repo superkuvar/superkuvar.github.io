@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=109"
 permalink: /brze-špagete/
+redirect_from:
+  - /brze-spagete/
 description: Brze špagete sa tunjevinom u paradajz sosu — jednostavno i zasitno jelo za brzi ručak ili večeru kada nemate mnogo vremena.
 prep_time: PT20M
 cook_time: PT30M

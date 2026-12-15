@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6234
 permalink: /mamina-prženija/
+redirect_from:
+  - /mamina-przenija/
 published: true
 description: >-
   Mamina prženija je jednostavno jelo od paprika, crnog luka i jaja, prženo na umerenoj vatri. Idealna je za letnji i jesenji ručak, samostalno, uz sir ili kao prilog uz meso.

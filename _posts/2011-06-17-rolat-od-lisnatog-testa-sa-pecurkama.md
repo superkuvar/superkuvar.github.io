@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1144
 permalink: /rolat-od-lisnatog-testa-sa-pečurkama/
+redirect_from:
+  - /rolat-od-lisnatog-testa-sa-pecurkama/
 published: true
 description: >-
   Rolat od lisnatog testa sa pečurkama je hrskavo slano predjelo od lisnatog

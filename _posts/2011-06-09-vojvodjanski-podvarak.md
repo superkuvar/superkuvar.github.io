@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1040
 permalink: /vojvođanski-podvarak/
+redirect_from:
+  - /vojvodjanski-podvarak/
 image: /wp-content/uploads/2011/06/vojvodjanski.podvarak.hero.jpg
 og_image: /wp-content/uploads/2011/06/vojvodjanski.podvarak.og.jpg
 card_image: /wp-content/uploads/2011/06/vojvodjanski.podvarak.kartica.jpg

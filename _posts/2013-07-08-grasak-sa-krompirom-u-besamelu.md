@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5865
 permalink: /grašak-sa-krompirom-u-bešamelu/
+redirect_from:
+  - /grasak-sa-krompirom-u-besamelu/
 published: true
 description: >-
   Grašak sa krompirom u bešamelu je kremasto pečeno jelo od graška, krompira i šargarepe u bešamel sosu sa kačkavaljem. Odličan je kao topao prilog ili lagan ručak bez mesa za porodični sto.

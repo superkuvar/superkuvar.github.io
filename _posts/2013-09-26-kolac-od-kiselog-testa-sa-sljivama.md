@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6135
 permalink: /kolač-od-kiselog-testa-sa-šljivama/
+redirect_from:
+  - /kolac-od-kiselog-testa-sa-sljivama/
 description: >-
   Kolač od kiselog testa sa šljivama je mekani kvasni kolač od brašna, mleka i jaja sa sočnim šljivama. Odličan je za jesenje posluženje, porodični desert ili užinu uz kafu.
 prep_time: PT40M

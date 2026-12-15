@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: http://superkuvar.com/?p=165
 permalink: /pileća-čorba-sa-jabukom/
+redirect_from:
+  - /pileca-corba-sa-jabukom/
 image: /wp-content/uploads/2011/03/pileca.corba.sa.jabukom.hero.jpg
 og_image: /wp-content/uploads/2011/03/pileca.corba.sa.jabukom.og.jpg
 card_image: /wp-content/uploads/2011/03/pileca.corba.sa.jabukom.kartica.jpg

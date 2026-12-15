@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=866
 permalink: /đuveč-bez-mesa/
+redirect_from:
+  - /djuvec-bez-mesa/
 image: /wp-content/uploads/2011/06/djuvec.bez.mesa.hero.jpg
 og_image: /wp-content/uploads/2011/06/djuvec.bez.mesa.og.jpg
 card_image: /wp-content/uploads/2011/06/djuvec.bez.mesa.kartica.jpg

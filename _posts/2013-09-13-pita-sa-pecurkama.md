@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6104
 permalink: /pita-sa-pečurkama/
+redirect_from:
+  - /pita-sa-pecurkama/
 image: /wp-content/uploads/2013/09/pita.sa.pecurkama.hero.jpg
 og_image: /wp-content/uploads/2013/09/pita.sa.pecurkama.og.jpg
 card_image: /wp-content/uploads/2013/09/pita.sa.pecurkama.kartica.jpg

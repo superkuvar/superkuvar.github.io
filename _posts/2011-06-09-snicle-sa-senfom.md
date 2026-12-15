@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1026
 permalink: /šnicle-sa-senfom/
+redirect_from:
+  - /snicle-sa-senfom/
 image: /wp-content/uploads/2011/06/snicle.sa.senfom.hero.jpg
 og_image: /wp-content/uploads/2011/06/snicle.sa.senfom.og.jpg
 card_image: /wp-content/uploads/2011/06/snicle.sa.senfom.kartica.jpg

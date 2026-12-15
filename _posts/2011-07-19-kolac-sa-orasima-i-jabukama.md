@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1563
 permalink: /kolač-sa-orasima-i-jabukama/
+redirect_from:
+  - /kolac-sa-orasima-i-jabukama/
 published: true
 description: >-
   Kolač sa orasima i jabukama je jednostavan, sočan kolač od jaja, brašna,

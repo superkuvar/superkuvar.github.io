@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2998
 permalink: /koh-od-pirinča-i-višanja/
+redirect_from:
+  - /koh-od-pirinca-i-visanja/
 description: >-
   Koh od pirinča i višanja je slatki pečeni desert od pirinča kuvanog u mleku,
   višanja i snega od belanaca. Odličan je kao domaći kolač za porodični ručak

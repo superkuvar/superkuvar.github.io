@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=857
 permalink: /zapečeni-kelj-sa-sirom/
+redirect_from:
+  - /zapeceni-kelj-sa-sirom/
 published: true
 description: >-
   Zapečeni kelj sa sirom je toplo, kremasto pečeno jelo od kelja, sira, jaja i kisele pavlake. Odličan je za porodični ručak ili večeru u hladnijim danima.

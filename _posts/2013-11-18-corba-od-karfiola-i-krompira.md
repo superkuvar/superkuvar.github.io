@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6281
 permalink: /čorba-od-karfiola-i-krompira/
+redirect_from:
+  - /corba-od-karfiola-i-krompira/
 published: true
 description: >-
   Čorba od karfiola i krompira je topla, lagana čorba od karfiola, krompira i

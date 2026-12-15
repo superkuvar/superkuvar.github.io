@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5566
 permalink: /kolač-sa-jogurtom-i-orasima/
+redirect_from:
+  - /kolac-sa-jogurtom-i-orasima/
 image: /wp-content/uploads/2013/04/kolac.sa.jogurtom.i.orasima.hero.jpg
 og_image: /wp-content/uploads/2013/04/kolac.sa.jogurtom.i.orasima.og.jpg
 card_image: /wp-content/uploads/2013/04/kolac.sa.jogurtom.i.orasima.kartica.jpg

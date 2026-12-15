@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5177
 permalink: /zapečeni-hleb-sa-šunkom/
+redirect_from:
+  - /zapeceni-hleb-sa-sunkom/
 published: true
 description: >-
   Zapečeni hleb sa šunkom je toplo, zasitno jelo od bajatog hleba, kačkavalja,

@@ -5,6 +5,8 @@ date: 2019-12-31T20:15:07+00:00
 author: dpk
 layout: post
 permalink: /posni-kolači-od-oraha/
+redirect_from:
+  - /posni-kolaci-od-oraha/
 published: true
 description: >-
   Posni kolači od oraha su bogati, sočni kolači od mlevenih oraha, karamelisanog

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=982
 permalink: /zapečene-ćufte-sa-graškom/
+redirect_from:
+  - /zapecene-cufte-sa-graskom/
 image: /wp-content/uploads/2011/06/zapecene.cufte.sa.graskom.hero.jpg
 og_image: /wp-content/uploads/2011/06/zapecene.cufte.sa.graskom.og.jpg
 card_image: /wp-content/uploads/2011/06/zapecene.cufte.sa.graskom.kartica.jpg

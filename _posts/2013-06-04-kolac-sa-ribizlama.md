@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5725
 permalink: /kolač-sa-ribizlama/
+redirect_from:
+  - /kolac-sa-ribizlama/
 fb_social_plugin_settings_box_like:
   - default
 fb_social_plugin_settings_box_send:

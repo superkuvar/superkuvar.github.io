@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4939
 permalink: /vikend-pogača/
+redirect_from:
+  - /vikend-pogaca/
 published: true
 description: >-
   Vikend pogača je brza pogača od mekog brašna, kiselog mleka, sira i jaja.

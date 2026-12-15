@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=105
 permalink: /pita-sa-prazilukom-i-šampinjonima/
+redirect_from:
+  - /pita-sa-prazilukom-i-sampinjonima/
 description: Pita sa prazilukom, šampinjonima i mlevenim mesom — hrskava slana pita pogodna za porodični ručak ili doprinos na stolu.
 prep_time: PT20M
 cook_time: PT30M

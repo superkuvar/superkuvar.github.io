@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6072
 permalink: /kolač-sa-breskvama-i-orasima/
+redirect_from:
+  - /kolac-sa-breskvama-i-orasima/
 published: true
 description: >-
   Kolač sa breskvama i orasima je sočan pečeni kolač od griza, brašna i jogurta sa svežim breskvama i mlevenim orasima. Odličan je za letnje dane, porodični desert ili uz kafu.

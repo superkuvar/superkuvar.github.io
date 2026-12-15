@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=342
 permalink: /pirinač-na-italijanski-način/
+redirect_from:
+  - /pirinac-na-italijanski-nacin/
 description: Pirinač na italijanski način je aromatičan prilog od pirinča, luka, paradajz pirea i kačkavalja. Odličan uz meso ili kao lagano jelo samostalno.
 prep_time: PT10M
 cook_time: PT35M

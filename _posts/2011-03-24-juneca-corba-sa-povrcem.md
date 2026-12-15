@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=245"
 permalink: /juneća-čorba-sa-povrćem/
+redirect_from:
+  - /juneca-corba-sa-povrcem/
 image: /wp-content/uploads/2011/03/juneca.corba.sa.povrcem.hero.jpg
 og_image: /wp-content/uploads/2011/03/juneca.corba.sa.povrcem.og.jpg
 card_image: /wp-content/uploads/2011/03/juneca.corba.sa.povrcem.kartica.jpg

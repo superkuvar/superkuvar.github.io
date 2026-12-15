@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4207
 permalink: /džem-od-oljuštenih-šljiva/
+redirect_from:
+  - /dzem-od-oljustenih-sljiva/
 published: true
 description: >-
   Džem od oljuštenih šljiva je gusta domaća zimnica od zrelih šljiva, šećera

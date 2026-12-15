@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1966
 permalink: /šarena-seckana-turšija/
+redirect_from:
+  - /sarena-seckana-tursija/
 published: true
 description: >-
   Šarena seckana turšija je zimnica od zelenog paradajza, paprika, krastavčića,

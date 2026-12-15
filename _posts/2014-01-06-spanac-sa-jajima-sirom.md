@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6463
 permalink: /spanać-sa-jajima-sirom/
+redirect_from:
+  - /spanac-sa-jajima-sirom/
 published: true
 description: >-
   Spanać sa jajima i sirom je brzo, toplo jelo od spanaća, jaja i belog sira sa muskatnim oraščićem. Odlično dođe za lagan ručak ili večeru tokom cele godine.

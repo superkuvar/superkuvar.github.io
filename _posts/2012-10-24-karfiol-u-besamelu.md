@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4540
 permalink: /karfiol-u-bešamelu/
+redirect_from:
+  - /karfiol-u-besamelu/
 published: true
 description: >-
   Karfiol u bešamelu je kremasto pečeno jelo od karfiola, bešamel sosa i kačkavalja. Odličan je kao prilog ili lagan ručak, a može se poslužiti i topao i hladan.

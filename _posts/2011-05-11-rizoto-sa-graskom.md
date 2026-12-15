@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=549
 permalink: /rižoto-sa-graškom/
+redirect_from:
+  - /rizoto-sa-graskom/
 description: Rižoto sa graškom je kremasti prilog od pirinča i graška sa slaninom i lukom. Pogodan uz meso i salatu.
 prep_time: PT15M
 cook_time: PT35M

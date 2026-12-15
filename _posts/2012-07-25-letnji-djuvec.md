@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3814
 permalink: /letnji-đuveč/
+redirect_from:
+  - /letnji-djuvec/
 published: true
 description: >-
   Letnji đuveč je pečeno jelo od krompira, paprike, tikvice, plavog patlidžana, paradajza i pirinča. Odličan je za letnji ručak ili večeru, sam ili kao prilog uz meso.

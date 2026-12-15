@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=554
 permalink: /paprikaš-bez-krompira/
+redirect_from:
+  - /paprikas-bez-krompira/
 image: /wp-content/uploads/2011/paprikas.bez.krompira.hero.jpg
 og_image: /wp-content/uploads/2011/paprikas.bez.krompira.og.jpg
 card_image: /wp-content/uploads/2011/paprikas.bez.krompira.kartica.jpg

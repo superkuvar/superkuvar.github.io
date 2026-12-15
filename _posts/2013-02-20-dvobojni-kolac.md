@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5306
 permalink: /dvobojni-kolač/
+redirect_from:
+  - /dvobojni-kolac/
 image: /wp-content/uploads/2013/02/dvobojni.kolac.hero.jpg
 og_image: /wp-content/uploads/2013/02/dvobojni.kolac.og.jpg
 card_image: /wp-content/uploads/2013/02/dvobojni.kolac.kartica.jpg

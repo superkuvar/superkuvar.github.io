@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=570
 permalink: /zapečeni-krompir-sa-lukom-i-pivom/
+redirect_from:
+  - /zapeceni-krompir-sa-lukom-i-pivom/
 published: true
 description: >-
   Zapečeni krompir sa lukom i pivom je toplo jelo od slojeva krompira i crnog

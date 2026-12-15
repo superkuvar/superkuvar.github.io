@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=931
 permalink: /šargarepa-sa-pavlakom/
+redirect_from:
+  - /sargarepa-sa-pavlakom/
 published: true
 description: >-
   Šargarepa sa pavlakom je kremasto varivo od šargarepe, crnog luka i kisele

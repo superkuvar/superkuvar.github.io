@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4501
 permalink: /plavi-patlidžan-sa-susamom/
+redirect_from:
+  - /plavi-patlidzan-sa-susamom/
 image: /wp-content/uploads/2012/10/plavi.patlidzan.sa.susamom.hero.jpg
 og_image: /wp-content/uploads/2012/10/plavi.patlidzan.sa.susamom.og.jpg
 card_image: /wp-content/uploads/2012/10/plavi.patlidzan.sa.susamom.kartica.jpg

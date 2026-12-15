@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1074
 permalink: /paprikaš-sa-svinjetinom/
+redirect_from:
+  - /paprikas-sa-svinjetinom/
 description: Klasičan paprikaš sa svinjskim mesom, krompirom i šargarepom — jelo iz jednog lonca, začinjeno slatkom paprikom i majoranom.
 prep_time: PT20M
 cook_time: PT50M

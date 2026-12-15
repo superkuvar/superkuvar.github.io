@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6076
 permalink: /kolač-sa-voćem/
+redirect_from:
+  - /kolac-sa-vocem/
 published: true
 description: >-
   Kolač sa voćem je mekani pečeni kolač od margarina, brašna i jaja sa breskvama na vrhu. Odličan je za letnje dane, porodični desert ili slatki užinak uz kafu.

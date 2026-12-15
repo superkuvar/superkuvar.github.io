@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4517
 permalink: /salata-od-pečenih-paprika-i-paradajza/
+redirect_from:
+  - /salata-od-pecenih-paprika-i-paradajza/
 published: true
 description: >-
   Salata od pečenih paprika i paradajza je sveža, aromatična salata od pečenih

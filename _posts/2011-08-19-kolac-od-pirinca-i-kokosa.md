@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1757
 permalink: /kolač-od-pirinča-i-kokosa/
+redirect_from:
+  - /kolac-od-pirinca-i-kokosa/
 published: true
 description: >-
   Kolač od pirinča i kokosa je sočan pečeni desert od pirinča kuvanog u mleku,

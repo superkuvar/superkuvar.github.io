@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2122
 permalink: /kakao-kolač-sa-džemom/
+redirect_from:
+  - /kakao-kolac-sa-dzemom/
 published: true
 description: >-
   Kakao kolač sa džemom je sočan kolač od kakao mase, džema i zapečenog snega

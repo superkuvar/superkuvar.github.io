@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1541
 permalink: /urmašice-s-kokosom/
+redirect_from:
+  - /urmasice-s-kokosom/
 published: true
 description: >-
   Urmašice s kokosom su sočni, slatki kolačići od kokosovog brašna, margarina

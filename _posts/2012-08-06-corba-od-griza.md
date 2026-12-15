@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3895
 permalink: /čorba-od-griza/
+redirect_from:
+  - /corba-od-griza/
 published: true
 description: >-
   Čorba od griza je kremasta, topla čorba od pšeničnog griza, crnog luka i

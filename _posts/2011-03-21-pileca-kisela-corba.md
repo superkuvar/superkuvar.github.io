@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: http://superkuvar.com/?p=163
 permalink: /pileća-kisela-čorba/
+redirect_from:
+  - /pileca-kisela-corba/
 image: /wp-content/uploads/2011/03/pileca.kisela.corba.hero.jpg
 description: Pileća kisela čorba je blago kiselkasta supa od pilećeg mesa i povrća, završena pavlakom i limunom. Topao i lagan obrok za hladne dane ili brz ručak.
 prep_time: PT20M

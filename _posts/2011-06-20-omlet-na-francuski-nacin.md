@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1181
 permalink: /omlet-na-francuski-način/
+redirect_from:
+  - /omlet-na-francuski-nacin/
 description: Omlet na francuski način je mekan omlet od jaja, mleka i brašna sa kačkavaljem i šunkom. Pogodan za doručak ili lagan ručak.
 prep_time: PT10M
 cook_time: PT15M

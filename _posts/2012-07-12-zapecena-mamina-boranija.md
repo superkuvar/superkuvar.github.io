@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3700
 permalink: /zapečena-mamina-boranija/
+redirect_from:
+  - /zapecena-mamina-boranija/
 published: true
 description: >-
   Zapečena mamina boranija je toplo, sočno jelo od boranije sa lukom, šargarepom, paprikom i prelivom od jaja i mleka. Odlična je za porodični ručak ili večeru, sama ili uz dinstano meso.

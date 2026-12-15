@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=265"
 permalink: /čorba-od-tikvica-i-krompira/
+redirect_from:
+  - /corba-od-tikvica-i-krompira/
 image: /wp-content/uploads/2011/03/corba.od.tikvica.i.krompira.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.tikvica.i.krompira.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.tikvica.i.krompira.kartica.jpg

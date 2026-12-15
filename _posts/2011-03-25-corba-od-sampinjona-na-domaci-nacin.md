@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=259"
 permalink: /čorba-od-šampinjona-na-domaći-način/
+redirect_from:
+  - /corba-od-sampinjona-na-domaci-nacin/
 image: /wp-content/uploads/2011/03/corba.od.sampinjona.na.domaci.nacin.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.sampinjona.na.domaci.nacin.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.sampinjona.na.domaci.nacin.kartica.jpg

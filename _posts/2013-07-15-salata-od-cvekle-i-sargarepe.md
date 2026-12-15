@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5900
 permalink: /salata-od-cvekle-i-šargarepe/
+redirect_from:
+  - /salata-od-cvekle-i-sargarepe/
 published: true
 description: >-
   Salata od cvekle i šargarepe je sveža, lagana sirova salata od narendane

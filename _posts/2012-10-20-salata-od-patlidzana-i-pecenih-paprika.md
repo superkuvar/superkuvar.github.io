@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4522
 permalink: /salata-od-patlidžana-i-pečenih-paprika/
+redirect_from:
+  - /salata-od-patlidzana-i-pecenih-paprika/
 published: true
 description: >-
   Salata od patlidžana i pečenih paprika je lagana, bogata salata od prženog

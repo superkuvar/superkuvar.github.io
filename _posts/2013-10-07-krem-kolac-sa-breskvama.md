@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6153
 permalink: /krem-kolač-sa-breskvama/
+redirect_from:
+  - /krem-kolac-sa-breskvama/
 image: /wp-content/uploads/2013/10/krem.kolac.sa.breskvama.hero.jpg
 og_image: /wp-content/uploads/2013/10/krem.kolac.sa.breskvama.og.jpg
 card_image: /wp-content/uploads/2013/10/krem.kolac.sa.breskvama.kartica.jpg

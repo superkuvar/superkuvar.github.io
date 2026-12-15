@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4125
 permalink: /džem-od-vinogradarskih-bresaka/
+redirect_from:
+  - /dzem-od-vinogradarskih-bresaka/
 published: true
 description: >-
   Džem od vinogradarskih breskvi je domaća slatka zimnica od zrelih

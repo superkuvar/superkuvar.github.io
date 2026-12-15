@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6108
 permalink: /kolač-sa-šljivama-i-đumbirom/
+redirect_from:
+  - /kolac-sa-sljivama-i-djumbirom/
 published: true
 description: >-
   Kolač sa šljivama i đumbirom je sočan, začinjen kolač od jogurta, cimeta i svežih šljiva sa suvim grožđem. Idealna je jesenja poslastica uz kafu ili kao desert za porodični ručak.

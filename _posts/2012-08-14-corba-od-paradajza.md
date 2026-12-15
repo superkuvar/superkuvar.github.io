@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3953
 permalink: /čorba-od-paradajza/
+redirect_from:
+  - /corba-od-paradajza/
 published: true
 description: >-
   Čorba od paradajza je lagana, domaća čorba od svežeg paradajza, crnog luka

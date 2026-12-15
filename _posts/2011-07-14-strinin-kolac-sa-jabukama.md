@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1449
 permalink: /strinin-kolač-sa-jabukama/
+redirect_from:
+  - /strinin-kolac-sa-jabukama/
 published: true
 description: >-
   Strinin kolač sa jabukama je domaći kolač od sočnog testa, prženih

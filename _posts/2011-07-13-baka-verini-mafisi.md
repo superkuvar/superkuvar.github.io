@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1442
 permalink: /baka-verini-mafiši/
+redirect_from:
+  - /baka-verini-mafisi/
 published: true
 description: >-
   Baka Verini mafiši su starinska pržena poslastica od testa sa filom od belanaca

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4120
 permalink: /džem-od-bresaka/
+redirect_from:
+  - /dzem-od-bresaka/
 published: true
 description: >-
   Džem od bresaka je domaća slatka zimnica od breskvi i šećera, kuvana

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5461
 permalink: /čajni-integralni-kolačići/
+redirect_from:
+  - /cajni-integralni-kolacici/
 published: true
 description: >-
   Čajni integralni kolačići su meki domaći kolačići od integralnog brašna,

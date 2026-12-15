@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=954
 permalink: /piletina-sa-lukom-i-pirinčem/
+redirect_from:
+  - /piletina-sa-lukom-i-pirincem/
 image: /wp-content/uploads/2011/06/piletina.sa.lukom.i.pirincem.hero.jpg
 og_image: /wp-content/uploads/2011/06/piletina.sa.lukom.i.pirincem.og.jpg
 card_image: /wp-content/uploads/2011/06/piletina.sa.lukom.i.pirincem.kartica.jpg

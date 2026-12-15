@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5979
 permalink: /ajvar-od-nepečenih-paprika/
+redirect_from:
+  - /ajvar-od-nepecenih-paprika/
 published: true
 description: >-
   Ajvar od nepečenih paprika je klasična slana zimnica od mlevenih crvenih

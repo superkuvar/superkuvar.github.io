@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1131
 permalink: /rolat-sa-šampinjonima/
+redirect_from:
+  - /rolat-sa-sampinjonima/
 published: true
 description: >-
   Rolat sa šampinjonima je slano predjelo od pečenog testa punjenog dinstanim

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4306
 permalink: /kiseli-krastavčići/
+redirect_from:
+  - /kiseli-krastavcici/
 published: true
 description: >-
   Kiseli krastavčići su klasična slana zimnica od kornišona u sirćetnom

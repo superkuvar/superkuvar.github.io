@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5596
 permalink: /integralni-kolač-sa-brusnicama/
+redirect_from:
+  - /integralni-kolac-sa-brusnicama/
 published: true
 description: >-
   Integralni kolač sa brusnicama je sočan domaći kolač od integralnog i mekog

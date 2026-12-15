@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1468
 permalink: /kolač-od-keksa-i-jabuka/
+redirect_from:
+  - /kolac-od-keksa-i-jabuka/
 published: true
 description: >-
   Kolač od keksa i jabuka je slojasti desert od keksa, kuvanih jabuka, vanila

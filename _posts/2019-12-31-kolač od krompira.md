@@ -5,6 +5,8 @@ date: 2019-12-31T20:15:07+00:00
 author: dpk
 layout: post
 permalink: /kolač-od-krompira/
+redirect_from:
+  - /kolac-od-krompira/
 published: true
 description: >-
   Kolač od krompira je posni, slojasti kolač od kuvanog krompira, oraha,

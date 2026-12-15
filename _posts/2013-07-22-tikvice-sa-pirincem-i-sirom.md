@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5919
 permalink: /tikvice-sa-pirinčem-i-sirom/
+redirect_from:
+  - /tikvice-sa-pirincem-i-sirom/
 published: true
 description: >-
   Tikvice sa pirinčem i sirom su pečeno jelo od tikvica, pirinča i belog sira sa jajima i mlekom. Odlične su za ručak ili večeru, posebno leti kad su tikvice sezonske.

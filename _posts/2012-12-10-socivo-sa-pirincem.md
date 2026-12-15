@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4875
 permalink: /sočivo-sa-pirinčem/
+redirect_from:
+  - /socivo-sa-pirincem/
 description: >-
   Sočivo sa pirinčem je zasitno posno jelo od sočiva, pirinča i pirea od paradajza sa crnim i belim lukom. Odlično je za hladnije dane, porodični ručak ili laganu večeru.
 prep_time: PT15M

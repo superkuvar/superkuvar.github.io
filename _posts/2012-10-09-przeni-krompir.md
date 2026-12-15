@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4459
 permalink: /prženi-krompir/
+redirect_from:
+  - /przeni-krompir/
 published: true
 description: >-
   Prženi krompir je klasičan, hrskav prilog od krompira prženog u ulju do

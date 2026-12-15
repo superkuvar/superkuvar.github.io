@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=210"
 permalink: /čorba-od-šampinjona-i-zeleni/
+redirect_from:
+  - /corba-od-sampinjona-i-zeleni/
 image: /wp-content/uploads/2011/03/corba.od.sampinjona.i.zeleni.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.sampinjona.i.zeleni.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.sampinjona.i.zeleni.kartica.jpg

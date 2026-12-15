@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1225
 permalink: /dinstana-boranija-sa-šargarepom/
+redirect_from:
+  - /dinstana-boranija-sa-sargarepom/
 image: /wp-content/uploads/2011/06/dinstana.boranija.sa.sargarepom.hero.jpg
 description: Dinstana boranija sa šargarepom, lukom i paradajz pireom — gusto, aromatično jelo bez mesa, idealno uz kiselu pavlaku.
 prep_time: PT25M

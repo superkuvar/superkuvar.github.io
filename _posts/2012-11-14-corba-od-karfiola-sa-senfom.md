@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4698
 permalink: /čorba-od-karfiola-sa-senfom/
+redirect_from:
+  - /corba-od-karfiola-sa-senfom/
 published: true
 description: >-
   Čorba od karfiola sa senfom je blaga, kremasta čorba od karfiola, šargarepe

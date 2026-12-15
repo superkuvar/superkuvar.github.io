@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=286"
 permalink: /juneća-čorba-sa-lukom-i-šargarepom/
+redirect_from:
+  - /juneca-corba-sa-lukom-i-sargarepom/
 image: /wp-content/uploads/2011/03/juneca.corba.sa.lukom.i.sargarepom.hero.jpg
 og_image: /wp-content/uploads/2011/03/juneca.corba.sa.lukom.i.sargarepom.og.jpg
 card_image: /wp-content/uploads/2011/03/juneca.corba.sa.lukom.i.sargarepom.kartica.jpg

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2645
 permalink: /rolat-sa-pečurkama/
+redirect_from:
+  - /rolat-sa-pecurkama/
 published: true
 description: >-
   Rolat sa pečurkama je slano predjelo od mekog pečenog testa punjenog

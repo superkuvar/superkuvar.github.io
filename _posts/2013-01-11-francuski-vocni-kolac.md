@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5060
 permalink: /francuski-voćni-kolač/
+redirect_from:
+  - /francuski-vocni-kolac/
 image: /wp-content/uploads/2013/01/francuski.vocni.kolac.hero.jpg
 og_image: /wp-content/uploads/2013/01/francuski.vocni.kolac.og.jpg
 card_image: /wp-content/uploads/2013/01/francuski.vocni.kolac.kartica.jpg

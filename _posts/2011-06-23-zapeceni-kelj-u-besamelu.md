@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1250
 permalink: /zapečeni-kelj-u-bešamelu/
+redirect_from:
+  - /zapeceni-kelj-u-besamelu/
 published: true
 description: >-
   Zapečeni kelj u bešamelu je kremasto pečeno jelo od kelja u belom sosu sa kačkavaljem. Odličan je za porodični ručak ili večeru bez mesa, posebno hladnijih dana.

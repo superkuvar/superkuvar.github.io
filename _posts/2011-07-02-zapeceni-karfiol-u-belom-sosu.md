@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1318
 permalink: /zapečeni-karfiol-u-belom-sosu/
+redirect_from:
+  - /zapeceni-karfiol-u-belom-sosu/
 published: true
 description: >-
   Zapečeni karfiol u bešamel sosu je kremasto zapečeno jelo od karfiola, bešamel sosa, milerama i kačkavalja. Odličan je za porodični ručak, večeru ili kao toplo jelo bez mesa.

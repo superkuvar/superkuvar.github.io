@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5957
 permalink: /čorba-od-blitve-i-šargarepe/
+redirect_from:
+  - /corba-od-blitve-i-sargarepe/
 published: true
 description: >-
   Čorba od blitve i šargarepe je topla, lagana čorba od blitve, šargarepe

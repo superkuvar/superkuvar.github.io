@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1337
 permalink: /kolač-s-višnjama/
+redirect_from:
+  - /kolac-s-visnjama/
 published: true
 description: >-
   Kolač sa višnjama je mekani biskvit kolač od jaja, brašna i ulja sa višnjama

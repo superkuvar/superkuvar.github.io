@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: https://superkuvar.com/?p=4340
 permalink: /salata-sa-šampinjonima-i-jajima/
+redirect_from:
+  - /salata-sa-sampinjonima-i-jajima/
 published: true
 description: >-
   Salata sa šampinjonima i jajima je lagana, osvežavajuća salata od barenih

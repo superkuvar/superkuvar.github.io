@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=997
 permalink: /svinjske-šnicle-sa-jajima/
+redirect_from:
+  - /svinjske-snicle-sa-jajima/
 image: /wp-content/uploads/2011/06/svinjske.snicle.sa.jajima.hero.jpg
 og_image: /wp-content/uploads/2011/06/svinjske.snicle.sa.jajima.og.jpg
 card_image: /wp-content/uploads/2011/06/svinjske.snicle.sa.jajima.kartica.jpg

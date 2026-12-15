@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5548
 permalink: /čorba-od-spanaća-i-šargarepe/
+redirect_from:
+  - /corba-od-spanaca-i-sargarepe/
 published: true
 description: >-
   Čorba od spanaća i šargarepe je lagana, topla čorba od spanaća, šargarepe i crnog luka sa brašnom. Odlična je za hladnije dane, lagan ručak ili večeru uz domaći hleb.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4924
 permalink: /dinstani-grašak/
+redirect_from:
+  - /dinstani-grasak/
 published: true
 fb_social_plugin_settings_box_like:
   - default

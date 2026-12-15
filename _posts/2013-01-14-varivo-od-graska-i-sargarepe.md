@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5077
 permalink: /varivo-od-graška-i-šargarepe/
+redirect_from:
+  - /varivo-od-graska-i-sargarepe/
 image: /wp-content/uploads/2013/01/varivo.od.graska.i.sargarepe.hero.jpg
 og_image: /wp-content/uploads/2013/01/varivo.od.graska.i.sargarepe.og.jpg
 card_image: /wp-content/uploads/2013/01/varivo.od.graska.i.sargarepe.kartica.jpg

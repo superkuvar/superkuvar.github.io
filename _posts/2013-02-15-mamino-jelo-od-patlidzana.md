@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5260
 permalink: /mamino-jelo-od-patlidžana/
+redirect_from:
+  - /mamino-jelo-od-patlidzana/
 published: true
 description: >-
   Mamino jelo od patlidžana je domaći prilog od plavog patlidžana, praziluka

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4273
 permalink: /patlidžan-sa-nadevom-od-pirinča/
+redirect_from:
+  - /patlidzan-sa-nadevom-od-pirinca/
 published: true
 description: >-
   Patlidžan sa nadevom od pirinča je pečeno jelo od plavih patlidžana punjenih

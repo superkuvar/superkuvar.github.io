@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=449
 permalink: /đuveč-od-plavog-patlidžana/
+redirect_from:
+  - /djuvec-od-plavog-patlidzana/
 description: Đuveč od plavog patlidžana je bogato jelo bez mesa od patlidžana, paprika, paradajza i krompira pečeno u rerni. Pogodno za porodični ručak ili večeru.
 prep_time: PT40M
 cook_time: PT1H

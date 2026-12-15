@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: http://superkuvar.com/?p=189
 permalink: /čorba-od-blitve-i-krompira/
+redirect_from:
+  - /corba-od-blitve-i-krompira/
 image: /wp-content/uploads/2011/03/corba.od.blitve.i.krompira.hero.jpg
 description: Čorba od blitve i krompira je kremasto, zeleno jelo od blitve i krompira sa žumancem u mleku i kiselom pavlakom. Odlična je za hladnije dane, lagan ručak ili večeru uz domaći hleb.
 prep_time: PT20M

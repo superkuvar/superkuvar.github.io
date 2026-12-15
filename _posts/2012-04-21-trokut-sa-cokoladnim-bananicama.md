@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3010
 permalink: /trokut-sa-čokoladnim-bananicama/
+redirect_from:
+  - /trokut-sa-cokoladnim-bananicama/
 published: true
 description: >-
   Trokut sa čokoladnim bananicama je nepečeni kolač od mlevenog keksa, čokolade,

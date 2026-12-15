@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5703
 permalink: /kolač-sa-proprženim-jabukama/
+redirect_from:
+  - /kolac-sa-proprzenim-jabukama/
 published: true
 description: >-
   Kolač sa proprženim jabukama je sočan kolač od retkog testa sa filom od

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3881
 permalink: /zapečene-makarone-sa-šargarepom/
+redirect_from:
+  - /zapecene-makarone-sa-sargarepom/
 image: /wp-content/uploads/2012/08/zapecene.makarone.sa.sargarepom.hero.jpg
 og_image: /wp-content/uploads/2012/08/zapecene.makarone.sa.sargarepom.og.jpg
 card_image: /wp-content/uploads/2012/08/zapecene.makarone.sa.sargarepom.kartica.jpg

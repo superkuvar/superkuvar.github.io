@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=234"
 permalink: /čorba-od-krompira-sa-prazilukom/
+redirect_from:
+  - /corba-od-krompira-sa-prazilukom/
 image: /wp-content/uploads/2011/03/corba.od.krompira.sa.prazilukom.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.krompira.sa.prazilukom.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.krompira.sa.prazilukom.kartica.jpg

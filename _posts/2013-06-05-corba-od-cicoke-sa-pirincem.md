@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5732
 permalink: /čorba-od-čičoke-sa-pirinčem/
+redirect_from:
+  - /corba-od-cicoke-sa-pirincem/
 published: true
 description: >-
   Čorba od čičoke sa pirinčem je lagana, topla čorba od čičoke, praziluka, šargarepe i pirinča sa karijem. Odlična je za hladnije dane, lagan ručak ili večeru uz kiselu pavlaku.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4968
 permalink: /krem-čorba-od-bundeve/
+redirect_from:
+  - /krem-corba-od-bundeve/
 published: true
 description: >-
   Krem čorba od bundeve je kremasto, toplo jelo od bundeve, krompira, paškanata

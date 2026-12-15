@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4548
 permalink: /musaka-od-plavog-patlidžana-sa-pirinčem/
+redirect_from:
+  - /musaka-od-plavog-patlidzana-sa-pirincem/
 image: /wp-content/uploads/2012/10/musaka.od.plavog.patlidzana.sa.pirincem.hero.jpg
 og_image: /wp-content/uploads/2012/10/musaka.od.plavog.patlidzana.sa.pirincem.og.jpg
 card_image: /wp-content/uploads/2012/10/musaka.od.plavog.patlidzana.sa.pirincem.kartica.jpg

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5856
 permalink: /krem-čorba-od-tikvica-i-šargarepe/
+redirect_from:
+  - /krem-corba-od-tikvica-i-sargarepe/
 description: >-
   Krem čorba od tikvica i šargarepe je lagana, baršunasta supa od sezonskog
   povrća sa mlekom. Odlična je za lagan ručak, večeru ili kao predjelo u toplim danima.

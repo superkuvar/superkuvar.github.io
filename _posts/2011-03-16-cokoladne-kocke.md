@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=101
 permalink: /čokoladne-kocke/
+redirect_from:
+  - /cokoladne-kocke/
 description: Kolač sa čokoladom i orasima je bogat kolač od čokolade, oraha i jaja sa krem filom i čokoladnom glazurom. Domaći kolač za kafu, posetu ili slavlje.
 prep_time: PT30M
 cook_time: PT45M

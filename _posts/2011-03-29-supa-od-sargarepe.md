@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=312"
 permalink: /supa-od-šargarepe/
+redirect_from:
+  - /supa-od-sargarepe/
 description: "Supa od šargarepe — šargarepu oprati, oljuštiti i narendati."
 prep_time: PT30M
 cook_time: PT45M

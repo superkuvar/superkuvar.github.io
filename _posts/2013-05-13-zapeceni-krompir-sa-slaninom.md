@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5674
 permalink: /zapečeni-krompir-sa-slaninom/
+redirect_from:
+  - /zapeceni-krompir-sa-slaninom/
 image: /wp-content/uploads/2013/05/zapeceni.krompir.sa.slaninom.hero.jpg
 og_image: /wp-content/uploads/2013/05/zapeceni.krompir.sa.slaninom.og.jpg
 card_image: /wp-content/uploads/2013/05/zapeceni.krompir.sa.slaninom.kartica.jpg

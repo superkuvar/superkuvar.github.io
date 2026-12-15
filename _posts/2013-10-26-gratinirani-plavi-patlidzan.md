@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6202
 permalink: /gratinirani-plavi-patlidžan/
+redirect_from:
+  - /gratinirani-plavi-patlidzan/
 published: true
 description: >-
   Gratinirani plavi patlidžan je sočno pečeno jelo od patlidžana u slojevima sa sosom od paradajza i kačkavaljem. Odličan je za porodični ručak ili večeru bez mesa.

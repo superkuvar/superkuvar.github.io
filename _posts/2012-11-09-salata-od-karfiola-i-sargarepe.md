@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4664
 permalink: /salata-od-karfiola-i-šargarepe/
+redirect_from:
+  - /salata-od-karfiola-i-sargarepe/
 published: true
 description: >-
   Salata od karfiola i šargarepe je sveža, pikantna salata od obarenog karfiola,

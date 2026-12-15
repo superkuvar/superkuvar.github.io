@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3166
 permalink: /krompir-paprikaš-sa-piletinom/
+redirect_from:
+  - /krompir-paprikas-sa-piletinom/
 image: /wp-content/uploads/2012/05/krompir.paprikas.sa.piletinom.hero.jpg
 og_image: /wp-content/uploads/2012/05/krompir.paprikas.sa.piletinom.og.jpg
 card_image: /wp-content/uploads/2012/05/krompir.paprikas.sa.piletinom.kartica.jpg

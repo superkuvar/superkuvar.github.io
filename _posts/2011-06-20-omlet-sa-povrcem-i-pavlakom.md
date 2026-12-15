@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1194
 permalink: /omlet-sa-povrćem-i-pavlakom/
+redirect_from:
+  - /omlet-sa-povrcem-i-pavlakom/
 description: Omlet sa povrćem i pavlakom je bogato jelo od jaja, paprike, paradajza i kisele pavlake. Pogodno za ručak ili večeru kada želite kompletan obrok od jaja.
 prep_time: PT20M
 cook_time: PT25M

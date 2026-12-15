@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5018
 permalink: /suve-paprike-punjene-pečurkama/
+redirect_from:
+  - /suve-paprike-punjene-pecurkama/
 published: true
 description: >-
   Suve paprike punjene pečurkama su bogato pečeno jelo od suvih paprika, šampinjona, pirinča i povrća. Odlične su za porodični ručak, hladnije dane ili sezonsku trpezu sa domaćim hlebom.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5804
 permalink: /majski-kolač-sa-jagodama/
+redirect_from:
+  - /majski-kolac-sa-jagodama/
 published: true
 description: >-
   Majski kolač sa jagodama je lagan domaći kolač od patišpanja, voćnog fila od jagoda i šlaga. Odličan je za prolećne i letnje dane, porodični desert ili slatki sto.

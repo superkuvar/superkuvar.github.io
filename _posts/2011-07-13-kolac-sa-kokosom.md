@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1439
 permalink: /kolač-sa-kokosom/
+redirect_from:
+  - /kolac-sa-kokosom/
 published: true
 description: >-
   Kolač sa kokosom je sočan kolač od jaja, brašna i mleka, sa kockama u

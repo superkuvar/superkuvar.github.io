@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1770
 permalink: /kolač-sa-makom-2/
+redirect_from:
+  - /kolac-sa-makom-2/
 published: true
 description: >-
   Kolač sa makom je mekan, aromatičan kolač od mlevenog maka, jaja i limunove

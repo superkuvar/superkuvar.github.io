@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4235
 permalink: /ljute-papričice-u-ulju/
+redirect_from:
+  - /ljute-papricice-u-ulju/
 description: >-
   Ljute papričice u ulju su domaća zimnica od feferona, ulja, soli i sirćeta.
   Odlične su kao pikantan prilog uz pečenje, meso ili kao dodatak jelima tokom cele godine.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4228
 permalink: /pekmez-od-mešanog-voća/
+redirect_from:
+  - /pekmez-od-mesanog-voca/
 published: true
 description: >-
   Pekmez od mešanog voća je gusta domaća zimnica od krušaka, bresaka i šljiva

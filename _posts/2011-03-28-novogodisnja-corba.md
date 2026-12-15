@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=290"
 permalink: /novogodišnja-čorba/
+redirect_from:
+  - /novogodisnja-corba/
 image: /wp-content/uploads/2011/03/novogodisnja.corba.hero.jpg
 og_image: /wp-content/uploads/2011/03/novogodisnja.corba.og.jpg
 card_image: /wp-content/uploads/2011/03/novogodisnja.corba.kartica.jpg

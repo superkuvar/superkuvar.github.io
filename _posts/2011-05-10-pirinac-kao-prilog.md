@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=521
 permalink: /pirinač-kao-prilog/
+redirect_from:
+  - /pirinac-kao-prilog/
 published: true
 description: >-
   Pirinač kao prilog je jednostavan, lagan prilog od kuvanog pirinča sa vrelim

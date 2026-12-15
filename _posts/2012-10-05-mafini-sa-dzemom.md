@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4426
 permalink: /mafini-sa-džemom/
+redirect_from:
+  - /mafini-sa-dzemom/
 image: /wp-content/uploads/2012/10/mafini.sa.dzemom.hero.jpg
 og_image: /wp-content/uploads/2012/10/mafini.sa.dzemom.og.jpg
 card_image: /wp-content/uploads/2012/10/mafini.sa.dzemom.kartica.jpg

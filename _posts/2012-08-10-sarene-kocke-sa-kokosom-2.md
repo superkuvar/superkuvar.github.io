@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3936
 permalink: /šarene-kocke-sa-kokosom-2/
+redirect_from:
+  - /sarene-kocke-sa-kokosom-2/
 description: >-
   Šarene kocke sa kokosom su slojeviti kolač od tamnog i žutog testa sa
   kokosovim filom i čokoladnom glazurom. Odlične su za proslave, slatki sto

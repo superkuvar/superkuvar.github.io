@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4494
 permalink: /čorba-od-karfiola/
+redirect_from:
+  - /corba-od-karfiola/
 description: >-
   Čorba od karfiola je kremasta, blaga čorba od karfiola, luka, kisele pavlake
   i žumanca sa kimom. Odlična je za hladnije dane, lagan ručak ili porodičnu večeru.

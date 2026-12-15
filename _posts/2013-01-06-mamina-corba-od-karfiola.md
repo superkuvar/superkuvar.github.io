@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5043
 permalink: /mamina-čorba-od-karfiola/
+redirect_from:
+  - /mamina-corba-od-karfiola/
 published: true
 description: >-
   Mamina čorba od karfiola je kremasta, blaga čorba od karfiola sa brašnom,

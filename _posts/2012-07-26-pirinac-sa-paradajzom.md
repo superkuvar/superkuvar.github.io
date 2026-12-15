@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3820
 permalink: /pirinač-sa-paradajzom/
+redirect_from:
+  - /pirinac-sa-paradajzom/
 description: >-
   Pirinač sa paradajzom je jednostavan, aromatičan prilog od kuvanog pirinča,
   paradajza i origana. Odličan je uz dinstano meso, šnicle ili kao lagan

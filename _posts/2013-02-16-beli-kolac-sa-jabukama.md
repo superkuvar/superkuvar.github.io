@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5265
 permalink: /beli-kolač-sa-jabukama/
+redirect_from:
+  - /beli-kolac-sa-jabukama/
 published: true
 description: >-
   Beli kolač sa jabukama je sočan domaći kolač od testa sa jogurtom, fila od

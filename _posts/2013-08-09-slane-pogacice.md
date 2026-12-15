@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5976
 permalink: /slane-pogačice/
+redirect_from:
+  - /slane-pogacice/
 published: true
 description: >-
   Slane pogačice su hrskavo pecivo od margarina, sira i brašna sa susamom.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2538
 permalink: /kolač-od-piškota-sa-višnjama/
+redirect_from:
+  - /kolac-od-piskota-sa-visnjama/
 description: >-
   Kolač od piškota sa višnjama je hladni, kremasti desert od piškota, pudinga i višanja sa šlagom. Odličan je za porodične proslave, rođendane ili kao lagan kolač uz kafu.
 prep_time: PT25M

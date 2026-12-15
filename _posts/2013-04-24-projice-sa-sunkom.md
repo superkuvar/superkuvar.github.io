@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5629
 permalink: /projice-sa-šunkom/
+redirect_from:
+  - /projice-sa-sunkom/
 published: true
 description: >-
   Projice sa šunkom su slane, zlatne projice od kukuruznog brašna, jaja i mleka

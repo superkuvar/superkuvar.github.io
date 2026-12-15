@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6097
 permalink: /zapečena-šargarepa-sa-šampinjonima/
+redirect_from:
+  - /zapecena-sargarepa-sa-sampinjonima/
 image: /wp-content/uploads/2013/09/zapecena.sargarepa.sa.sampinjonima.hero.jpg
 og_image: /wp-content/uploads/2013/09/zapecena.sargarepa.sa.sampinjonima.og.jpg
 card_image: /wp-content/uploads/2013/09/zapecena.sargarepa.sa.sampinjonima.kartica.jpg

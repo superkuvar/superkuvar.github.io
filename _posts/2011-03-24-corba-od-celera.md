@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=240
 permalink: /čorba-od-celera/
+redirect_from:
+  - /corba-od-celera/
 image: /wp-content/uploads/2011/03/corba.od.celera.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.celera.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.celera.kartica.jpg

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3986
 permalink: /slatko-od-višanja/
+redirect_from:
+  - /slatko-od-visanja/
 published: true
 description: >-
   Slatko od višanja je klasična domaća zimnica od svežih višanja i šećera,

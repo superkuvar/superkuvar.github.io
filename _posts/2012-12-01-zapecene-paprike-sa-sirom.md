@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4845
 permalink: /zapečene-paprike-sa-sirom/
+redirect_from:
+  - /zapecene-paprike-sa-sirom/
 description: >-
   Zapečene paprike sa sirom su toplo predjelo od pečenih paprika punjenih
   belim sirom, jajima i pavlakom. Odlične su za porodični ručak, večeru ili

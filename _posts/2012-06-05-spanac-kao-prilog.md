@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3352
 permalink: /spanać-kao-prilog/
+redirect_from:
+  - /spanac-kao-prilog/
 published: true
 description: >-
   Spanać kao prilog je pečeni, lagan prilog od svežeg spanaća i pirinča sa

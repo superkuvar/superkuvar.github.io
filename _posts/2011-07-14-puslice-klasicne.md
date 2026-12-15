@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1454
 permalink: /puslice-klasične/
+redirect_from:
+  - /puslice-klasicne/
 published: true
 description: >-
   Klasične puslice su lagani kolačići od belanaca, kristal šećera i limunovog

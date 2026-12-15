@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2124
 permalink: /kolač-od-lisnatog-testa-sa-jabukama/
+redirect_from:
+  - /kolac-od-lisnatog-testa-sa-jabukama/
 published: true
 description: >-
   Kolač od lisnatog testa sa jabukama je domaći slatkiš od lisnatog testa,

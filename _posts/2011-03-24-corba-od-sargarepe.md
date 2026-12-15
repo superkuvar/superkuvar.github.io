@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=238"
 permalink: /čorba-od-šargarepe/
+redirect_from:
+  - /corba-od-sargarepe/
 image: /wp-content/uploads/2011/03/corba.od.sargarepe.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.sargarepe.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.sargarepe.kartica.jpg

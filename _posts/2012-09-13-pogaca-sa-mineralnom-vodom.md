@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4259
 permalink: /pogača-sa-mineralnom-vodom/
+redirect_from:
+  - /pogaca-sa-mineralnom-vodom/
 description: >-
   Pogača sa mineralnom vodom je brza, mekana domaća pogača od oštrog brašna,
   ulja i gazirane mineralne vode sa praškom za pecivo. Idealna je kad zatreba

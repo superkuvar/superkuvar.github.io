@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6272
 permalink: /plavi-patlidžan-punjen-sirom/
+redirect_from:
+  - /plavi-patlidzan-punjen-sirom/
 published: true
 description: >-
   Plavi patlidžan punjen sirom je pečeno jelo od plavog patlidžana sa punjenjem od belog sira, crnog luka i jaja. Odličan je za lagan ručak ili večeru bez mesa, uz salatu.

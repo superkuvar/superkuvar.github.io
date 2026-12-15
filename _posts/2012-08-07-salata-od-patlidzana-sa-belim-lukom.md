@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3901
 permalink: /salata-od-patlidžana-sa-belim-lukom/
+redirect_from:
+  - /salata-od-patlidzana-sa-belim-lukom/
 published: true
 description: >-
   Salata od patlidžana sa belim lukom je lagana, osvežavajuća salata od

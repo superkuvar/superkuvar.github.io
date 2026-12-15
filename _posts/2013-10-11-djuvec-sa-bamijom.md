@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6167
 permalink: /đuveč-sa-bamijom/
+redirect_from:
+  - /djuvec-sa-bamijom/
 published: true
 description: >-
   Đuveč sa bamijom je bogato pečeno jelo od bamije, tikvica, patlidžana, krompira i pirinča sa paradajzom i belim vinom. Idealno je za porodični ručak ili večeru.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2467
 permalink: /preliv-od-mirođije-i-peršuna/
+redirect_from:
+  - /preliv-od-mirodjije-i-persuna/
 published: true
 description: >-
   Preliv od mirođije i peršuna je svež, kremast preliv od mirođije, peršuna, milerama i kuvanih belanaca. Idealno se slaže uz salatu od kuvanog krompira ili jela od povrća.

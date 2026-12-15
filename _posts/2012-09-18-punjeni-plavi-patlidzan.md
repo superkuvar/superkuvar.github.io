@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4312
 permalink: /punjeni-plavi-patlidžan/
+redirect_from:
+  - /punjeni-plavi-patlidzan/
 image: /wp-content/uploads/2012/09/punjeni.plavi.patlidzan.hero.jpg
 og_image: /wp-content/uploads/2012/09/punjeni.plavi.patlidzan.og.jpg
 card_image: /wp-content/uploads/2012/09/punjeni.plavi.patlidzan.kartica.jpg

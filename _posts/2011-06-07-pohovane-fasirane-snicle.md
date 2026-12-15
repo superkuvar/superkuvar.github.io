@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=966
 permalink: /pohovane-faširane-šnicle/
+redirect_from:
+  - /pohovane-fasirane-snicle/
 published: true
 description: >-
   Pohovane faširane šnicle su sočne šnicle od mlevenog junećeg mesa sa lukom i peršunom, uvaljane u brašno i jaja. Odlične su za porodični ručak ili večeru uz pire i salatu.

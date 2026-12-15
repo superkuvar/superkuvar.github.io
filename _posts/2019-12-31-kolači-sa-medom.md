@@ -5,6 +5,8 @@ date: 2019-12-31T20:15:07+00:00
 author: dpk
 layout: post
 permalink: /kolači-sa-medom/
+redirect_from:
+  - /kolaci-sa-medom/
 published: true
 description: >-
   Kolači sa medom su posni kolači od brašna, meda, belog vina i ulja.

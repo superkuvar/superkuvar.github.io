@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5517
 permalink: /čorbast-pasulj-sa-slaninom/
+redirect_from:
+  - /corbast-pasulj-sa-slaninom/
 image: /wp-content/uploads/2013/03/corbast.pasulj.sa.slaninom.hero.jpg
 og_image: /wp-content/uploads/2013/03/corbast.pasulj.sa.slaninom.og.jpg
 card_image: /wp-content/uploads/2013/03/corbast.pasulj.sa.slaninom.kartica.jpg

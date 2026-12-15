@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4285
 permalink: /knedle-sa-šljivama/
+redirect_from:
+  - /knedle-sa-sljivama/
 published: true
 description: >-
   Knedle sa šljivama su klasičan slatki desert od krompirovog testa sa šljivom

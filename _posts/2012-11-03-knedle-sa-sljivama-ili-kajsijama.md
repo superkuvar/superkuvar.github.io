@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4597
 permalink: /knedle-sa-šljivama-ili-kajsijama/
+redirect_from:
+  - /knedle-sa-sljivama-ili-kajsijama/
 published: true
 description: >-
   Knedle sa šljivama ili kajsijama su klasičan slatki desert od kuvanog testa

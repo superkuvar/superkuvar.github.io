@@ -5,6 +5,8 @@ date: 2019-12-31T20:15:07+00:00
 author: dpk
 layout: post
 permalink: /kolači-sa-belim-vinom/
+redirect_from:
+  - /kolaci-sa-belim-vinom/
 published: true
 description: >-
   Kolači sa belim vinom su posni kolači od mlevenih oraha, brašna i belog vina

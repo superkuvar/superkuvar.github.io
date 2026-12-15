@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2654
 permalink: /varivo-od-sočiva/
+redirect_from:
+  - /varivo-od-sociva/
 published: true
 description: >-
   Varivo od sočiva je jednostavno, zasitno jelo od sočiva, crnog luka i zaprške sa belim lukom. Odlično je za porodični ručak, posne dane ili laganu večeru uz hleb.

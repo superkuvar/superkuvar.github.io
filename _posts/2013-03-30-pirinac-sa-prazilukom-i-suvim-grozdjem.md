@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5541
 permalink: /pirinač-sa-prazilukom-i-suvim-grožđem/
+redirect_from:
+  - /pirinac-sa-prazilukom-i-suvim-grozdjem/
 description: >-
   Pirinač sa prazilukom i suvim grožđem je lagano jelo bez mesa od pirinča, praziluka, šargarepe i suvog grožđa. Odličan je kao samostalan ručak ili prilog uz dinstano meso.
 prep_time: PT15M

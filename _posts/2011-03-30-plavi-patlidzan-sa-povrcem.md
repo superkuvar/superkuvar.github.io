@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=353
 permalink: /plavi-patlidžan-sa-povrćem/
+redirect_from:
+  - /plavi-patlidzan-sa-povrcem/
 description: Plavi patlidžan sa povrćem je dinstano jelo bez mesa od patlidžana, paprike, paradajza i jaja. Pogodno kao lagani obrok ili prilog uz meso.
 prep_time: PT20M
 cook_time: PT30M

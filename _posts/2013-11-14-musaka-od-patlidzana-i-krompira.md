@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6268
 permalink: /musaka-od-patlidžana-i-krompira/
+redirect_from:
+  - /musaka-od-patlidzana-i-krompira/
 published: true
 description: >-
   Musaka od patlidžana i krompira je zasitno pečeno jelo od plavog patlidžana, krompira i kačkavalja sa bešamel sosom. Odlična je za porodični ručak ili večeru u hladnijim danima.

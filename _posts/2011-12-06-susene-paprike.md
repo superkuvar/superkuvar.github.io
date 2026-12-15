@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1989
 permalink: /sušene-paprike/
+redirect_from:
+  - /susene-paprike/
 published: true
 description: >-
   Suve crvene paprike venčare su tradicionalna zimnica koja se niže i suši

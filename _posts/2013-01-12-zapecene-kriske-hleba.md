@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5072
 permalink: /zapečene-kriške-hleba/
+redirect_from:
+  - /zapecene-kriske-hleba/
 published: true
 description: >-
   Zapečene kriške hleba su brz doručak od bajatog hleba, margarina ili masti i

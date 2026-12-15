@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=307"
 permalink: /juneća-čorba-sa-karfiolom/
+redirect_from:
+  - /juneca-corba-sa-karfiolom/
 image: /wp-content/uploads/2011/03/juneca.corba.sa.karfiolom.hero.jpg
 og_image: /wp-content/uploads/2011/03/juneca.corba.sa.karfiolom.og.jpg
 card_image: /wp-content/uploads/2011/03/juneca.corba.sa.karfiolom.kartica.jpg

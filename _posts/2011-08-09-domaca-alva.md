@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1665
 permalink: /domaća-alva/
+redirect_from:
+  - /domaca-alva/
 published: true
 description: >-
   Domaća alva je klasičan slatkiš od brašna prženog u ulju ili margarinu i

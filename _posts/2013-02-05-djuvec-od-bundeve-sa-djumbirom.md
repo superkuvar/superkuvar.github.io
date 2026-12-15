@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5228
 permalink: /đuveč-od-bundeve-sa-đumbirom/
+redirect_from:
+  - /djuvec-od-bundeve-sa-djumbirom/
 description: >-
   Đuveč od bundeve sa đumbirom je pečeno posno jelo od bundeve, šargarepe, krompira i pirinča sa blagom aromom đumbira. Odličan je za porodični ručak ili večeru uz dinstano meso ili šnicle.
 prep_time: PT25M

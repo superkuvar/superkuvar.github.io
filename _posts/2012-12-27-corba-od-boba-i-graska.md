@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4959
 permalink: /čorba-od-boba-i-graška/
+redirect_from:
+  - /corba-od-boba-i-graska/
 published: true
 description: >-
   Čorba od boba i graška je topla, blago začinjena čorba od boba, graška,

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1590
 permalink: /štanglice-sa-kokosom/
+redirect_from:
+  - /stanglice-sa-kokosom/
 fb_social_plugin_settings_box_like:
   - default
 fb_social_plugin_settings_box_send:

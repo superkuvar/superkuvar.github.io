@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5030
 permalink: /suve-paprike-punjene-pirinčem/
+redirect_from:
+  - /suve-paprike-punjene-pirincem/
 published: true
 description: >-
   Suve paprike punjene pirinčem su posno, zasitno jelo od suvih crvenih paprika sa pirinčem, lukom i paradajznim prelivom. Odlične su za porodični ručak, hladnije dane ili kao topli obrok koji se može i podgrejati.

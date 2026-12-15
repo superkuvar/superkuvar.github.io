@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3212
 permalink: /musaka-od-krompira-i-spanaća/
+redirect_from:
+  - /musaka-od-krompira-i-spanaca/
 published: true
 description: >-
   Musaka od krompira i spanaća je zasitno jelo iz rerne od slojeva krompira, spanaća, sira i preliva od jaja i kisele pavlake. Odlična je kao samostalan ručak ili večera, uz dinstano meso po želji.

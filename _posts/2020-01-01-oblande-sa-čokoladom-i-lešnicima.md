@@ -5,6 +5,8 @@ date: 2019-12-31T20:15:07+00:00
 author: dpk
 layout: post
 permalink: /oblande-sa-čokoladom-i-lešnicima/
+redirect_from:
+  - /oblande-sa-cokoladom-i-lesnicima/
 published: true
 description: >-
   Oblande sa čokoladom i lešnicima su posni kolač od čokolade, prženih lešnika

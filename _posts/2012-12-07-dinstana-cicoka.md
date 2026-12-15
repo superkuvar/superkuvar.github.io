@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4863
 permalink: /dinstana-čičoka/
+redirect_from:
+  - /dinstana-cicoka/
 published: true
 description: >-
   Dinstana čičoka je lagan, blag prilog od čičoke sa prazilukom i peršunom.

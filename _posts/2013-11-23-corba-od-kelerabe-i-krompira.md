@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6287
 permalink: /čorba-od-kelerabe-i-krompira/
+redirect_from:
+  - /corba-od-kelerabe-i-krompira/
 description: >-
   Čorba od kelerabe i krompira je lagana, topla čorba od kelerabe, krompira,
   šargarepe i paradajza. Odlična je za hladnije dane, lagan ručak ili večeru

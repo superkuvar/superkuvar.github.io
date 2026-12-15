@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5684
 permalink: /proja-sa-spanaćem/
+redirect_from:
+  - /proja-sa-spanacem/
 description: Proja sa spanaćem je jednostavno pečeno jelo od kukuruznog brašna i spanaća bez jaja. Pogodna je za predjelo ili lagani obrok uz jogurt ili kiselo mleko.
 prep_time: PT20M
 cook_time: PT45M

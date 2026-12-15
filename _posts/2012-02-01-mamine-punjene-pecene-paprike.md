@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2396
 permalink: /mamine-punjene-pečene-paprike/
+redirect_from:
+  - /mamine-punjene-pecene-paprike/
 image: /wp-content/uploads/2012/02/mamine.punjene.pecene.paprike.hero.jpg
 og_image: /wp-content/uploads/2012/02/mamine.punjene.pecene.paprike.og.jpg
 card_image: /wp-content/uploads/2012/02/mamine.punjene.pecene.paprike.kartica.jpg

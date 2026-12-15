@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2873
 permalink: /mamini-rezanci-sa-povrćem/
+redirect_from:
+  - /mamini-rezanci-sa-povrcem/
 published: true
 description: >-
   Mamini rezanci sa povrćem su toplo jelo od čipkastih rezanaca, pečenih

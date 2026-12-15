@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2700
 permalink: /slane-galete-sa-kačkavaljem/
+redirect_from:
+  - /slane-galete-sa-kackavaljem/
 published: true
 description: >-
   Slane galete sa kačkavaljem su hrskavo pecivo od margarina, jaja, kačkavalja

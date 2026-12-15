@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5800
 permalink: /lagani-kolač-sa-jagodama/
+redirect_from:
+  - /lagani-kolac-sa-jagodama/
 published: true
 description: >-
   Lagani kolač sa jagodama je mekani kolač od jaja, šećera, ulja i brašna sa svežim jagodama odozgo. Idealna je letnja poslastica za porodičnu užinu ili goste.

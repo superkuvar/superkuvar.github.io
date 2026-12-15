@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5872
 permalink: /gratinirani-grašak-sa-testeninom/
+redirect_from:
+  - /gratinirani-grasak-sa-testeninom/
 published: true
 description: >-
   Gratinirani grašak sa testeninom je pečeno jelo od graška, makarona, mleka i jaja sa blagim začinima. Odličan je za porodični ručak ili večeru, kao zasitno jelo bez mesa.

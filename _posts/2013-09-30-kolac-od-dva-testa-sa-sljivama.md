@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6142
 permalink: /kolač-od-dva-testa-sa-šljivama/
+redirect_from:
+  - /kolac-od-dva-testa-sa-sljivama/
 description: >-
   Kolač od dva testa sa šljivama je slojeviti desert od griza, brašna i oraha sa sočnim šljivama između. Odličan je za jesenje posluženje, porodični desert ili užinu uz kafu.
 prep_time: PT30M

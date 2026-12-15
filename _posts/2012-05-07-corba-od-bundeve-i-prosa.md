@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3158
 permalink: /čorba-od-bundeve-i-prosa/
+redirect_from:
+  - /corba-od-bundeve-i-prosa/
 published: true
 description: >-
   Čorba od bundeve i prosa je toplo, blago jelo od bundeve, praziluka i prosa

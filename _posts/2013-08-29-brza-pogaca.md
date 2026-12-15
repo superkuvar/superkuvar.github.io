@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6081
 permalink: /brza-pogača/
+redirect_from:
+  - /brza-pogaca/
 published: true
 description: >-
   Brza pogača je mekana domaća pogača od mekog pšeničnog brašna, svežeg kvasca

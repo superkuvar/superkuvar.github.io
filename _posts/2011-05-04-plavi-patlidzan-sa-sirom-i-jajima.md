@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=453
 permalink: /plavi-patlidžan-sa-sirom-i-jajima/
+redirect_from:
+  - /plavi-patlidzan-sa-sirom-i-jajima/
 description: Plavi patlidžan sa sirom i jajima je pečeno jelo bez mesa od patlidžana, sira, paradajza i jaja. Pogodno za lagan ručak ili večeru uz salatu.
 prep_time: PT25M
 cook_time: PT35M

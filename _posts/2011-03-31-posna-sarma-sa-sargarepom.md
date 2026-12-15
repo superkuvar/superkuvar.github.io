@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=369
 permalink: /posna-sarma-sa-šargarepom/
+redirect_from:
+  - /posna-sarma-sa-sargarepom/
 description: Posna sarma sa šargarepom je postno jelo od kiselog kupusa, šargarepe, pirinča i luka. Pogodna za post i hladnije dane uz kiselu pavlaku.
 prep_time: PT45M
 cook_time: PT1H30M

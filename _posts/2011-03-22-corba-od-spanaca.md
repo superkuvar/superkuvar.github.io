@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: "http://superkuvar.com/?p=181"
 permalink: /čorba-od-spanaća/
+redirect_from:
+  - /corba-od-spanaca/
 image: /wp-content/uploads/2011/03/corba.od.spanaca.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.spanaca.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.spanaca.kartica.jpg

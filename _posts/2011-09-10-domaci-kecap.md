@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1880
 permalink: /domaći-kečap/
+redirect_from:
+  - /domaci-kecap/
 published: true
 description: >-
   Domaći kečap je aromatična zimnica od paradajza i paprika sa senfom,

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=292"
 permalink: /čorba-od-bundeve/
+redirect_from:
+  - /corba-od-bundeve/
 image: /wp-content/uploads/2011/03/corba.od.bundeve.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.bundeve.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.bundeve.kartica.jpg

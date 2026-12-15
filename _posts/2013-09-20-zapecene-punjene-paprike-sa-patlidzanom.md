@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6118
 permalink: /zapečene-punjene-paprike-sa-patlidžanom/
+redirect_from:
+  - /zapecene-punjene-paprike-sa-patlidzanom/
 published: true
 description: >-
   Zapečene punjene paprike sa patlidžanom su zasitno jelo bez mesa od paprika

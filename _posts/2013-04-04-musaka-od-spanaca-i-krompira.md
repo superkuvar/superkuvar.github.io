@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5559
 permalink: /musaka-od-spanaća-i-krompira/
+redirect_from:
+  - /musaka-od-spanaca-i-krompira/
 published: true
 description: >-
   Musaka od spanaća i krompira je zasitno pečeno jelo bez mesa od spanaća, krompira, šargarepe i starog sira. Odlična je za porodični ručak ili večeru, kao samostalno jelo ili prilog uz meso.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=566
 permalink: /zapečene-pohovane-tikvice/
+redirect_from:
+  - /zapecene-pohovane-tikvice/
 published: true
 description: >-
   Zapečene pohovane tikvice su hrskavo-kremasto jelo od mladih tikvica u panadi,

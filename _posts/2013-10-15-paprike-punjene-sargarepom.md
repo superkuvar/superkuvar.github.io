@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6179
 permalink: /paprike-punjene-šargarepom/
+redirect_from:
+  - /paprike-punjene-sargarepom/
 published: true
 description: >-
   Paprike punjene šargarepom su tradicionalna slana zimnica od crvenih paprika

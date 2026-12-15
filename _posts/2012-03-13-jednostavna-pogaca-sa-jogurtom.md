@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2664
 permalink: /jednostavna-pogača-sa-jogurtom/
+redirect_from:
+  - /jednostavna-pogaca-sa-jogurtom/
 description: >-
   Jednostavna pogača sa jogurtom je mekana domaća pogača od brašna, jogurta,
   ulja i jaja, sa praškom za pecivo. Odlična je uz sir, kajmak i kiselo mleko,

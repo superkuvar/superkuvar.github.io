@@ -6,7 +6,9 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4213
 permalink: /pekmez-od-šipurka/
-redirect_from: /pekmez-od-šipka/
+redirect_from:
+  - /pekmez-od-šipka/
+  - /pekmez-od-sipurka/
 published: true
 description: >-
   Pekmez od šipurka je gusta domaća zimnica od zrelih šipaka i šećera,

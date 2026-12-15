@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1446
 permalink: /kolač-sa-kiselim-mlekom/
+redirect_from:
+  - /kolac-sa-kiselim-mlekom/
 published: true
 description: >-
   Kolač sa kiselim mlekom je mekani kolač od kiselog i slatkog mleka sa

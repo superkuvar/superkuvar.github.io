@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2926
 permalink: /zapečene-makarone-sa-šunkom/
+redirect_from:
+  - /zapecene-makarone-sa-sunkom/
 published: true
 description: >-
   Zapečene makarone sa šunkom su kremasto, pečeno jelo od makarona, presovane

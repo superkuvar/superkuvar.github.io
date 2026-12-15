@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=552
 permalink: /šargarepa-sa-prelivom-od-mirođije/
+redirect_from:
+  - /sargarepa-sa-prelivom-od-mirodjije/
 published: true
 description: >-
   Šargarepa sa sosom od mirođije je blagi, kremasti prilog od kuvane šargarepe

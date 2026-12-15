@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=276"
 permalink: /jednostavna-čorba-od-boranije/
+redirect_from:
+  - /jednostavna-corba-od-boranije/
 image: /wp-content/uploads/2011/03/jednostavna.corba.od.boranije.hero.jpg
 og_image: /wp-content/uploads/2011/03/jednostavna.corba.od.boranije.og.jpg
 card_image: /wp-content/uploads/2011/03/jednostavna.corba.od.boranije.kartica.jpg

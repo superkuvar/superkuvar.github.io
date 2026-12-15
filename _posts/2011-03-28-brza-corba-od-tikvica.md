@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=280"
 permalink: /brza-čorba-od-tikvica/
+redirect_from:
+  - /brza-corba-od-tikvica/
 image: /wp-content/uploads/2011/03/brza.corba.od.tikvica.hero.jpg
 og_image: /wp-content/uploads/2011/03/brza.corba.od.tikvica.og.jpg
 card_image: /wp-content/uploads/2011/03/brza.corba.od.tikvica.kartica.jpg

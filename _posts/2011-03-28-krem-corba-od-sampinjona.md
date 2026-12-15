@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=278"
 permalink: /krem-čorba-od-šampinjona/
+redirect_from:
+  - /krem-corba-od-sampinjona/
 image: /wp-content/uploads/2011/03/krem.corba.od.sampinjona.hero.jpg
 og_image: /wp-content/uploads/2011/03/krem.corba.od.sampinjona.og.jpg
 card_image: /wp-content/uploads/2011/03/krem.corba.od.sampinjona.kartica.jpg

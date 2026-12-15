@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6214
 permalink: /salata-od-patlidžana-sa-sirom/
+redirect_from:
+  - /salata-od-patlidzana-sa-sirom/
 published: true
 description: >-
   Salata od patlidžana sa sirom je kremasta hladna salata od pečenog plavog

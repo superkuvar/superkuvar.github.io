@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5524
 permalink: /posni-kolač-sa-jabukama/
+redirect_from:
+  - /posni-kolac-sa-jabukama/
 description: >-
   Posni kolač sa jabukama je mek, domaći kolač od brašna, kiselih jabuka i oraha,
   preliven čokoladnom glazurom. Odličan je za posne dane, užinu uz kafu ili

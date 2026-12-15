@@ -5,6 +5,8 @@ date: 2019-12-31T20:15:07+00:00
 author: dpk
 layout: post
 permalink: /oblande-sa-ratlukom-i-lešnikom/  
+redirect_from:
+  - /oblande-sa-ratlukom-i-lesnikom/
 published: true
 description: >-
   Oblande sa ratlukom i lešnikom su posni kolač od oblandi sa filom od iseckanog

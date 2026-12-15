@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4789
 permalink: /zapečeni-spanać/
+redirect_from:
+  - /zapeceni-spanac/
 published: true
 description: >-
   Zapečeni spanać je toplo jelo od spanaća, pirinča i paradajz pirea sa lukom.

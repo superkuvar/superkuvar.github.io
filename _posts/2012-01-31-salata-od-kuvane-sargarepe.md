@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2384
 permalink: /salata-od-kuvane-šargarepe/
+redirect_from:
+  - /salata-od-kuvane-sargarepe/
 published: true
 description: >-
   Salata od kuvane šargarepe je lagana, sveža salata od kuvane šargarepe, jaja, senfa i limuna. Odlična je kao prilog uz pečenje ili lagani obrok tokom cele godine.

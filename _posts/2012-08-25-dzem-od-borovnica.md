@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4111
 permalink: /džem-od-borovnica/
+redirect_from:
+  - /dzem-od-borovnica/
 published: true
 description: >-
   Džem od borovnica je gusta domaća zimnica od svežih borovnica i šećera,

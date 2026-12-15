@@ -5,6 +5,8 @@ date: 2019-12-31T20:15:07+00:00
 author: dpk
 layout: post
 permalink: /kolači-sa-jabukama-i-orasima/
+redirect_from:
+  - /kolaci-sa-jabukama-i-orasima/
 published: true
 description: >-
   Kolači sa jabukama i orasima su posni kolač od brašna, narendanih jabuka i

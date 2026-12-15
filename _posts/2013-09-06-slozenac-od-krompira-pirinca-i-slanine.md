@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6091
 permalink: /složenac-od-krompira-pirinča-i-slanine/
+redirect_from:
+  - /slozenac-od-krompira-pirinca-i-slanine/
 published: true
 description: >-
   Složenac od krompira, pirinča i slanine je zasitno pečeno jelo od krompira, pirinča, praziluka i dimljene slanine sa jajima i pavlakom. Odličan je za porodični ručak ili večeru.

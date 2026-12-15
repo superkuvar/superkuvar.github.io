@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6246
 permalink: /čorba-od-paradajza-i-krompira/
+redirect_from:
+  - /corba-od-paradajza-i-krompira/
 published: true
 description: >-
   Čorba od paradajza i krompira je lagana, topla čorba od paradajza, krompira,

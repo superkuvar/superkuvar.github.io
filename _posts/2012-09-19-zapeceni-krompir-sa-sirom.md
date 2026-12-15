@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4320
 permalink: /zapečeni-krompir-sa-sirom/
+redirect_from:
+  - /zapeceni-krompir-sa-sirom/
 published: true
 description: >-
   Zapečeni krompir sa sirom je zasitno jelo od kuvanog krompira, belog sira, jaja i mleka sa začinima. Odličan je kao samostalan ručak ili prilog uz meso, za porodični obrok.

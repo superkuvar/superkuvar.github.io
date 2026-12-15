@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4556
 permalink: /masno-testo-sa-patlidžanom/
+redirect_from:
+  - /masno-testo-sa-patlidzanom/
 image: /wp-content/uploads/2012/10/masno.testo.sa.patlidzanom.hero.jpg
 og_image: /wp-content/uploads/2012/10/masno.testo.sa.patlidzanom.og.jpg
 card_image: /wp-content/uploads/2012/10/masno.testo.sa.patlidzanom.kartica.jpg

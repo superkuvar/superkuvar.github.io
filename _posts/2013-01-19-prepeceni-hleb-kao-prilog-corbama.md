@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5099
 permalink: /prepečeni-hleb-kao-prilog-čorbama/
+redirect_from:
+  - /prepeceni-hleb-kao-prilog-corbama/
 published: true
 description: >-
   Prepečeni hleb kao prilog čorbama su hrskavi krutoni od bajatog hleba, ulja i

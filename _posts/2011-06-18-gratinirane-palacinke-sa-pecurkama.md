@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1172
 permalink: /gratinirane-palačinke-sa-pečurkama/
+redirect_from:
+  - /gratinirane-palacinke-sa-pecurkama/
 published: true
 description: >-
   Gratinirane palačinke sa pečurkama su toplo predjelo od palačinki punjenih

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1705
 permalink: /domaći-moka-sladoled/
+redirect_from:
+  - /domaci-moka-sladoled/
 published: true
 description: >-
   Domaći moka sladoled je kremasti desert od mleka, žumanaca, instant kafe i ruma.

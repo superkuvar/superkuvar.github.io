@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=451
 permalink: /varivo-od-patlidžana-i-graška/
+redirect_from:
+  - /varivo-od-patlidzana-i-graska/
 description: Varivo od patlidžana i graška je kremasto jelo bez mesa od patlidžana, graška, jogurta i paradajza. Pogodno za lagan ručak ili večeru uz hleb.
 prep_time: PT25M
 cook_time: PT30M

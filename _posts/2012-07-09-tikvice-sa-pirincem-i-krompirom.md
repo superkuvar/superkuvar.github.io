@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3680
 permalink: /tikvice-sa-pirinčem-i-krompirom/
+redirect_from:
+  - /tikvice-sa-pirincem-i-krompirom/
 published: true
 description: >-
   Tikvice sa pirinčem i krompirom su lagano, zasitno jelo od tikvica, pirinča

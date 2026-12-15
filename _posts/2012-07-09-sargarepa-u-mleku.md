@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3686
 permalink: /šargarepa-u-mleku/
+redirect_from:
+  - /sargarepa-u-mleku/
 published: true
 description: >-
   Šargarepa u mleku je kremast prilog od dinstane šargarepe u mleku sa belim

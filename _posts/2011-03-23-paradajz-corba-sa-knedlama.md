@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=217"
 permalink: /paradajz-čorba-sa-knedlama/
+redirect_from:
+  - /paradajz-corba-sa-knedlama/
 image: /wp-content/uploads/2011/03/paradajz.corba.sa.knedlama.hero.jpg
 og_image: /wp-content/uploads/2011/03/paradajz.corba.sa.knedlama.og.jpg
 card_image: /wp-content/uploads/2011/03/paradajz.corba.sa.knedlama.kartica.jpg

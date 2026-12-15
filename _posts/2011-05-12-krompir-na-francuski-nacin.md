@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=572
 permalink: /krompir-na-francuski-način/
+redirect_from:
+  - /krompir-na-francuski-nacin/
 image: /wp-content/uploads/2011/05/krompir.na.francuski.nacin.hero.jpg
 og_image: /wp-content/uploads/2011/05/krompir.na.francuski.nacin.og.jpg
 card_image: /wp-content/uploads/2011/05/krompir.na.francuski.nacin.kartica.jpg

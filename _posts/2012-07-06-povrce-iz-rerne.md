@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3673
 permalink: /povrće-iz-rerne/
+redirect_from:
+  - /povrce-iz-rerne/
 published: true
 description: >-
   Povrće iz rerne je lagano pečeno jelo od tikvica i paradajza sa lukom,

@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: "http://superkuvar.com/?p=193"
 permalink: /čorba-od-kopriva-i-povrća/
+redirect_from:
+  - /corba-od-kopriva-i-povrca/
 image: /wp-content/uploads/2011/03/corba.od.koprive.i.povrca.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.koprive.i.povrca.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.koprive.i.povrca.kartica.jpg

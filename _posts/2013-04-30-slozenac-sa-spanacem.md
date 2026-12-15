@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5640
 permalink: /složenac-sa-spanaćem/
+redirect_from:
+  - /slozenac-sa-spanacem/
 published: true
 description: >-
   Složenac sa spanaćem je toplo, zasitno jelo od spanaća, krompira, šampinjona i kačkavalja. Odličan je za porodični ručak ili večeru, posebno kad želite jelo bez mesa.

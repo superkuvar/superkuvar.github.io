@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5038
 permalink: /čorba-od-pečuraka-sa-vinom/
+redirect_from:
+  - /corba-od-pecuraka-sa-vinom/
 published: true
 description: >-
   Čorba od pečuraka sa vinom je kremasta čorba od šampinjona, belog vina,

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5577
 permalink: /šampinjoni-sa-pavlakom/
+redirect_from:
+  - /sampinjoni-sa-pavlakom/
 image: /wp-content/uploads/2013/04/sampinjoni.sa.pavlakom.hero.jpg
 og_image: /wp-content/uploads/2013/04/sampinjoni.sa.pavlakom.og.jpg
 card_image: /wp-content/uploads/2013/04/sampinjoni.sa.pavlakom.kartica.jpg

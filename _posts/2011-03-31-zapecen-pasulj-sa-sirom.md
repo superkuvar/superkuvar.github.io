@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=378
 permalink: /zapečen-pasulj-sa-sirom/
+redirect_from:
+  - /zapecen-pasulj-sa-sirom/
 description: Zapečeni pasulj sa sirom je bogato jelo bez mesa od pasulja, luka, sira i začina pečeno u rerni. Pogodno za post i hladnije dane.
 prep_time: PT15M
 cook_time: PT2H

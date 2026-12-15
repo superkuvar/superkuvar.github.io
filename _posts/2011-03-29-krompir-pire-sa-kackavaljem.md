@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=317"
 permalink: /krompir-pire-sa-kačkavaljem/
+redirect_from:
+  - /krompir-pire-sa-kackavaljem/
 description: Krompir pire sa kačkavaljem je kremasti, zapečeni prilog od krompira, jaja, mleka i kačkavalja. Odličan je uz šnicle, dinstano meso ili pečenje, posebno za porodične ručkove.
 prep_time: PT30M
 cook_time: PT45M

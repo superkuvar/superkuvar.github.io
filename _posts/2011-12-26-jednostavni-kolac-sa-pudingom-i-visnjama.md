@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2128
 permalink: /jednostavni-kolač-sa-pudingom-i-višnjama/
+redirect_from:
+  - /jednostavni-kolac-sa-pudingom-i-visnjama/
 image: /wp-content/uploads/2011/12/jednostavni.kolac.sa.pudingom.i.visnjama.hero.jpg
 og_image: /wp-content/uploads/2011/12/jednostavni.kolac.sa.pudingom.i.visnjama.og.jpg
 card_image: /wp-content/uploads/2011/12/jednostavni.kolac.sa.pudingom.i.visnjama.kartica.jpg

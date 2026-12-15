@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5584
 permalink: /zapečena-boranija-u-bešamelu/
+redirect_from:
+  - /zapecena-boranija-u-besamelu/
 published: true
 description: >-
   Zapečena boranija u bešamelu je kremasto pečeno jelo od boranije, tvrdo kuvanih jaja i blagog bešamel sosa sa mileramom. Odlična je za porodični ručak ili večeru bez mesa.

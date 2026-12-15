@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5196
 permalink: /bečka-šnicla/
+redirect_from:
+  - /becka-snicla/
 published: true
 description: >-
   Bečke šnicle su pohovano meso od telećeg ili svinjskog buta u brašnu, jajima i prezlama. Odlične su za porodični ručak ili večeru uz prilog od povrća i svežu salatu.

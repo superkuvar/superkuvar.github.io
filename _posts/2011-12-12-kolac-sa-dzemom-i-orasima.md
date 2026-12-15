@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2027
 permalink: /kolač-sa-džemom-i-orasima/
+redirect_from:
+  - /kolac-sa-dzemom-i-orasima/
 published: true
 description: >-
   Kolač sa džemom i orasima je sočan kolač od kora sa filom od belanaca, džema od kajsija ili šipka i seckanih oraha. Odličan je uz kafu, za slavlja ili kao porodični desert posle ručka.

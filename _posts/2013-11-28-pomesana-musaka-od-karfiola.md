@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6296
 permalink: /pomešana-musaka-od-karfiola/
+redirect_from:
+  - /pomesana-musaka-od-karfiola/
 description: >-
   Pomešana musaka od karfiola je zasitno pečeno jelo od karfiola, mlevenog
   mesa i pirinča sa prelivom od jaja i mleka. Odlična je za porodični ručak

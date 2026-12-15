@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4620
 permalink: /džem-od-dunja/
+redirect_from:
+  - /dzem-od-dunja/
 published: true
 description: >-
   Džem od dunja je gusta, mirisna zimnica od dunja, šećera i limuna.

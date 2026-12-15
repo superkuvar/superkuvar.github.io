@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2792
 permalink: /domaći-slani-štapići/
+redirect_from:
+  - /domaci-slani-stapici/
 published: true
 description: >-
   Domaći slani štapići su hrskavo pecivo od kvasca, brašna, ulja i susama sa

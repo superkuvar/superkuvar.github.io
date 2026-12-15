@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6055
 permalink: /varivo-od-šargarepe/
+redirect_from:
+  - /varivo-od-sargarepe/
 published: true
 description: >-
   Varivo od šargarepe je lagan dinstani prilog od šargarepe, crnog i belog luka.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2981
 permalink: /sutlijaš-sa-kokosom/
+redirect_from:
+  - /sutlijas-sa-kokosom/
 description: >-
   Sutlijaš sa kokosom je kremast slatki desert od pirinča kuvanog u mleku sa
   kokosovim brašnom i vanilom. Odličan je ohlađen, kao desert posle ručka ili

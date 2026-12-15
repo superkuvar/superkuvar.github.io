@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=222
 permalink: /čorba-od-graška/
+redirect_from:
+  - /corba-od-graska/
 image: /wp-content/uploads/2011/03/corba.od.graska.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.graska.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.graska.kartica.jpg

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4993
 permalink: /pomešana-musaka-od-kelja/
+redirect_from:
+  - /pomesana-musaka-od-kelja/
 image: /wp-content/uploads/2012/12/pomesana.musaka.od.kelja.hero.jpg
 og_image: /wp-content/uploads/2012/12/pomesana.musaka.od.kelja.og.jpg
 card_image: /wp-content/uploads/2012/12/pomesana.musaka.od.kelja.kartica.jpg

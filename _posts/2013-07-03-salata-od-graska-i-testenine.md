@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5851
 permalink: /salata-od-graška-i-testenine/
+redirect_from:
+  - /salata-od-graska-i-testenine/
 published: true
 description: >-
   Salata od graška i testenine je kremasta salata od kuvane testenine, graška,

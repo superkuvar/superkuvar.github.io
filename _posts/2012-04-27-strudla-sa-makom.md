@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3077
 permalink: /štrudla-sa-makom/
+redirect_from:
+  - /strudla-sa-makom/
 published: true
 description: >-
   Štrudla sa makom je kvasna štrudla sa filom od mlevenog maka, limuna i ruma.

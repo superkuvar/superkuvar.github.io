@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5142
 permalink: /tamni-kolač-sa-jabukama/
+redirect_from:
+  - /tamni-kolac-sa-jabukama/
 published: true
 description: >-
   Tamni kolač sa jabukama je sočan kakao kolač sa cimetom i filom od belanaca

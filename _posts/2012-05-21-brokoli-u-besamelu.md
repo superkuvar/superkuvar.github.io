@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3254
 permalink: /brokoli-u-bešamelu/
+redirect_from:
+  - /brokoli-u-besamelu/
 description: >-
   Brokoli u bešamelu je kremasto pečeno jelo od brokola u bešamel sosu sa
   pavlakom, jajetom i kačkavaljem. Odličan je za lagan ručak ili večeru bez mesa.

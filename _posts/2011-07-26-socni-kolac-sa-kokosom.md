@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1580
 permalink: /sočni-kolač-sa-kokosom/
+redirect_from:
+  - /socni-kolac-sa-kokosom/
 published: true
 description: >-
   Sočni kolač sa kokosom je mekan kolač od jaja, mleka i kokosovog brašna sa

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6005
 permalink: /kolač-sa-šljivama-i-cimetom/
+redirect_from:
+  - /kolac-sa-sljivama-i-cimetom/
 image: /wp-content/uploads/2013/08/kolac.sa.sljivama.i.cimetom.hero.jpg
 og_image: /wp-content/uploads/2013/08/kolac.sa.sljivama.i.cimetom.og.jpg
 card_image: /wp-content/uploads/2013/08/kolac.sa.sljivama.i.cimetom.kartica.jpg

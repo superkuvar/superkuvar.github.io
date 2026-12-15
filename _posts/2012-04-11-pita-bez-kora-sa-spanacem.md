@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2920
 permalink: /pita-bez-kora-sa-spanaćem/
+redirect_from:
+  - /pita-bez-kora-sa-spanacem/
 published: true
 description: >-
   Pita bez kora sa spanaćem je sočna slana pita od brašna, spanaća, sira i jaja, pečena do zlatne kore. Odlična je za ručak, večeru ili brzu porodičnu užinu uz kiselo mleko.

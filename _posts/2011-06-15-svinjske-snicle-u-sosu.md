@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1090
 permalink: /svinjske-šnicle-u-sosu/
+redirect_from:
+  - /svinjske-snicle-u-sosu/
 published: true
 description: >-
   Svinjske šnicle u sosu su sočno jelo od svinjskog mesa od buta u sosu od belog luka, crvene paprike, belog vina i kisele pavlake. Odlične su za porodični ručak ili večeru uz pire ili pirinač.

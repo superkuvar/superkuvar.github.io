@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3994
 permalink: /slatko-od-šljiva/
+redirect_from:
+  - /slatko-od-sljiva/
 published: true
 description: >-
   Slatko od šljiva je klasična domaća zimnica od madžarki, šećera, vanile i

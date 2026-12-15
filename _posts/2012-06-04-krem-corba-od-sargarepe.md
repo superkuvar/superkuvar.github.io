@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3325
 permalink: /krem-čorba-od-šargarepe/
+redirect_from:
+  - /krem-corba-od-sargarepe/
 published: true
 description: >-
   Krem čorba od šargarepe je blaga, topla čorba od šargarepe, pirinča i mladog

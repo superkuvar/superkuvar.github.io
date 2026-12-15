@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5358
 permalink: /zapečene-makarone-sa-pečurkama/
+redirect_from:
+  - /zapecene-makarone-sa-pecurkama/
 published: true
 description: >-
   Zapečene makarone sa pečurkama su kremasto pečeno jelo od makarona,

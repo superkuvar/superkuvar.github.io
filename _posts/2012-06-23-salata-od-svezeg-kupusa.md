@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3586
 permalink: /salata-od-svežeg-kupusa/
+redirect_from:
+  - /salata-od-svezeg-kupusa/
 published: true
 description: >-
   Salata od svežeg kupusa je lagana, osvežavajuća salata od tanko isečenog

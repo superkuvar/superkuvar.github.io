@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5315
 permalink: /čorba-sa-kukuruzom/
+redirect_from:
+  - /corba-sa-kukuruzom/
 published: true
 description: >-
   Čorba sa kukuruzom je lagana povrćna čorba od praziluka, celera, paškanata,

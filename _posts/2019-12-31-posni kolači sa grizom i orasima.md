@@ -5,6 +5,8 @@ date: 2019-12-31T20:15:07+00:00
 author: dpk
 layout: post
 permalink: /posni-kolači-sa-grizom-i-orasima/
+redirect_from:
+  - /posni-kolaci-sa-grizom-i-orasima/
 published: true
 description: >-
   Posni kolači sa grizom i orasima su sočni posni kolači od mlevenih oraha,

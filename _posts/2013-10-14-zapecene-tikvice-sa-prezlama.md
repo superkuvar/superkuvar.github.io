@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6171
 permalink: /zapečene-tikvice-sa-prezlama/
+redirect_from:
+  - /zapecene-tikvice-sa-prezlama/
 published: true
 description: >-
   Zapečene tikvice sa prezlama su toplo, kremasto jelo od tikvica, jaja, milerama i proprženih prezli sa bosiljkom. Odlične su kao lagan ručak, večera ili prilog uz meso.

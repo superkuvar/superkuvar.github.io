@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3029
 permalink: /šargarepa-sa-šampinjonima/
+redirect_from:
+  - /sargarepa-sa-sampinjonima/
 published: true
 description: >-
   Šargarepa sa šampinjonima je lagano dinstano jelo od šargarepe i pečuraka u kiseloj pavlaci sa začinima. Idealno je kao prilog ili glavno jelo bez mesa za ručak ili večeru.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4064
 permalink: /pekmez-od-šargarepe-i-jabuka/
+redirect_from:
+  - /pekmez-od-sargarepe-i-jabuka/
 published: true
 description: >-
   Pekmez od šargarepe i jabuka je domaća slatka zimnica od šargarepe, kiselih

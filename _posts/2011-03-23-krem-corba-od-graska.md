@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=219
 permalink: /krem-čorba-od-graška/
+redirect_from:
+  - /krem-corba-od-graska/
 image: /wp-content/uploads/2011/03/krem.corba.od.graska.hero.jpg
 og_image: /wp-content/uploads/2011/03/krem.corba.od.graska.og.jpg
 card_image: /wp-content/uploads/2011/03/krem.corba.od.graska.kartica.jpg

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4479
 permalink: /đuveč-sa-pirinčem/
+redirect_from:
+  - /djuvec-sa-pirincem/
 published: true
 description: >-
   Đuveč sa pirinčem je pečeno jelo od pirinča, povrća, jaja i belog sira sa karijem. Odličan je za porodični ručak ili večeru, samostalno ili uz meso.

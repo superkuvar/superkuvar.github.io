@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2628
 permalink: /nanina-pogača/
+redirect_from:
+  - /nanina-pogaca/
 published: true
 description: >-
   Nanina pogača je mekana domaća pogača od brašna, kvasca, mleka i jaja.

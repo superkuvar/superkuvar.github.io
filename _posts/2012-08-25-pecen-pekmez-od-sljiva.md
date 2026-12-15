@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4106
 permalink: /pečen-pekmez-od-šljiva/
+redirect_from:
+  - /pecen-pekmez-od-sljiva/
 published: true
 description: >-
   Pečen pekmez od šljiva je gusta, aromatična zimnica od zrelih šljiva pečenih

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4419
 permalink: /zapečene-tikvice-sa-sirom/
+redirect_from:
+  - /zapecene-tikvice-sa-sirom/
 published: true
 description: >-
   Zapečene tikvice sa sirom su slojevito pečeno jelo od prženih tikvica, belog

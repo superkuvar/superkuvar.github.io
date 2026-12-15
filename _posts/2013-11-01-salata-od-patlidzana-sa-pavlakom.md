@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6223
 permalink: /salata-od-patlidžana-sa-pavlakom/
+redirect_from:
+  - /salata-od-patlidzana-sa-pavlakom/
 published: true
 description: >-
   Salata od patlidžana sa pavlakom je kremasta, hladna salata od pečenog

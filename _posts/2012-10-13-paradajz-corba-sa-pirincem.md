@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4470
 permalink: /paradajz-čorba-sa-pirinčem/
+redirect_from:
+  - /paradajz-corba-sa-pirincem/
 published: true
 description: >-
   Paradajz čorba sa pirinčem je topla, lagana čorba od paradajza, krompira i

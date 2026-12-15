@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5615
 permalink: /prolećna-čorba/
+redirect_from:
+  - /prolecna-corba/
 published: true
 description: >-
   Prolećna čorba je lagana čorba od šargarepe, celera, paškanata, graška i

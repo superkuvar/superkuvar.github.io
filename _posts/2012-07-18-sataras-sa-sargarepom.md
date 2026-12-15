@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3731
 permalink: /sataraš-sa-šargarepom/
+redirect_from:
+  - /sataras-sa-sargarepom/
 published: true
 description: >-
   Sataraš sa šargarepom je lagano letnje jelo od paprika, šargarepe, paradajza i crnog luka sa jajima. Odličan je za ručak ili večeru, uz sir ili kiselu pavlaku.

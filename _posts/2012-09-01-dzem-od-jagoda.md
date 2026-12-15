@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4148
 permalink: /džem-od-jagoda/
+redirect_from:
+  - /dzem-od-jagoda/
 published: true
 description: >-
   Džem od jagoda je klasična domaća zimnica od svežih jagoda i šećera,

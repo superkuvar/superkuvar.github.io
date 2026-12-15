@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4879
 permalink: /čorba-od-kelja/
+redirect_from:
+  - /corba-od-kelja/
 published: true
 description: >-
   Čorba od kelja je topla, blaga čorba od kelja, šargarepe i pirinča sa kimom,

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6033
 permalink: /pečene-šljive/
+redirect_from:
+  - /pecene-sljive/
 description: >-
   Pečene šljive su jednostavan, topli slatkiš od šljiva sa šećerom, cimetom i mlevenim orasima. Odličan desert za ranu jesen, porodični ručak ili laganu večeru.
 prep_time: PT15M

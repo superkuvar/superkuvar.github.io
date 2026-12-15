@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=229
 permalink: /boršč-drugi-način/
+redirect_from:
+  - /borsc-drugi-nacin/
 image: /wp-content/uploads/2011/03/borsc.drugi.nacin.hero.jpg
 og_image: /wp-content/uploads/2011/03/borsc.drugi.nacin.og.jpg
 card_image: /wp-content/uploads/2011/03/borsc.drugi.nacin.kartica.jpg

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6148
 permalink: /kolač-sa-jagodama/
+redirect_from:
+  - /kolac-sa-jagodama/
 published: true
 description: >-
   Kolač sa jagodama je mekani kolač od jaja, kisele pavlake i brašna sa svežim jagodama i korom limuna. Odličan je za proleće i leto, porodični desert ili slatki užinak uz kafu.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3272
 permalink: /krem-štrudla/
+redirect_from:
+  - /krem-strudla/
 description: Krem štrudla je slatka pita od tankih kora sa kremastim nadjevom od jaja, jabuka, oraha i suvog grožđa, prelivena vrelom šećernom sirupom. Pogodna je za slavlja i porodične posete.
 prep_time: PT45M
 cook_time: PT40M

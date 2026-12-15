@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2519
 permalink: /čorbast-pasulj/
+redirect_from:
+  - /corbast-pasulj/
 published: true
 description: >-
   Čorbast pasulj je gusto, zasitno jelo od pasulja, šargarepe, crnog luka i paprike sa zaprškom. Odličan je za hladnije dane, porodični ručak ili večeru uz salatu od kupusa.

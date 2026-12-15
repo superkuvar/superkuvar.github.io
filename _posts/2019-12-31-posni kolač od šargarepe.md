@@ -5,6 +5,8 @@ date: 2019-12-31T20:15:07+00:00
 author: dpk
 layout: post
 permalink: /posni-kolači-od-šargarepe/
+redirect_from:
+  - /posni-kolaci-od-sargarepe/
 description: >-
   Posni kolači od šargarepe su sočan posni kolač od rendane šargarepe, mlevenih
   oraha i brašna, premazan marmeladom. Odlični su za posne dane, uz kafu ili

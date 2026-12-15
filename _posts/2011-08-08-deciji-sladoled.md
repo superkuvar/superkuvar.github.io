@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1639
 permalink: /dečiji-sladoled/
+redirect_from:
+  - /deciji-sladoled/
 published: true
 description: >-
   Dečiji sladoled je lagan, kremast desert od šlaga, mleka i svežeg voća.

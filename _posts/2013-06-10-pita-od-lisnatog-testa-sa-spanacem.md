@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5737
 permalink: /pita-od-lisnatog-testa-sa-spanaćem/
+redirect_from:
+  - /pita-od-lisnatog-testa-sa-spanacem/
 published: true
 description: >-
   Pita od lisnatog testa sa spanaćem je sočna slana pita sa nadevom od spanaća, belog sira, jaja i kiselog mleka. Odlična je za porodični ručak, večeru ili kao toplo predjelo uz jogurt.

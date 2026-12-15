@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4071
 permalink: /džem-od-kajsija-2/
+redirect_from:
+  - /dzem-od-kajsija-2/
 published: true
 description: >-
   Džem od kajsija je klasična domaća zimnica od zrelih kajsija i šećera,

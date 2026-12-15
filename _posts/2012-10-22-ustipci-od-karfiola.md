@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4527
 permalink: /uštipci-od-karfiola/
+redirect_from:
+  - /ustipci-od-karfiola/
 description: >-
   Uštipci od karfiola su pržene knedle od barenog karfiola, belog hleba, jaja i
   peršuna. Odlični su kao lagan prilog uz pire krompir, bareni pirinač ili brzi

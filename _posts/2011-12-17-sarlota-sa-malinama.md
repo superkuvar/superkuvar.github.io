@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2075
 permalink: /šarlota-sa-malinama/
+redirect_from:
+  - /sarlota-sa-malinama/
 description: Šarlota sa malinama je brz kolač bez pečenja — piškote, umućena slatka pavlaka i sveže maline slažu se u lagan letnji desert koji se priprema za nekoliko minuta.
 prep_time: PT20M
 cook_time: PT0M

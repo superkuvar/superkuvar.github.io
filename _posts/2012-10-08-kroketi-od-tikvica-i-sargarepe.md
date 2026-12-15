@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4455
 permalink: /kroketi-od-tikvica-i-šargarepe/
+redirect_from:
+  - /kroketi-od-tikvica-i-sargarepe/
 published: true
 description: >-
   Kroketi od tikvica i šargarepe su hrskavi prženi zalogaji od rendanih

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3129
 permalink: /neobičan-kupus/
+redirect_from:
+  - /neobican-kupus/
 published: true
 description: >-
   Neobičan kupus je blago kiselo-slatko dinstano jelo od svežeg kupusa, šargarepe, kiselih jabuka i krompira sa kimom. Odličan je kao prilog uz meso ili lagan samostalan obrok.

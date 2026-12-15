@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: "http://superkuvar.com/?p=118"
 permalink: /svinjetina-na-argentinski-način/
+redirect_from:
+  - /svinjetina-na-argentinski-nacin/
 description: Svinjsko meso na argentinski način je aromatično jelo od krtine, maslina, suvog grožđa i crvenog vina sa krompirom. Pogodno za porodični ručak ili večeru kada želite zasitan obrok iz jednog posuda.
 prep_time: PT20M
 cook_time: PT30M

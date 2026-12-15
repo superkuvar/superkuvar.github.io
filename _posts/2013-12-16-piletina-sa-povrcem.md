@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6328
 permalink: /piletina-sa-povrćem/
+redirect_from:
+  - /piletina-sa-povrcem/
 published: true
 description: >-
   Pileće meso sa povrćem je toplo, zasitno jelo od belog pilećeg mesa, paprika, paradajza i crnog luka. Odlično je za porodični ručak ili večeru, uz prženi ili kuvani krompir.

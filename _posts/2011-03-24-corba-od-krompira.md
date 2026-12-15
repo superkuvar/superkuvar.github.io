@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=236"
 permalink: /čorba-od-krompira/
+redirect_from:
+  - /corba-od-krompira/
 image: /wp-content/uploads/2011/03/corba.od.krompira.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.krompira.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.krompira.kartica.jpg

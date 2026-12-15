@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3632
 permalink: /ćušpajz-od-tikvica/
+redirect_from:
+  - /cuspajz-od-tikvica/
 image: /wp-content/uploads/2012/06/cuspajz.od.tikvica.hero.jpg
 og_image: /wp-content/uploads/2012/06/cuspajz.od.tikvica.og.jpg
 card_image: /wp-content/uploads/2012/06/cuspajz.od.tikvica.kartica.jpg

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=348
 permalink: /ćufte-od-spanaća/
+redirect_from:
+  - /cufte-od-spanaca/
 description: Ćufte od spanaća su lagane ćufte bez mesa od kuvanog spanaća, pirinča i jaja. Pogodne za posni ručak ili laganu večeru uz salatu ili sos.
 prep_time: PT40M
 cook_time: PT20M

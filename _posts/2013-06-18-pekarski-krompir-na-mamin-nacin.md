@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5794
 permalink: /pekarski-krompir-na-mamin-način/
+redirect_from:
+  - /pekarski-krompir-na-mamin-nacin/
 description: >-
   Pekarski krompir na mamin način je jednostavan pečeni prilog od krompira,
   crnog luka, crvene paprike i peršuna. Odličan je uz pečenje, dinstano ili

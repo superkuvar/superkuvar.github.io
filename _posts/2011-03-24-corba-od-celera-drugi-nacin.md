@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=243"
 permalink: /čorba-od-celera-drugi-način/
+redirect_from:
+  - /corba-od-celera-drugi-nacin/
 image: /wp-content/uploads/2011/03/corba.od.celera.drugi.nacin.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.celera.drugi.nacin.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.celera.drugi.nacin.kartica.jpg

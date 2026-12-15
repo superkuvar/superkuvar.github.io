@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1676
 permalink: /medenjaci-za-čaj/
+redirect_from:
+  - /medenjaci-za-caj/
 published: true
 description: >-
   Medenjaci za čaj su klasični sitni kolači od meda, cimeta, karanfilića i

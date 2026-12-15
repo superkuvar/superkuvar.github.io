@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2685
 permalink: /slane-princes-krofne-sa-šunkom/
+redirect_from:
+  - /slane-princes-krofne-sa-sunkom/
 published: true
 description: >-
   Slane princes krofne sa šunkom su lagano, hrskavo predjelo od kuvanog testa

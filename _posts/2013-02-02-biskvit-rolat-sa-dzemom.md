@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5211
 permalink: /biskvit-rolat-sa-džemom/
+redirect_from:
+  - /biskvit-rolat-sa-dzemom/
 description: >-
   Biskvit rolat sa džemom je lagan rolat od jaja i brašna sa džemom po izboru.
   Odličan je za porodični desert, kafu sa gostima ili slatki zalogaj uz čaj.

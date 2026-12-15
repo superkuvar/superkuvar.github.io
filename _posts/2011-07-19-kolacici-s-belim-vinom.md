@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1572
 permalink: /kolačići-s-belim-vinom/
+redirect_from:
+  - /kolacici-s-belim-vinom/
 published: true
 description: >-
   Kolačići s belim vinom su meki domaći kolačići od margarina ili masti, belog

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4375
 permalink: /čorba-od-kelerabe-i-šargarepe/
+redirect_from:
+  - /corba-od-kelerabe-i-sargarepe/
 published: true
 description: >-
   Čorba od kelerabe i šargarepe je lagano, toplo jelo od kelerabe, šargarepe

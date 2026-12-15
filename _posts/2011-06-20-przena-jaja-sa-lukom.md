@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1196
 permalink: /pržena-jaja-sa-lukom/
+redirect_from:
+  - /przena-jaja-sa-lukom/
 description: Pržena jaja sa lukom su jednostavan doručak od jaja i crnog luka prženog do staklastog. Pogodan za brzo jutarnje jelo uz sir ili jogurt.
 prep_time: PT10M
 cook_time: PT10M

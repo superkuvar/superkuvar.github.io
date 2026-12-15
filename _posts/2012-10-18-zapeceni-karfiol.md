@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4507
 permalink: /zapečeni-karfiol/
+redirect_from:
+  - /zapeceni-karfiol/
 image: /wp-content/uploads/2012/10/zapeceni.karfiol.hero.jpg
 og_image: /wp-content/uploads/2012/10/zapeceni.karfiol.og.jpg
 card_image: /wp-content/uploads/2012/10/zapeceni.karfiol.kartica.jpg

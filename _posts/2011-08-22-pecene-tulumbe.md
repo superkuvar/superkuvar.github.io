@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1782
 permalink: /pečene-tulumbe/
+redirect_from:
+  - /pecene-tulumbe/
 published: true
 description: >-
   Pečene tulumbe su sočne domaće poslastice od testa sa grizom, pečene u rerni

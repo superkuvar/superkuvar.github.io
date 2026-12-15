@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5310
 permalink: /zapečeni-krompir-sa-prazilukom/
+redirect_from:
+  - /zapeceni-krompir-sa-prazilukom/
 image: /wp-content/uploads/2013/02/zapeceni.krompir.sa.prazilukom.hero.jpg
 og_image: /wp-content/uploads/2013/02/zapeceni.krompir.sa.prazilukom.og.jpg
 card_image: /wp-content/uploads/2013/02/zapeceni.krompir.sa.prazilukom.kartica.jpg

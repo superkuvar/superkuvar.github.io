@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5653
 permalink: /zapečeni-prokelj-u-bešamelu/
+redirect_from:
+  - /zapeceni-prokelj-u-besamelu/
 published: true
 description: >-
   Zapečeni prokelj u bešamelu je kremasto pečeno jelo od prokelja, krompira i šargarepe u blagom bešamel sosu sa jajima i kačkavaljem. Odličan je kao samostalan ručak ili prilog uz meso.

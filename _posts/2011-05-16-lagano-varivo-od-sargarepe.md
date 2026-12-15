@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=601
 permalink: /lagano-varivo-od-šargarepe/
+redirect_from:
+  - /lagano-varivo-od-sargarepe/
 description: >-
   Lagano varivo od šargarepe je blago, slatkasto dinstano jelo od kolutova
   šargarepe sa margarinom, šećerom i peršunovim listom. Odličan je prilog uz

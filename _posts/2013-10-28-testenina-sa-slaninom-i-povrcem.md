@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6209
 permalink: /testenina-sa-slaninom-i-povrćem/
+redirect_from:
+  - /testenina-sa-slaninom-i-povrcem/
 published: true
 description: >-
   Testenina sa slaninom i povrćem je zasitno jelo od školjkica, dimljene

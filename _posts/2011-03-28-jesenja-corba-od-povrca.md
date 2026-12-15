@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=288"
 permalink: /jesenja-čorba-od-povrća/
+redirect_from:
+  - /jesenja-corba-od-povrca/
 image: /wp-content/uploads/2011/03/jesenja.corba.od.povrca.hero.jpg
 og_image: /wp-content/uploads/2011/03/jesenja.corba.od.povrca.og.jpg
 card_image: /wp-content/uploads/2011/03/jesenja.corba.od.povrca.kartica.jpg

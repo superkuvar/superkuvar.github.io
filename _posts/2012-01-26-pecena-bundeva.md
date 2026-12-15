@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2340
 permalink: /pečena-bundeva/
+redirect_from:
+  - /pecena-bundeva/
 published: true
 description: >-
   Pečena bundeva je jednostavna jesenja poslastica od pečene bundeve sa šećerom

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=282"
 permalink: /gusta-čorba-od-tikvica/
+redirect_from:
+  - /gusta-corba-od-tikvica/
 image: /wp-content/uploads/2011/03/gusta.corba.od.tikvica.hero.jpg
 og_image: /wp-content/uploads/2011/03/gusta.corba.od.tikvica.og.jpg
 card_image: /wp-content/uploads/2011/03/gusta.corba.od.tikvica.kartica.jpg

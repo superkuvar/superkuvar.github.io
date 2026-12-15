@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5961
 permalink: /varivo-od-šargarepe-i-graška/
+redirect_from:
+  - /varivo-od-sargarepe-i-graska/
 published: true
 description: >-
   Varivo od šargarepe i graška je lagano jelo bez mesa od šargarepe, graška i pirinča sa kurkumom. Odlično je kao samostalan ručak ili prilog uz dinstano meso i šnicle.

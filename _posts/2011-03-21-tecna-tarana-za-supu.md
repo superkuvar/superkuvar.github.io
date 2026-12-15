@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: http://superkuvar.com/?p=152
 permalink: /tečna-tarana-za-supu/
+redirect_from:
+  - /tecna-tarana-za-supu/
 image: /wp-content/uploads/2011/03/tecna.tarana.za.supu.hero.jpg
 og_image: /wp-content/uploads/2011/03/tecna.tarana.za.supu.og.jpg
 card_image: /wp-content/uploads/2011/03/tecna.tarana.za.supu.kartica.jpg

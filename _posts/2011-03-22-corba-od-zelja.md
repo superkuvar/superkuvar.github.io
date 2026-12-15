@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: http://superkuvar.com/?p=191
 permalink: /čorba-od-zelja/
+redirect_from:
+  - /corba-od-zelja/
 image: /wp-content/uploads/2011/03/corba.od.zelja.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.zelja.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.zelja.kartica.jpg

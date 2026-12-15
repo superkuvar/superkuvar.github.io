@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=274"
 permalink: /šarena-čorba-od-graška/
+redirect_from:
+  - /sarena-corba-od-graska/
 image: /wp-content/uploads/2011/03/sarena.corba.od.graska.hero.jpg
 og_image: /wp-content/uploads/2011/03/sarena.corba.od.graska.og.jpg
 card_image: /wp-content/uploads/2011/03/sarena.corba.od.graska.kartica.jpg

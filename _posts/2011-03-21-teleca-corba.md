@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: "http://superkuvar.com/?p=157"
 permalink: /teleća-čorba/
+redirect_from:
+  - /teleca-corba/
 image: /wp-content/uploads/2011/03/teleca.corba.hero.jpg
 og_image: /wp-content/uploads/2011/03/teleca.corba.og.jpg
 card_image: /wp-content/uploads/2011/03/teleca.corba.kartica.jpg

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5941
 permalink: /štrudla-sa-jabukama/
+redirect_from:
+  - /strudla-sa-jabukama/
 published: true
 description: >-
   Štrudla sa jabukama je domaći kolač od mekog kvasnog testa sa kiselim

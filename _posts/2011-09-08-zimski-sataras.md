@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1850
 permalink: /zimski-sataraš/
+redirect_from:
+  - /zimski-sataras/
 published: true
 description: >-
   Zimski sataraš je klasična slana zimnica od mesnatih paprika, paradajza i

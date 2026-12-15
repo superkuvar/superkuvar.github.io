@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6300
 permalink: /zapečeni-karfiol-sa-sirom/
+redirect_from:
+  - /zapeceni-karfiol-sa-sirom/
 published: true
 description: >-
   Zapečeni karfiol sa sirom je lagano jelo od kuvanog karfiola, kačkavalja i jaja sa muskatnim oraščićem. Odličan je kao prilog ili lagan ručak bez mesa.

@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: http://superkuvar.com/?p=159
 permalink: /teleća-čorba-sa-krompirom/
+redirect_from:
+  - /teleca-corba-sa-krompirom/
 image: /wp-content/uploads/2011/03/teleca.corba.sa.krompirom.hero.jpg
 description: Teleća čorba sa krompirom, šargarepom i povrćem je kremasto, zasitno jelo zgušnjeno jajima i mlekom. Odlična za hladnije dane, porodični ručak ili večeru uz domaći hleb.
 prep_time: PT25M

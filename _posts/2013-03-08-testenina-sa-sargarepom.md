@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5417
 permalink: /testenina-sa-šargarepom/
+redirect_from:
+  - /testenina-sa-sargarepom/
 published: true
 description: >-
   Testenina sa šargarepom je zapeceno jelo od spiralne testenine, kuvane

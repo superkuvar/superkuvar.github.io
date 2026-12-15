@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=296"
 permalink: /čorba-od-prokelja/
+redirect_from:
+  - /corba-od-prokelja/
 image: /wp-content/uploads/2011/03/corba.od.prokelja.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.prokelja.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.prokelja.kartica.jpg

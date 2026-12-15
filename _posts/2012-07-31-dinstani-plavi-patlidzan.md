@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3852
 permalink: /dinstani-plavi-patlidžan/
+redirect_from:
+  - /dinstani-plavi-patlidzan/
 image: /wp-content/uploads/2012/07/dinstani.plavi.patlidzan.hero.jpg
 description: Dinstani plavi patlidžan sa paprikom, šargarepom i paradajzom — bogato povrtno jelo sa lukom i začinima, idealno uz meso ili šnicle.
 prep_time: PT30M

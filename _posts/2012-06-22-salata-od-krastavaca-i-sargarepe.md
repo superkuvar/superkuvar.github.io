@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3564
 permalink: /salata-od-krastavaca-i-šargarepe/
+redirect_from:
+  - /salata-od-krastavaca-i-sargarepe/
 published: true
 description: >-
   Salata od krastavaca i šargarepe je osvežavajuća, kremasta salata od

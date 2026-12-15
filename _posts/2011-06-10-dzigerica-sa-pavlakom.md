@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1059
 permalink: /džigerica-sa-pavlakom/
+redirect_from:
+  - /dzigerica-sa-pavlakom/
 published: true
 description: >-
   Džigerica sa pavlakom je sočno jelo od juneće crne džigerice pržene u brašnu, sa dinstanim crnim lukom i kiselom pavlakom. Odlična je za porodični ručak ili večeru uz pire, pirinač ili makarone.

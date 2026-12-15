@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3141
 permalink: /kolač-sa-rogačem/
+redirect_from:
+  - /kolac-sa-rogacem/
 image: /wp-content/uploads/2012/04/kolac.sa.rogacem.hero.jpg
 og_image: /wp-content/uploads/2012/04/kolac.sa.rogacem.og.jpg
 card_image: /wp-content/uploads/2012/04/kolac.sa.rogacem.kartica.jpg

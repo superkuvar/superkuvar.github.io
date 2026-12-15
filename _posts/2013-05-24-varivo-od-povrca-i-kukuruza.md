@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5688
 permalink: /varivo-od-povrća-i-kukuruza/
+redirect_from:
+  - /varivo-od-povrca-i-kukuruza/
 published: true
 description: >-
   Varivo od povrća i kukuruza je gusto, sezonsko jelo od krompira, šargarepe,

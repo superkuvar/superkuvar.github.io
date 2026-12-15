@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4884
 permalink: /krem-čorba-od-čičoke/
+redirect_from:
+  - /krem-corba-od-cicoke/
 published: true
 description: >-
   Krem čorba od čičoke je kremasto, blago začinjeno jelo od čičoke sa svetlom

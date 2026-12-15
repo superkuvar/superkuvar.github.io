@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1616
 permalink: /domaći-voćni-sladoled/
+redirect_from:
+  - /domaci-vocni-sladoled/
 published: true
 description: >-
   Domaći voćni sladoled je kremast desert od propasiranih jagoda ili malina,

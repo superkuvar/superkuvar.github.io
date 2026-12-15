@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1993
 permalink: /nepečeni-kolač-od-keksa-i-jabuka/
+redirect_from:
+  - /nepeceni-kolac-od-keksa-i-jabuka/
 published: true
 description: >-
   Nepečeni kolač od keksa i jabuka je lagan, osvežavajući kolač od keksa

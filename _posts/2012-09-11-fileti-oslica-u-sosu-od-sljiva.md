@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4241
 permalink: /fileti-oslića-u-sosu-od-šljiva/
+redirect_from:
+  - /fileti-oslica-u-sosu-od-sljiva/
 description: Fileti oslića u sosu od šljiva su prženi fileti oslića u slatko-kiselom sosu od šljiva i paradajz pirea. Pogodni za ručak ili večeru kada želite nešto drugačije od klasičnog pečenog oslića.
 prep_time: PT20M
 cook_time: PT25M

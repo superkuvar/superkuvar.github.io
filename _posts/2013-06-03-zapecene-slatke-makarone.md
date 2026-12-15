@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5718
 permalink: /zapečene-slatke-makarone/
+redirect_from:
+  - /zapecene-slatke-makarone/
 description: >-
   Zapečene slatke makarone su kremasti desert od makarona sa kokosom i suvim
   grožđem. Odlične su kao topao desert za porodični ručak ili svečaniji obrok.

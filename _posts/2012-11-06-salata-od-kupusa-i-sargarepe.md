@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4642
 permalink: /salata-od-kupusa-i-šargarepe/
+redirect_from:
+  - /salata-od-kupusa-i-sargarepe/
 published: true
 description: >-
   Salata od kupusa i šargarepe je lagana, sveža salata od rendanog kupusa i

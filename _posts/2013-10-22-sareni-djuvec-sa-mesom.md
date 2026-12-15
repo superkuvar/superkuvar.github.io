@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6194
 permalink: /šareni-đuveč-sa-mesom/
+redirect_from:
+  - /sareni-djuvec-sa-mesom/
 published: true
 description: >-
   Šareni đuveč sa mesom je bogato pečeno jelo od svinjskih ili junećih šnicli, plavog patlidžana, paprika, šargarepe i paradajza. Odličan je za porodični ručak ili večeru, posebno u hladnijim danima.

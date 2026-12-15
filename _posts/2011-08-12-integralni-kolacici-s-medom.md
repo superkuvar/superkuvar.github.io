@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1703
 permalink: /integralni-kolačići-s-medom/
+redirect_from:
+  - /integralni-kolacici-s-medom/
 published: true
 description: >-
   Integralni kolačići sa medom su domaći keks od integralnog brašna, ovsenih

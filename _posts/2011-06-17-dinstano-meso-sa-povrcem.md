@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1125
 permalink: /dinstano-meso-sa-povrćem/
+redirect_from:
+  - /dinstano-meso-sa-povrcem/
 published: true
 description: >-
   Dinstano meso sa povrćem je sočno jelo od svinjskog mesa, paprike,

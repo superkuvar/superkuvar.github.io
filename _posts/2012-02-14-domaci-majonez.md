@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2459
 permalink: /domaći-majonez/
+redirect_from:
+  - /domaci-majonez/
 published: true
 description: >-
   Domaći majonez je gust, kremast preliv od žumanaca, ulja, senfa i soka od

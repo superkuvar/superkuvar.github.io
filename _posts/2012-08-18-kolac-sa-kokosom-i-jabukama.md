@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4017
 permalink: /kolač-sa-kokosom-i-jabukama/
+redirect_from:
+  - /kolac-sa-kokosom-i-jabukama/
 published: true
 description: >-
   Kolač sa kokosom i jabukama je domaći pečeni kolač sa slojevima testa, dinstanih jabuka i penastog kokosovog fila od belanaca. Odličan je za porodični ručak, posluženje uz kafu ili jesenje dane.

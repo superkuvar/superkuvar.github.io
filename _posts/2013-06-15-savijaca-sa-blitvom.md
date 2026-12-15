@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5763
 permalink: /savijača-sa-blitvom/
+redirect_from:
+  - /savijaca-sa-blitvom/
 published: true
 description: >-
   Savijača sa blitvom je slana pita od lisnatog testa, blitve, belog sira i

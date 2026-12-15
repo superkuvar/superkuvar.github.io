@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3755
 permalink: /gratinirano-povrće-sa-sirom/
+redirect_from:
+  - /gratinirano-povrce-sa-sirom/
 description: >-
   Gratinirano povrće sa sirom je pečeno jelo od tikvica, paprike i šargarepe
   preliveno kiselom pavlakom i kačkavaljem. Odlično je kao prilog ili lagan

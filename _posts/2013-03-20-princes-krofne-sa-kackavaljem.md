@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5495
 permalink: /princes-krofne-sa-kačkavaljem/
+redirect_from:
+  - /princes-krofne-sa-kackavaljem/
 published: true
 description: >-
   Princes krofne sa kačkavaljem su slane, hrskave krofne od mleka, brašna,

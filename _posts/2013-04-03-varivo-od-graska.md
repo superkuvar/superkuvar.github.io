@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5554
 permalink: /varivo-od-graška/
+redirect_from:
+  - /varivo-od-graska/
 published: true
 description: >-
   Varivo od graška je blago, domaće jelo od graška, crnog luka i šargarepe sa zaprškom. Odlično je za porodični ručak, laganu večeru ili kao prilog uz meso.

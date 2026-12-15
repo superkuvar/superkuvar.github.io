@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4951
 permalink: /krem-čorba-od-boba-i-krompira/
+redirect_from:
+  - /krem-corba-od-boba-i-krompira/
 published: true
 description: >-
   Krem čorba od boba i krompira je gusta, kremasta čorba od boba, krompira,

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1655
 permalink: /engleski-sočni-kolač/
+redirect_from:
+  - /engleski-socni-kolac/
 published: true
 description: >-
   Engleski sočni kolač je mek, sočan kolač od griza, mlevenih oraha, jaja i

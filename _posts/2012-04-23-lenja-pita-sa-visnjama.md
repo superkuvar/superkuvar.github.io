@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3017
 permalink: /lenja-pita-sa-višnjama/
+redirect_from:
+  - /lenja-pita-sa-visnjama/
 published: true
 description: >-
   Lenja pita sa višnjama je sočan kolač od mekog testa sa filom od oceđenih

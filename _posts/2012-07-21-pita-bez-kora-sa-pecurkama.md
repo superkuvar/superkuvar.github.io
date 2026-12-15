@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3777
 permalink: /pita-bez-kora-sa-pečurkama/
+redirect_from:
+  - /pita-bez-kora-sa-pecurkama/
 published: true
 description: >-
   Pita bez kora sa pečurkama je sočna slana pita od šampinjona, jaja, jogurta i brašna, pečena bez gotovih kora. Odlična je za ručak, večeru ili brzi porodični obrok.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3997
 permalink: /jednostavni-đuveč/
+redirect_from:
+  - /jednostavni-djuvec/
 published: true
 description: >-
   Jednostavni đuveč je pečeno jelo bez mesa od krompira, zelenih paprika, šargarepe i crnog luka sa majoranom i začinskom paprikom. Odličan je kao letnji ručak ili prilog uz meso i jaja.

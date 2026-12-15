@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1503
 permalink: /nanini-salčići/
+redirect_from:
+  - /nanini-salcici/
 published: true
 description: >-
   Nanini salčići su domaći slatki kolači od kvasnog testa sa salom, belim vinom

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4916
 permalink: /šnicle-u-sosu-od-luka/
+redirect_from:
+  - /snicle-u-sosu-od-luka/
 image: /wp-content/uploads/2012/12/snicle.u.sosu.od.luka.hero.jpg
 og_image: /wp-content/uploads/2012/12/snicle.u.sosu.od.luka.og.jpg
 card_image: /wp-content/uploads/2012/12/snicle.u.sosu.od.luka.kartica.jpg

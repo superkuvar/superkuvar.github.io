@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=958
 permalink: /belo-meso-na-bečki-način/
+redirect_from:
+  - /belo-meso-na-becki-nacin/
 description: >-
   Belo meso na bečki način su hrskave pileće šnicle u brašnu, jajima i prezlama sa slatkom paprikom. Odličan obrok za porodični ručak ili večeru uz krompir i salatu.
 prep_time: PT20M

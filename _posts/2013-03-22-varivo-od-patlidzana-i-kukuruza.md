@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5500
 permalink: /varivo-od-patlidžana-i-kukuruza/
+redirect_from:
+  - /varivo-od-patlidzana-i-kukuruza/
 published: true
 description: >-
   Varivo od patlidžana i kukuruza je lagano jelo bez mesa od plavog patlidžana, kukuruza šećerca i crnog luka sa bosiljkom. Odlično je za letnji ručak, porodičnu večeru ili kao lagani prilog.

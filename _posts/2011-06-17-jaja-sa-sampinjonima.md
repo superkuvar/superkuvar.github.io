@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1136
 permalink: /jaja-sa-šampinjonima/
+redirect_from:
+  - /jaja-sa-sampinjonima/
 description: Kajgana sa šampinjonima je jednostavan doručak od jaja, šampinjona i crnog luka. Pogodna za brzo jutarnje jelo ili laganu večeru.
 prep_time: PT10M
 cook_time: PT15M

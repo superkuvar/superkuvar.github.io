@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2868
 permalink: /pileće-belo-meso-sa-pirinčem/
+redirect_from:
+  - /pilece-belo-meso-sa-pirincem/
 description: >-
   Pileće belo meso sa pirinčem je zasitno jelo od pilećeg belog mesa, pirinča, crnog luka i šargarepe sa karijem. Odlično je za porodični ručak ili večeru tokom cele godine.
 prep_time: PT15M

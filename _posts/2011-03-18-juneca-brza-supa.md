@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: "http://superkuvar.com/?p=142"
 permalink: /juneća-brza-supa/
+redirect_from:
+  - /juneca-brza-supa/
 image: /wp-content/uploads/2011/03/juneca.brza.supa.hero.jpg
 description: Juneća brza supa je lagana, topla supa od mlevenog junećeg mesa sa zelenom i crnim lukom. Brzo se priprema za porodični ručak ili večeru, a uz rezance ili pirinač postaje još zasitniji obrok.
 prep_time: PT20M

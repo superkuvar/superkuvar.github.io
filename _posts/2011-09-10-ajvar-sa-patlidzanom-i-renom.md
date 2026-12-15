@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1907
 permalink: /ajvar-sa-patlidžanom-i-renom/
+redirect_from:
+  - /ajvar-sa-patlidzanom-i-renom/
 published: true
 description: >-
   Ajvar sa patlidžanom i renom je domaća slana zimnica od pečenih crvenih

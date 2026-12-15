@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=253"
 permalink: /čorba-od-povrća/
+redirect_from:
+  - /corba-od-povrca/
 image: /wp-content/uploads/2011/03/corba.od.povrca.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.povrca.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.povrca.kartica.jpg

@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: http://superkuvar.com/?p=134
 permalink: /goveđa-supa/
+redirect_from:
+  - /govedja-supa/
 image: /wp-content/uploads/2011/03/govedja.supa.hero.jpg
 description: Goveđa supa je tradicionalna, topla čorba od goveđeg ili junećeg mesa sa zelenom, celerom i crnim lukom. Idealna je za hladnije dane, porodični ručak ili večeru, posebno uz knedle od griza ili rezance.
 prep_time: PT20M

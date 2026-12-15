@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1759
 permalink: /kolač-od-griza-i-jabuka/
+redirect_from:
+  - /kolac-od-griza-i-jabuka/
 description: >-
   Kolač od griza i jabuka je sočan domaći kolač od griza, rendanih jabuka i
   mleka sa čokoladnim prelivom. Odličan je uz kafu, za porodični desert ili

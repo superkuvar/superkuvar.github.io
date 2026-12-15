@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5055
 permalink: /supa-od-povrća-na-jucin-način/
+redirect_from:
+  - /supa-od-povrca-na-jucin-nacin/
 published: true
 description: >-
   Supa od povrća na jucin način je lagana bistra supa od šargarepe, paškanata,

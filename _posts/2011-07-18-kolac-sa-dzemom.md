@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1513
 permalink: /kolač-sa-džemom/
+redirect_from:
+  - /kolac-sa-dzemom/
 published: true
 description: >-
   Kolač sa džemom je kvašeni kolač od brašna, margarina i jaja, premazan džemom

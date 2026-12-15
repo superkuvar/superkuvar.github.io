@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4385
 permalink: /patlidžan-sa-bešamel-sosom/
+redirect_from:
+  - /patlidzan-sa-besamel-sosom/
 image: /wp-content/uploads/2012/09/patlidzan.sa.besamel.sosom.hero.jpg
 og_image: /wp-content/uploads/2012/09/patlidzan.sa.besamel.sosom.og.jpg
 card_image: /wp-content/uploads/2012/09/patlidzan.sa.besamel.sosom.kartica.jpg

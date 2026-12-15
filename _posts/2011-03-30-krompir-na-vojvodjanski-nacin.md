@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=335
 permalink: /krompir-na-vojvođanski-način/
+redirect_from:
+  - /krompir-na-vojvodjanski-nacin/
 description: Krompir na vojvođanski način je pečeni krompir sa lukom, brašnom i crvenom paprikom. Klasičan prilog uz šnicle i salatu.
 prep_time: PT20M
 cook_time: PT50M

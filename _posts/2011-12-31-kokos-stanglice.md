@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2170
 permalink: /kokos-štanglice/
+redirect_from:
+  - /kokos-stanglice/
 description: >-
   Kokos štanglice su sočne štanglice od mlevenog keksa i kokosovog brašna
   sa čokoladnom glazurom. Odlične su uz kafu ili čaj, kao brzi desert bez pečenja.

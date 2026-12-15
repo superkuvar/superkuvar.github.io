@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5846
 permalink: /domaći-griz-puding-sa-višnjama/
+redirect_from:
+  - /domaci-griz-puding-sa-visnjama/
 published: true
 description: >-
   Domaći griz puding sa višnjama je kremast, voćni desert od višanja, griza i

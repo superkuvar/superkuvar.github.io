@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=901
 permalink: /pohovane-šnicle-od-soje/
+redirect_from:
+  - /pohovane-snicle-od-soje/
 image: /wp-content/uploads/2011/06/pohovane.snicle.od.soje.hero.jpg
 og_image: /wp-content/uploads/2011/06/pohovane.snicle.od.soje.og.jpg
 card_image: /wp-content/uploads/2011/06/pohovane.snicle.od.soje.kartica.jpg

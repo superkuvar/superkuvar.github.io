@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5246
 permalink: /šnicle-u-pivskom-testu/
+redirect_from:
+  - /snicle-u-pivskom-testu/
 description: >-
   Šnicle u pivskom testu su sočne svinjske šnicle u hrskavom umućenom testu od jaja, brašna i piva. Odlične su za porodični ručak ili večeru uz pire krompir i salatu.
 prep_time: PT15M

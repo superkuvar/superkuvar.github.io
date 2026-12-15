@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4719
 permalink: /krem-čorba-od-kelerabe/
+redirect_from:
+  - /krem-corba-od-kelerabe/
 published: true
 description: >-
   Krem čorba od kelerabe je kremasta, blaga supa od mlade kelerabe i šargarepe

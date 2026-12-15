@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5157
 permalink: /zapečeni-kupus-sa-jajima/
+redirect_from:
+  - /zapeceni-kupus-sa-jajima/
 image: /wp-content/uploads/2013/01/zapeceni.kupus.sa.jajima.hero.jpg
 og_image: /wp-content/uploads/2013/01/zapeceni.kupus.sa.jajima.og.jpg
 card_image: /wp-content/uploads/2013/01/zapeceni.kupus.sa.jajima.kartica.jpg

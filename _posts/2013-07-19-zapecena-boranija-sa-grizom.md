@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5914
 permalink: /zapečena-boranija-sa-grizom/
+redirect_from:
+  - /zapecena-boranija-sa-grizom/
 published: true
 description: >-
   Zapečena boranija sa grizom je toplo, zasitno jelo od boranije, krompira i šargarepe prelivene smesom od jaja, mleka i griza. Odlična je za porodični ručak ili laganu večeru bez mesa.

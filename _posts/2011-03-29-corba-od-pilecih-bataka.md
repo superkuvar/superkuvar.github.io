@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=309"
 permalink: /čorba-od-pilećih-bataka/
+redirect_from:
+  - /corba-od-pilecih-bataka/
 image: /wp-content/uploads/2011/03/corba.od.pilecih.bataka.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.pilecih.bataka.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.pilecih.bataka.kartica.jpg

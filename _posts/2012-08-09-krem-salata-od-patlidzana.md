@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3925
 permalink: /krem-salata-od-patlidžana/
+redirect_from:
+  - /krem-salata-od-patlidzana/
 description: >-
   Krem salata od patlidžana je hladna, kremasta salata od pečenih plavih
   patlidžana, belog luka, limuna i peršuna. Odlična je kao lagan letnji obrok

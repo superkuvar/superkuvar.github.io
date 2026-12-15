@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=543
 permalink: /povrće-sa-jajima/
+redirect_from:
+  - /povrce-sa-jajima/
 published: true
 description: >-
   Povrće sa jajima je jednostavno, toplo jelo od sezonskog povrća, belog vina i jaja. Odlično je za letnji i jesenji ručak ili laganu porodičnu večeru.

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1460
 permalink: /oblanda-sa-čokoladnim-filom/
+redirect_from:
+  - /oblanda-sa-cokoladnim-filom/
 published: true
 description: >-
   Oblande sa čokoladnim filom su domaći kolač od listova oblande sa gustim

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4221
 permalink: /džem-od-bresaka-i-šljiva/
+redirect_from:
+  - /dzem-od-bresaka-i-sljiva/
 published: true
 description: >-
   Džem od bresaka i šljiva je domaća slatka zimnica od zrelih bresaka, šljiva

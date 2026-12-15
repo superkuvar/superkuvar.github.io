@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5634
 permalink: /slani-koh-od-pirinča/
+redirect_from:
+  - /slani-koh-od-pirinca/
 published: true
 description: >-
   Slani koh od pirinča je pečeno, lagano jelo od kuvanog pirinča, kačkavalja, jaja i mleka sa kari začinom. Odličan je kao samostalan ručak ili prilog uz meso, za porodični obrok.

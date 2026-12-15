@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4132
 permalink: /rezanci-sa-plavim-patlidžanom/
+redirect_from:
+  - /rezanci-sa-plavim-patlidzanom/
 published: true
 description: >-
   Rezanci sa plavim patlidžanom su sočno jelo od testenine, plavog patlidžana,

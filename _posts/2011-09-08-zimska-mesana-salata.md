@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1854
 permalink: /zimska-mešana-salata/
+redirect_from:
+  - /zimska-mesana-salata/
 published: true
 description: >-
   Zimska mešana salata je domaća zimnica od krastavčića, paprika, karfiola,

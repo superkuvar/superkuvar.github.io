@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=327
 permalink: /zapečeni-mladi-krompir/
+redirect_from:
+  - /zapeceni-mladi-krompir/
 description: Zapečeni mladi krompir je jednostavno jelo bez mesa od mladog krompira, margarina, kisele pavlake i belog luka. Pogodan kao prilog uz meso ili samostalan lagani obrok u letnjim mesecima.
 prep_time: PT15M
 cook_time: PT45M

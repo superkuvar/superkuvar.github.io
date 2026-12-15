@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6458
 permalink: /đuveč-od-spanaća/
+redirect_from:
+  - /djuvec-od-spanaca/
 published: true
 description: >-
   Đuveč od spanaća je toplo, zasitno jelo od spanaća, krompira, pirinča i praziluka pečeno u rerni sa zaprškom. Odličan je za porodični ručak ili večeru, samostalno ili uz dinstano meso.

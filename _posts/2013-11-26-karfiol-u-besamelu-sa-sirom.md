@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6292
 permalink: /karfiol-u-bešamelu-sa-sirom/
+redirect_from:
+  - /karfiol-u-besamelu-sa-sirom/
 published: true
 description: >-
   Karfiol u bešamelu sa sirom je kremasto jelo od kuvanog karfiola u bešamel sosu sa kačkavaljem i žumancima. Odličan je kao samostalan ručak ili prilog uz meso za porodični obrok.

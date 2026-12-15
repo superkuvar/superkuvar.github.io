@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: "http://superkuvar.com/?p=305"
 permalink: /čorba-od-šampinjona-i-krompira/
+redirect_from:
+  - /corba-od-sampinjona-i-krompira/
 image: /wp-content/uploads/2011/03/corba.od.sampinjona.i.krompira.hero.jpg
 og_image: /wp-content/uploads/2011/03/corba.od.sampinjona.i.krompira.og.jpg
 card_image: /wp-content/uploads/2011/03/corba.od.sampinjona.i.krompira.kartica.jpg

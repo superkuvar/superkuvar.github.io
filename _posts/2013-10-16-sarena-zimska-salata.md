@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=6183
 permalink: /šarena-zimska-salata/
+redirect_from:
+  - /sarena-zimska-salata/
 published: true
 description: >-
   Šarena zimska salata je ukiseljena zimnica od kupusa, zelenog paradajza i

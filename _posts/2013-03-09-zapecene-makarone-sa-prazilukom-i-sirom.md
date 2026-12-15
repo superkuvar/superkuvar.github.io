@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5421
 permalink: /zapečene-makarone-sa-prazilukom-i-sirom/
+redirect_from:
+  - /zapecene-makarone-sa-prazilukom-i-sirom/
 published: true
 description: >-
   Zapečene makarone sa prazilukom i sirom su kremasto pečeno jelo od makarona

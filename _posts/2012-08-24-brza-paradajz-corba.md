@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4092
 permalink: /brza-paradajz-čorba/
+redirect_from:
+  - /brza-paradajz-corba/
 published: true
 description: >-
   Brza paradajz čorba je lagana, topla čorba od paradajz pirea, crnog luka

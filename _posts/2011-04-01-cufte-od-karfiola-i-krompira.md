@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=392
 permalink: /ćufte-od-karfiola-i-krompira/
+redirect_from:
+  - /cufte-od-karfiola-i-krompira/
 description: Ćufte od karfiola i krompira su lagani prilog od kuvanog karfiola, krompira i jaja pržene u prezli. Pogodne uz zelenu salatu za ručak ili večeru.
 prep_time: PT35M
 cook_time: PT15M

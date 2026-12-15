@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3156
 permalink: /šnenokle-sa-čokoladom/
+redirect_from:
+  - /snenokle-sa-cokoladom/
 description: >-
   Šnenokle sa čokoladom su klasičan slatkiš od snegova od belanaca u kremu od
   mleka, jaja i čokolade. Odličan desert za porodični ručak ili hladno

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=2283
 permalink: /čorba-od-bundeve-i-šargarepe/
+redirect_from:
+  - /corba-od-bundeve-i-sargarepe/
 description: Čorba od bundeve i šargarepe je kremasto, toplo jelo od bundeve, šargarepe i praziluka sa pirinčem. Odlična je za hladnije dane, lagan ručak ili večeru, a uz kiselu pavlaku postaje još puniji obrok.
 prep_time: PT25M
 cook_time: PT45M

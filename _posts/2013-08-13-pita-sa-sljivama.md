@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5994
 permalink: /pita-sa-šljivama/
+redirect_from:
+  - /pita-sa-sljivama/
 description: Pita sa šljivama je slatka pita od tankih kora sa nadjevom od šljiva, suvog grožđa, oraha i cimeta. Pogodna je za jesenje dane uz čaj ili kafu.
 prep_time: PT40M
 cook_time: PT45M

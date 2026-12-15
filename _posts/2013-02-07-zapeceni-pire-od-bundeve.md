@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5233
 permalink: /zapečeni-pire-od-bundeve/
+redirect_from:
+  - /zapeceni-pire-od-bundeve/
 description: >-
   Zapečeni pire od bundeve je kremast prilog od muskatne bundeve u bešamel
   sosu sa kačkavaljem. Odličan je uz pečeno meso ili faširane šnicle, za

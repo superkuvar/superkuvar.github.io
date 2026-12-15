@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4008
 permalink: /dinstani-patlidžan-sa-paradajzom/
+redirect_from:
+  - /dinstani-patlidzan-sa-paradajzom/
 published: true
 description: >-
   Dinstani patlidžan sa paradajzom je lagano jelo bez mesa od plavog

@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=519
 permalink: /pirinač-sa-belim-lukom/
+redirect_from:
+  - /pirinac-sa-belim-lukom/
 published: true
 description: >-
   Pirinač sa belim lukom je aromatičan pečeni prilog od pirinča, belog luka

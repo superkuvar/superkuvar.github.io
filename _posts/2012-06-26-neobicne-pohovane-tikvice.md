@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3615
 permalink: /neobične-pohovane-tikvice/
+redirect_from:
+  - /neobicne-pohovane-tikvice/
 published: true
 description: >-
   Neobične pohovane tikvice su hrskavo jelo od mladih tikvica u panadi od prezli

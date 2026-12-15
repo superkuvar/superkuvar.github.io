@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=1481
 permalink: /brzi-kolač-sa-orasima/
+redirect_from:
+  - /brzi-kolac-sa-orasima/
 image: /wp-content/uploads/2011/07/brzi.kolac.sa.orasima.hero.jpg
 og_image: /wp-content/uploads/2011/07/brzi.kolac.sa.orasima.og.jpg
 card_image: /wp-content/uploads/2011/07/brzi.kolac.sa.orasima.kartica.jpg

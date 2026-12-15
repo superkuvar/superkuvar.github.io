@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=5707
 permalink: /čorba-od-krompira-sa-kurkumom/
+redirect_from:
+  - /corba-od-krompira-sa-kurkumom/
 published: true
 description: >-
   Čorba od krompira sa kurkumom je topla, blago kremasta čorba od krompira,

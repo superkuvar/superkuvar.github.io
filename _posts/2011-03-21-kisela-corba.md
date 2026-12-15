@@ -6,6 +6,8 @@ author: admin
 layout: post
 guid: http://superkuvar.com/?p=161
 permalink: /kisela-čorba/
+redirect_from:
+  - /kisela-corba/
 image: /wp-content/uploads/2011/03/kisela.corba.hero.jpg
 og_image: /wp-content/uploads/2011/03/kisela.corba.og.jpg
 card_image: /wp-content/uploads/2011/03/kisela.corba.kartica.jpg

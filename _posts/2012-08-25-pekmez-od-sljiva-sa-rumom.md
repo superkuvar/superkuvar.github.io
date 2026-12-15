@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4098
 permalink: /pekmez-od-šljiva-sa-rumom/
+redirect_from:
+  - /pekmez-od-sljiva-sa-rumom/
 published: true
 description: >-
   Pekmez od šljiva sa rumom je gusta, aromatična zimnica od zrelih šljiva,

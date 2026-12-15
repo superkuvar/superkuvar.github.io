@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3908
 permalink: /zapečene-tikvice-sa-grizom/
+redirect_from:
+  - /zapecene-tikvice-sa-grizom/
 published: true
 description: >-
   Zapečene tikvice sa grizom su sočno predjelo od rendanih tikvica, griza, jaja i kačkavalja. Idealne su za letnji ručak, laganu večeru ili kao toplo predjelo uz salatu.
