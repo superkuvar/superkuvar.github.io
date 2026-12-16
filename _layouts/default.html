@@ -12,6 +12,10 @@
   {% if page.og_image and page.og_image != '' %}
   <meta property="og:image" content="{{ site.url | append: page.og_image }}" />
   {% endif %}
+  {% if site.ads_enabled and page.layout == 'post' %}
+  <!-- Jedna reklama, samo na receptima (ad-bottom.html posle pripreme). Auto ads je iskljucen u AdSense nalogu za superkuvar.com. -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js" crossorigin="anonymous"></script>
+  {% endif %}
   {% if site.google_analytics %}
   <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
   <script>
