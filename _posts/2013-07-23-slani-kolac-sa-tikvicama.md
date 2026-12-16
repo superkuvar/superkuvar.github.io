@@ -5,8 +5,10 @@ date: 2013-07-23T07:38:29+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=5924
-permalink: /slana-pita-sa-tikvicama
-redirect_from: /slani-kolač-sa-tikvicama/
+permalink: /slana-pita-sa-tikvicama/
+redirect_from:
+  - /slani-kolač-sa-tikvicama/
+  - /slana-pita-sa-tikvicama
 published: true
 description: >-
   Slana pita sa tikvicama je sočna pečena pita od tikvica, sira, jaja i kukuruznog brašna sa bosiljkom. Odlična je za lagan ručak, večeru ili posluženje uz jogurt.
