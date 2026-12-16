@@ -12,3 +12,11 @@ plugins:
 
 
 
+# Interni fajlovi: ostaju u repozitorijumu, ali se ne objavljuju na sajtu
+exclude:
+  - README.md
+  - superkuvar.md
+  - superkuvar.art.md
+  - instrukcije.txt
+  - slike.txt
+  - scripts/
