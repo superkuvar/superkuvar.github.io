@@ -1,6 +1,6 @@
 ---
 id: 5517
-title: ČORBAST PASULj SA SLANINOM
+title: ČORBAST PASULJ SA SLANINOM
 date: 2013-03-25T08:47:16+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - ulje za zapršku
 instructions:
   - Potopiti pasulj, kuvati u svežoj vodi sa lukom, paprikom, lovorom i slaninom.
-  - Pripremliti zapršku od brašna, belog luka i paprike.
+  - Pripremiti zapršku od brašna, belog luka i paprike.
   - Kad pasulj omekša, posoliti i zapržiti zaprškom uz mešanje.
   - Kuvati još 10 minuta na tihoj vatri.
 categories:
@@ -42,6 +42,8 @@ tags:
   - pasulj
   - slanina
 ---
+Pasulj sa slaninom kuva se polako, oko dva sata, dok zrna ne omekšaju, a slanina pusti ukus u čorbu. Na kraju se zaprži zaprškom od brašna, belog luka i aleve paprike, pa dobije gustu, crvenkastu čorbu.
+
 **Način pripreme:**
 
 <span id="step-1"></span>**Korak 1.** Prebran pasulj potopiti u hladnu vodu i ostaviti 2–3 sata ili preko noći. Ocediti, naliti hladnu vodu, staviti da kuva, pa čim provri — prosuti prvu vodu i naliti svežu vrelu.
@@ -53,3 +55,20 @@ tags:
 <span id="step-4"></span>**Korak 4.** Kad pasulj omekša, posoliti po ukusu i u vrelu pasulj sipati zapršku, neprekidno mešajući da se brašno ne zgrudva. Kuvati na tihoj vatri još oko 10 minuta. Po želji dodati mleveni biber.
 
 Pasulj je najukusniji sutradan, uz domaći hleb i feferone. Umesto slanine možete koristiti suva rebra ili suve kosti — ukus će biti blaži, ali jednako aromatičan.
+
+**Saveti:**
+
+- **Pasulj potopljen preko noći** kuva se brže i ravnomernije.
+- **Dolivajte samo toplu vodu**: hladna voda prekida ključanje, pa zrna sporije omekšaju.
+- Za verziju bez mesa pogledajte [starinski posni pasulj](/starinski-postan-pasulj/), a za gust pasulj zapečen u rerni [pasulj iz rerne](/pasulj-iz-rerne/).
+
+**Pitanja i odgovori:**
+
+**Kako se kuva pasulj sa slaninom?**
+Potopljen pasulj se prokuva, prva voda se prospe, pa se kuva u svežoj vreloj vodi sa lukom, paprikom, lovorovim listom i slaninom dok ne omekša. Na kraju se posoli i zaprži zaprškom, pa kuva još desetak minuta.
+
+**Koliko dugo se kuva pasulj sa slaninom?**
+Oko dva sata, ali to zavisi od vrste i starosti pasulja. Najsigurnije je probati zrno: kad je mekano, pasulj je gotov za zapršku.
+
+**Zašto se prosipa prva voda?**
+Tako se tradicionalno radi da bi pasulj bio lakši za varenje. Posle prvog ključanja voda se prospe, a pasulj nalije svežom vrelom vodom.

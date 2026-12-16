@@ -42,6 +42,8 @@ tags:
 og_image: /wp-content/uploads/2011/12/socni.kolac.sa.makom.og.jpg
 card_image: /wp-content/uploads/2011/12/socni.kolac.sa.makom.kartica.jpg
 ---
+Ovaj sočni kolač sa makom meri se čašama, pa ga lako napravite i bez vage: po tri čaše šećera, maka i mleka i četiri čaše brašna. Posle pečenja se preliva vrućim šećernim sirupom, zato dugo ostaje sočan.
+
 **Način pripreme:**
 
 <span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti jaja sa šećerom, dodati mak, promešati, a zatim sipati mleko.
@@ -56,4 +58,21 @@ card_image: /wp-content/uploads/2011/12/socni.kolac.sa.makom.kartica.jpg
 
 <span id="step-6"></span>**Korak 6.** Hladan kolač preliti vrućim sirupom, ostaviti da dobro upije, a zatim seći na kocke.
 
-Za testa sa makom bolje je samleti ga neposredno pre pravljenja kolača. Ako ga meljete ranije, držite mak u zamrzivaču da zadrži aromu.
+Mak je najbolje samleti neposredno pre pravljenja kolača. Ako ga meljete ranije, držite mak u zamrzivaču da zadrži aromu.
+
+**Saveti:**
+
+- **Za sve sastojke koristite istu čašu**, tada odnos ostaje tačan.
+- **Kolač mora da bude hladan, a sirup vruć.** Tako kolač upije sirup, a ne raskvasi se.
+- Još recepata sa makom: [brzi kolač sa makom](/kolac-sa-makom/), [štrudla sa makom](/štrudla-sa-makom/) i [posne kiflice sa makom](/posne-kiflice-sa-makom/).
+
+**Pitanja i odgovori:**
+
+**Kolika čaša se koristi za kolač sa makom na čaše?**
+Važno je da za sve sastojke koristite istu čašu. Najčešće je to obična čaša za vodu, od oko 2 dl.
+
+**Koliko se peče sočni kolač sa makom?**
+Oko 40 minuta na 200 °C, u podmazanom i brašnom posutom plehu.
+
+**Zašto se kolač preliva sirupom?**
+Sirup od šećera, vode i vanilin šećera daje kolaču sočnost i slatkoću. Hladan kolač ga lepo upije, pa se lako seče na kocke.

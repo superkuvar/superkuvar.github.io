@@ -9,7 +9,8 @@ permalink: /mafini-sa-bananama/
 image: /wp-content/uploads/2012/06/mafini.sa.bananama.hero.jpg
 og_image: /wp-content/uploads/2012/06/mafini.sa.bananama.og.jpg
 card_image: /wp-content/uploads/2012/06/mafini.sa.bananama.kartica.jpg
-description: Mekani mafini sa bananama i kakaom — koriste prezrele banane za prirodnu slatkoću. Brza priprema, odlični za užinu ili doručak.
+description: >-
+  Mafini sa bananom i jogurtom, uz kakao i malo ruma: prezrele banane daju slatkoću i vlagu, a jogurt mekoću. Brz recept za 12 mafina, gotovih za 45 minuta.
 prep_time: PT15M
 cook_time: PT30M
 total_time: PT45M
@@ -43,6 +44,8 @@ tags:
   - rum
   - jaja
 ---
+Ovi mafini sa bananom i jogurtom mere se kašikama, bez vage: tri prezrele banane, dva decilitra jogurta i dve kašike kakaa daju mekane, sočne mafine.
+
 **Način pripreme:**
 
 <span id="step-1"></span>**Korak 1.** U posudi umutiti jaja sa šećerom i vanilin šećerom. Dodati ulje, jogurt i rum. Banane ispasirati viljuškom i umešati u smesu.
@@ -54,3 +57,20 @@ tags:
 <span id="step-4"></span>**Korak 4.** Ostaviti 5 minuta u kalupu, zatim izvaditi i ohladiti. Po želji preliti čokoladom istopljenom sa uljem na tihoj vatri.
 
 Prezrele banane sa pegama daju najbolji ukus i prirodnu vlagu — što su tamnije, to će mafini biti slađi i sočniji.
+
+**Saveti:**
+
+- **Testo mešajte kratko**, samo dok se brašno ne sjedini; predugo mešanje daje tvrde mafine.
+- **Rum možete izostaviti** ili zameniti aromom ruma.
+- Još mafina: [tamni mafini](/tamni-mafini/) i [mafini sa džemom](/mafini-sa-džemom/).
+
+**Pitanja i odgovori:**
+
+**Koliko se peku mafini sa bananom?**
+Oko 30 minuta na 200 °C. Gotovi su kada čačkalica zabodena u sredinu izađe suva.
+
+**Koje banane su najbolje za mafine?**
+Prezrele, sa tamnim pegama: što su tamnije, mafini su slađi i sočniji.
+
+**Mogu li mafini sa bananom bez kakaa?**
+Mogu; tada su svetliji i ukus banane se više oseća.
