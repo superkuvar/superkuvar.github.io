@@ -1,6 +1,6 @@
 ---
 id: 3852
-title: DINSTANI PLAVI PATLIDžAN
+title: DINSTANI PLAVI PATLIDŽAN
 date: 2012-07-31T06:11:38+00:00
 author: mila
 layout: post
@@ -26,10 +26,10 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - Patlidžan iseći na kocke, posoliti, ostaviti 20 minuta i ocediti.
-  - Šargarepu, papriku i paradajz očistiti i iseći; luk sitno iseckati i propržiti.
-  - Dodati povrće, naliti malo vode i dinstati poklopljeno uz povremeno mešanje.
-  - Na kraju dodati začine, beli luk i peršunov list; dinstati još nekoliko minuta.
+  - Plavi patlidžan oljuštiti, oprati, iseći na kocke, posoliti i ostaviti da odstoji 20 minuta, zatim ocediti od vode koju je pustio.
+  - Šargarepu oprati, očistiti i iseći na kolutove. Papriku oprati, očistiti od semena i iseći na komade. Paradajz oljuštiti i takođe iseći na komade.
+  - Očišćen crni luk sitno iseći i propržiti na zagrejanom ulju, pa dodati šargarepu i još malo propržiti. U propržen luk dodati isitnjeno povrće, naliti malo vode i dinstati poklopljeno, uz povremeno mešanje i dolivanje po malo tople vode.
+  - Pri kraju dinstanja dodati suvi biljni začin, biber, seckani beli luk i peršunov list. Promešati i dinstati još nekoliko minuta.
 categories:
   - jela bez mesa
 tags:
@@ -47,7 +47,7 @@ card_image: /wp-content/uploads/2012/07/dinstani.plavi.patlidzan.kartica.jpg
 
 <span id="step-2"></span>**Korak 2.** Šargarepu oprati, očistiti i iseći na kolutove. Papriku oprati, očistiti od semena i iseći na komade. Paradajz oljuštiti i takođe iseći na komade.
 
-<span id="step-3"></span>**Korak 3.** Očišćen crni luk sitno iseći i propržiti na zagrejanom ulju, pa dodati šargarevu i još malo propržiti. U propržen luk dodati isitnjeno povrće, naliti malo vode i dinstati poklopljeno, uz povremeno mešanje i dolivanje po malo tople vode.
+<span id="step-3"></span>**Korak 3.** Očišćen crni luk sitno iseći i propržiti na zagrejanom ulju, pa dodati šargarepu i još malo propržiti. U propržen luk dodati isitnjeno povrće, naliti malo vode i dinstati poklopljeno, uz povremeno mešanje i dolivanje po malo tople vode.
 
 <span id="step-4"></span>**Korak 4.** Pri kraju dinstanja dodati suvi biljni začin, biber, seckani beli luk i peršunov list. Promešati i dinstati još nekoliko minuta.
 

@@ -1,6 +1,6 @@
 ---
 id: 4221
-title: DžEM OD BRESAKA I ŠLjIVA
+title: DŽEM OD BRESAKA I ŠLJIVA
 date: 2012-09-06T11:03:35+00:00
 author: mila
 layout: post
@@ -23,9 +23,9 @@ ingredients:
   - 3 kg šljiva
   - 2 kg šećera
 instructions:
-  - zrele breskve, po mogućnosti vinogradarske, oprati i ukloniti koštice. Isto uraditi i sa šljivama. U veću emajliranu šerpu ređati voće i posipati šećerom, sve dok se materijal ne utroši. Ostaviti da odstoji nekoliko sati, da voće pusti sok. Nakon toga šerpu sa voćem staviti na štednjak i kuvati na jačoj vatri, uz neprestano mešanje, dok se džem ne zgusne.
+  - Zrele breskve, po mogućnosti vinogradarske, oprati i ukloniti koštice. Isto uraditi i sa šljivama. U veću emajliranu šerpu ređati voće i posipati šećerom, sve dok se materijal ne utroši. Ostaviti da odstoji nekoliko sati, da voće pusti sok. Nakon toga šerpu sa voćem staviti na štednjak i kuvati na jačoj vatri, uz neprestano mešanje, dok se džem ne zgusne.
   - Vreo džem sipati u zagrejane sterilisane tegle i ostaviti u mlakoj pećnici da se na površini stvori korica. Ohlađene tegle sa džemom povezati celofanom ili zatvoriti poklopcima.
-  - Ovaj džem se može pripremiti i u pećnici.  erpu sa voćem, koje je prethodno pustilo sok, staviti u pećnicu i peći na 200 stepeni, uz povremeno mešanje. Pri kraju pečenja, po želji, u džem se može dodati šoljica ruma.
+  - Ovaj džem se može pripremiti i u pećnici. Šerpu sa voćem, koje je prethodno pustilo sok, staviti u pećnicu i peći na 200 stepeni, uz povremeno mešanje. Pri kraju pečenja, po želji, u džem se može dodati šoljica ruma.
 image: /wp-content/uploads/2012/09/dzem.od.bresaka.i.sljiva.hero.jpg
 og_image: /wp-content/uploads/2012/09/dzem.od.bresaka.i.sljiva.og.jpg
 card_image: /wp-content/uploads/2012/09/dzem.od.bresaka.i.sljiva.kartica.jpg
@@ -38,14 +38,14 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** zrele breskve, po mogućnosti vinogradarske, oprati i ukloniti koštice. Isto uraditi i sa šljivama. U veću emajliranu šerpu ređati voće i posipati šećerom, sve dok se materijal ne utroši. Ostaviti da odstoji nekoliko sati, da voće pusti sok. Nakon toga šerpu sa voćem staviti na štednjak i kuvati na jačoj vatri, uz neprestano mešanje, dok se džem ne zgusne.
+<span id="step-1"></span>**Korak 1.** Zrele breskve, po mogućnosti vinogradarske, oprati i ukloniti koštice. Isto uraditi i sa šljivama. U veću emajliranu šerpu ređati voće i posipati šećerom, sve dok se materijal ne utroši. Ostaviti da odstoji nekoliko sati, da voće pusti sok. Nakon toga šerpu sa voćem staviti na štednjak i kuvati na jačoj vatri, uz neprestano mešanje, dok se džem ne zgusne.
 
 <span id="step-2"></span>**Korak 2.** Vreo džem sipati u zagrejane sterilisane tegle i ostaviti u mlakoj pećnici da se na površini stvori korica. Ohlađene tegle sa džemom povezati celofanom ili zatvoriti poklopcima.
 
-<span id="step-3"></span>**Korak 3.** Ovaj džem se može pripremiti i u pećnici.  erpu sa voćem, koje je prethodno pustilo sok, staviti u pećnicu i peći na 200 stepeni, uz povremeno mešanje. Pri kraju pečenja, po želji, u džem se može dodati šoljica ruma.
+<span id="step-3"></span>**Korak 3.** Ovaj džem se može pripremiti i u pećnici. Šerpu sa voćem, koje je prethodno pustilo sok, staviti u pećnicu i peći na 200 stepeni, uz povremeno mešanje. Pri kraju pečenja, po želji, u džem se može dodati šoljica ruma.
 
-**Savet**: u zimnici se tokom stajanja mogu pojaviti mehurići. Razlog za to je loš kvalitet voća i povrća, premalo šećera, soli ili sirćeta, nedovoljno ukuvana zimnica ili se čuva na toplom i vlažnom mestu.
+**Savet:** U zimnici se tokom stajanja mogu pojaviti mehurići. Razlog može biti loš kvalitet voća i povrća, premalo šećera, soli ili sirćeta, nedovoljno ukuvana zimnica ili čuvanje na toplom i vlažnom mestu.
 
-Na pojavu mehurića obavezno treba proveriti da li je zimnica promenila ukus. Ako nije, pekmez, džem ili slatko se može prokuvati uz dodatak soka od jednog limuna. Takvu zimnicu treba što pre potrošiti.
+Kad se pojave mehurići, obavezno treba proveriti da li je zimnica promenila ukus. Ako nije, pekmez, džem ili slatko se može prokuvati uz dodatak soka od jednog limuna. Takvu zimnicu treba što pre potrošiti.
 
-Ako se slana zimnica usled pojave mehurića razmekšala treba je baciti. Džem od bresaka i šljiva odlično ide uz hleb, palačinke ili kao punjenje za kolače; čuvajte tegle na hladnom i tamnom mestu.
+Ako se slana zimnica usled pojave mehurića razmekšala, treba je baciti. Džem od bresaka i šljiva odlično ide uz hleb, palačinke ili kao punjenje za kolače; čuvajte tegle na hladnom i tamnom mestu.

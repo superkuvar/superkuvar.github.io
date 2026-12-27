@@ -25,9 +25,9 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - meso iseći na podjednake šnicle, debljine jedan santimetar, vodeći računa o tome da se mišićna vlakna ne seku uzduž, već popreko.
-  - nicle izlupati tučkom za meso, da budu što tanje. Zatim šnicle posoliti, pobiberiti i panirati (uvaljati u brašno, umakati u dobro razmućena jaja pa provući kroz prezle). Ostaviti ih da malo odstoje.
-  - U dubljem tiganju zagrejati ulje, pa u njega spuštati šniclu po šniclu. Pržiti da porumene s jedne, a zatim šnicle okrenuti i pržiti da porumene i sa druge strane.
+  - Meso iseći na podjednake šnicle, debljine jedan centimetar, vodeći računa o tome da se mišićna vlakna ne seku uzduž, već popreko.
+  - Šnicle izlupati tučkom za meso, da budu što tanje. Zatim šnicle posoliti, pobiberiti i panirati (uvaljati u brašno, umakati u dobro razmućena jaja pa provući kroz prezle). Ostaviti ih da malo odstoje.
+  - U dubljem tiganju zagrejati ulje, pa u njega spuštati šniclu po šniclu. Pržiti da porumene s jedne strane, a zatim šnicle okrenuti i pržiti da porumene i sa druge strane.
   - Ispržene šnicle rešetkastom kašikom izvaditi na tanjir, po želji dekorisati kriškama limuna i služiti uz dodatke od povrća i salatu.
 image: /wp-content/uploads/2013/01/becka.snicla.hero.jpg
 og_image: /wp-content/uploads/2013/01/becka.snicla.og.jpg
@@ -42,18 +42,18 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** meso iseći na podjednake šnicle, debljine jedan santimetar, vodeći računa o tome da se mišićna vlakna ne seku uzduž, već popreko.
+<span id="step-1"></span>**Korak 1.** Meso iseći na podjednake šnicle, debljine jedan centimetar, vodeći računa o tome da se mišićna vlakna ne seku uzduž, već popreko.
 
-<span id="step-2"></span>**Korak 2.** nicle izlupati tučkom za meso, da budu što tanje. Zatim šnicle posoliti, pobiberiti i panirati (uvaljati u brašno, umakati u dobro razmućena jaja pa provući kroz prezle). Ostaviti ih da malo odstoje.
+<span id="step-2"></span>**Korak 2.** Šnicle izlupati tučkom za meso, da budu što tanje. Zatim šnicle posoliti, pobiberiti i panirati (uvaljati u brašno, umakati u dobro razmućena jaja pa provući kroz prezle). Ostaviti ih da malo odstoje.
 
-<span id="step-3"></span>**Korak 3.** U dubljem tiganju zagrejati ulje, pa u njega spuštati šniclu po šniclu. Pržiti da porumene s jedne, a zatim šnicle okrenuti i pržiti da porumene i sa druge strane.
+<span id="step-3"></span>**Korak 3.** U dubljem tiganju zagrejati ulje, pa u njega spuštati šniclu po šniclu. Pržiti da porumene s jedne strane, a zatim šnicle okrenuti i pržiti da porumene i sa druge strane.
 
 <span id="step-4"></span>**Korak 4.** Ispržene šnicle rešetkastom kašikom izvaditi na tanjir, po želji dekorisati kriškama limuna i služiti uz dodatke od povrća i salatu.
 
-u posudi u kojoj se šnicle prže ne treba da bude previše masnoće, odnosno gornja strana šnicle ne treba da bude uronjena u masnoću.
+**Savet:** U tiganju u kome se šnicle prže ne treba da bude previše masnoće, odnosno gornja strana šnicle ne treba da bude uronjena u masnoću.
 
 Zanimljivost: u stručnoj literaturi se može naići na podatak da je Milano postojbina pohovane teleće šnicle. Neki istoričari tvrde da se još u Vizantiji pripremalo pohovano prženo meso.
 
-Po drugoj teoriji Jevreji su, navodno, preneli ovaj specijalitet u  paniju, a odatle u Italiju, pa zatim u Beč.
+Po drugoj teoriji Jevreji su, navodno, preneli ovaj specijalitet u Španiju, a odatle u Italiju, pa zatim u Beč.
 
 Bečke šnicle se najbolje služe odmah tople, uz limun, povrće i svežu salatu.

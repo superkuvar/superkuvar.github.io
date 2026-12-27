@@ -28,9 +28,9 @@ ingredients:
   - brašno
   - ulje
 instructions:
-  - šnicle izlupati tučkom da budu tanke, posoliti, pobiberiti, uvaljati u brašno i pržiti sa obe strane.
-  - Pekač ili dublju šerpu podmazati uljem, poređati šnicle, a preko njih posuti seckani peršunov list i iseckan beli luk.  nicle odozgo naliti sokom od paradajza i doliti šolju vode. Sud poklopiti i staviti u rernu, prethodno zagrejanu na 200 stepeni.
-  - Peći dok šnicle dobro omekšaju pod parom. Pred kraj skloniti poklopac, da se šnicle malo zapeku.
+  - Šnicle izlupati tučkom da budu tanke, posoliti, pobiberiti, uvaljati u brašno i pržiti sa obe strane.
+  - Pekač ili dublju šerpu podmazati uljem, poređati šnicle, a preko njih posuti seckani peršunov list i iseckan beli luk. Šnicle odozgo naliti sokom od paradajza i doliti šolju vode. Sud poklopiti i staviti u rernu, prethodno zagrejanu na 200 stepeni.
+  - Peći dok šnicle dobro ne omekšaju pod parom. Pred kraj skloniti poklopac, da se šnicle malo zapeku.
 categories:
   - jela od mesa
 tags:
@@ -41,10 +41,10 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šnicle izlupati tučkom da budu tanke, posoliti, pobiberiti, uvaljati u brašno i pržiti sa obe strane.
+<span id="step-1"></span>**Korak 1.** Šnicle izlupati tučkom da budu tanke, posoliti, pobiberiti, uvaljati u brašno i pržiti sa obe strane.
 
-<span id="step-2"></span>**Korak 2.** Pekač ili dublju šerpu podmazati uljem, poređati šnicle, a preko njih posuti seckani peršunov list i iseckan beli luk.  nicle odozgo naliti sokom od paradajza i doliti šolju vode. Sud poklopiti i staviti u rernu, prethodno zagrejanu na 200 stepeni.
+<span id="step-2"></span>**Korak 2.** Pekač ili dublju šerpu podmazati uljem, poređati šnicle, a preko njih posuti seckani peršunov list i iseckan beli luk. Šnicle odozgo naliti sokom od paradajza i doliti šolju vode. Sud poklopiti i staviti u rernu, prethodno zagrejanu na 200 stepeni.
 
-<span id="step-3"></span>**Korak 3.** Peći dok šnicle dobro omekšaju pod parom. Pred kraj skloniti poklopac, da se šnicle malo zapeku.
+<span id="step-3"></span>**Korak 3.** Peći dok šnicle dobro ne omekšaju pod parom. Pred kraj skloniti poklopac, da se šnicle malo zapeku.
 
- nicle služiti sa pire krompirom ili barenim pirinčem i salatom. Šnicle iz rerne najbolje su tople, sa blago zapečenom koricom i sosom od paradajza, kao zasitan porodični obrok.
+Šnicle služiti sa pire krompirom ili barenim pirinčem i salatom. Šnicle iz rerne najbolje su tople, sa blago zapečenom koricom i sosom od paradajza, kao zasitan porodični obrok.
