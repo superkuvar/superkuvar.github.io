@@ -42,8 +42,6 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Jabuke oprati, oljuštiti, narendati i dodati malo cimeta i dve kašike šećera. Jaja umutiti, ne mnogo, pa dodati šećer, prašak za pecivo, kiselo mleko i ulje. Fil dobro izmešati.
 
-![Korak 1 — pita sa jabukama i kiselim mlekom](/wp-content/uploads/2016/01/pita.sa.jabukama.i.kiselim.mlekom.korak1.jpg)
-
 <span id="step-2"></span>**Korak 2.** Kore za pitu podeliti na po pet komada. Svaku koru premazati pripremljenim filom, pa preko pete rasporediti narendane jabuke. Kore uviti kao štrudlu, ne zatežući ih mnogo prilikom uvijanja. Isto ponoviti sa ostatkom kora. Pripremljenu pitu staviti u pleh prekriven papirom za pečenje i odozgo je premazati ostatkom smese od jaja.
 
 ![Korak 2 — pita sa jabukama i kiselim mlekom](/wp-content/uploads/2016/01/pita.sa.jabukama.i.kiselim.mlekom.korak2.jpg)

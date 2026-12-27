@@ -40,18 +40,10 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Bundevu očistiti od semenki, oljuštiti i istrugati na krupnoj trenici, a zatim izmešati sa šećerom, vanilin šećerom i sokom od limuna.
 
-![Korak 1 — bundevara](/wp-content/uploads/2013/01/bundevara.korak1.jpg)
-
 <span id="step-2"></span>**Korak 2.** Šoljicu ulja izmešati s pola šoljice vrele vode. Po četiri kore ređati jednu na drugu i svaku poprskati mešavinom ulja i vode. Na četvrtu staviti izrendanu bundevu, rasporediti po kori, uviti kao štrudlu i staviti u podmazan pleh. Tako postupiti sa ostatkom kora i fila. Odozgo pitu poprskati uljem.
-
-![Korak 2 — bundevara](/wp-content/uploads/2013/01/bundevara.korak2.jpg)
 
 <span id="step-3"></span>**Korak 3.** Pripremljenu pitu staviti u pećnicu zagrejanu na 200 stepeni i peći dok ne porumeni (oko 30 minuta).
 
-![Korak 3 — bundevara](/wp-content/uploads/2013/01/bundevara.korak3.jpg)
-
 <span id="step-4"></span>**Korak 4.** Kada je pita pečena izvaditi je iz pećnice, prekriti čistom platnenom salvetom i kad se ohladi seći na parčiće. Po želji, pitu posuti šećerom u prahu zamirisanim vanilin šećerom.
-
-![Korak 4 — bundevara](/wp-content/uploads/2013/01/bundevara.korak4.jpg)
 
 U jesenjim i zimskim mesecima specijaliteti od bundeve mogu da budu prava poslastica, naročito za decu. Jedan od takvih je i pita bundevara. Bundevara se priprema jednostavno i brzo, a slatka žuta bundeva svojim mirisom i ukusom neodoljivo mami za trpezu.

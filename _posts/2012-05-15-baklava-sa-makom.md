@@ -59,5 +59,3 @@ tags:
 <span id="step-4"></span>**Korak 4.** Skuvati sirup od šećera i vode (kuvati na tihoj vatri petnaest minuta). Po želji u sirup se mogu dodati kolutovi dobro opranog limuna.
 
 <span id="step-5"></span>**Korak 5.** Hladnu baklavu preliti vrelim sirupom.
-
-![Korak 5 — baklava sa makom](/wp-content/uploads/2012/05/baklava.sa.makom.korak4.jpg)

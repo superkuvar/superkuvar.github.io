@@ -41,15 +41,9 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Bundevu očistiti, istrugati na trenici a zatim kratko propržiti na ulju, sa malo mleka. Kada bundeva omekša, dodati šećer po ukusu i cimet. Kada se ohladi, umešati umućena žumanca i sneg od belanaca.
 
-![Korak 1 — pita sa bundevom](/wp-content/uploads/2014/05/pita.sa.bundevom.korak1.jpg)
-
 <span id="step-2"></span>**Korak 2.** Po četiri kore ređati jednu na drugu, svaku poprskati sa malo ulja, pa svaku drugu premazati delom fila. Uviti kao štrudlu i ređati u podmazan pleh. Tako uraditi sa ostatkom kora i fila.
 
-![Korak 2 — pita sa bundevom](/wp-content/uploads/2014/05/pita.sa.bundevom.korak2.jpg)
-
 <span id="step-3"></span>**Korak 3.** Pripremljenu pitu odozgo premazati uljem i staviti u pećnicu zagrejanu na 200 stepeni. Pita treba da se peče oko 40 minuta.
-
-![Korak 3 — pita sa bundevom](/wp-content/uploads/2014/05/pita.sa.bundevom.korak3.jpg)
 
 <span id="step-4"></span>**Korak 4.** Kada je pita pečena izvaditi je iz pećnice i pokriti platnenom salvetom. Ohlađenu pitu iseći na parčiće i posuti šećerom u prahu.
 
