@@ -9,7 +9,6 @@ permalink: /podvarak-ćurka/
 redirect_from:
   - /podvarak-curka
   - /podvarak-curka/
-  - /podvarak-ćurka
 published: true
 description: >-
   Ćurka na podvarku je tradicionalno pečeno jelo od ćurećeg mesa na stelji od kiselog kupusa. Odlična je za božićni ručak, zimske dane ili porodičnu proslavu.
