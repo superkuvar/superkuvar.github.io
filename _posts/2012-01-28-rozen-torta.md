@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** U sudu za mešenje umutiti maslac ili margarin sa  šećerom, a zatim dodati jaja, mleko, kesicu vanilin šećera, sodu bikarbonu i brašna koliko je potrebno da se zamesi čvrsto glatko testo (otprilike 15 kašika brašna). Umešeno testo podeliti na pet jednakih delova. Svaki deo rastanjiti oklagijom u manju četvrtastu koru debljine oko 3-4 milimetra. Korice peći na poleđini pleha, premazanoj uljem i posutoj brašnom, oko 15 minuta na umerenoj temperaturi (150 stepeni).
+<span id="step-1"></span>**Korak 1.** U sudu za mešenje umutiti maslac ili margarin sa šećerom, a zatim dodati jaja, mleko, kesicu vanilin šećera, sodu bikarbonu i brašna koliko je potrebno da se zamesi čvrsto glatko testo (otprilike 15 kašika brašna). Umešeno testo podeliti na pet jednakih delova. Svaki deo rastanjiti oklagijom u manju četvrtastu koru debljine oko 3-4 milimetra. Korice peći na poleđini pleha, premazanoj uljem i posutoj brašnom, oko 15 minuta na umerenoj temperaturi (150 stepeni).
 
 ![Korak 1 — rozen torta](/wp-content/uploads/2012/01/rozen.torta.korak1.jpg)
 
@@ -69,4 +69,4 @@ tags:
 
 Rozen tortu poslužite dobro ohladjenu, isečenu na štanglice ili kocke. Roze glazura treba da bude glatka i sjajna pre nego što je premažete poslednju koru.
 
-**Napomena**:   rozen torta se može napraviti i na jednostavniji način. Umesto domaćih mogu poslužiti gotove kore za rozen tortu, koje se mogu nabaviti u bolje snabdevenim supermarketima.
+**Napomena**: rozen torta se može napraviti i na jednostavniji način. Umesto domaćih mogu poslužiti gotove kore za rozen tortu, koje se mogu nabaviti u bolje snabdevenim supermarketima.

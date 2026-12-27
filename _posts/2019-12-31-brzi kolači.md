@@ -35,7 +35,7 @@ instructions:
   - Dodati šećer, seckane orahe, suvo grožđe, vanil šećer i pekmez, pa uz pomoć vode i ulja izmešati masu da bude homogena.
   - Pleh podmazaii i posuti brašnom, izliti masu i peći u rerni zagrejanoj na oko 200 stepeni.
   - Kada je gotov izvaditi i ostaviti da se malo prohladi.
-  - Za to vreme rastopiti čokoladu na laganoj  vatri, dodati šećer, par kapi ulja i kockicu margarina, izmešati, pa kada je masa potpuno kompaktna skloniti sa vatre.
+  - Za to vreme rastopiti čokoladu na laganoj vatri, dodati šećer, par kapi ulja i kockicu margarina, izmešati, pa kada je masa potpuno kompaktna skloniti sa vatre.
   - Glazurom preliti kolač i ostaviti da se potpuno ohladi a glazura stegne. Seći na manje kocke.
 image: /wp-content/uploads/2019/12/brzi.kolaci.hero.jpg
 og_image: /wp-content/uploads/2019/12/brzi.kolaci.og.jpg
@@ -55,7 +55,7 @@ tags:
 
 <span id="step-4"></span>**Korak 4.** Kada je gotov izvaditi i ostaviti da se malo prohladi.
 
-<span id="step-5"></span>**Korak 5.** Za to vreme rastopiti čokoladu na laganoj  vatri, dodati šećer, par kapi ulja i kockicu margarina, izmešati, pa kada je masa potpuno kompaktna skloniti sa vatre.
+<span id="step-5"></span>**Korak 5.** Za to vreme rastopiti čokoladu na laganoj vatri, dodati šećer, par kapi ulja i kockicu margarina, izmešati, pa kada je masa potpuno kompaktna skloniti sa vatre.
 
 <span id="step-6"></span>**Korak 6.** Glazurom preliti kolač i ostaviti da se potpuno ohladi a glazura stegne. Seći na manje kocke.
 

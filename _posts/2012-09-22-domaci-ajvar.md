@@ -17,7 +17,7 @@ total_time: PT4H
 servings: oko 12–15 tegli
 nutrition: oko 90 kalorija po porciji
 ingredients:
-  - 10 kilograma crvenih paprika ”ajvarki”
+  - 10 kilograma crvenih paprika „ajvarki“
   - 7 decilitara ulja
   - so
 instructions:

@@ -28,7 +28,7 @@ ingredients:
   - seckani peršunov list
   - ulje
 instructions:
-  - Crni luk očistiti, isitniti i propržiti na malo ulja. šargarepu očistiti, izrendati i dodati u luk, pa još malo propržiti. Krompir oprati, oljuštiti, iseći na kockice i dodati u luk. Naliti toplom vodom (otprilike litar) i staviti da se kuva na umerenoj temperaturi.
+  - Crni luk očistiti, isitniti i propržiti na malo ulja. Šargarepu očistiti, izrendati i dodati u luk, pa još malo propržiti. Krompir oprati, oljuštiti, iseći na kockice i dodati u luk. Naliti toplom vodom (otprilike litar) i staviti da se kuva na umerenoj temperaturi.
   - Kada je krompir napola kuvan, dodati opran pirinač, papriku isečenu na rezance, kuvani paradajz, so i suvi biljni začin.
   - Jelo kuvati na tihoj vatri dok pirinač ne bude gotov. Pri kraju dodati malo seckanog peršunovog lista.
 image: /wp-content/uploads/2012/02/jednostavno.jelo.od.krompira.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Crni luk očistiti, isitniti i propržiti na malo ulja. šargarepu očistiti, izrendati i dodati u luk, pa još malo propržiti. Krompir oprati, oljuštiti, iseći na kockice i dodati u luk. Naliti toplom vodom (otprilike litar) i staviti da se kuva na umerenoj temperaturi.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, isitniti i propržiti na malo ulja. Šargarepu očistiti, izrendati i dodati u luk, pa još malo propržiti. Krompir oprati, oljuštiti, iseći na kockice i dodati u luk. Naliti toplom vodom (otprilike litar) i staviti da se kuva na umerenoj temperaturi.
 
 <span id="step-2"></span>**Korak 2.** Kada je krompir napola kuvan, dodati opran pirinač, papriku isečenu na rezance, kuvani paradajz, so i suvi biljni začin.
 

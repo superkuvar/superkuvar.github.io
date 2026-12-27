@@ -25,7 +25,7 @@ ingredients:
   - malo ulja
   - kisela pavlaka (po želji)
 instructions:
-  - Bundevu oprati, oljuštiti i izrendati na krupno rende. šargarepu i praziluk takođe oprati, oljuštiti i iseći na kolutove.
+  - Bundevu oprati, oljuštiti i izrendati na krupno rende. Šargarepu i praziluk takođe oprati, oljuštiti i iseći na kolutove.
   - Na malo ulja propržiti praziluk, dodati bundevu i šargarepu, naliti sa litar i po vode i staviti na štednjak da se kuva.
   - Kada čorba proključa, dodati šoljicu prethodno opranog pirinča i posoliti po ukusu. Pred kraj kuvanja čorbu začiniti sa pola kašičice bosiljka i kašičicom suvog biljnog začina.
   - Čorbu od bundeve i šargarepe poslužiti sa kiselom pavlakom (u tanjir sipati kašiku pavlake, pa preko nje toplu čorbu).
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Bundevu oprati, oljuštiti i izrendati na krupno rende. šargarepu i praziluk takođe oprati, oljuštiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Bundevu oprati, oljuštiti i izrendati na krupno rende. Šargarepu i praziluk takođe oprati, oljuštiti i iseći na kolutove.
 
 ![Korak 1 — čorba od bundeve i šargarepe](/wp-content/uploads/2012/01/corba.od.bundeve.i.sargarepe.korak1.jpg)
 

@@ -30,7 +30,7 @@ ingredients:
   - "list celera ili peršuna"
 instructions:
   - "Naliti u lonac litar i po vode, staviti povrće i pileće batake, pa kad voda proključa, posoliti i dodati malo suvog biljnog začina i bibera."
-  - "Meso odvojiti od kostiju i iseći na kocke. šargarepu i krompir takođe iseći na kockice, pa sve spustiti u proceđenu čorbu, dodati rezance i vratiti na štednjak da se kuva još 5 minuta."
+  - "Meso odvojiti od kostiju i iseći na kocke. Šargarepu i krompir takođe iseći na kockice, pa sve spustiti u proceđenu čorbu, dodati rezance i vratiti na štednjak da se kuva još 5 minuta."
   - "Skuvanu čorbu začiniti umućenom pavlakom i žumancetom i posuti seckanim listom celera ili peršuna."
 categories:
   - "supe i čorbe"
@@ -48,7 +48,7 @@ fb_social_plugin_settings_box_send:
 
 <span id="step-1"></span>**Korak 1.** Naliti u lonac litar i po vode, staviti povrće i pileće batake, pa kad voda proključa, posoliti i dodati malo suvog biljnog začina i bibera.
 
-<span id="step-2"></span>**Korak 2.** Meso odvojiti od kostiju i iseći na kocke. šargarepu i krompir takođe iseći na kockice, pa sve spustiti u proceđenu čorbu, dodati rezance i vratiti na štednjak da se kuva još 5 minuta.
+<span id="step-2"></span>**Korak 2.** Meso odvojiti od kostiju i iseći na kocke. Šargarepu i krompir takođe iseći na kockice, pa sve spustiti u proceđenu čorbu, dodati rezance i vratiti na štednjak da se kuva još 5 minuta.
 
 <span id="step-3"></span>**Korak 3.** Skuvanu čorbu začiniti umućenom pavlakom i žumancetom i posuti seckanim listom celera ili peršuna.
 

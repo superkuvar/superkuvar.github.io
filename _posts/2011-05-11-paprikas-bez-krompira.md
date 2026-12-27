@@ -1,6 +1,6 @@
 ---
 id: 554
-title: 'PAPRIKAŠ BEZ  KROMPIRA'
+title: 'PAPRIKAŠ BEZ KROMPIRA'
 date: 2011-05-11T10:34:08+00:00
 author: mila
 layout: post

@@ -1,6 +1,6 @@
 ---
 id: 4556
-title: 'MASNO TESTO SA  PATLIDŽANOM'
+title: 'MASNO TESTO SA PATLIDŽANOM'
 date: 2012-10-26T12:15:39+00:00
 author: mila
 layout: post

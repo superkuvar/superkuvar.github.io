@@ -48,4 +48,4 @@ card_image: /wp-content/uploads/2015/05/punjene.urme.prelivene.cokoladom.kartica
 
 <span id="step-3"></span>**Korak 3.** Napunjene urme staviti u frižider da se ohlade i da se glazura stegne. Pred služenje urme staviti u korpice od papira.
 
-**Napomena**:   umesto meda u orahe i keks može se staviti malo džema od šipuraka i rum.
+**Napomena**: umesto meda u orahe i keks može se staviti malo džema od šipuraka i rum.

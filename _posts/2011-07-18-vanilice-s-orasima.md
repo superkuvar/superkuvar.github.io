@@ -50,4 +50,4 @@ tags:
 
 <span id="step-4"></span>**Korak 4.** Ispečene, još tople kolutiće s jedne strane namazati pekmezom i spajati po dva, da se dobiju vanilice. Vanilice uvaljati u prah šećer kojem je dodat vanilin šećer.
 
-**Napomena**:   Umesto masti može se upotrebiti margarin. Vanilice sa orasima najbolje su sveže, uz tursku kafu ili čaj, a pekmez od kajsija ili šipaka daje blagu kiselkastu notu uz hrskavo testo.
+**Napomena**: Umesto masti može se upotrebiti margarin. Vanilice sa orasima najbolje su sveže, uz tursku kafu ili čaj, a pekmez od kajsija ili šipaka daje blagu kiselkastu notu uz hrskavo testo.

@@ -1,6 +1,6 @@
 ---
 id: 3325
-title: 'KREM ČORBA OD  ŠARGAREPE'
+title: 'KREM ČORBA OD ŠARGAREPE'
 date: 2012-06-04T09:09:41+00:00
 author: mila
 layout: post

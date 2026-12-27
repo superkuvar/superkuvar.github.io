@@ -1,6 +1,6 @@
 ---
 id: 1192
-title: 'OMLET SA PEČENIM  PAPRIKAMA'
+title: 'OMLET SA PEČENIM PAPRIKAMA'
 date: 2011-06-20T10:44:03+00:00
 author: mila
 layout: post

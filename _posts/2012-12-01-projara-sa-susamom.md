@@ -53,4 +53,4 @@ tags:
 
 ![Korak 3 — projara sa susamom](/wp-content/uploads/2012/11/projara.sa.susamom.korak3.jpg)
 
-**Napomena**:   ukoliko nemate domaće kukuruzno brašno, projara se može pripremiti i od industrijskog.
+**Napomena**: ukoliko nemate domaće kukuruzno brašno, projara se može pripremiti i od industrijskog.

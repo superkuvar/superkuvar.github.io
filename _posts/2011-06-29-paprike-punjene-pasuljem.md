@@ -28,8 +28,8 @@ ingredients:
   - 2 manja krompira
 instructions:
   - Pasulj oprati, naliti hladnom vodom i ostaviti da odstoji preko noći. Sutradan ga skuvati u manjoj količini vode, u koju je dodat lovorov list i malo soli, vodeći računa da se zrna ne raspadnu. Pasulj ocediti a vodu u kojoj se kuvao sačuvati za nalivanje jela.
-  - Na zagrejanom ulju propržiti  sitno seckani luk, pa kad postane staklast dodati oceđen pasulj, posoliti i pobiberiti.
-  - Suve paprike staviti da odstoje u toploj vodi 20 minuta. Ocediti ih i puniti pripremljenim nadevom. Svaku zatvoriti kolutom  krompira ili paradajza. Paprike poređati u posudu za pečenje, prethodno podmazanu uljem.
+  - Na zagrejanom ulju propržiti sitno seckani luk, pa kad postane staklast dodati oceđen pasulj, posoliti i pobiberiti.
+  - Suve paprike staviti da odstoje u toploj vodi 20 minuta. Ocediti ih i puniti pripremljenim nadevom. Svaku zatvoriti kolutom krompira ili paradajza. Paprike poređati u posudu za pečenje, prethodno podmazanu uljem.
   - Na zagrejanom ulju propržiti crvenu mlevenu papriku i brašno i tom zaprškom preliti paprike.
   - Naliti paprike vodom u kojoj se pasulj kuvao, da ogreznu, pa u umereno zagrejanoj pećnici peći oko 40 minuta.
 image: /wp-content/uploads/2011/06/paprike.punjene.pasuljem.hero.jpg
@@ -48,9 +48,9 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Pasulj oprati, naliti hladnom vodom i ostaviti da odstoji preko noći. Sutradan ga skuvati u manjoj količini vode, u koju je dodat lovorov list i malo soli, vodeći računa da se zrna ne raspadnu. Pasulj ocediti a vodu u kojoj se kuvao sačuvati za nalivanje jela.
 
-<span id="step-2"></span>**Korak 2.** Na zagrejanom ulju propržiti  sitno seckani luk, pa kad postane staklast dodati oceđen pasulj, posoliti i pobiberiti.
+<span id="step-2"></span>**Korak 2.** Na zagrejanom ulju propržiti sitno seckani luk, pa kad postane staklast dodati oceđen pasulj, posoliti i pobiberiti.
 
-<span id="step-3"></span>**Korak 3.** Suve paprike staviti da odstoje u toploj vodi 20 minuta. Ocediti ih i puniti pripremljenim nadevom. Svaku zatvoriti kolutom  krompira ili paradajza. Paprike poređati u posudu za pečenje, prethodno podmazanu uljem.
+<span id="step-3"></span>**Korak 3.** Suve paprike staviti da odstoje u toploj vodi 20 minuta. Ocediti ih i puniti pripremljenim nadevom. Svaku zatvoriti kolutom krompira ili paradajza. Paprike poređati u posudu za pečenje, prethodno podmazanu uljem.
 
 <span id="step-4"></span>**Korak 4.** Na zagrejanom ulju propržiti crvenu mlevenu papriku i brašno i tom zaprškom preliti paprike.
 

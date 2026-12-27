@@ -54,4 +54,4 @@ tags:
 
 ![Korak 4 — pita sa jabukama i kiselim mlekom](/wp-content/uploads/2016/01/pita.sa.jabukama.i.kiselim.mlekom.korak4.jpg)
 
-**Napomena**:   umesto jabuka za fil se mogu koristiti mleveni orasi, mak, džem, višnje.
+**Napomena**: umesto jabuka za fil se mogu koristiti mleveni orasi, mak, džem, višnje.

@@ -54,6 +54,6 @@ tags:
 
 <span id="step-4"></span>**Korak 4.** Lenju pitu staviti u pećnicu zagrejanu na 200 stepeni i peći oko 45 minuta. Kada se pita ohladi, iseći je na kocke i posuti šećerom u prahu.
 
-**Napomena**:   bundeva se može zameniti jabukama (1 kilogram).
+**Napomena**: bundeva se može zameniti jabukama (1 kilogram).
 
 Lenja pita sa bundevom najbolje se reže na kocke kad se ohladi, posuta šećerom u prahu — savršena uz čaj ili kafu.

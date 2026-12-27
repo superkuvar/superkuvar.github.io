@@ -29,7 +29,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - Crni luk očistiti, sitno iseckati i izdinstati na ulju. šargarepu očistiti, oprati i iseći na kolutove ili kockice.
+  - Crni luk očistiti, sitno iseckati i izdinstati na ulju. Šargarepu očistiti, oprati i iseći na kolutove ili kockice.
   - U propržen luk dodati isitnjenu šargarepu, sipati čašu tople vode, da šargarepa ogrezne i nastaviti sa dinstanjem na umerenoj vatri. Pri kraju dinstanja posoliti i dodati sitno seckani beli luk.
   - Kada šargarepa omekne, umešati pavlaku i prethodno propržen susam i posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2011/sargarepa.sa.pavlakom.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i izdinstati na ulju. šargarepu očistiti, oprati i iseći na kolutove ili kockice.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i izdinstati na ulju. Šargarepu očistiti, oprati i iseći na kolutove ili kockice.
 
 <span id="step-2"></span>**Korak 2.** U propržen luk dodati isitnjenu šargarepu, sipati čašu tople vode, da šargarepa ogrezne i nastaviti sa dinstanjem na umerenoj vatri. Pri kraju dinstanja posoliti i dodati sitno seckani beli luk.
 

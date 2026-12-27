@@ -49,4 +49,4 @@ tags:
 
 ![Korak 4 — pita sa bundevom](/wp-content/uploads/2014/05/pita.sa.bundevom.korak4.jpg)
 
-**Napomena**:   ko više voli, može slagati kore umesto da ih uvija kao štrudlu.
+**Napomena**: ko više voli, može slagati kore umesto da ih uvija kao štrudlu.

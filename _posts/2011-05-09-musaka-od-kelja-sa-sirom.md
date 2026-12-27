@@ -53,4 +53,4 @@ tags:
 
 ![Korak 3 — musaka od kelja sa sirom](/wp-content/uploads/2011/05/musaka.od.kelja.sa.sirom.korak3.jpg)
 
-**Napomena**:   umesto jajima i mlekom, musaka se može preliti bešamel sosom.
+**Napomena**: umesto jajima i mlekom, musaka se može preliti bešamel sosom.

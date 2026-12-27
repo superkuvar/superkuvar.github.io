@@ -26,7 +26,7 @@ ingredients:
   - šećer u prahu
 instructions:
   - Penasto umutiti margarin sa šećerom, dodati žumaca i ulje, pa još malo mutiti. U umućenu masu dodati brašno pomešano sa praškom za pecivo i umesiti glatko testo. Ukoliko je potrebno, dodati malo mleka.
-  - Ostaviti testo da odstoji pola sata. Nakon toga od testa otkidati komade veličine oraha i oblikovati kuglice. Svaku kuglicu uvaljati u umućena belanca, pa u mlevene orahe. Kolačiće stavljati u pleh prekriven papirom za pečenje i sredinu svakog  udubiti (pritisnuti) prstom. Staviti kolačiće u pećnicu zagrejanu na 180 stepeni i peći 15-20 minuta.
+  - Ostaviti testo da odstoji pola sata. Nakon toga od testa otkidati komade veličine oraha i oblikovati kuglice. Svaku kuglicu uvaljati u umućena belanca, pa u mlevene orahe. Kolačiće stavljati u pleh prekriven papirom za pečenje i sredinu svakog udubiti (pritisnuti) prstom. Staviti kolačiće u pećnicu zagrejanu na 180 stepeni i peći 15-20 minuta.
   - Prohlađene kolačiće, po želji, posuti šećerom u prahu i u udubljenje svakog staviti po malo džema.
 image: /wp-content/uploads/2015/01/cajni.kolacici.hero.jpg
 og_image: /wp-content/uploads/2015/01/cajni.kolacici.og.jpg
@@ -44,7 +44,7 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Penasto umutiti margarin sa šećerom, dodati žumaca i ulje, pa još malo mutiti. U umućenu masu dodati brašno pomešano sa praškom za pecivo i umesiti glatko testo. Ukoliko je potrebno, dodati malo mleka.
 
-<span id="step-2"></span>**Korak 2.** Ostaviti testo da odstoji pola sata. Nakon toga od testa otkidati komade veličine oraha i oblikovati kuglice. Svaku kuglicu uvaljati u umućena belanca, pa u mlevene orahe. Kolačiće stavljati u pleh prekriven papirom za pečenje i sredinu svakog  udubiti (pritisnuti) prstom. Staviti kolačiće u pećnicu zagrejanu na 180 stepeni i peći 15-20 minuta.
+<span id="step-2"></span>**Korak 2.** Ostaviti testo da odstoji pola sata. Nakon toga od testa otkidati komade veličine oraha i oblikovati kuglice. Svaku kuglicu uvaljati u umućena belanca, pa u mlevene orahe. Kolačiće stavljati u pleh prekriven papirom za pečenje i sredinu svakog udubiti (pritisnuti) prstom. Staviti kolačiće u pećnicu zagrejanu na 180 stepeni i peći 15-20 minuta.
 
 <span id="step-3"></span>**Korak 3.** Prohlađene kolačiće, po želji, posuti šećerom u prahu i u udubljenje svakog staviti po malo džema.
 

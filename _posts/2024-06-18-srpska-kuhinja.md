@@ -72,7 +72,7 @@ Superkuvar nije muzej etnografije — to je arhiva domaće i regionalne kuhinje 
 
 ## Uvod {#uvod}
 
-Kad neko kaže „srpska kuhinja", često misli na pasulj, sarmu i pljeskavicu — tri jela koja zaista žive u celoj zemlji, ali svako na svoj način. Leskovčanin traži ljutinu, Somborac punjenu paprikom u čorbi umesto ljutine, a šumadijska baka pre mesa stavlja na sto masnu proju i [srpsku gibanicu](/srpska-gibanica/).
+Kad neko kaže „srpska kuhinja“, često misli na pasulj, sarmu i pljeskavicu — tri jela koja zaista žive u celoj zemlji, ali svako na svoj način. Leskovčanin traži ljutinu, Somborac punjenu paprikom u čorbi umesto ljutine, a šumadijska baka pre mesa stavlja na sto masnu proju i [srpsku gibanicu](/srpska-gibanica/).
 
 Srpska kuhinja je zato manje jedan recept, a više porodica srodnih kuhinja koje dele osnovne namirnice, ali ih začinjavaju drugačije.
 
@@ -82,9 +82,9 @@ Dva faktora najviše oblikuju ono što se kuva u nekom kraju: geografija i istor
 
 Uz geografiju ide i istorijski sloj. Osmansko nasleđe ostavlja sarmu, musaku, burek, baklavu i naviku na dinstano povrće na ulju sa lukom. Austrougarski sloj donosi kiflice, šnicle, kiseli kupus u svim oblicima i čorbe sa rezancima. Stariji, domaći sloj — žito na slavi, proja kao kukuruzni hleb, kačamak kao planinska hrana — nije muzejski eksponat, već jela koja se i danas redovno kuvaju.
 
-U ovom tekstu „srpska kuhinja" obuhvata ono što ljudi u Srbiji danas nazivaju domaćom — jela Vojvodine, Raške, Šumadije i jugoistoka. Granice kuhinje ne prate uvek granice država: recepti putuju, imena se menjaju, a ukus ostaje.
+U ovom tekstu „srpska kuhinja“ obuhvata ono što ljudi u Srbiji danas nazivaju domaćom — jela Vojvodine, Raške, Šumadije i jugoistoka. Granice kuhinje ne prate uvek granice država: recepti putuju, imena se menjaju, a ukus ostaje.
 
-Pasulj je dobar primer koliko su te razlike žive: postoje čorbast pasulj, prebranac, pasulj iz rerne, pasulj sa kobasicom, posni pasulj. Neko se kune u beli pasulj, neko radije kuva sočivo ili boraniju kad mu dosadi pasulj, a porodična rasprava „čorbast ili gust" zna da traje decenijama.
+Pasulj je dobar primer koliko su te razlike žive: postoje čorbast pasulj, prebranac, pasulj iz rerne, pasulj sa kobasicom, posni pasulj. Neko se kune u beli pasulj, neko radije kuva sočivo ili boraniju kad mu dosadi pasulj, a porodična rasprava „čorbast ili gust“ zna da traje decenijama.
 
 ## Istorija na tanjiru {#istorija-na-tanjiru}
 
@@ -94,7 +94,7 @@ Slojevi srpske kuhinje liče na slojeve zemlje u bašti — najstariji je najdub
 
 **Premoderno doba.** Žito, proja, kačamak, kiseli kupus, suvo meso, zimnica. Hrana je bila sezonska i lokalna; ono što nije moglo da preživi zimu kiselilo se, sušilo ili peklo u peći. [Zimnica i kiseljenje](/zimnica-i-kiseljenje/) nisu danas romantika — nekada su bili hladnjak bez struje.
 
-**Osmansko nasleđe (XV–XIX vek).** Jela na ulju i domaćem maslu, dinstano povrće, sarma u listu kupusa, musaka, burek i pite, jogurt i kiselo mleko, slatkiši od oraha i meda. Mnogi „klasični" srpski ručkovi zapravo su balkanske varijante jela koja su putovala od Carigrada do Sarajeva i Skoplja — svako mesto ih je preimenovalo i začinilo po svome. Reč musaka, na primer, u srpskoj kuhinji najčešće označava slojevito jelo od krompira i mesa ili povrća, blisko grčkoj i bugarskoj tradiciji, ali sa domaćim začinima.
+**Osmansko nasleđe (XV–XIX vek).** Jela na ulju i domaćem maslu, dinstano povrće, sarma u listu kupusa, musaka, burek i pite, jogurt i kiselo mleko, slatkiši od oraha i meda. Mnogi „klasični“ srpski ručkovi zapravo su balkanske varijante jela koja su putovala od Carigrada do Sarajeva i Skoplja — svako mesto ih je preimenovalo i začinilo po svome. Reč musaka, na primer, u srpskoj kuhinji najčešće označava slojevito jelo od krompira i mesa ili povrća, blisko grčkoj i bugarskoj tradiciji, ali sa domaćim začinima.
 
 **Austrougarski i mađarski uticaj (XIX–XX vek).** Posebno u Vojvodini: gulaš, paprikaš, kiflice, šnicle, čorbe sa rezancima, francuski kupus, slatko od višnje i dunje. U Beogradu i većim gradovima mešaju se šumadijska domaća kuhinja i gradska kuhinja restorana i konoba.
 
@@ -110,7 +110,7 @@ Sledeće kartice nisu turistički spisak — to su kulinarski likovi sa konkretn
 
 Zamislite nedeljni ručak u kući negde između Kragujevca i Čačka: rerna je upaljena od jutra, na sto ide gibanica dok se pečenje još dovršava, a u ćošku šporeta krčka čorba za svaki slučaj da neko ogladni pre glavnog jela. To je Šumadija — kuhinja domaće rerne i šporeta, masnija nego na jugu, sa jajima, sirom, kajmakom i krompirom u gotovo svakom obroku.
 
-Proja ovde nije „siromašni kolač" nego kukuruzni hleb koji je hranio generacije, a danas putuje u kofere iseljenika u Australiju i Kanadu — recept ostaje isti i preko okeana. Osnovna tehnika je dinstanje na ulju sa crvenim lukom, na kojem počivaju i čorbe i variva, dok se pečenje — svinjetina, jagnjetina, sve iz rerne — čuva za nedelju. Na planini, poput Zlatibora i Kosjerića, ista logika daje [kosjerićki kačamak](/kosjericki-kacamak/): krompir i sir kao gorivo posle rada na njivi.
+Proja ovde nije „siromašni kolač“ nego kukuruzni hleb koji je hranio generacije, a danas putuje u kofere iseljenika u Australiju i Kanadu — recept ostaje isti i preko okeana. Osnovna tehnika je dinstanje na ulju sa crvenim lukom, na kojem počivaju i čorbe i variva, dok se pečenje — svinjetina, jagnjetina, sve iz rerne — čuva za nedelju. Na planini, poput Zlatibora i Kosjerića, ista logika daje [kosjerićki kačamak](/kosjericki-kacamak/): krompir i sir kao gorivo posle rada na njivi.
 
 Recepti za ulazak u region:
 
@@ -160,9 +160,9 @@ Bez obzira na regionalne rasprave, nekoliko jela se ponavlja od Horgoša do Pre�
 | Ajvar | Zimska tegla i poklon | [domaći ajvar](/domaci-ajvar/) |
 | Slava | Godišnji kulinarski ritual | [slavsko žito](/zivo-zito/), [slavski kolač](/slavski-kolac/) |
 
-Pasulj je možda najbolje merilo razlika u srpskoj kuhinji: u jednoj kući ide gust prebranac od jučerašnjeg, u drugoj čorbast pasulj sa kobasicom, u trećoj posni bez ijednog grama masti. Svi su „pravi".
+Pasulj je možda najbolje merilo razlika u srpskoj kuhinji: u jednoj kući ide gust prebranac od jučerašnjeg, u drugoj čorbast pasulj sa kobasicom, u trećoj posni bez ijednog grama masti. Svi su „pravi“.
 
-Kupus — svež, kiseli, u sarmi, u piti — povezuje [posnu sarmu](/posna-sarma-od-blitve/) i vojvođansku zimnicu, dok ajvar, od avgusta do novembra, dim na ulici i tegle u podrumu, čini da čak i oni koji ga sami ne prave znaju čiji je „onaj pravi".
+Kupus — svež, kiseli, u sarmi, u piti — povezuje [posnu sarmu](/posna-sarma-od-blitve/) i vojvođansku zimnicu, dok ajvar, od avgusta do novembra, dim na ulici i tegle u podrumu, čini da čak i oni koji ga sami ne prave znaju čiji je „onaj pravi“.
 
 Za oblike pita i bureka pogledajte [pita, burek, gibanica](/pita-burek-gibanica/); za kuvanje po mesecima [sezonski vodič](/sezonski-vodic-kroz-godinu/).
 
@@ -174,7 +174,7 @@ Ispod regionalnih razlika leži isti gradivni materijal. Ako razumete ove tri ce
 
 Crvena paprika — sveža, suva, mlevena — nije ukras na Balkanu. U Vojvodini daje slatkoću i boju, na jugu dim i ljutinu, u Šumadiji često ide u čorbe sa paradajzom.
 
-Luk je baza: propržiti ga na ulju dok ne omekša, tek tada slede brašno (zaprška), paradajz i paprika. Preskočiti taj korak znači dobiti suvo, jednoobrazno jelo. Biber, lovor i peršun su klasično troje, a pravi začin mnogih kuća je ono što baka ne meri, nego dodaje „na oko" — u receptima na sajtu trudimo se da to prevedemo u kašike, ali duh ostaje isti.
+Luk je baza: propržiti ga na ulju dok ne omekša, tek tada slede brašno (zaprška), paradajz i paprika. Preskočiti taj korak znači dobiti suvo, jednoobrazno jelo. Biber, lovor i peršun su klasično troje, a pravi začin mnogih kuća je ono što baka ne meri, nego dodaje „na oko“ — u receptima na sajtu trudimo se da to prevedemo u kašike, ali duh ostaje isti.
 
 ### Kupus, pasulj i žitarice {#kupus-pasulj-i-zitarice}
 
@@ -200,7 +200,7 @@ Sezona, na kraju, diktira sve ostalo: šargarepa zimi, kopriva prolećom, parada
 
 ## Zaključak {#zakljucak}
 
-Srpska kuhinja u kratkim crtama — a zapravo duga i slojevita — regionalno je različita, istorijski bogata i spojena pasuljem, kupusom i paprikom. Nema jednog recepta koji je „srpski" u jediničnom smislu; postoji mapa na kojoj Šumadija masno peče, jug ljuto dimi, Vojvodina kvasi i kiseli, a svi se sastaju na slavi uz žito i kolač.
+Srpska kuhinja u kratkim crtama — a zapravo duga i slojevita — regionalno je različita, istorijski bogata i spojena pasuljem, kupusom i paprikom. Nema jednog recepta koji je „srpski“ u jediničnom smislu; postoji mapa na kojoj Šumadija masno peče, jug ljuto dimi, Vojvodina kvasi i kiseli, a svi se sastaju na slavi uz žito i kolač.
 
 Superkuvar tu mapu čuva kao živu arhivu, ne kao muzej. Izaberite region koji vas zanima, otvorite tri povezana recepta i uporedite začine. Shvatićete zašto je Leskovac ljut, Šumadija domaćna, Sombor kiselak — i gde se vaša kuhinja uklapa u tu sliku.
 

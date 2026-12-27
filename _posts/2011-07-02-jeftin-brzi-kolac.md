@@ -1,6 +1,6 @@
 ---
 id: 1339
-title: JEFTIN BRZI  KOLAČ
+title: JEFTIN BRZI KOLAČ
 date: 2011-07-02T14:14:36+00:00
 author: mila
 layout: post

@@ -1,6 +1,6 @@
 ---
 id: 1989
-title: 'SUVE  CRVENE PAPRIKE'
+title: 'SUVE CRVENE PAPRIKE'
 date: 2011-12-06T13:38:33+00:00
 author: mila
 layout: post

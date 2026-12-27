@@ -29,7 +29,7 @@ ingredients:
   - još 50 g mlevenih oraha
   - strugana korica od pola limuna
 instructions:
-  - Pomešati brašno sa praškom za pecivo. Dodati mlevene orahe. šećer, vanilin šećer, rendanu šargarepu i koricu limuna pa uz pomoć ulja i vode zamesiti testo.
+  - Pomešati brašno sa praškom za pecivo. Dodati mlevene orahe. Šećer, vanilin šećer, rendanu šargarepu i koricu limuna pa uz pomoć ulja i vode zamesiti testo.
   - Pleh podmazati i posuti brašnom, izručiti testo i peći u zagrejanoj rerni.
   - Pečeno i malo prohladeno premazati marmeladom i posuti mlevenim orasima. Seći na manje kocke.
 image: /wp-content/uploads/2019/12/posni.kolaci.od.sargarepe.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Pomešati brašno sa praškom za pecivo. Dodati mlevene orahe. šećer, vanilin šećer, rendanu šargarepu i koricu limuna pa uz pomoć ulja i vode zamesiti testo.
+<span id="step-1"></span>**Korak 1.** Pomešati brašno sa praškom za pecivo. Dodati mlevene orahe. Šećer, vanilin šećer, rendanu šargarepu i koricu limuna pa uz pomoć ulja i vode zamesiti testo.
 
 <span id="step-2"></span>**Korak 2.** Pleh podmazati i posuti brašnom, izručiti testo i peći u zagrejanoj rerni.
 

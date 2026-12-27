@@ -47,7 +47,7 @@ tags:
 
 <span id="step-3"></span>**Korak 3.** U propržen spanać sipati mleko ili vodu. Kuvati desetak minuta na tihoj vatri, da se pire zgusne. Posoliti i pobiberiti po ukusu. Po želji u pire se može dodati malo narendanog muskatnog oraščića i iseckanog belog luka.
 
-Pire od spanaća poslužiti s jajima ”na oko”, uz faširane ili neke druge šnicle. Spanać sadrži oksalnu kiselinu i da bi se uklonila, treba ga pripremati sa mlekom, jer se ova kiselina vezuje za kalcijum iz mleka i stvara se kalcijum oksalat koji se izlučuje iz organizma. Topli pire lepo ide i uz pečeno meso ili kao lagan prilog u sezoni svežeg spanaća.
+Pire od spanaća poslužiti s jajima „na oko“, uz faširane ili neke druge šnicle. Spanać sadrži oksalnu kiselinu i da bi se uklonila, treba ga pripremati sa mlekom, jer se ova kiselina vezuje za kalcijum iz mleka i stvara se kalcijum oksalat koji se izlučuje iz organizma. Topli pire lepo ide i uz pečeno meso ili kao lagan prilog u sezoni svežeg spanaća.
 
 **Objašnjenja kulinarskih termina:**
 

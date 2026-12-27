@@ -52,6 +52,6 @@ tags:
 
 ![Korak 3 — zeljanik sa spanaćem](/wp-content/uploads/2014/05/zeljanik.sa.spanacem.korak3.jpg)
 
-**Napomena**:   umesto spanaća može se koristiti zelje.
+**Napomena**: umesto spanaća može se koristiti zelje.
 
 Prijatno!

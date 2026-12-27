@@ -30,7 +30,7 @@ ingredients:
   - šećer u prahu
 instructions:
   - Mikserom umutiti jaja sa šećerom, kao za patišpanj. Kada su jaja dobro umućena dodati ulje, mleko, narendanu koru od dobro opranog limuna i brašno pomešano sa praškom za pecivo. Lagano promešati varjačom.
-  - Pleh obložiti papirom za pečenje (ili  podmazati uljem i posuti brašnom) i sipati testo, pa preko njega poređati višnje očišćene od koštica i oceđene od soka. Kolač peći 40 minuta u pećnici prethodno zagrejanoj na 200 stepeni.
+  - Pleh obložiti papirom za pečenje (ili podmazati uljem i posuti brašnom) i sipati testo, pa preko njega poređati višnje očišćene od koštica i oceđene od soka. Kolač peći 40 minuta u pećnici prethodno zagrejanoj na 200 stepeni.
   - Pečen kolač, kada se ohladi, iseći na kocke i posuti prah šećerom.
 image: /wp-content/uploads/2011/07/kolac.s.visnjama.hero.jpg
 og_image: /wp-content/uploads/2011/07/kolac.s.visnjama.og.jpg
@@ -47,7 +47,7 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Mikserom umutiti jaja sa šećerom, kao za patišpanj. Kada su jaja dobro umućena dodati ulje, mleko, narendanu koru od dobro opranog limuna i brašno pomešano sa praškom za pecivo. Lagano promešati varjačom.
 
-<span id="step-2"></span>**Korak 2.** Pleh obložiti papirom za pečenje (ili  podmazati uljem i posuti brašnom) i sipati testo, pa preko njega poređati višnje očišćene od koštica i oceđene od soka. Kolač peći 40 minuta u pećnici prethodno zagrejanoj na 200 stepeni.
+<span id="step-2"></span>**Korak 2.** Pleh obložiti papirom za pečenje (ili podmazati uljem i posuti brašnom) i sipati testo, pa preko njega poređati višnje očišćene od koštica i oceđene od soka. Kolač peći 40 minuta u pećnici prethodno zagrejanoj na 200 stepeni.
 
 <span id="step-3"></span>**Korak 3.** Pečen kolač, kada se ohladi, iseći na kocke i posuti prah šećerom.
 

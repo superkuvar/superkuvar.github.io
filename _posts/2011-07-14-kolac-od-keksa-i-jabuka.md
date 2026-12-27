@@ -30,7 +30,7 @@ instructions:
   - Uzeti keks, pa svaki umakati u kompot u kome su se kuvale jabuke i ređati na poslužavnik. Preko keksa staviti propasirane jabuke, pa opet keks.
   - Skuvati puding od vanile sa preostalim kompotom (treba da se dobije gušća masa) i premazati preko keksa.
   - Umutiti šlag sa mlekom ili vodom i premazati preko pudinga.
-  - Kolač staviti u frižider da se ohladi, a zatim  iseći na kocke.
+  - Kolač staviti u frižider da se ohladi, a zatim iseći na kocke.
 image: /wp-content/uploads/2011/07/kolac.od.keksa.i.jabuka.hero.jpg
 og_image: /wp-content/uploads/2011/07/kolac.od.keksa.i.jabuka.og.jpg
 card_image: /wp-content/uploads/2011/07/kolac.od.keksa.i.jabuka.kartica.jpg
@@ -52,6 +52,6 @@ tags:
 
 <span id="step-4"></span>**Korak 4.** Umutiti šlag sa mlekom ili vodom i premazati preko pudinga.
 
-<span id="step-5"></span>**Korak 5.** Kolač staviti u frižider da se ohladi, a zatim  iseći na kocke.
+<span id="step-5"></span>**Korak 5.** Kolač staviti u frižider da se ohladi, a zatim iseći na kocke.
 
 Kolač od keksa i jabuka najbolje je seći potpuno ohlađen, kada se puding i šlag stegnu. Odlično ide uz kafu ili čaj, a sloj jabuka daje osvežavajuću voćnu notu uz keks.

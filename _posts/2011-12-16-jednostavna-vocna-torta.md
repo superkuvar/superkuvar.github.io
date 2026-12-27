@@ -62,4 +62,4 @@ tags:
 
 Jednostavnu voćnu tortu poslužite rashlađenu, kada se fil dobro stegne. Najlepše izgleda sa svežim sezonskim voćem odozgo.
 
-**Napomena**:   umesto malina, za pripremu ove voćne torte može se upotrebiti neko drugo sezonsko voće (jagode, ribizle, kupine, kivi…).
+**Napomena**: umesto malina, za pripremu ove voćne torte može se upotrebiti neko drugo sezonsko voće (jagode, ribizle, kupine, kivi…).

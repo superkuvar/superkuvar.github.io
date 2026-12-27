@@ -1,6 +1,6 @@
 ---
 id: 3838
-title: 'POHOVANI  PATLIDŽAN'
+title: 'POHOVANI PATLIDŽAN'
 date: 2012-07-28T15:10:59+00:00
 author: mila
 layout: post

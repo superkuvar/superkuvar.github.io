@@ -50,4 +50,4 @@ tags:
 
 <span id="step-3"></span>**Korak 3.** Omlet služiti topao.
 
-**Napomena**:   umesto kurkume, može se dodati mleveni biber.
+**Napomena**: umesto kurkume, može se dodati mleveni biber.

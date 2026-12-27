@@ -1,6 +1,6 @@
 ---
 id: 3459
-title: 'LEDENI  BANANA DESERT'
+title: 'LEDENI BANANA DESERT'
 date: 2012-06-12T14:06:15+00:00
 author: mila
 layout: post

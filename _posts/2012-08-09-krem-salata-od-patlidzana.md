@@ -1,6 +1,6 @@
 ---
 id: 3925
-title: 'KREM SALATA OD  PATLIDŽANA'
+title: 'KREM SALATA OD PATLIDŽANA'
 date: 2012-08-09T10:07:43+00:00
 author: mila
 layout: post

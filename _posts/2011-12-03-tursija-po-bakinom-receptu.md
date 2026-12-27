@@ -17,7 +17,7 @@ total_time: PT45M
 servings: 20 porcija
 nutrition: oko 40 kalorija po porciji
 ingredients:
-  - mesnate paprike ”šilje”
+  - mesnate paprike „šilje“
   - malo zelenog paradajza
   - krastavčići
   - list celera

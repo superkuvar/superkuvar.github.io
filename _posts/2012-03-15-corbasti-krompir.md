@@ -29,7 +29,7 @@ ingredients:
   - 2 kašike skroba (gustina)
   - ulje
 instructions:
-  - Na ulju propržiti sitno seckani crni luk. šargarepu oprati, oljuštiti i iseći na štapiće, a papriku (može i iz zamrzivača) iseckati, pa ih dodati u propržen luk. Dinstati nekoliko minuta, a zatim sipati paradajz pire ili kuvani paradajz.
+  - Na ulju propržiti sitno seckani crni luk. Šargarepu oprati, oljuštiti i iseći na štapiće, a papriku (može i iz zamrzivača) iseckati, pa ih dodati u propržen luk. Dinstati nekoliko minuta, a zatim sipati paradajz pire ili kuvani paradajz.
   - Krompir oprati, oljuštiti, iseći na kockice i dodati u izdinstano povrće. Naliti sa litar do litar i po vode i staviti da se kuva.
   - Jelo kuvati na umerenoj temperaturi, dok krompir i šargarepa ne omekšaju. Posoliti, dodati suvi biljni začin, malo karija i seckanog peršunovog lista.
   - U malo hladne vode razmutiti skrob ili brašno i sipati u jelo, promešati i ostaviti na tihoj vatri još desetak minuta.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Na ulju propržiti sitno seckani crni luk. šargarepu oprati, oljuštiti i iseći na štapiće, a papriku (može i iz zamrzivača) iseckati, pa ih dodati u propržen luk. Dinstati nekoliko minuta, a zatim sipati paradajz pire ili kuvani paradajz.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti sitno seckani crni luk. Šargarepu oprati, oljuštiti i iseći na štapiće, a papriku (može i iz zamrzivača) iseckati, pa ih dodati u propržen luk. Dinstati nekoliko minuta, a zatim sipati paradajz pire ili kuvani paradajz.
 
 <span id="step-2"></span>**Korak 2.** Krompir oprati, oljuštiti, iseći na kockice i dodati u izdinstano povrće. Naliti sa litar do litar i po vode i staviti da se kuva.
 

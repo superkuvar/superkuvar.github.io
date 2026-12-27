@@ -27,7 +27,7 @@ ingredients:
   - biber
 instructions:
   - Celer očistiti, oljuštiti, oprati pa sitno nastrugati. Jabuke oprati, oljuštiti i takođe nastrugati, pomešati sa celerom i posuti sokom od limuna.
-  - Izmešati kiselu pavlaku, majonez i mlevene orahe. Preliv  posoliti i dodati malo bibera. Ovim preliti salatu, dobro promešati, sipati u staklenu činiju i odozgo posuti mlevenim orasima.
+  - Izmešati kiselu pavlaku, majonez i mlevene orahe. Preliv posoliti i dodati malo bibera. Ovim preliti salatu, dobro promešati, sipati u staklenu činiju i odozgo posuti mlevenim orasima.
 image: /wp-content/uploads/2012/12/salata.od.celera.i.jabuka.hero.jpg
 og_image: /wp-content/uploads/2012/12/salata.od.celera.i.jabuka.og.jpg
 card_image: /wp-content/uploads/2012/12/salata.od.celera.i.jabuka.kartica.jpg
@@ -45,7 +45,7 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Celer očistiti, oljuštiti, oprati pa sitno nastrugati. Jabuke oprati, oljuštiti i takođe nastrugati, pomešati sa celerom i posuti sokom od limuna.
 
-<span id="step-2"></span>**Korak 2.** Izmešati kiselu pavlaku, majonez i mlevene orahe. Preliv  posoliti i dodati malo bibera. Ovim preliti salatu, dobro promešati, sipati u staklenu činiju i odozgo posuti mlevenim orasima.
+<span id="step-2"></span>**Korak 2.** Izmešati kiselu pavlaku, majonez i mlevene orahe. Preliv posoliti i dodati malo bibera. Ovim preliti salatu, dobro promešati, sipati u staklenu činiju i odozgo posuti mlevenim orasima.
 
 Salata treba da se malo ohladi u frižideru, pa tek onda da se posluži. U celer i jabuke može se dodati narendani kačkavalj (oko 100 grama). Odlično ide uz pečeno meso ili kao lagana salata uz hleb.
 

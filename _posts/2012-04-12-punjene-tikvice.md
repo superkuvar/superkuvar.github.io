@@ -32,7 +32,7 @@ ingredients:
   - kisela pavlaka
 instructions:
   - Crni luk očistiti, sitno iseckati i propržiti na ulju, dodati krupno rendanu šargarepu pa i nju kratko propržiti. U luk i šargarepu dodati mleveno meso i opran pirinač. Začiniti solju, biberom, mirođijom i suvim biljnim začinom, po ukusu. Sve dobro izmešati da se dobije ujednačena masa.
-  - Tikvice oprati, oljuštiti i pažljivo izdubiti kašičicom.  Unutrašnjost tikvica puniti pripremljenim nadevom, vodeći računa da se nadev ravnomerno rasporedi i da se pri punjenju suviše ne zbija u tikvice.
+  - Tikvice oprati, oljuštiti i pažljivo izdubiti kašičicom. Unutrašnjost tikvica puniti pripremljenim nadevom, vodeći računa da se nadev ravnomerno rasporedi i da se pri punjenju suviše ne zbija u tikvice.
   - Napunjene tikvice slagati uspravno u šerpu i naliti toplom vodom, da ogreznu. Između tikvica mogu se staviti komadići izdubljene sredine. Jelo kuvati na umerenoj temperaturi oko 30 minuta. Po potrebi doliti još malo tople vode.
   - U malo vode razmutiti kašiku brašna i kašičicu crvene sitne paprike i sipati u tikvice. Protresti sud, da se zaprška svuda razlije i kuvati još dvadesetak minuta. Po želji, punjene tikvice poslužiti sa kiselom pavlakom.
 categories:
@@ -48,7 +48,7 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na ulju, dodati krupno rendanu šargarepu pa i nju kratko propržiti. U luk i šargarepu dodati mleveno meso i opran pirinač. Začiniti solju, biberom, mirođijom i suvim biljnim začinom, po ukusu. Sve dobro izmešati da se dobije ujednačena masa.
 
-<span id="step-2"></span>**Korak 2.** Tikvice oprati, oljuštiti i pažljivo izdubiti kašičicom.  Unutrašnjost tikvica puniti pripremljenim nadevom, vodeći računa da se nadev ravnomerno rasporedi i da se pri punjenju suviše ne zbija u tikvice.
+<span id="step-2"></span>**Korak 2.** Tikvice oprati, oljuštiti i pažljivo izdubiti kašičicom. Unutrašnjost tikvica puniti pripremljenim nadevom, vodeći računa da se nadev ravnomerno rasporedi i da se pri punjenju suviše ne zbija u tikvice.
 
 <span id="step-3"></span>**Korak 3.** Napunjene tikvice slagati uspravno u šerpu i naliti toplom vodom, da ogreznu. Između tikvica mogu se staviti komadići izdubljene sredine. Jelo kuvati na umerenoj temperaturi oko 30 minuta. Po potrebi doliti još malo tople vode.
 

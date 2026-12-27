@@ -23,7 +23,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - Praziluk i papriku oprati, očistiti i sitno iseckati. šargarepu oprati, očistiti i izrendati.
+  - Praziluk i papriku oprati, očistiti i sitno iseckati. Šargarepu oprati, očistiti i izrendati.
   - Na zagrejano ulje staviti isitnjen praziluk i kratko ga pržiti, a zatim dodati isitnjenu papriku i narendanu šargarepu i dinstati dok povrće ne omekša. Dodati sok od paradajza, posoliti i pobiberiti po ukusu.
   - Pirinač skuvati, ocediti i sjediniti sa izdinstanim povrćem, dodati isitnjene filete ribe i izmešati.
   - U podmazanu posudu za pečenje sipati pripremljen pilav, preliti šoljicom tople vode i sa malo ulja.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Praziluk i papriku oprati, očistiti i sitno iseckati. šargarepu oprati, očistiti i izrendati.
+<span id="step-1"></span>**Korak 1.** Praziluk i papriku oprati, očistiti i sitno iseckati. Šargarepu oprati, očistiti i izrendati.
 
 <span id="step-2"></span>**Korak 2.** Na zagrejano ulje staviti isitnjen praziluk i kratko ga pržiti, a zatim dodati isitnjenu papriku i narendanu šargarepu i dinstati dok povrće ne omekša. Dodati sok od paradajza, posoliti i pobiberiti po ukusu.
 

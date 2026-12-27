@@ -40,6 +40,6 @@ tags:
 
 Pekarski krompir služiti kao prilog uz šnicle ili pečenje. Najbolje ide topli, sa zlatnom koricom odozgo, uz pečeno meso ili jednostavne šnicle.
 
-Zanimljivost: krompir je jedna od najvažnijih namirnica u ishrani ljudi. Poreklom je iz Južne Amerike (Peru). U Evropu su ga u 16. veku doneli  panci, kao ukrasnu biljku. Posle kukuruza, pšenice i pirinča, četvrti je po rasprostranjenosti u svetu. Veoma je hranljiv.
+Zanimljivost: krompir je jedna od najvažnijih namirnica u ishrani ljudi. Poreklom je iz Južne Amerike (Peru). U Evropu su ga u 16. veku doneli Španci, kao ukrasnu biljku. Posle kukuruza, pšenice i pirinča, četvrti je po rasprostranjenosti u svetu. Veoma je hranljiv.
 
 Glavni sastojak krompira je skrob, koji se termičkom obradom pretvara u šećer.

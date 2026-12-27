@@ -31,7 +31,7 @@ ingredients:
   - ulje
 instructions:
   - Šargarepu oprati, očistiti, iseći na štapiće ili kolutove i dinstati na ulju, uz dolivanje po malo tople vode. Kada je šargarepa upola izdinstana, dodati brašno razmućeno u malo hladne vode, promešati i kratko propržiti, a zatim naliti mlekom.
-  - Pri kraju dinstanja šargarepu posoliti, dodati suvi biljni začin, majoran, biber, sitno seckani peršunov list i beli luk. šargarepa je gotova kada mleko skoro uvri i upije masnoću.
+  - Pri kraju dinstanja šargarepu posoliti, dodati suvi biljni začin, majoran, biber, sitno seckani peršunov list i beli luk. Šargarepa je gotova kada mleko skoro uvri i upije masnoću.
 image: /wp-content/uploads/2012/07/sargarepa.u.mleku.hero.jpg
 og_image: /wp-content/uploads/2012/07/sargarepa.u.mleku.og.jpg
 card_image: /wp-content/uploads/2012/07/sargarepa.u.mleku.kartica.jpg
@@ -47,6 +47,6 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Šargarepu oprati, očistiti, iseći na štapiće ili kolutove i dinstati na ulju, uz dolivanje po malo tople vode. Kada je šargarepa upola izdinstana, dodati brašno razmućeno u malo hladne vode, promešati i kratko propržiti, a zatim naliti mlekom.
 
-<span id="step-2"></span>**Korak 2.** Pri kraju dinstanja šargarepu posoliti, dodati suvi biljni začin, majoran, biber, sitno seckani peršunov list i beli luk. šargarepa je gotova kada mleko skoro uvri i upije masnoću.
+<span id="step-2"></span>**Korak 2.** Pri kraju dinstanja šargarepu posoliti, dodati suvi biljni začin, majoran, biber, sitno seckani peršunov list i beli luk. Šargarepa je gotova kada mleko skoro uvri i upije masnoću.
 
 Šargarepa u mleku se može poslužiti kao prilog uz šnicle ili dinstanu piletinu. Kremasta je i blaga, pa lepo prati pečeno ili dinstano meso, a može i kao lagan samostalan prilog uz hleb.

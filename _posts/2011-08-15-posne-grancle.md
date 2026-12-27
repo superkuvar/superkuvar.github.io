@@ -27,7 +27,7 @@ ingredients:
   - 2 kesice vanilin šećera
 instructions:
   - Zamesiti testo od brašna, ulja, šećera, belog vina i praška za pecivo. Dobro sjedinjeno testo rastanjiti oklagijom na debljinu prsta, pa čašicom za rakiju ili modlicom vaditi pogačice. Poređati ih u podmazan pleh i peći u pećnici zagrejanoj na 200 stepeni, vodeći računa da ostanu svetle.
-  - Pekmezom spajati po dva  kolačića dok su još topli.
+  - Pekmezom spajati po dva kolačića dok su još topli.
   - Grancle uvaljati u prah šećer zamirisan vanilom i ređati na tanjir.
 image: /wp-content/uploads/2011/08/posne.grancle.hero.jpg
 og_image: /wp-content/uploads/2011/08/posne.grancle.og.jpg
@@ -44,7 +44,7 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Zamesiti testo od brašna, ulja, šećera, belog vina i praška za pecivo. Dobro sjedinjeno testo rastanjiti oklagijom na debljinu prsta, pa čašicom za rakiju ili modlicom vaditi pogačice. Poređati ih u podmazan pleh i peći u pećnici zagrejanoj na 200 stepeni, vodeći računa da ostanu svetle.
 
-<span id="step-2"></span>**Korak 2.** Pekmezom spajati po dva  kolačića dok su još topli.
+<span id="step-2"></span>**Korak 2.** Pekmezom spajati po dva kolačića dok su još topli.
 
 <span id="step-3"></span>**Korak 3.** Grancle uvaljati u prah šećer zamirisan vanilom i ređati na tanjir.
 

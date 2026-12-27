@@ -72,7 +72,7 @@ Krvarenje iz nosa se, kod osoba koje su mu sklone, u većini slučajeva javlja b
 
 Ono takode može biti uzrokovano udarcem ili čačkanjem nosa, a kod male dece je često posledica prisustva stranog tela - kao što je perla - gurnutog u nozdrvu. Bez obzira na uzrok, krvarenje iz nosa se javlja kada krvni sudovi unutar nozdrve puknu. To se može desiti kada je osetljiva nosna sluzokoža iritirana suvim toplim vazduhom u kuci ili rashladivanjem klima uredajem.
 
-Osobe koje pate od očvršćavanja arterija podložne su krvarenju iz nosa kao i one koje uzimaju određene lekove. uključujući antiinflamotorne lekove kao sto su aspirin ifi ibuprofen, ili lekove za razređivanje krvi kao što je varfarin.
+Osobe koje pate od očvršćavanja arterija podložne su krvarenju iz nosa kao i one koje uzimaju određene lekove, uključujući antiinflamatorne lekove kao što su aspirin ili ibuprofen, ili lekove za razređivanje krvi kao što je varfarin.
 
 ## Da li pozvati lekara? {#da-li-pozvati-lekara}
 

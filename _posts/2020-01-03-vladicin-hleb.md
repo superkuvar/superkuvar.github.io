@@ -25,7 +25,7 @@ ingredients:
   - 100 g brašna (integralnog)
   - 1 limun
 instructions:
-  - Penasto umutiti mast i šećer i postepeno dodavati žumanca, zatim sitno isečeno suvo grožđe, bademe, smokve, sitno narendanu  limunovu koru i brašno. Sve dobro izmešati, zatim dodati čvrst sneg od belanaca. Pleh podmazati i posuti brašnom i nasuti umućenu masu.
+  - Penasto umutiti mast i šećer i postepeno dodavati žumanca, zatim sitno isečeno suvo grožđe, bademe, smokve, sitno narendanu limunovu koru i brašno. Sve dobro izmešati, zatim dodati čvrst sneg od belanaca. Pleh podmazati i posuti brašnom i nasuti umućenu masu.
   - Peći na umerenoj temperaturi. Kada bude pečeno, polako izvaditi iz pleha i ohladiti. Pravi ukus kolač dobija kada odstoji par sati.
 categories:
    - hlebovi i pogače
@@ -42,7 +42,7 @@ Ovaj recept preporučuje korišćenje integralnog pšeničnog brašna.
 
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Penasto umutiti mast i šećer i postepeno dodavati žumanca, zatim sitno isečeno suvo grožđe, bademe, smokve, sitno narendanu  limunovu koru i brašno. Sve dobro izmešati, zatim dodati čvrst sneg od belanaca. Pleh podmazati i posuti brašnom i nasuti umućenu masu.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti mast i šećer i postepeno dodavati žumanca, zatim sitno isečeno suvo grožđe, bademe, smokve, sitno narendanu limunovu koru i brašno. Sve dobro izmešati, zatim dodati čvrst sneg od belanaca. Pleh podmazati i posuti brašnom i nasuti umućenu masu.
 
 <span id="step-2"></span>**Korak 2.** Peći na umerenoj temperaturi. Kada bude pečeno, polako izvaditi iz pleha i ohladiti. Pravi ukus kolač dobija kada odstoji par sati.
 

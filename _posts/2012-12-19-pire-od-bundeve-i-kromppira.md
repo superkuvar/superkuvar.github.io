@@ -26,7 +26,7 @@ ingredients:
   - kisela pavlaka
 instructions:
   - Bundevu očistiti od semenki, oljuštiti i iseći na kockice. Krompir oprati, oljuštiti i takođe iseći na kockice.
-  - Pripremljeni krompir i bundevu staviti u lonac, naliti hladnom vodom, da ogreznu i dodati kašičicu soli. Kuvati dok povrće ne omekša, a zatim  ocediti i ispasirati.
+  - Pripremljeni krompir i bundevu staviti u lonac, naliti hladnom vodom, da ogreznu i dodati kašičicu soli. Kuvati dok povrće ne omekša, a zatim ocediti i ispasirati.
   - U ispasirani krompir i bundevu dodati maslac ili margarin, biber, malo muskatnog oraščića i mleka po potrebi. Umesto mleka može se dodati malo vode u kojoj se povrće kuvalo.
   - Pire dobro umutiti mikserom. Na kraju u pire umešati dve kašike kisele pavlake i opet kratko izmešati mikserom.
 image: /wp-content/uploads/2012/12/pire.od.bundeve.i.krompira.hero.jpg
@@ -46,7 +46,7 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Bundevu očistiti od semenki, oljuštiti i iseći na kockice. Krompir oprati, oljuštiti i takođe iseći na kockice.
 
-<span id="step-2"></span>**Korak 2.** Pripremljeni krompir i bundevu staviti u lonac, naliti hladnom vodom, da ogreznu i dodati kašičicu soli. Kuvati dok povrće ne omekša, a zatim  ocediti i ispasirati.
+<span id="step-2"></span>**Korak 2.** Pripremljeni krompir i bundevu staviti u lonac, naliti hladnom vodom, da ogreznu i dodati kašičicu soli. Kuvati dok povrće ne omekša, a zatim ocediti i ispasirati.
 
 <span id="step-3"></span>**Korak 3.** U ispasirani krompir i bundevu dodati maslac ili margarin, biber, malo muskatnog oraščića i mleka po potrebi. Umesto mleka može se dodati malo vode u kojoj se povrće kuvalo.
 

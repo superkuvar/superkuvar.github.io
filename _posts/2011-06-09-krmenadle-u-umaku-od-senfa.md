@@ -43,4 +43,4 @@ tags:
 
 Krmendale služiti sa pireom od krompira ili barenim pirinčem i salatom.
 
-**Napomena**:   svinjsko meso sadrži manje belančevina i vode, a više masti od goveđeg mesa. Međutim, neki delovi, kao na primer krmenadle nisu ništa kaloričniji od piletine. Krmenadle u umaku od senfa najbolje dođu kao zasitan porodični ručak ili večera, uz pire od krompira ili bareni pirinač i svežu salatu.
+**Napomena**: svinjsko meso sadrži manje belančevina i vode, a više masti od goveđeg mesa. Međutim, neki delovi, kao na primer krmenadle nisu ništa kaloričniji od piletine. Krmenadle u umaku od senfa najbolje dođu kao zasitan porodični ručak ili večera, uz pire od krompira ili bareni pirinač i svežu salatu.

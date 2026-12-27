@@ -28,7 +28,7 @@ ingredients:
   - kesica vanilin šećera
 instructions:
   - U posudu sipati toplo mleko i polovinu količine brašna izmešanu sa kvascem. Dodati kašiku šećera i ostaviti da malo odstoji, da nadođe.
-  - U drugom sudu razbiti jaja, malo ih razmutiti viljuškom, dodati preostalo brašno,  šećer, na vrh noža soli i ulje, a zatim sipati nadošli kvasac. Testo dobro izraditi varjačom. Testo treba da bude ređe, gustine kao za uštipke, pa ukoliko je potrebno, dodati još malo mleka.
+  - U drugom sudu razbiti jaja, malo ih razmutiti viljuškom, dodati preostalo brašno, šećer, na vrh noža soli i ulje, a zatim sipati nadošli kvasac. Testo dobro izraditi varjačom. Testo treba da bude ređe, gustine kao za uštipke, pa ukoliko je potrebno, dodati još malo mleka.
   - U pleh obložen papirom za pečenje sipati testo i ostaviti da nadođe. Po površini uskislog testa poređati polovine opranih šljiva.
   - Pripremljen kolač staviti u pećnicu zagrejanu na 200 stepeni i peći 45 minuta.
   - Pečen kolač ostaviti da se ohladi, a zatim iseći na komade i po želji posuti šećerom u prahu pomešanim sa vanilom.
@@ -48,7 +48,7 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** U posudu sipati toplo mleko i polovinu količine brašna izmešanu sa kvascem. Dodati kašiku šećera i ostaviti da malo odstoji, da nadođe.
 
-<span id="step-2"></span>**Korak 2.** U drugom sudu razbiti jaja, malo ih razmutiti viljuškom, dodati preostalo brašno,  šećer, na vrh noža soli i ulje, a zatim sipati nadošli kvasac. Testo dobro izraditi varjačom. Testo treba da bude ređe, gustine kao za uštipke, pa ukoliko je potrebno, dodati još malo mleka.
+<span id="step-2"></span>**Korak 2.** U drugom sudu razbiti jaja, malo ih razmutiti viljuškom, dodati preostalo brašno, šećer, na vrh noža soli i ulje, a zatim sipati nadošli kvasac. Testo dobro izraditi varjačom. Testo treba da bude ređe, gustine kao za uštipke, pa ukoliko je potrebno, dodati još malo mleka.
 
 <span id="step-3"></span>**Korak 3.** U pleh obložen papirom za pečenje sipati testo i ostaviti da nadođe. Po površini uskislog testa poređati polovine opranih šljiva.
 

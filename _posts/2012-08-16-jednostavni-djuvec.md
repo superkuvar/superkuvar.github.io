@@ -49,4 +49,4 @@ tags:
 
 <span id="step-3"></span>**Korak 3.** Đuveč peći na umerenoj temperaturi dok povrće ne omekša, a voda uvri. Ukoliko se đuveč peče u pekaču, peći poklopljeno.
 
-Poslužiti uz dinstano meso, faširane šnicle ili jaja pržena ”na oko”. Ovaj jednostavan đuveč dobro ide i kao samostalan vegetarijanski obrok uz hleb ili salatu.
+Poslužiti uz dinstano meso, faširane šnicle ili jaja pržena „na oko“. Ovaj jednostavan đuveč dobro ide i kao samostalan vegetarijanski obrok uz hleb ili salatu.

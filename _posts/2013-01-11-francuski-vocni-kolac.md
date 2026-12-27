@@ -28,9 +28,9 @@ ingredients:
   - kesica šlaga
   - 2 štangle čokolade
 instructions:
-  - Umutiti margarin za mazanje (tipa ”dobro jutro”) sa šećerom, dodati jaja i mutiti još malo. Pomešati prašak za pecivo sa brašnom, pa sipati u umućeni margarin i jaja i sve umutiti mikserom.
+  - Umutiti margarin za mazanje (tipa „dobro jutro“) sa šećerom, dodati jaja i mutiti još malo. Pomešati prašak za pecivo sa brašnom, pa sipati u umućeni margarin i jaja i sve umutiti mikserom.
   - U podmazan pleh (ili prekriven papirom za pečenje) sipati polovinu mase, preko poređati polovinu oceđenog voća, pa ostatak testa, a preko ostatak voća i posuti sa malo šećera.
-  - Pećnicu zagrejati na 220 stepeni, staviti pleh sa testom i kada počne da se hvata korica,  smanjiti temperaturu na 180 stepeni. Peći dok se testo ne odvoji od stranica pleha.
+  - Pećnicu zagrejati na 220 stepeni, staviti pleh sa testom i kada počne da se hvata korica, smanjiti temperaturu na 180 stepeni. Peći dok se testo ne odvoji od stranica pleha.
   - Pečen kolač, vreo, preliti sokom iz kompota. Tečnosti treba da bude oko pola litra. Ukoliko je nedovoljno soka, prokuvati malo vode sa malo šećera (po ukusu) i pomešati sa sokom iz kompota. Ovaj preliv bi trebalo pripremiti pre pravljenja kolača, da bi mogao da se ohladi.
   - Ohlađen kolač premazati umućenim šlagom, posuti narendanom čokoladom (po želji, nije obavezno) i seći na kocke.
 categories:
@@ -45,11 +45,11 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Umutiti margarin za mazanje (tipa ”dobro jutro”) sa šećerom, dodati jaja i mutiti još malo. Pomešati prašak za pecivo sa brašnom, pa sipati u umućeni margarin i jaja i sve umutiti mikserom.
+<span id="step-1"></span>**Korak 1.** Umutiti margarin za mazanje (tipa „dobro jutro“) sa šećerom, dodati jaja i mutiti još malo. Pomešati prašak za pecivo sa brašnom, pa sipati u umućeni margarin i jaja i sve umutiti mikserom.
 
 <span id="step-2"></span>**Korak 2.** U podmazan pleh (ili prekriven papirom za pečenje) sipati polovinu mase, preko poređati polovinu oceđenog voća, pa ostatak testa, a preko ostatak voća i posuti sa malo šećera.
 
-<span id="step-3"></span>**Korak 3.** Pećnicu zagrejati na 220 stepeni, staviti pleh sa testom i kada počne da se hvata korica,  smanjiti temperaturu na 180 stepeni. Peći dok se testo ne odvoji od stranica pleha.
+<span id="step-3"></span>**Korak 3.** Pećnicu zagrejati na 220 stepeni, staviti pleh sa testom i kada počne da se hvata korica, smanjiti temperaturu na 180 stepeni. Peći dok se testo ne odvoji od stranica pleha.
 
 <span id="step-4"></span>**Korak 4.** Pečen kolač, vreo, preliti sokom iz kompota. Tečnosti treba da bude oko pola litra. Ukoliko je nedovoljno soka, prokuvati malo vode sa malo šećera (po ukusu) i pomešati sa sokom iz kompota. Ovaj preliv bi trebalo pripremiti pre pravljenja kolača, da bi mogao da se ohladi.
 

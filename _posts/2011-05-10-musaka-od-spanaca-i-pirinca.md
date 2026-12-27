@@ -26,7 +26,7 @@ ingredients:
   - muskatni oraščić
   - ulje
 instructions:
-  - Spanać očistiti, oprati i obariti u malo ključale vode. Obaren spanać ocediti i sitno iseckati. Pirinač oprati i skuvati u posoljenoj vodi, ali da se ne prekuva. šargarepu oprati, očistiti i iseći na kockice.
+  - Spanać očistiti, oprati i obariti u malo ključale vode. Obaren spanać ocediti i sitno iseckati. Pirinač oprati i skuvati u posoljenoj vodi, ali da se ne prekuva. Šargarepu oprati, očistiti i iseći na kockice.
   - Isitnjen spanać i šargarepu sjediniti, posoliti, dodati biber i malo struganog muskatnog oraščića.
   - Na dno podmazane posude u kojoj će se musaka peći rasporediti sloj pirinča, zatim spanać sa šargarepom, a odozgo pirinač. Umutiti jaja sa pavlakom i preliti preko musake. Musaku staviti u pećnicu zagrejanu na 200 stepeni i peći oko 30 minuta.
 image: /wp-content/uploads/2011/05/musaka.od.spanaca.i.pirinca.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati i obariti u malo ključale vode. Obaren spanać ocediti i sitno iseckati. Pirinač oprati i skuvati u posoljenoj vodi, ali da se ne prekuva. šargarepu oprati, očistiti i iseći na kockice.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati i obariti u malo ključale vode. Obaren spanać ocediti i sitno iseckati. Pirinač oprati i skuvati u posoljenoj vodi, ali da se ne prekuva. Šargarepu oprati, očistiti i iseći na kockice.
 
 <span id="step-2"></span>**Korak 2.** Isitnjen spanać i šargarepu sjediniti, posoliti, dodati biber i malo struganog muskatnog oraščića.
 

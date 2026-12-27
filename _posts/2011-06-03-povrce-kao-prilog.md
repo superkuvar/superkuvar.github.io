@@ -27,7 +27,7 @@ ingredients:
   - prezle
   - ulje
 instructions:
-  - Obariti povrće u vodi kojoj je dodat suvi biljni začin i malo soli, dodajući redom svako naredno koje se kraće kuva. Boraniju bariti 25 minuta, a grašak i šargarepu oko 20 minuta. Karfiol bariti oko 5 minuta. šargarepu pre kuvanja iseći na štapiće.
+  - Obariti povrće u vodi kojoj je dodat suvi biljni začin i malo soli, dodajući redom svako naredno koje se kraće kuva. Boraniju bariti 25 minuta, a grašak i šargarepu oko 20 minuta. Karfiol bariti oko 5 minuta. Šargarepu pre kuvanja iseći na štapiće.
   - Kada je povrće obareno, ocediti ga i staviti na ulje da se kratko proprži, osim karfiola. Cvetiće karfiola umakati u umućena jaja, a zatim uvaljati u prezle i pržiti na vrelom ulju.
 image: /wp-content/uploads/2011/06/povrce.kao.prilog.hero.jpg
 og_image: /wp-content/uploads/2011/06/povrce.kao.prilog.og.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Obariti povrće u vodi kojoj je dodat suvi biljni začin i malo soli, dodajući redom svako naredno koje se kraće kuva. Boraniju bariti 25 minuta, a grašak i šargarepu oko 20 minuta. Karfiol bariti oko 5 minuta. šargarepu pre kuvanja iseći na štapiće.
+<span id="step-1"></span>**Korak 1.** Obariti povrće u vodi kojoj je dodat suvi biljni začin i malo soli, dodajući redom svako naredno koje se kraće kuva. Boraniju bariti 25 minuta, a grašak i šargarepu oko 20 minuta. Karfiol bariti oko 5 minuta. Šargarepu pre kuvanja iseći na štapiće.
 
 <span id="step-2"></span>**Korak 2.** Kada je povrće obareno, ocediti ga i staviti na ulje da se kratko proprži, osim karfiola. Cvetiće karfiola umakati u umućena jaja, a zatim uvaljati u prezle i pržiti na vrelom ulju.
 

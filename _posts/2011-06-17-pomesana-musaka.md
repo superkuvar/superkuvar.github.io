@@ -31,7 +31,7 @@ ingredients:
   - 4 dl mleka
   - ulje
 instructions:
-  - Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati meso i još malo pržiti. šargarepu i tikvice očistiti, izrendati, dodati šolju kuvanog pirinča, izmešati i staviti u fil sa mesom da se malo prodinsta. Po potrebi doliti malo tople vode. Posoliti, pobiberiti, dodati malo bosiljka i seckani peršun.
+  - Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati meso i još malo pržiti. Šargarepu i tikvice očistiti, izrendati, dodati šolju kuvanog pirinča, izmešati i staviti u fil sa mesom da se malo prodinsta. Po potrebi doliti malo tople vode. Posoliti, pobiberiti, dodati malo bosiljka i seckani peršun.
   - Masu izručiti u podmazan vatrostalni sud. Umutiti jaja sa mlekom, dodati kašičicu suvog biljnog začina i ovim preliti musaku. Musaku peći oko 30 minuta na 220 stepeni.
 image: /wp-content/uploads/2011/06/pomesana.musaka.hero.jpg
 og_image: /wp-content/uploads/2011/06/pomesana.musaka.og.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati meso i još malo pržiti. šargarepu i tikvice očistiti, izrendati, dodati šolju kuvanog pirinča, izmešati i staviti u fil sa mesom da se malo prodinsta. Po potrebi doliti malo tople vode. Posoliti, pobiberiti, dodati malo bosiljka i seckani peršun.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati meso i još malo pržiti. Šargarepu i tikvice očistiti, izrendati, dodati šolju kuvanog pirinča, izmešati i staviti u fil sa mesom da se malo prodinsta. Po potrebi doliti malo tople vode. Posoliti, pobiberiti, dodati malo bosiljka i seckani peršun.
 
 <span id="step-2"></span>**Korak 2.** Masu izručiti u podmazan vatrostalni sud. Umutiti jaja sa mlekom, dodati kašičicu suvog biljnog začina i ovim preliti musaku. Musaku peći oko 30 minuta na 220 stepeni.
 

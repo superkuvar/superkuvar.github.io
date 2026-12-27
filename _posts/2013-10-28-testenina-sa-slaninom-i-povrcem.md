@@ -33,7 +33,7 @@ instructions:
   - Plavi patlidžan oprati, oljuštiti, iseći na kockice, posoliti i ostaviti 20 minuta da odstoji. Nakon toga patlidžan ocediti od vode koju je pustio.
   - Na malo ulja propržiti sitno seckani crni luk, da bude staklast, a zatim dodati oceđen patlidžan, paradajz, oljušten i sitno isečen i izgnječen beli luk. Dinstati na laganoj vatri, dok povrće ne omekša i ne uvri tečnost. Pri kraju dinstanja posoliti i dodati malo bosiljka.
   - Posebno, na malo ulja propržiti slaninu isečenu na kockice, pomešati sa izdinstanim povrćem i dodati iseckani peršunov list.
-  - Skuvati školjkice prema uputstvu na ambalaži a zatim ocediti.  koljkice pomešati sa slaninom i izdinstanim povrćem. Odozgo posuti narendanim kačkavaljem. Poslužiti toplo.
+  - Skuvati školjkice prema uputstvu na ambalaži a zatim ocediti. koljkice pomešati sa slaninom i izdinstanim povrćem. Odozgo posuti narendanim kačkavaljem. Poslužiti toplo.
 image: /wp-content/uploads/2013/10/testenina.sa.slaninom.i.povrcem.hero.jpg
 og_image: /wp-content/uploads/2013/10/testenina.sa.slaninom.i.povrcem.og.jpg
 card_image: /wp-content/uploads/2013/10/testenina.sa.slaninom.i.povrcem.kartica.jpg
@@ -57,7 +57,7 @@ tags:
 
 <span id="step-3"></span>**Korak 3.** Posebno, na malo ulja propržiti slaninu isečenu na kockice, pomešati sa izdinstanim povrćem i dodati iseckani peršunov list.
 
-<span id="step-4"></span>**Korak 4.** Skuvati školjkice prema uputstvu na ambalaži a zatim ocediti.  koljkice pomešati sa slaninom i izdinstanim povrćem. Odozgo posuti narendanim kačkavaljem. Poslužiti toplo.
+<span id="step-4"></span>**Korak 4.** Skuvati školjkice prema uputstvu na ambalaži a zatim ocediti. koljkice pomešati sa slaninom i izdinstanim povrćem. Odozgo posuti narendanim kačkavaljem. Poslužiti toplo.
 
 ko voli pikantniji ukus, može na početku dinstanja u povrće sipati pola čaše belog vina.
 

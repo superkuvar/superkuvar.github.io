@@ -26,7 +26,7 @@ ingredients:
   - 2 kašike milerama
   - so
 instructions:
-  - Krastavce oprati, oljuštiti, iseckati i ostaviti da se ocede od vode koju su pustili. šargarepu oprati, oljuštiti, obariti u slanoj vodi i iseckati.
+  - Krastavce oprati, oljuštiti, iseckati i ostaviti da se ocede od vode koju su pustili. Šargarepu oprati, oljuštiti, obariti u slanoj vodi i iseckati.
   - U oceđene krastavce dodati obarenu šargarepu i iseckan beli luk, posoliti, sipati kiselo mleko, mileram i sve dobro promešati.
 image: /wp-content/uploads/2012/06/salata.od.krastavaca.i.sargarepe.hero.jpg
 og_image: /wp-content/uploads/2012/06/salata.od.krastavaca.i.sargarepe.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Krastavce oprati, oljuštiti, iseckati i ostaviti da se ocede od vode koju su pustili. šargarepu oprati, oljuštiti, obariti u slanoj vodi i iseckati.
+<span id="step-1"></span>**Korak 1.** Krastavce oprati, oljuštiti, iseckati i ostaviti da se ocede od vode koju su pustili. Šargarepu oprati, oljuštiti, obariti u slanoj vodi i iseckati.
 
 <span id="step-2"></span>**Korak 2.** U oceđene krastavce dodati obarenu šargarepu i iseckan beli luk, posoliti, sipati kiselo mleko, mileram i sve dobro promešati.
 

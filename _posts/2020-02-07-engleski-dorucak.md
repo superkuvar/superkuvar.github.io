@@ -46,8 +46,8 @@ Iako Englezima kulinarstvo nije jača strana, jer čak i kuvanje povrća predsta
 
 Prema mišljenju stručnjaka, engleski doručak ispunjava sva tri pravila dobrog doručka – raznovrstan je, sve namirnice su sveže i sve je toplo servirano.
 
-Poslednja reč o doručku je tišina. To je jedini obrok za vreme kog bi razgovore trebalo obeshrabriti. Zato valjda i nije čudo što je Oskar Vajld jednom rekao da su “samo dosadni ljudi dobri za doručkom”.
+Poslednja reč o doručku je tišina. To je jedini obrok za vreme kog bi razgovore trebalo obeshrabriti. Zato valjda i nije čudo što je Oskar Vajld jednom rekao da su „samo dosadni ljudi dobri za doručkom“.
 
-Više o regionalnoj koferenciji “Food Talk 2013” pročitajte OVDE.
+Više o regionalnoj koferenciji „Food Talk 2013“ pročitajte OVDE.
 
 Toplo serviran engleski doručak odlično dođe kao izdašan početak dana, a raznovrsnost namirnica čini ga kompletnim obrokom i kad nema vremena za dugi ručak.

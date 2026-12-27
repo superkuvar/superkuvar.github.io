@@ -50,6 +50,6 @@ tags:
 
 Poslužiti za doručak ili večeru uz jogurt ili kiselo mleko, a može se poslužiti i kao predjelo.
 
-**Napomena**:   kore se mogu ređati po četiri, jedna na drugu, premazati nadevom i uvijati kao štrudla.
+**Napomena**: kore se mogu ređati po četiri, jedna na drugu, premazati nadevom i uvijati kao štrudla.
 
 Ukoliko želite da pita ima hrskavu koricu, ne treba je nakon pečenja prskati vodom. Klasična je domaća pita za porodični sto, lagana za pripremu i puna zelja i sira.

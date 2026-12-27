@@ -28,7 +28,7 @@ ingredients:
   - ulje
 instructions:
   - Pirinač oprati, obariti u posoljenoj vodi kojoj je dodato nekoliko kapi limuna, a zatim ocediti. Sačuvati vodu u kojoj se pirinač kuvao.
-  - Praziluk očistiti i sitno iseckati. šargarepu oprati, oljuštiti i narendati.
+  - Praziluk očistiti i sitno iseckati. Šargarepu oprati, oljuštiti i narendati.
   - Na zagrejanom ulju zajednsuvo grožđe, limuno propržiti praziluk i šargarepu, da omekšaju.
   - U proprženo povrće dodati oprano suvo grožđe, so, suvi biljni začin, korijander i oceđen pirinač. Izmešati, sipati malo vode u kojoj se pirinač kuvao i na tihoj vatri kuvati još pet-šest minuta. Gotovo jelo posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2013/03/pirinac.sa.prazilukom.i.suvim.grozdjem.hero.jpg
@@ -47,7 +47,7 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Pirinač oprati, obariti u posoljenoj vodi kojoj je dodato nekoliko kapi limuna, a zatim ocediti. Sačuvati vodu u kojoj se pirinač kuvao.
 
-<span id="step-2"></span>**Korak 2.** Praziluk očistiti i sitno iseckati. šargarepu oprati, oljuštiti i narendati.
+<span id="step-2"></span>**Korak 2.** Praziluk očistiti i sitno iseckati. Šargarepu oprati, oljuštiti i narendati.
 
 <span id="step-3"></span>**Korak 3.** Na zagrejanom ulju zajednsuvo grožđe, limuno propržiti praziluk i šargarepu, da omekšaju.
 

@@ -52,4 +52,4 @@ tags:
 
 <span id="step-5"></span>**Korak 5.** Na maslacu ili margarinu propržiti prezle, pa dodati valjuške.
 
-Valjušci se mogu služiti sa kiselom pavlakom ili mileramom, struganim sirom,   šećerom. Topli su najbolji odmah posle provaljavanja u prezle, kao prilog uz meso ili lagan samostalan obrok.
+Valjušci se mogu služiti sa kiselom pavlakom ili mileramom, struganim sirom ili šećerom. Topli su najbolji odmah posle provaljavanja u prezle, kao prilog uz meso ili lagan samostalan obrok.

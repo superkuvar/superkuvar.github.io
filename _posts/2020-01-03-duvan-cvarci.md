@@ -21,7 +21,7 @@ ingredients:
   - so
 instructions:
   - Salo i slaninu iseći na manje komade, staviti u veliku posudu, dodati 2-3 litra vode i kuvati uz stalno mešanje drvenom varjačom sve dok komadići sala ne počnu da žute. Tada posudu skloniti s vatre i procediti masnoću kroz čisto gusto belo platno.
-  - Čvarke vratiti u istu posudu, još malo propržiti da dobiju tamniju boju, zatim procediti kroz isto platno. Učvrstiti krajeve platna i uvrtati da se čvarci što bolje ocede, pri tome druga osoba treba da pritiska „zavežljaj” sa čvarcima sa dve drvene daščice sa jedne i druge strane.
+  - Čvarke vratiti u istu posudu, još malo propržiti da dobiju tamniju boju, zatim procediti kroz isto platno. Učvrstiti krajeve platna i uvrtati da se čvarci što bolje ocede, pri tome druga osoba treba da pritiska „zavežljaj“ sa čvarcima sa dve drvene daščice sa jedne i druge strane.
   - Cediti dok se i poslednja kap ne ocedi. Zatim odviti krajeve platna i istresti čvarke u posudu u kojoj se topila mast, po ukusu posoliti i protrljati ih rukama da se izjednače i izdrobe.
 image: /wp-content/uploads/2020/duvan.cvarci.hero.jpg
 og_image: /wp-content/uploads/2020/duvan.cvarci.og.jpg
@@ -35,7 +35,7 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Salo i slaninu iseći na manje komade, staviti u veliku posudu, dodati 2-3 litra vode i kuvati uz stalno mešanje drvenom varjačom sve dok komadići sala ne počnu da žute. Tada posudu skloniti s vatre i procediti masnoću kroz čisto gusto belo platno.
 
-<span id="step-2"></span>**Korak 2.** Čvarke vratiti u istu posudu, još malo propržiti da dobiju tamniju boju, zatim procediti kroz isto platno. Učvrstiti krajeve platna i uvrtati da se čvarci što bolje ocede, pri tome druga osoba treba da pritiska „zavežljaj” sa čvarcima sa dve drvene daščice sa jedne i druge strane.
+<span id="step-2"></span>**Korak 2.** Čvarke vratiti u istu posudu, još malo propržiti da dobiju tamniju boju, zatim procediti kroz isto platno. Učvrstiti krajeve platna i uvrtati da se čvarci što bolje ocede, pri tome druga osoba treba da pritiska „zavežljaj“ sa čvarcima sa dve drvene daščice sa jedne i druge strane.
 
 <span id="step-3"></span>**Korak 3.** Cediti dok se i poslednja kap ne ocedi. Zatim odviti krajeve platna i istresti čvarke u posudu u kojoj se topila mast, po ukusu posoliti i protrljati ih rukama da se izjednače i izdrobe.
 

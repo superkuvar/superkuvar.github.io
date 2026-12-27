@@ -27,7 +27,7 @@ ingredients:
   - 250 grama belog sitnog sira
   - čaša kisele pavlake
 instructions:
-  - U šerpu sipati vodu, ulje i pola kašičice soli  i staviti na štednjak. Kada provri, umešati brašno. Skloniti sa vatre i dobro ujednačiti, da nema grudvica.
+  - U šerpu sipati vodu, ulje i pola kašičice soli i staviti na štednjak. Kada provri, umešati brašno. Skloniti sa vatre i dobro ujednačiti, da nema grudvica.
   - Kada se brašno ohladi dodati jaja, jedno po jedno i dobro izmešati. Zatim u testo dodati sitno seckan spanać i malo narendanog muskatnog oraščića.
   - Masu lagano izmešati, sipati u četvrtasti pleh prekriven papirom za pečenje i rastanjiti. Peći na 230 stepeni petnaestak minuta. Pečenu koru izručiti na vlažnu platnenu salvetu i uviti u rolat.
   - Ohlađen rolat skloniti sa salvete, premazati ga pavlakom pomešanom sa sirom i ponovo urolati.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** U šerpu sipati vodu, ulje i pola kašičice soli  i staviti na štednjak. Kada provri, umešati brašno. Skloniti sa vatre i dobro ujednačiti, da nema grudvica.
+<span id="step-1"></span>**Korak 1.** U šerpu sipati vodu, ulje i pola kašičice soli i staviti na štednjak. Kada provri, umešati brašno. Skloniti sa vatre i dobro ujednačiti, da nema grudvica.
 
 <span id="step-2"></span>**Korak 2.** Kada se brašno ohladi dodati jaja, jedno po jedno i dobro izmešati. Zatim u testo dodati sitno seckan spanać i malo narendanog muskatnog oraščića.
 

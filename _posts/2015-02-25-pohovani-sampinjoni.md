@@ -45,4 +45,4 @@ tags:
 
 <span id="step-3"></span>**Korak 3.** Kada su šampinjoni gotovi vaditi ih rešetkastom kašikom i stavljati na papirni ubrus da se ocede od masnoće.
 
-Pohovani šampinjoni mogu biti predjelo, a mogu se poslužiti i kao jelo sa barenim pirinčem, uz kiselu pavlaku, majonez ili salatu od povrća. šampinjoni se mogu uvaljati umesto u prezlu u susam. Najbolje su odmah posle prženja, dok su još topli i hrskavi.
+Pohovani šampinjoni mogu biti predjelo, a mogu se poslužiti i kao jelo sa barenim pirinčem, uz kiselu pavlaku, majonez ili salatu od povrća. Šampinjoni se mogu uvaljati umesto u prezlu u susam. Najbolje su odmah posle prženja, dok su još topli i hrskavi.

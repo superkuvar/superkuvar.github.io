@@ -56,4 +56,4 @@ tags:
 
 <span id="step-3"></span>**Korak 3.** Po ukusu posoliti, pobiberiti i dodati malo seckanog peršunovog lista. Sve dobro izmešati i sipati u staklenu činiju.
 
-Salatu poslužiti uz pire krompir ili bareni pirinač. kada spremate juneću supu, možete da iskoristite kuvano meso za pripremu ove jednostavne i ukusne salate. Ponekad je spremam i od kuvanog pilećeg belog mesa. Kremasta i zasitna, lako se sprema od ostataka mesa i savršeno ide uz domaći ručak.
+Salatu poslužiti uz pire krompir ili bareni pirinač. Kada spremate juneću supu, možete da iskoristite kuvano meso za pripremu ove jednostavne i ukusne salate. Ponekad je spremam i od kuvanog pilećeg belog mesa. Kremasta i zasitna, lako se sprema od ostataka mesa i savršeno ide uz domaći ručak.

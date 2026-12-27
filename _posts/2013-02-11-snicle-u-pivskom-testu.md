@@ -45,4 +45,4 @@ tags:
 
 <span id="step-3"></span>**Korak 3.** Šnicle umakati u pripremljeno testo i pržiti na umereno zagrejanoj masnoći, dok ne porumene. Svaku šniclu okrenuti i na drugu stranu pa i nju ispržiti.
 
-Služiti uz bareni pirinač, testeninu, restovani ili pire krompir i salatu. na ovaj način mogu se pripremiti i šnicle od belog pilećeg ili ćurećeg mesa. Hrskava pivska kora dobro drži sočnost mesa, pa jelo ostaje puno ukusa i kad se ohladi.
+Služiti uz bareni pirinač, testeninu, restovani ili pire krompir i salatu. Na ovaj način mogu se pripremiti i šnicle od belog pilećeg ili ćurećeg mesa. Hrskava pivska kora dobro drži sočnost mesa, pa jelo ostaje puno ukusa i kad se ohladi.

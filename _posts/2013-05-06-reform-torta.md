@@ -63,7 +63,7 @@ tags:
 
 Reform tortu ostavite da odstoji na hladnom mestu nekoliko sati pre sečenja. Fil treba da bude glatak i penast pre nego što krene filovanje.
 
-**Napomena**:   ukoliko se prilikom filovanja krem zgusne, pa ne može lako da se premaže preko korica, staviti ga kratko iznad posude sa vrelom vodom na kojoj su se prethodno kuvala žumanca.
+**Napomena**: ukoliko se prilikom filovanja krem zgusne, pa ne može lako da se premaže preko korica, staviti ga kratko iznad posude sa vrelom vodom na kojoj su se prethodno kuvala žumanca.
 
 Kore za reform tortu mogu biti i okrugle, tada ih peći na poleđini podmazane šerpe ili manje tepsije.
 

@@ -55,4 +55,4 @@ tags:
 
 <span id="step-4"></span>**Korak 4.** Gotovu pitu prekriti platnenom salvetom i ostaviti da se ohladi. Iseći na šire parčiće i posuti šećerom u prahu pomešanim sa vanilin šećerom.
 
-**Napomena**:   izrendane jabuke malo ocediti rukama, pa onda dodati ostale sastojke.
+**Napomena**: izrendane jabuke malo ocediti rukama, pa onda dodati ostale sastojke.

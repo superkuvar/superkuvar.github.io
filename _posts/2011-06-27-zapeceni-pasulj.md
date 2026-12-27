@@ -29,9 +29,9 @@ ingredients:
   - ulje
 instructions:
   - Potopiti pasulj u hladnu vodu i ostaviti da prenoći. Sutradan ga ocediti, naliti vodom i staviti da se kuva. Kada pasulj provri ocediti ga, naliti novom vodom, dodati lovorov list i kašiku ulja i kuvati na umerenoj temperaturi. Po potrebi dolivati po malo tople vode.
-  - U napola skuvan pasulj dodati  cele suve paprike, pa nastaviti sa kuvanjem, dok ne omekša.
-  - Šargarepu i crni luk očistiti. šargarepu izrendati a crni luk iseckati na rebarca. Luk prodinstati na ulju, uz dolivanje po malo tople vode. Dodati narendanu šargarepu, iseckan beli luk, so, crvenu mlevenu papriku i biber i kratko propržiti.
-  - Izmešati oceđen skuvan pasulj i ispržen luk, sipati u nauljenu posudu za pečenje i naliti vodom u kojoj se pasulj kuvao, da ogrezne. Odozgo preliti  uljem. Jelo peći u prethodno zagrejanoj pećnici, na umerenoj temperaturi, dok voda ne uvri i napravi se rumena korica.
+  - U napola skuvan pasulj dodati cele suve paprike, pa nastaviti sa kuvanjem, dok ne omekša.
+  - Šargarepu i crni luk očistiti. Šargarepu izrendati a crni luk iseckati na rebarca. Luk prodinstati na ulju, uz dolivanje po malo tople vode. Dodati narendanu šargarepu, iseckan beli luk, so, crvenu mlevenu papriku i biber i kratko propržiti.
+  - Izmešati oceđen skuvan pasulj i ispržen luk, sipati u nauljenu posudu za pečenje i naliti vodom u kojoj se pasulj kuvao, da ogrezne. Odozgo preliti uljem. Jelo peći u prethodno zagrejanoj pećnici, na umerenoj temperaturi, dok voda ne uvri i napravi se rumena korica.
 image: /wp-content/uploads/2011/06/zapeceni.pasulj.hero.jpg
 og_image: /wp-content/uploads/2011/06/zapeceni.pasulj.og.jpg
 card_image: /wp-content/uploads/2011/06/zapeceni.pasulj.kartica.jpg
@@ -49,10 +49,10 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Potopiti pasulj u hladnu vodu i ostaviti da prenoći. Sutradan ga ocediti, naliti vodom i staviti da se kuva. Kada pasulj provri ocediti ga, naliti novom vodom, dodati lovorov list i kašiku ulja i kuvati na umerenoj temperaturi. Po potrebi dolivati po malo tople vode.
 
-<span id="step-2"></span>**Korak 2.** U napola skuvan pasulj dodati  cele suve paprike, pa nastaviti sa kuvanjem, dok ne omekša.
+<span id="step-2"></span>**Korak 2.** U napola skuvan pasulj dodati cele suve paprike, pa nastaviti sa kuvanjem, dok ne omekša.
 
-<span id="step-3"></span>**Korak 3.** Šargarepu i crni luk očistiti. šargarepu izrendati a crni luk iseckati na rebarca. Luk prodinstati na ulju, uz dolivanje po malo tople vode. Dodati narendanu šargarepu, iseckan beli luk, so, crvenu mlevenu papriku i biber i kratko propržiti.
+<span id="step-3"></span>**Korak 3.** Šargarepu i crni luk očistiti. Šargarepu izrendati a crni luk iseckati na rebarca. Luk prodinstati na ulju, uz dolivanje po malo tople vode. Dodati narendanu šargarepu, iseckan beli luk, so, crvenu mlevenu papriku i biber i kratko propržiti.
 
-<span id="step-4"></span>**Korak 4.** Izmešati oceđen skuvan pasulj i ispržen luk, sipati u nauljenu posudu za pečenje i naliti vodom u kojoj se pasulj kuvao, da ogrezne. Odozgo preliti  uljem. Jelo peći u prethodno zagrejanoj pećnici, na umerenoj temperaturi, dok voda ne uvri i napravi se rumena korica.
+<span id="step-4"></span>**Korak 4.** Izmešati oceđen skuvan pasulj i ispržen luk, sipati u nauljenu posudu za pečenje i naliti vodom u kojoj se pasulj kuvao, da ogrezne. Odozgo preliti uljem. Jelo peći u prethodno zagrejanoj pećnici, na umerenoj temperaturi, dok voda ne uvri i napravi se rumena korica.
 
 **Napomena:** ko voli pikantniji ukus, u pasulj može dodati crvenu ljutu papriku. Zapečeni pasulj najbolje se poslužuje topao, kao zasitan porodični ručak ili večera, uz domaći hleb ili kiseli salat.

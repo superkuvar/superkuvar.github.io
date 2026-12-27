@@ -57,4 +57,4 @@ tags:
 
 <span id="step-5"></span>**Korak 5.** Kiflice ređati u podmazan pleh i staviti u pećnicu zagrejanu na 200 stepeni. Peći oko 20 minuta, dok kiflice ne porumene.
 
-Slane kiflice, ukoliko napravite veću količinu, mogu se zamrznuti, a pre   služenja treba ih malo podgrejati u toploj pećnici. Odlične su tople iz pećnice, uz jogurt ili kao užina za celu porodicu.
+Slane kiflice, ukoliko napravite veću količinu, mogu se zamrznuti, a pre služenja treba ih malo podgrejati u toploj pećnici. Odlične su tople iz pećnice, uz jogurt ili kao užina za celu porodicu.

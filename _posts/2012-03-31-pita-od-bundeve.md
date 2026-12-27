@@ -51,4 +51,4 @@ tags:
 
 ![Korak 3 — pita od bundeve](/wp-content/uploads/2012/03/pita.od.bundeve.korak3.jpg)
 
-**Napomena**:   bundeva se prethodno može prodinstati sa 2-3 kašike ulja, da omekša, pa joj dodati šećer i suvo grožđe. Ukoliko je bundeva slatka, treba staviti manju količinu šećera.
+**Napomena**: bundeva se prethodno može prodinstati sa 2-3 kašike ulja, da omekša, pa joj dodati šećer i suvo grožđe. Ukoliko je bundeva slatka, treba staviti manju količinu šećera.

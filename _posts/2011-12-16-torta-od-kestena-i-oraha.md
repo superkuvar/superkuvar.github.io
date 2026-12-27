@@ -62,4 +62,4 @@ tags:
 
 Tortu od kestena i oraha poslužite dobro ohladjenu, isečenu na uže parčiće. Glazura treba da bude glatka i sjajna pre nego što prelijete tortu.
 
-**Napomena**:   Ova torta može se napraviti i u posnoj varijanti. Umesto maslaca koristiti margarin, posnu čokoladu i vodu.
+**Napomena**: Ova torta može se napraviti i u posnoj varijanti. Umesto maslaca koristiti margarin, posnu čokoladu i vodu.

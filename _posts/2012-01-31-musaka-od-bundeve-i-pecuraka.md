@@ -26,7 +26,7 @@ ingredients:
   - 1 jaje
 instructions:
   - Bundevu oljuštiti, oprati i izrendati na krupno rende. Praziluk i pečurke očistiti i oprati. Praziluk iseći na kolutove, a šampinjone na listiće.
-  - U tiganju, na malo ulja, kratko propržiti isitnjeni praziluk.  Dodati pečurke, pa dinstati na umerenoj temperaturi tridesetak minuta. Po potrebi dolivati po malo tople vode. Pri kraju dinstanja, pečurke i praziluk posoliti po ukusu, dodati malo origana i seckani peršunov list.
+  - U tiganju, na malo ulja, kratko propržiti isitnjeni praziluk. Dodati pečurke, pa dinstati na umerenoj temperaturi tridesetak minuta. Po potrebi dolivati po malo tople vode. Pri kraju dinstanja, pečurke i praziluk posoliti po ukusu, dodati malo origana i seckani peršunov list.
   - Posudu za pečenje podmazati uljem, pa sipati sloj narendane bundeve. Preko nje rasporediti sloj dinstanih pečuraka sa prazilukom, pa sloj bundeve, i tako redom dok se ne utroši sav materijal. U poslednjem sloju treba da bude bundeva.
   - Pripremljenu musaku staviti u zagrejanu pećnicu. Peći na umerenoj temperaturi oko 40 minuta. Pred kraj pečenja musaku preliti mileramom u kome je razmućeno jaje i dodato malo suvog biljnog začina. Vratiti u pećnicu da se zapeče.
 image: /wp-content/uploads/2012/01/musaka.od.bundeve.i.pecuraka.hero.jpg
@@ -44,7 +44,7 @@ tags:
 
 <span id="step-1"></span>**Korak 1.** Bundevu oljuštiti, oprati i izrendati na krupno rende. Praziluk i pečurke očistiti i oprati. Praziluk iseći na kolutove, a šampinjone na listiće.
 
-<span id="step-2"></span>**Korak 2.** U tiganju, na malo ulja, kratko propržiti isitnjeni praziluk.  Dodati pečurke, pa dinstati na umerenoj temperaturi tridesetak minuta. Po potrebi dolivati po malo tople vode. Pri kraju dinstanja, pečurke i praziluk posoliti po ukusu, dodati malo origana i seckani peršunov list.
+<span id="step-2"></span>**Korak 2.** U tiganju, na malo ulja, kratko propržiti isitnjeni praziluk. Dodati pečurke, pa dinstati na umerenoj temperaturi tridesetak minuta. Po potrebi dolivati po malo tople vode. Pri kraju dinstanja, pečurke i praziluk posoliti po ukusu, dodati malo origana i seckani peršunov list.
 
 <span id="step-3"></span>**Korak 3.** Posudu za pečenje podmazati uljem, pa sipati sloj narendane bundeve. Preko nje rasporediti sloj dinstanih pečuraka sa prazilukom, pa sloj bundeve, i tako redom dok se ne utroši sav materijal. U poslednjem sloju treba da bude bundeva.
 

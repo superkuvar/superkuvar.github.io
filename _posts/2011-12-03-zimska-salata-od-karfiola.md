@@ -25,7 +25,7 @@ ingredients:
   - nekoliko listova lovora
   - biber u zrnu
 instructions:
-  - Karfiol očistiti, oprati i izdeliti na cvetiće. U sud sipati vodu i staviti na štednjak da proključa, dodati malo soka od limuna, pa spustiti karfiol. Kada se upola skuva izvaditi ga iz ključale vode i odmah staviti u hladnu. U hladnoj vodi treba da odstoji oko tri minuta,  a zatim ga ocediti, poređati u tegle i preliti presolcem.
+  - Karfiol očistiti, oprati i izdeliti na cvetiće. U sud sipati vodu i staviti na štednjak da proključa, dodati malo soka od limuna, pa spustiti karfiol. Kada se upola skuva izvaditi ga iz ključale vode i odmah staviti u hladnu. U hladnoj vodi treba da odstoji oko tri minuta, a zatim ga ocediti, poređati u tegle i preliti presolcem.
   - "Presolac pripremiti na sledeći način: tri litra prokuvane i rashlađene vode, sirćetnu esecniju, so, šećer, lovorov list i malo bibera u zrnu zajedno prokuvati. Ohlađenim presolcem preliti karfiol u teglama, da ogrezne. Tegle sa salatom dobro zatvoriti."
 image: /wp-content/uploads/2011/12/zimska.salata.od.karfiola.hero.jpg
 og_image: /wp-content/uploads/2011/12/zimska.salata.od.karfiola.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati i izdeliti na cvetiće. U sud sipati vodu i staviti na štednjak da proključa, dodati malo soka od limuna, pa spustiti karfiol. Kada se upola skuva izvaditi ga iz ključale vode i odmah staviti u hladnu. U hladnoj vodi treba da odstoji oko tri minuta,  a zatim ga ocediti, poređati u tegle i preliti presolcem.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati i izdeliti na cvetiće. U sud sipati vodu i staviti na štednjak da proključa, dodati malo soka od limuna, pa spustiti karfiol. Kada se upola skuva izvaditi ga iz ključale vode i odmah staviti u hladnu. U hladnoj vodi treba da odstoji oko tri minuta, a zatim ga ocediti, poređati u tegle i preliti presolcem.
 
 <span id="step-2"></span>**Korak 2.** Presolac pripremiti na sledeći način: tri litra prokuvane i rashlađene vode, sirćetnu esecniju, so, šećer, lovorov list i malo bibera u zrnu zajedno prokuvati. Ohlađenim presolcem preliti karfiol u teglama, da ogrezne. Tegle sa salatom dobro zatvoriti.
 

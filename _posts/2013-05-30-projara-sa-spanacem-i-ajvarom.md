@@ -55,4 +55,4 @@ tags:
 
 ![Korak 3 — projara sa spanaćem i ajvarom](/wp-content/uploads/2013/05/projara.sa.spanacem.i.ajvarom.korak3.jpg)
 
-**Napomena**:   projara je ukusnija ako se testo sipa u veći pleh, da bude tanja.
+**Napomena**: projara je ukusnija ako se testo sipa u veći pleh, da bude tanja.

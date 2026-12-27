@@ -1,6 +1,6 @@
 ---
 id: 4611
-title: 'SLATKO OD  STRUGANIH DUNJA'
+title: 'SLATKO OD STRUGANIH DUNJA'
 date: 2012-11-05T07:10:01+00:00
 author: mila
 layout: post
