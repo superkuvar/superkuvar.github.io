@@ -1,6 +1,6 @@
 ---
 id: 3620
-title: TIKVICE PUNjENE SIROM
+title: TIKVICE PUNJENE SIROM
 date: 2012-06-27T07:38:10+00:00
 author: mila
 layout: post
@@ -24,7 +24,7 @@ ingredients:
   - ulje
   - 50 grama margarina
 instructions:
-  - tikvice oprati i oljuštiti. Svaku preseći uzduž na pola i izdubiti. Sir izmešati sa žumancima, posoliti, dodati iseckanu mirođiju i dve kašike ulja.
+  - Tikvice oprati i oljuštiti. Svaku preseći uzduž na pola i izdubiti. Sir izmešati sa žumancima, posoliti, dodati iseckanu mirođiju i dve kašike ulja.
   - Belanca umutiti u čvrst sneg, pa dodati u sir. Lagano izmešati, pa ovom masom napuniti polovine tikvica i odozgo staviti po komadić margarina.
   - Napunjene tikvice poređati u podmazanu posudu, staviti u pećnicu zagrejanu na 180 stepeni i peći 30 minuta.
 image: /wp-content/uploads/2012/tikvice.punjene.sirom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati i oljuštiti. Svaku preseći uzduž na pola i izdubiti. Sir izmešati sa žumancima, posoliti, dodati iseckanu mirođiju i dve kašike ulja.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati i oljuštiti. Svaku preseći uzduž na pola i izdubiti. Sir izmešati sa žumancima, posoliti, dodati iseckanu mirođiju i dve kašike ulja.
 
 <span id="step-2"></span>**Korak 2.** Belanca umutiti u čvrst sneg, pa dodati u sir. Lagano izmešati, pa ovom masom napuniti polovine tikvica i odozgo staviti po komadić margarina.
 

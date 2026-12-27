@@ -29,7 +29,7 @@ ingredients:
   - 5 kašika jake crne kafe
   - komadić maslaca
 instructions:
-  - u posudu za mešenje sipati brašno i dodati maslac izdrobljen na komadiće i dobro ga utrljati sa brašnom.
+  - U posudu za mešenje sipati brašno i dodati maslac izdrobljen na komadiće i dobro ga utrljati sa brašnom.
   - Zatim dodati žumanca, šećer i belo vino.
   - Prvi deo testa rastanjiti oklagijom u koru, da odgovara veličini pleha u kome će se kolač peći.
   - Rastanjenu koru staviti u podmazan pleh i premazati tankim slojem marmelade.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mešenje sipati brašno i dodati maslac izdrobljen na komadiće i dobro ga utrljati sa brašnom.
+<span id="step-1"></span>**Korak 1.** U posudu za mešenje sipati brašno i dodati maslac izdrobljen na komadiće i dobro ga utrljati sa brašnom.
 
 <span id="step-2"></span>**Korak 2.** Zatim dodati žumanca, šećer i belo vino.
 

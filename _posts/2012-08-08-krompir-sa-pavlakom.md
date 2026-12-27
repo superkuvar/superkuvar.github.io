@@ -25,7 +25,7 @@ ingredients:
   - 2 dl kisele pavlake
   - ulje
 instructions:
-  - krompir oprati, oljuštiti, iseći na kriške i skuvati u posoljenoj vodi, ali paziti da se ne prekuva. Zatim ga ocediti.
+  - Krompir oprati, oljuštiti, iseći na kriške i skuvati u posoljenoj vodi, ali paziti da se ne prekuva. Zatim ga ocediti.
   - Na ulju propržiti iseckan crni luk, da postane staklast. Skloniti ga sa vatre, pa dodati krompir, iseckan peršunov list i kiselu pavlaku. Izmešati lagano, da se kriške krompira ne izlome.
 image: /wp-content/uploads/2012/08/krompir.sa.pavlakom.hero.jpg
 og_image: /wp-content/uploads/2012/08/krompir.sa.pavlakom.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti, iseći na kriške i skuvati u posoljenoj vodi, ali paziti da se ne prekuva. Zatim ga ocediti.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti, iseći na kriške i skuvati u posoljenoj vodi, ali paziti da se ne prekuva. Zatim ga ocediti.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti iseckan crni luk, da postane staklast. Skloniti ga sa vatre, pa dodati krompir, iseckan peršunov list i kiselu pavlaku. Izmešati lagano, da se kriške krompira ne izlome.
 

@@ -20,7 +20,7 @@ ingredients:
   - med (500 grama)
   - šećer (400 g)
 instructions:
-  - kafu samleti, staviti u šerpu i preliti litrom vode.
+  - Kafu samleti, staviti u šerpu i preliti litrom vode.
   - Zakuvati kafu i kuvati je dok ne ispari pola litra vode.
   - Proceđenu kafu sipati u veći sud, pa dodati med i šećer.
   - Kafu, med i šećer kuvati na umerenoj temperaturi dok se ne dobije potrebna gustina.
@@ -34,7 +34,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kafu samleti, staviti u šerpu i preliti litrom vode.
+<span id="step-1"></span>**Korak 1.** Kafu samleti, staviti u šerpu i preliti litrom vode.
 
 <span id="step-2"></span>**Korak 2.** Zakuvati kafu i kuvati je dok ne ispari pola litra vode.
 

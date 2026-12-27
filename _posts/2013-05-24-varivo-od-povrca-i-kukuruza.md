@@ -33,7 +33,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - praziluk oprati, očistiti, sitno iscekati i propržiti na ulju, da omekša. Povrće oprati, očistiti, pa isitniti: krompir na kocke, šargarepu i papriku na kolutove, a paradajz narendati.
+  - "Praziluk oprati, očistiti, sitno iscekati i propržiti na ulju, da omekša. Povrće oprati, očistiti, pa isitniti: krompir na kocke, šargarepu i papriku na kolutove, a paradajz narendati."
   - Isitnjeno povrće dodati u propržen praziluk, sipati šolju tople vode i dinstati. Povremeno promešati i po potrebi dolivati po malo tople vode. Varivo posoliti, dodati suvi biljni začin, biber, origano i nekoliko kolutova ljute papričice.
   - Kada je povrće omekšalo, dodati kuvan kukuruz šećerac, promešati i dinstati još desetak minuta, da varivo bude gusto.
   - Gotovo varivo posuti seckanim peršunovim listom.
@@ -54,7 +54,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk oprati, očistiti, sitno iscekati i propržiti na ulju, da omekša. Povrće oprati, očistiti, pa isitniti: krompir na kocke, šargarepu i papriku na kolutove, a paradajz narendati.
+<span id="step-1"></span>**Korak 1.** Praziluk oprati, očistiti, sitno iscekati i propržiti na ulju, da omekša. Povrće oprati, očistiti, pa isitniti: krompir na kocke, šargarepu i papriku na kolutove, a paradajz narendati.
 
 <span id="step-2"></span>**Korak 2.** Isitnjeno povrće dodati u propržen praziluk, sipati šolju tople vode i dinstati. Povremeno promešati i po potrebi dolivati po malo tople vode. Varivo posoliti, dodati suvi biljni začin, biber, origano i nekoliko kolutova ljute papričice.
 

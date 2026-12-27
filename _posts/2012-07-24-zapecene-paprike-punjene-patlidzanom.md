@@ -1,6 +1,6 @@
 ---
 id: 3804
-title: ZAPEČENE PAPRIKE PUNjENE PATLIDžANOM
+title: ZAPEČENE PAPRIKE PUNJENE PATLIDŽANOM
 date: 2012-07-24T14:06:00+00:00
 author: mila
 layout: post
@@ -29,7 +29,7 @@ ingredients:
   - suvi biljni začin
   - ulje
 instructions:
-  - plavi patlidžan oprati, oljuštiti i obariti u malo posoljenoj vodi, a zatim ga staviti u cediljku da se ocedi od suvišne vode.
+  - Plavi patlidžan oprati, oljuštiti i obariti u malo posoljenoj vodi, a zatim ga staviti u cediljku da se ocedi od suvišne vode.
   - Pirinač oprati i takođe obariti, vodeći računa da se ne raskuva.
   - Na malo ulja propržiti sitno seckani crni luk, dodati pirinač i patlidžan isečen na kockice. Posoliti, dodati suvi biljni začin, biber, crvenu mlevenu papriku i origano. Masu dobro izmešati.
   - Paprike oprati, očistiti od semena, napuniti pripremljenim nadevom i svaku zatvoriti kolutom paradajza ili krompira.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti i obariti u malo posoljenoj vodi, a zatim ga staviti u cediljku da se ocedi od suvišne vode.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti i obariti u malo posoljenoj vodi, a zatim ga staviti u cediljku da se ocedi od suvišne vode.
 
 <span id="step-2"></span>**Korak 2.** Pirinač oprati i takođe obariti, vodeći računa da se ne raskuva.
 

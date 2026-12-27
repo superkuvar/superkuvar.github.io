@@ -24,7 +24,7 @@ ingredients:
   - kašika brašna
   - seckani peršunov list
 instructions:
-  - kelerabu očistiti, oprati, iseći na komade ili štapiće i dinstati na ulju. Prilikom dinstanja, umesto vode, u kelerabu dolivati mleko.
+  - Kelerabu očistiti, oprati, iseći na komade ili štapiće i dinstati na ulju. Prilikom dinstanja, umesto vode, u kelerabu dolivati mleko.
   - Kada keleraba omekša, posoliti je, pobiberiti, dodati brašno razmućeno u malo mleka i dinstati još nekoliko minuta.
   - Gotovo jelo posuti seckanim peršunovim listom i poslužiti uz pečeno-dinstano meso ili ribu.
 image: /wp-content/uploads/2012/11/keleraba.u.mleku.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelerabu očistiti, oprati, iseći na komade ili štapiće i dinstati na ulju. Prilikom dinstanja, umesto vode, u kelerabu dolivati mleko.
+<span id="step-1"></span>**Korak 1.** Kelerabu očistiti, oprati, iseći na komade ili štapiće i dinstati na ulju. Prilikom dinstanja, umesto vode, u kelerabu dolivati mleko.
 
 <span id="step-2"></span>**Korak 2.** Kada keleraba omekša, posoliti je, pobiberiti, dodati brašno razmućeno u malo mleka i dinstati još nekoliko minuta.
 

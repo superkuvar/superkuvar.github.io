@@ -24,7 +24,7 @@ ingredients:
   - biljni začin
   - biber
 instructions:
-  - očišćen i opran kelj obariti u posoljenoj vodi u koju je dodato malo sirćeta. Obaren kelj ocediti i iseći na rezance. Sir nastrugati na rende.
+  - Očišćen i opran kelj obariti u posoljenoj vodi u koju je dodato malo sirćeta. Obaren kelj ocediti i iseći na rezance. Sir nastrugati na rende.
   - U podmazan sud ređati red kelja, red struganog sira, posuti prezlom i preliti jajima razmućenim u mleku u koje je dodato malo biljnog začina, posuti seckanim peršunom, posoliti i pobiberiti. Tako ređati slojeve, dok se ne utroši materijal.
   - Na kraju, musaku preliti sa malo ulja i staviti u pećnicu da se zapeče oko 20 minuta, na 180 stepeni.
 image: /wp-content/uploads/2011/05/musaka.od.kelja.sa.sirom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćen i opran kelj obariti u posoljenoj vodi u koju je dodato malo sirćeta. Obaren kelj ocediti i iseći na rezance. Sir nastrugati na rende.
+<span id="step-1"></span>**Korak 1.** Očišćen i opran kelj obariti u posoljenoj vodi u koju je dodato malo sirćeta. Obaren kelj ocediti i iseći na rezance. Sir nastrugati na rende.
 
 ![Korak 1 — musaka od kelja sa sirom](/wp-content/uploads/2011/05/musaka.od.kelja.sa.sirom.korak1.jpg)
 

@@ -33,7 +33,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - šargarepu oprati, očistiti, iseći na kolutove i obariti u slanoj vodi u koju je dodato malo bosiljka.
+  - Šargarepu oprati, očistiti, iseći na kolutove i obariti u slanoj vodi u koju je dodato malo bosiljka.
   - Makarone skuvati prema uputstvu na ambalaži. Zatim isključiti toplotu, poklopiti posudu i ostaviti desetak minuta da testenina nabubri. Nakon toga makarone ocediti, isprati hladnom vodom i preliti sa malo ulja.
   - U oceđenu šargarepu dodati sitno seckan ili izgnječen beli luk, seckani peršunov list i malo ulja. Pomešati makarone i šargarepu i izručiti u podmazanu posudu za pečenje.
   - U mleku razmutiti brašno i jaja, dodati suvi biljni začin i biber, pa ovim preliti jelo. Posudu sa makaronama staviti u pećnicu zagrejanu na 200 stepeni i peći oko 20 minuta.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu oprati, očistiti, iseći na kolutove i obariti u slanoj vodi u koju je dodato malo bosiljka.
+<span id="step-1"></span>**Korak 1.** Šargarepu oprati, očistiti, iseći na kolutove i obariti u slanoj vodi u koju je dodato malo bosiljka.
 
 <span id="step-2"></span>**Korak 2.** Makarone skuvati prema uputstvu na ambalaži. Zatim isključiti toplotu, poklopiti posudu i ostaviti desetak minuta da testenina nabubri. Nakon toga makarone ocediti, isprati hladnom vodom i preliti sa malo ulja.
 

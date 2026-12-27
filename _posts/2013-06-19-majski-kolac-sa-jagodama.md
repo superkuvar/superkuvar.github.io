@@ -26,7 +26,7 @@ ingredients:
   - kesica pudinga od jagode
   - kesica šlaga
 instructions:
-  - umutiti jaja sa šećerom, pa dodati brašno i gustin. Testo lagano izmešati i sipati u pleh prekriven papirom za pečenje. Patišpanj peći oko 20 minuta u pećnici zagrejanoj na 180 stepeni.
+  - Umutiti jaja sa šećerom, pa dodati brašno i gustin. Testo lagano izmešati i sipati u pleh prekriven papirom za pečenje. Patišpanj peći oko 20 minuta u pećnici zagrejanoj na 180 stepeni.
   - Kada je patišpanj pečen, izvaditi ga iz pećnice, ostaviti da se ohladi i staviti na poslužavnik. Od sirupa u kome će se kuvati voće uzeti nekoliko kašika i poprskati patišpanj.
   - U međuvremenu pripremiti voćni fil. U lonac sipati čašu i po vode i šećer i staviti na štednjak da se prokuva.
   - U sirup od vode i šećera dodati jagode isečene na četvrtine i kuvati 5 minuta. Dodati puding, prethodno razmućen u malo hladne vode i uz mešanje kuvati još 2-3 minuta. Skloniti sa vatre i kada se fil malo prohladi, rasporediti ga preko patišpanja i lepo izravnati.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, pa dodati brašno i gustin. Testo lagano izmešati i sipati u pleh prekriven papirom za pečenje. Patišpanj peći oko 20 minuta u pećnici zagrejanoj na 180 stepeni.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, pa dodati brašno i gustin. Testo lagano izmešati i sipati u pleh prekriven papirom za pečenje. Patišpanj peći oko 20 minuta u pećnici zagrejanoj na 180 stepeni.
 
 <span id="step-2"></span>**Korak 2.** Kada je patišpanj pečen, izvaditi ga iz pećnice, ostaviti da se ohladi i staviti na poslužavnik. Od sirupa u kome će se kuvati voće uzeti nekoliko kašika i poprskati patišpanj.
 

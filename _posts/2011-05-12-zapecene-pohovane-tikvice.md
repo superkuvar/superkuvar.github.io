@@ -30,7 +30,7 @@ ingredients:
   - brašno
   - ulje
 instructions:
-  - tikvice oprati, oljuštiti, pa iseći po dužini na tanke kriške. Posoliti i ostaviti desetak minuta da omekšaju i puste sok. Tikvice zatim ocediti. Svaku krišku uvaljati u brašno, umočiti u jaja, pa u prezle a zatim pržiti sa obe strane na ulju.
+  - Tikvice oprati, oljuštiti, pa iseći po dužini na tanke kriške. Posoliti i ostaviti desetak minuta da omekšaju i puste sok. Tikvice zatim ocediti. Svaku krišku uvaljati u brašno, umočiti u jaja, pa u prezle a zatim pržiti sa obe strane na ulju.
   - Ispržene tikvice ređati u podmazanu vatrostalnu posudu. U preostala jaja umešati mleko, kiselu pavlaku, malo suvog biljnog začina i majorana, pa tom masom preliti tikvice. Peći u zagrejanoj rerni dok sok ne uvri.
 image: /wp-content/uploads/2011/zapecene.pohovane.tikvice.hero.jpg
 og_image: /wp-content/uploads/2011/zapecene.pohovane.tikvice.og.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, pa iseći po dužini na tanke kriške. Posoliti i ostaviti desetak minuta da omekšaju i puste sok. Tikvice zatim ocediti. Svaku krišku uvaljati u brašno, umočiti u jaja, pa u prezle a zatim pržiti sa obe strane na ulju.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, pa iseći po dužini na tanke kriške. Posoliti i ostaviti desetak minuta da omekšaju i puste sok. Tikvice zatim ocediti. Svaku krišku uvaljati u brašno, umočiti u jaja, pa u prezle a zatim pržiti sa obe strane na ulju.
 
 <span id="step-2"></span>**Korak 2.** Ispržene tikvice ređati u podmazanu vatrostalnu posudu. U preostala jaja umešati mleko, kiselu pavlaku, malo suvog biljnog začina i majorana, pa tom masom preliti tikvice. Peći u zagrejanoj rerni dok sok ne uvri.
 

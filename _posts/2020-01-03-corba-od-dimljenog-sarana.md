@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: ČORBA OD DIMLjENOG ŠARANA
+title: ČORBA OD DIMLJENOG ŠARANA
 date: 2020-01-03
 author: sneki
 layout: post

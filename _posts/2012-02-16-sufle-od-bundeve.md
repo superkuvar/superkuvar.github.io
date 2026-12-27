@@ -12,7 +12,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT50M
 total_time: PT1H20M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 250 kalorija po porciji
 ingredients:
   - bundeva (1,5 kg)
@@ -24,7 +24,7 @@ ingredients:
   - ulje ili margarin
   - prezle
 instructions:
-  - bundevu oljuštiti, iseći na komade i staviti da se kuva u manjoj količini vode. Kada bundeva omekša, ocediti je i propasirati ili izgnječiti viljuškom.
+  - Bundevu oljuštiti, iseći na komade i staviti da se kuva u manjoj količini vode. Kada bundeva omekša, ocediti je i propasirati ili izgnječiti viljuškom.
   - U dobijeni pire dodati žumanca, so, muskatni oraščić, malo bibera i rendani kačkavalj. U pire umešati čvrst sneg od belanaca i lagano izmešati.
   - Vatrostalnu posudu dobro podmazati uljem ili margarinom i posuti prezlama, pa sipati pripremljenu masu od bundeve. Sufle peći u umereno zagrejanoj pećnici (180 stepeni) oko 30 minuta.
 image: /wp-content/uploads/2012/02/sufle.od.bundeve.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu oljuštiti, iseći na komade i staviti da se kuva u manjoj količini vode. Kada bundeva omekša, ocediti je i propasirati ili izgnječiti viljuškom.
+<span id="step-1"></span>**Korak 1.** Bundevu oljuštiti, iseći na komade i staviti da se kuva u manjoj količini vode. Kada bundeva omekša, ocediti je i propasirati ili izgnječiti viljuškom.
 
 <span id="step-2"></span>**Korak 2.** U dobijeni pire dodati žumanca, so, muskatni oraščić, malo bibera i rendani kačkavalj. U pire umešati čvrst sneg od belanaca i lagano izmešati.
 

@@ -26,7 +26,7 @@ ingredients:
   - 2 veće kisele jabuke
   - kesica praška za pecivo
 instructions:
-  - jabuke oprati, oljuštiti i narendati. Umutiti jaja sa šećerom, pa dodati mleko, ulje, brašno pomešano sa praškom za pecivo, mlevene orahe i narendane jabuke. Masu dobro izmešati varjačom da se dobije testo srednje gustine.
+  - Jabuke oprati, oljuštiti i narendati. Umutiti jaja sa šećerom, pa dodati mleko, ulje, brašno pomešano sa praškom za pecivo, mlevene orahe i narendane jabuke. Masu dobro izmešati varjačom da se dobije testo srednje gustine.
   - Pleh ili tepsiju namazati uljem i posuti brašnom, pa sipati pripremljeno testo. Kolač peći 40 minuta u pećnici zagrejanoj na 200 stepeni.
   - Pečen kolač, kada se ohladi, iseći na kocke ili trouglove.
 image: /wp-content/uploads/2011/07/kolac.sa.orasima.i.jabukama.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jabuke oprati, oljuštiti i narendati. Umutiti jaja sa šećerom, pa dodati mleko, ulje, brašno pomešano sa praškom za pecivo, mlevene orahe i narendane jabuke. Masu dobro izmešati varjačom da se dobije testo srednje gustine.
+<span id="step-1"></span>**Korak 1.** Jabuke oprati, oljuštiti i narendati. Umutiti jaja sa šećerom, pa dodati mleko, ulje, brašno pomešano sa praškom za pecivo, mlevene orahe i narendane jabuke. Masu dobro izmešati varjačom da se dobije testo srednje gustine.
 
 <span id="step-2"></span>**Korak 2.** Pleh ili tepsiju namazati uljem i posuti brašnom, pa sipati pripremljeno testo. Kolač peći 40 minuta u pećnici zagrejanoj na 200 stepeni.
 

@@ -26,7 +26,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - oprati i ostrugati čičoku (kao mlade krompiriće), pa izrezati na tanje kolutove. Praziluk sitno iseckati i propržiti na malo ulja. Dodati čičoku i dinstati na umerenoj temperaturi.
+  - Oprati i ostrugati čičoku (kao mlade krompiriće), pa izrezati na tanje kolutove. Praziluk sitno iseckati i propržiti na malo ulja. Dodati čičoku i dinstati na umerenoj temperaturi.
   - Povremeno, u toku dinstanja, dolivati po malo tople vode. Jelo posoliti, dodati suvi biljni začin i nastaviti sa dinstanjem dok čičoka ne omekša, ali ne previše.
   - Pred kraj dinstanja čičoku pobiberiti i posuti iseckanim peršunovim listom.
 image: /wp-content/uploads/2012/12/dinstana.cicoka.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprati i ostrugati čičoku (kao mlade krompiriće), pa izrezati na tanje kolutove. Praziluk sitno iseckati i propržiti na malo ulja. Dodati čičoku i dinstati na umerenoj temperaturi.
+<span id="step-1"></span>**Korak 1.** Oprati i ostrugati čičoku (kao mlade krompiriće), pa izrezati na tanje kolutove. Praziluk sitno iseckati i propržiti na malo ulja. Dodati čičoku i dinstati na umerenoj temperaturi.
 
 <span id="step-2"></span>**Korak 2.** Povremeno, u toku dinstanja, dolivati po malo tople vode. Jelo posoliti, dodati suvi biljni začin i nastaviti sa dinstanjem dok čičoka ne omekša, ali ne previše.
 

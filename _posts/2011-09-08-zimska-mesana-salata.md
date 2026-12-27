@@ -31,7 +31,7 @@ ingredients:
   - sirće
   - kesica konzervansa
 instructions:
-  - svo povrće dobro oprati, očistiti, iseckati na komade (karifol na cvetiće), izmešati sa biberom i listićima mirođije i preliti ohlađenim presolcem da ogrezne.
+  - Svo povrće dobro oprati, očistiti, iseckati na komade (karifol na cvetiće), izmešati sa biberom i listićima mirođije i preliti ohlađenim presolcem da ogrezne.
   - Za presolac skuvati vodu sa solju i sirćetom i kada se ohladi, dodati konzervans. Povezati tegle.
 image: /wp-content/uploads/2011/09/zimska.mesana.salata.hero.jpg
 og_image: /wp-content/uploads/2011/09/zimska.mesana.salata.og.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** svo povrće dobro oprati, očistiti, iseckati na komade (karifol na cvetiće), izmešati sa biberom i listićima mirođije i preliti ohlađenim presolcem da ogrezne.
+<span id="step-1"></span>**Korak 1.** Svo povrće dobro oprati, očistiti, iseckati na komade (karifol na cvetiće), izmešati sa biberom i listićima mirođije i preliti ohlađenim presolcem da ogrezne.
 
 <span id="step-2"></span>**Korak 2.** Za presolac skuvati vodu sa solju i sirćetom i kada se ohladi, dodati konzervans. Povezati tegle.
 

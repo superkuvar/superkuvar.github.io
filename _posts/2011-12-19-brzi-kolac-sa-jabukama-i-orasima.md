@@ -14,7 +14,7 @@ description: >-
 prep_time: PT15M
 cook_time: PT30M
 total_time: PT45M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 220 kalorija po porciji
 ingredients:
   - 2 jajeta
@@ -26,7 +26,7 @@ ingredients:
   - šolja brašna
   - kesica praška za pecivo
 instructions:
-  - u sudu za mešenje umutiti jaja sa šećerom, a zatim dodati mleko, istopljeni margarin, jabuke, orahe i brašno pomešano sa praškom za pecivo. Varjačom lagano izmešati da se masa ujednači.
+  - U sudu za mešenje umutiti jaja sa šećerom, a zatim dodati mleko, istopljeni margarin, jabuke, orahe i brašno pomešano sa praškom za pecivo. Varjačom lagano izmešati da se masa ujednači.
   - U pleh, podmazan uljem ili obložen papirom za pečenje, sipati pripremljeno testo i staviti u zagrejanu pećnicu. Kolač peći na 200 stepeni oko pola sata.
   - Ohlađen kolač iseći na kocke.
 image: /wp-content/uploads/2011/12/brzi.kolac.sa.jabukama.i.orasima.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sudu za mešenje umutiti jaja sa šećerom, a zatim dodati mleko, istopljeni margarin, jabuke, orahe i brašno pomešano sa praškom za pecivo. Varjačom lagano izmešati da se masa ujednači.
+<span id="step-1"></span>**Korak 1.** U sudu za mešenje umutiti jaja sa šećerom, a zatim dodati mleko, istopljeni margarin, jabuke, orahe i brašno pomešano sa praškom za pecivo. Varjačom lagano izmešati da se masa ujednači.
 
 <span id="step-2"></span>**Korak 2.** U pleh, podmazan uljem ili obložen papirom za pečenje, sipati pripremljeno testo i staviti u zagrejanu pećnicu. Kolač peći na 200 stepeni oko pola sata.
 

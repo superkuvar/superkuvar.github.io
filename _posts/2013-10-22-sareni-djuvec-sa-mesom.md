@@ -29,8 +29,8 @@ ingredients:
   - senf
   - ulje
 instructions:
-  - povrće oprati i očistiti. Plavi patlidžan iseći na kockice, šargarepu na kolutove, paprike na krupnije komade, a crni luk na rebarca. Oljušten paradajz sitno iseći.
-  - nicle malo izlupati tučkom za meso, posoliti, pobiberiti i sa obe strane premazati senfom.
+  - Povrće oprati i očistiti. Plavi patlidžan iseći na kockice, šargarepu na kolutove, paprike na krupnije komade, a crni luk na rebarca. Oljušten paradajz sitno iseći.
+  - Šnicle malo izlupati tučkom za meso, posoliti, pobiberiti i sa obe strane premazati senfom.
   - U podmazanu posudu za pečenje staviti patlidžan, posuti solju, biberom i suvim biljnim začinom, pa preko staviti isitnjen luk, šargarepu, paprike, pa paradajz. Svaki sloj povrća posoliti, posuti suvim biljnim začinom i biberom i zaliti sa malo ulja. Naliti čašom vode, odozgo staviti šnicle i preko njih sipati malo ulja.
   - Posudu (najbolje pekač) poklopiti ili prekriti aluminijumskom folijom, koju izbušiti nožem na nekoliko mesta.
   - Đuveč peći na 220 stepeni oko 40 minuta, a zatim skloniti poklopac i zapeći još 15 minuta na 200 stepeni.
@@ -49,9 +49,9 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** povrće oprati i očistiti. Plavi patlidžan iseći na kockice, šargarepu na kolutove, paprike na krupnije komade, a crni luk na rebarca. Oljušten paradajz sitno iseći.
+<span id="step-1"></span>**Korak 1.** Povrće oprati i očistiti. Plavi patlidžan iseći na kockice, šargarepu na kolutove, paprike na krupnije komade, a crni luk na rebarca. Oljušten paradajz sitno iseći.
 
-<span id="step-2"></span>**Korak 2.** nicle malo izlupati tučkom za meso, posoliti, pobiberiti i sa obe strane premazati senfom.
+<span id="step-2"></span>**Korak 2.** Šnicle malo izlupati tučkom za meso, posoliti, pobiberiti i sa obe strane premazati senfom.
 
 <span id="step-3"></span>**Korak 3.** U podmazanu posudu za pečenje staviti patlidžan, posuti solju, biberom i suvim biljnim začinom, pa preko staviti isitnjen luk, šargarepu, paprike, pa paradajz. Svaki sloj povrća posoliti, posuti suvim biljnim začinom i biberom i zaliti sa malo ulja. Naliti čašom vode, odozgo staviti šnicle i preko njih sipati malo ulja.
 

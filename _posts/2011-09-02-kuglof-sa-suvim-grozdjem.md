@@ -31,7 +31,7 @@ ingredients:
   - šećer u prahu
   - 1 kesica vanilin šećera
 instructions:
-  - u posudi za mešenje penasto umutiti margarin sa šećerom, dodati žumanca, mleko, rum, struganu koru od limuna, polovinu količine brašna i prašak za pecivo. Umutiti, a zatim dodati čvrsto ulupan sneg od belanaca, ostatak brašna i suvo grožđe.
+  - U posudi za mešenje penasto umutiti margarin sa šećerom, dodati žumanca, mleko, rum, struganu koru od limuna, polovinu količine brašna i prašak za pecivo. Umutiti, a zatim dodati čvrsto ulupan sneg od belanaca, ostatak brašna i suvo grožđe.
   - Testo varjačom lagano izmešati i sipati u podmazan i brašnom posut kalup za kuglof.
   - Kuglof peći oko 45 minuta u pećnici zagrejanoj na 200 stepeni.
   - Vruć kuglof izvaditi iz kalupa i posuti prah šećerom zamirisanim vanilom.
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje penasto umutiti margarin sa šećerom, dodati žumanca, mleko, rum, struganu koru od limuna, polovinu količine brašna i prašak za pecivo. Umutiti, a zatim dodati čvrsto ulupan sneg od belanaca, ostatak brašna i suvo grožđe.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje penasto umutiti margarin sa šećerom, dodati žumanca, mleko, rum, struganu koru od limuna, polovinu količine brašna i prašak za pecivo. Umutiti, a zatim dodati čvrsto ulupan sneg od belanaca, ostatak brašna i suvo grožđe.
 
 <span id="step-2"></span>**Korak 2.** Testo varjačom lagano izmešati i sipati u podmazan i brašnom posut kalup za kuglof.
 

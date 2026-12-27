@@ -22,7 +22,7 @@ ingredients:
   - 2 kašike gustina
   - 1 kesica praška za pecivo
   - 300 g borovnica
-  - po želji: malo vanilin šećera
+  - "po želji: malo vanilin šećera"
 instructions:
   - U posudu za mešenje staviti jaja i šećer, penasto umutiti mikserom. Dodati ulje i lagano izmešati.
   - U drugoj posudi pomešati brašno, kakao, gustin i prašak za pecivo, pa postepeno dodati u smesu jaja i izmešati varjačom.

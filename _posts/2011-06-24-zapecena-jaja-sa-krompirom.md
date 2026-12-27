@@ -16,7 +16,7 @@ description: >-
 prep_time: PT25M
 cook_time: PT50M
 total_time: PT1H15M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 380 kalorija po porciji
 ingredients:
   - 6 jaja
@@ -27,7 +27,7 @@ ingredients:
   - peršunov list
   - so
 instructions:
-  - jaja tvrdo skuvati, oljuštiti i iseći na kolutove. Krompir oprati i neoljušten skuvati u posoljenoj vodi. Kada je krompir kuvan, ocediti ga, oljuštiti i iseći na kolutove.
+  - Jaja tvrdo skuvati, oljuštiti i iseći na kolutove. Krompir oprati i neoljušten skuvati u posoljenoj vodi. Kada je krompir kuvan, ocediti ga, oljuštiti i iseći na kolutove.
   - U podmazanu vatrostalnu posudu ređati naizmenično kolutove krompira i jaja i zaliti rastopljenim margarinom. Umesto margarina može se koristi ulje. Voditi računa da se ređanje završi kolutovima krompira.
   - Krompir i jaja preliti mileramom pomešanim sa prezlom i seckanim peršunovim listom. Zapeći na 200 stepeni, u prethodno zagrejanoj pećnici.
 image: /wp-content/uploads/2011/06/zapecena.jaja.sa.krompirom.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jaja tvrdo skuvati, oljuštiti i iseći na kolutove. Krompir oprati i neoljušten skuvati u posoljenoj vodi. Kada je krompir kuvan, ocediti ga, oljuštiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Jaja tvrdo skuvati, oljuštiti i iseći na kolutove. Krompir oprati i neoljušten skuvati u posoljenoj vodi. Kada je krompir kuvan, ocediti ga, oljuštiti i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu vatrostalnu posudu ređati naizmenično kolutove krompira i jaja i zaliti rastopljenim margarinom. Umesto margarina može se koristi ulje. Voditi računa da se ređanje završi kolutovima krompira.
 

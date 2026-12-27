@@ -12,7 +12,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT40M
 total_time: PT1H10M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 380 kalorija po porciji
 ingredients:
   - 500 grama tankih kora
@@ -24,7 +24,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - praziluk oprati, očistiti, sitno iseckati i ispržiti na vrelom ulju. Na kraju praziluk začiniti solju i biberom i skloniti sa vatre.
+  - Praziluk oprati, očistiti, sitno iseckati i ispržiti na vrelom ulju. Na kraju praziluk začiniti solju i biberom i skloniti sa vatre.
   - U drugu posudu staviti izdrobljen sir, malo jogurta i umućena jaja, pa izmešati sa isprženim prazilukom.
   - U podmazan pleh ili tepsiju ređati po tri kore, poprskati ih uljem i vodom, pa staviti fil, kore, fil i redom dok se materijal ne utroši. Odozgo treba da budu tri kore. Pitu poprskati uljem i oštrim nožem iseći na kocke ili trouglove, ukoliko se pita peče u tepsiji.
   - Pitu peći oko 40 minuta u pećnici zagrejanoj na 200 stepeni, dok ne porumeni.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk oprati, očistiti, sitno iseckati i ispržiti na vrelom ulju. Na kraju praziluk začiniti solju i biberom i skloniti sa vatre.
+<span id="step-1"></span>**Korak 1.** Praziluk oprati, očistiti, sitno iseckati i ispržiti na vrelom ulju. Na kraju praziluk začiniti solju i biberom i skloniti sa vatre.
 
 <span id="step-2"></span>**Korak 2.** U drugu posudu staviti izdrobljen sir, malo jogurta i umućena jaja, pa izmešati sa isprženim prazilukom.
 

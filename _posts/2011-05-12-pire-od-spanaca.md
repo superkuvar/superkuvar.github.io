@@ -25,7 +25,7 @@ ingredients:
   - muskatni oraščić (po želji)
   - so
 instructions:
-  - spanać očistiti i oprati, staviti ga u proključalu vodu i kratko obariti. Obaren spanać ocediti i sitno iseckati.
+  - Spanać očistiti i oprati, staviti ga u proključalu vodu i kratko obariti. Obaren spanać ocediti i sitno iseckati.
   - Od margarina i brašna napraviti svetlu zapršku, u koju dodati isitnjen spanać, pa kratko propržiti.
   - U propržen spanać sipati mleko ili vodu. Kuvati desetak minuta na tihoj vatri, da se pire zgusne. Posoliti i pobiberiti po ukusu. Po želji u pire se može dodati malo narendanog muskatnog oraščića i iseckanog belog luka.
 image: /wp-content/uploads/2011/05/pire.od.spanaca.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti i oprati, staviti ga u proključalu vodu i kratko obariti. Obaren spanać ocediti i sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti i oprati, staviti ga u proključalu vodu i kratko obariti. Obaren spanać ocediti i sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** Od margarina i brašna napraviti svetlu zapršku, u koju dodati isitnjen spanać, pa kratko propržiti.
 

@@ -28,7 +28,7 @@ ingredients:
   - malo brašna
   - ulje
 instructions:
-  - karfiol oprati, očistiti, odvojiti na cvetiće i obariti u slanoj vodi. Obaren karfiol ocediti od vode i kada se prohladi izgnječiti viljuškom.
+  - Karfiol oprati, očistiti, odvojiti na cvetiće i obariti u slanoj vodi. Obaren karfiol ocediti od vode i kada se prohladi izgnječiti viljuškom.
   - Sredinu hleba potopiti u mleko, a zatim ocediti. Pomešati izgnječen karfiol sa oceđenom sredinom hleba, dodati jaje, kašiku-dve brašna, so, biber i iseckani peršunov list. Sve dobro izmešati, vaditi kašikom knedle i pržiti na zagrejanom ulju.
   - Pržene uštipke poređati na papirni ubrus, da upije suvišnu masnoću.
 image: /wp-content/uploads/2012/10/ustipci.od.karfiola.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol oprati, očistiti, odvojiti na cvetiće i obariti u slanoj vodi. Obaren karfiol ocediti od vode i kada se prohladi izgnječiti viljuškom.
+<span id="step-1"></span>**Korak 1.** Karfiol oprati, očistiti, odvojiti na cvetiće i obariti u slanoj vodi. Obaren karfiol ocediti od vode i kada se prohladi izgnječiti viljuškom.
 
 <span id="step-2"></span>**Korak 2.** Sredinu hleba potopiti u mleko, a zatim ocediti. Pomešati izgnječen karfiol sa oceđenom sredinom hleba, dodati jaje, kašiku-dve brašna, so, biber i iseckani peršunov list. Sve dobro izmešati, vaditi kašikom knedle i pržiti na zagrejanom ulju.
 

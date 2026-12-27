@@ -23,7 +23,7 @@ ingredients:
   - 1 kesica praška za pecivo
   - so
 instructions:
-  - u posudi za mešenje umutiti margarin, dodati žumanca, pa još malo mutiti. U umućeni margarin dodati mleko, sir izdrobljen viljuškom, brašno pomešano sa praškom za pecivo i so, ukoliko sir nije mnogo slan. Masu dobro izmešati varjačom, pa dodati čvrsto umućen sneg od belanaca.
+  - U posudi za mešenje umutiti margarin, dodati žumanca, pa još malo mutiti. U umućeni margarin dodati mleko, sir izdrobljen viljuškom, brašno pomešano sa praškom za pecivo i so, ukoliko sir nije mnogo slan. Masu dobro izmešati varjačom, pa dodati čvrsto umućen sneg od belanaca.
   - Testo sipati u dobro podmazan pleh i peći na umerenoj temperaturi oko 35 minuta.
 image: /wp-content/uploads/2012/04/slana.pita.bez.kora.hero.jpg
 og_image: /wp-content/uploads/2012/04/slana.pita.bez.kora.og.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje umutiti margarin, dodati žumanca, pa još malo mutiti. U umućeni margarin dodati mleko, sir izdrobljen viljuškom, brašno pomešano sa praškom za pecivo i so, ukoliko sir nije mnogo slan. Masu dobro izmešati varjačom, pa dodati čvrsto umućen sneg od belanaca.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti margarin, dodati žumanca, pa još malo mutiti. U umućeni margarin dodati mleko, sir izdrobljen viljuškom, brašno pomešano sa praškom za pecivo i so, ukoliko sir nije mnogo slan. Masu dobro izmešati varjačom, pa dodati čvrsto umućen sneg od belanaca.
 
 <span id="step-2"></span>**Korak 2.** Testo sipati u dobro podmazan pleh i peći na umerenoj temperaturi oko 35 minuta.
 

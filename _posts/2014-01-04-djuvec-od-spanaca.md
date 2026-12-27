@@ -29,7 +29,7 @@ ingredients:
   - 1 kašika brašna
   - ulje
 instructions:
-  - spanać očistiti, oprati i krupno iseći. Očistiti i oprati praziluk i sitno ga iseckati. šargarepu oprati, oljuštiti i krupno narendati.
+  - Spanać očistiti, oprati i krupno iseći. Očistiti i oprati praziluk i sitno ga iseckati. šargarepu oprati, oljuštiti i krupno narendati.
   - Na ulju propržiti praziluk i šargarepu, dodati isečen spanać i pržiti nekoliko minuta. Posoliti, pobiberiti, dodati narendani muskatni oraščić, opran pirinač i krompir isečen na kocke. Izmešati i sipati u podmazanu posudu za pečenje. Đuveč preliti vodom da ogrezne.
   - Na malo ulja propržiti kašiku brašna, dodati kašičicu crvene sitne paprike, pa ovom zaprškom preliti đuveč. Peći na 200 stepeni oko 45 minuta.
 image: /wp-content/uploads/2014/01/djuvec.od.spanaca.hero.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati i krupno iseći. Očistiti i oprati praziluk i sitno ga iseckati. šargarepu oprati, oljuštiti i krupno narendati.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati i krupno iseći. Očistiti i oprati praziluk i sitno ga iseckati. šargarepu oprati, oljuštiti i krupno narendati.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti praziluk i šargarepu, dodati isečen spanać i pržiti nekoliko minuta. Posoliti, pobiberiti, dodati narendani muskatni oraščić, opran pirinač i krompir isečen na kocke. Izmešati i sipati u podmazanu posudu za pečenje. Đuveč preliti vodom da ogrezne.
 

@@ -1,6 +1,6 @@
 ---
 id: 6135
-title: KOLAČ OD KISELOG TESTA SA ŠLjIVAMA
+title: KOLAČ OD KISELOG TESTA SA ŠLJIVAMA
 date: 2013-09-26T06:11:17+00:00
 author: mila
 layout: post
@@ -27,7 +27,7 @@ ingredients:
   - šećer u prahu
   - kesica vanilin šećera
 instructions:
-  - u posudu sipati toplo mleko i polovinu količine brašna izmešanu sa kvascem. Dodati kašiku šećera i ostaviti da malo odstoji, da nadođe.
+  - U posudu sipati toplo mleko i polovinu količine brašna izmešanu sa kvascem. Dodati kašiku šećera i ostaviti da malo odstoji, da nadođe.
   - U drugom sudu razbiti jaja, malo ih razmutiti viljuškom, dodati preostalo brašno,  šećer, na vrh noža soli i ulje, a zatim sipati nadošli kvasac. Testo dobro izraditi varjačom. Testo treba da bude ređe, gustine kao za uštipke, pa ukoliko je potrebno, dodati još malo mleka.
   - U pleh obložen papirom za pečenje sipati testo i ostaviti da nadođe. Po površini uskislog testa poređati polovine opranih šljiva.
   - Pripremljen kolač staviti u pećnicu zagrejanu na 200 stepeni i peći 45 minuta.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu sipati toplo mleko i polovinu količine brašna izmešanu sa kvascem. Dodati kašiku šećera i ostaviti da malo odstoji, da nadođe.
+<span id="step-1"></span>**Korak 1.** U posudu sipati toplo mleko i polovinu količine brašna izmešanu sa kvascem. Dodati kašiku šećera i ostaviti da malo odstoji, da nadođe.
 
 <span id="step-2"></span>**Korak 2.** U drugom sudu razbiti jaja, malo ih razmutiti viljuškom, dodati preostalo brašno,  šećer, na vrh noža soli i ulje, a zatim sipati nadošli kvasac. Testo dobro izraditi varjačom. Testo treba da bude ređe, gustine kao za uštipke, pa ukoliko je potrebno, dodati još malo mleka.
 

@@ -11,7 +11,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT40M
 total_time: PT1H10M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 380 kalorija po porciji
 ingredients:
   - 500 g kora za pitu

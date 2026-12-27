@@ -14,7 +14,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT30M
 total_time: PT50M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 340 kalorija po porciji
 ingredients:
   - 3 jajeta
@@ -28,7 +28,7 @@ ingredients:
   - 2 kesice pudinga od vanile ili slatke pavlake
   - šlag
 instructions:
-  - u sudu za mešenje umutiti jaja sa šećerom, dodati jogurt, ulje, kokos, griz, prašak za pecivo i vanilu. Izmešati varjačom da se masa ujednači, a zatim sipati u podmazan i brašnom posut pleh. Kolač peći na umerenoj temperaturi oko pola sata.
+  - U sudu za mešenje umutiti jaja sa šećerom, dodati jogurt, ulje, kokos, griz, prašak za pecivo i vanilu. Izmešati varjačom da se masa ujednači, a zatim sipati u podmazan i brašnom posut pleh. Kolač peći na umerenoj temperaturi oko pola sata.
   - Kada se kolač ohladi preliti ga pudingom, pripremljenim po uputstvu na kesici.
   - Pred služenje kolač premazati umućenim šlagom. Ostaviti da se kolač još malo prohladi, a zatim ga iseći i servirati na tanjiriće.
 categories:
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sudu za mešenje umutiti jaja sa šećerom, dodati jogurt, ulje, kokos, griz, prašak za pecivo i vanilu. Izmešati varjačom da se masa ujednači, a zatim sipati u podmazan i brašnom posut pleh. Kolač peći na umerenoj temperaturi oko pola sata.
+<span id="step-1"></span>**Korak 1.** U sudu za mešenje umutiti jaja sa šećerom, dodati jogurt, ulje, kokos, griz, prašak za pecivo i vanilu. Izmešati varjačom da se masa ujednači, a zatim sipati u podmazan i brašnom posut pleh. Kolač peći na umerenoj temperaturi oko pola sata.
 
 <span id="step-2"></span>**Korak 2.** Kada se kolač ohladi preliti ga pudingom, pripremljenim po uputstvu na kesici.
 

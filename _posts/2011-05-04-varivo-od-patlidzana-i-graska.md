@@ -1,6 +1,6 @@
 ---
 id: 451
-title: VARIVO OD PATLIDžANA I GRAŠKA
+title: VARIVO OD PATLIDŽANA I GRAŠKA
 date: 2011-05-04T08:43:35+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - origano
   - 2 tvrdo kuvana jaja
 instructions:
-  - patlidžan oprati, oljuštiti i obariti u kipućoj posoljenoj vodi, zatim ocediti i sitno iseckati.
+  - Patlidžan oprati, oljuštiti i obariti u kipućoj posoljenoj vodi, zatim ocediti i sitno iseckati.
   - Na ulju propržiti iseckan crni luk da postane staklast, dodati iseckan patlidžan i oljušten i iseckan paradajz. Sve to pirjaniti 15 minuta, uz neprestano mešanje, a zatim dodati jogurt i začine. Nastaviti s pirjanjenjem dok se jelo sasvim ne ukrčka.
   - U gotovo varivo dodati grašak, prethodno obaren. Izmešati, preručiti u činiju i odozgo, po želji, ukrasiti kolutovima tvrdo kuvanih jaja.
 image: /wp-content/uploads/2011/05/varivo.od.patlidzana.i.graska.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** patlidžan oprati, oljuštiti i obariti u kipućoj posoljenoj vodi, zatim ocediti i sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Patlidžan oprati, oljuštiti i obariti u kipućoj posoljenoj vodi, zatim ocediti i sitno iseckati.
 
 ![Korak 1 — varivo od patlidžana i graška](/wp-content/uploads/2011/05/varivo.od.patlidzana.i.graska.korak1.jpg)
 

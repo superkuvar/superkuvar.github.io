@@ -24,7 +24,7 @@ ingredients:
   - šećer (400 g)
   - kesica vanilin šećera
 instructions:
-  - u šerpi zagrejati ulje (ili istopiti margarin) i dodati brašno Smesa ne treba da bude retka, već sipkava. Pržiti na slabijoj vatri, neprestano mešajući varjačom, dok brašno ne postane zlatno žute boje.
+  - U šerpi zagrejati ulje (ili istopiti margarin) i dodati brašno Smesa ne treba da bude retka, već sipkava. Pržiti na slabijoj vatri, neprestano mešajući varjačom, dok brašno ne postane zlatno žute boje.
   - Za to vreme, na drugoj ploči štednjaka skuvati šerbet. U lonac sipati šećer, kesicu vanile i tri čaše vode. Kuvati 5-6 minuta.
   - Kada je brašno prženo, skloniti ga sa štednjaka i neprestano mešajući, dolivati šerbet, da se dobije glatka i čvrsta masa.
   - Sud sa alvom vratiti na štednjak još koji minut, uz neprestano mešanje.
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpi zagrejati ulje (ili istopiti margarin) i dodati brašno Smesa ne treba da bude retka, već sipkava. Pržiti na slabijoj vatri, neprestano mešajući varjačom, dok brašno ne postane zlatno žute boje.
+<span id="step-1"></span>**Korak 1.** U šerpi zagrejati ulje (ili istopiti margarin) i dodati brašno Smesa ne treba da bude retka, već sipkava. Pržiti na slabijoj vatri, neprestano mešajući varjačom, dok brašno ne postane zlatno žute boje.
 
 <span id="step-2"></span>**Korak 2.** Za to vreme, na drugoj ploči štednjaka skuvati šerbet. U lonac sipati šećer, kesicu vanile i tri čaše vode. Kuvati 5-6 minuta.
 

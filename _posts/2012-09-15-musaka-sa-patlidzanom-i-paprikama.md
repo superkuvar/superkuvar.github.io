@@ -1,6 +1,6 @@
 ---
 id: 4280
-title: MUSAKA SA PATLIDžANOM I PAPRIKAMA
+title: MUSAKA SA PATLIDŽANOM I PAPRIKAMA
 date: 2012-09-15T14:07:08+00:00
 author: mila
 layout: post
@@ -32,9 +32,9 @@ ingredients:
   - 2 jajeta
   - 2-3 kašike struganog kačkavalja (po želji)
 instructions:
-  - plavi patlidžan oprati, oljuštiti i iseći na šnite ili kolutove, posoliti i ostaviti da odstoji dvadesetak minuta. Nakon toga patlidžan dobro ocediti. Svaku krišku uvaljati u brašno i na ulju kratko propržiti.
+  - Plavi patlidžan oprati, oljuštiti i iseći na šnite ili kolutove, posoliti i ostaviti da odstoji dvadesetak minuta. Nakon toga patlidžan dobro ocediti. Svaku krišku uvaljati u brašno i na ulju kratko propržiti.
   - U podmazanu vatrostalnu posudu poređati polovinu količine patlidžana posutog sa malo iseckanog belog luka, pa polovinu fileta pečenih paprika, a zatim narendanu šunku i izmrvljen sir. Ponoviti postupak još jednom.
-  - Pripremiti bešamel sos: u šerpi na tihoj vatri otopiti margarin, dodati brašno i kratko propržiti. Kada brašno porumeni, sipati hladno mleko i uz neprekidno mešanje kuvati na tihoj vatri dok se ne zgusne, vodeći računa da sos ne zagori.
+  - "Pripremiti bešamel sos: u šerpi na tihoj vatri otopiti margarin, dodati brašno i kratko propržiti. Kada brašno porumeni, sipati hladno mleko i uz neprekidno mešanje kuvati na tihoj vatri dok se ne zgusne, vodeći računa da sos ne zagori."
   - Pred kraj kuvanja u bešamel dodati malo soli, bibera i narendanog muskatnog oraščića. Kada se malo prohladi umešati žumanca i narendani kačkavalj i dobro izmešati žicom za mućenje.
   - Musaku preliti bešamelom i peći u prethodno zagrejanoj pećnici 35-40 minuta na 200 stepeni.
 image: /wp-content/uploads/2012/09/musaka.sa.patlidzanom.i.paprikama.hero.jpg
@@ -54,7 +54,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti i iseći na šnite ili kolutove, posoliti i ostaviti da odstoji dvadesetak minuta. Nakon toga patlidžan dobro ocediti. Svaku krišku uvaljati u brašno i na ulju kratko propržiti.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti i iseći na šnite ili kolutove, posoliti i ostaviti da odstoji dvadesetak minuta. Nakon toga patlidžan dobro ocediti. Svaku krišku uvaljati u brašno i na ulju kratko propržiti.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu vatrostalnu posudu poređati polovinu količine patlidžana posutog sa malo iseckanog belog luka, pa polovinu fileta pečenih paprika, a zatim narendanu šunku i izmrvljen sir. Ponoviti postupak još jednom.
 

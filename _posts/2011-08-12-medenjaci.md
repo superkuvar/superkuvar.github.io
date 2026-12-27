@@ -1,6 +1,6 @@
 ---
 id: 1680
-title: MEDENjACI
+title: MEDENJACI
 date: 2011-08-12T10:55:24+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - malo isitnjenog karanfilića
   - 100 grama šećera u prahu
 instructions:
-  - umutiti penasto margarin sa šećerom. U umućen margarin dodati med, a potom, postepeno, brašno. U dobro sjedinjenu masu dodati jaja, jedno po jedno, a zatim prašak za pecivo.
+  - Umutiti penasto margarin sa šećerom. U umućen margarin dodati med, a potom, postepeno, brašno. U dobro sjedinjenu masu dodati jaja, jedno po jedno, a zatim prašak za pecivo.
   - Pripremljeno testo ostaviti da odstoji oko pola sata na hladnom mestu. Potom testo razvući oklagijom, da bude debljine oko 1,5 cm, i manjom čašom ili modlom vaditi pogačice-medenjake.
   - Medenjake ređati u podmazan pleh i peći oko 15 minuta u rerni zagrejanoj na 200 stepeni.
   - Pečeni medenjaci, dok su još vrući, mogu se premazati glazurom od 100 grama šećera u prahu, rastvorenog u malo tople vode.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti penasto margarin sa šećerom. U umućen margarin dodati med, a potom, postepeno, brašno. U dobro sjedinjenu masu dodati jaja, jedno po jedno, a zatim prašak za pecivo.
+<span id="step-1"></span>**Korak 1.** Umutiti penasto margarin sa šećerom. U umućen margarin dodati med, a potom, postepeno, brašno. U dobro sjedinjenu masu dodati jaja, jedno po jedno, a zatim prašak za pecivo.
 
 <span id="step-2"></span>**Korak 2.** Pripremljeno testo ostaviti da odstoji oko pola sata na hladnom mestu. Potom testo razvući oklagijom, da bude debljine oko 1,5 cm, i manjom čašom ili modlom vaditi pogačice-medenjake.
 

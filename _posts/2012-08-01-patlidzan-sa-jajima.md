@@ -1,6 +1,6 @@
 ---
 id: 3857
-title: PATLIDžAN SA JAJIMA
+title: PATLIDŽAN SA JAJIMA
 date: 2012-08-01T13:31:02+00:00
 author: mila
 layout: post
@@ -27,7 +27,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - plavi patlidžan oljuštiti, oprati, iseći na kockice i posoliti. Ostaviti da patlidžan odstoji dvadesetak minuta, a zatim ga ocediti od vode koju je pustio.
+  - Plavi patlidžan oljuštiti, oprati, iseći na kockice i posoliti. Ostaviti da patlidžan odstoji dvadesetak minuta, a zatim ga ocediti od vode koju je pustio.
   - Na ulju propržiti sitno seckani crni i beli luk, a zatim dodati oceđen patlidžan i paradajz, prethodno oljušten i isečen na komade. Dinstati oko pola sata, uz dolivanje po malo tople vode.
   - Pri kraju dinstanja u patlidžan dodati malo suvog biljnog začina, biber, bosiljak i seckani peršunov list.
   - U gotovo jelo umešati umućena jaja, dobro izmešati i propržiti još minut-dva, da se jaja stegnu.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oljuštiti, oprati, iseći na kockice i posoliti. Ostaviti da patlidžan odstoji dvadesetak minuta, a zatim ga ocediti od vode koju je pustio.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oljuštiti, oprati, iseći na kockice i posoliti. Ostaviti da patlidžan odstoji dvadesetak minuta, a zatim ga ocediti od vode koju je pustio.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti sitno seckani crni i beli luk, a zatim dodati oceđen patlidžan i paradajz, prethodno oljušten i isečen na komade. Dinstati oko pola sata, uz dolivanje po malo tople vode.
 

@@ -29,7 +29,7 @@ ingredients:
   - 2 kašike kakao praha
   - sok i kora od pola limuna
 instructions:
-  - u posudi za mešenje dobro umutiti jaja sa šećerom. Dodati ulje, mleko, koricu i sok od limuna, a zatim brašno pomešano sa praškom za pecivo. Varjačom dobro izmešati masu i podeliti je na dva jednaka dela. U jedan deo testa umešati kakao.
+  - U posudi za mešenje dobro umutiti jaja sa šećerom. Dodati ulje, mleko, koricu i sok od limuna, a zatim brašno pomešano sa praškom za pecivo. Varjačom dobro izmešati masu i podeliti je na dva jednaka dela. U jedan deo testa umešati kakao.
   - U pleh prekriven papirom za pečenje sipati žuto testo, pa preko njega tamno. Kolač staviti u pećnicu zagrejanu na 200 stepeni i peći oko 45 minuta.
   - Ohlađen kolač iseći na kocke ili romboide i po želji posuti šećerom u prahu.
 categories:
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje dobro umutiti jaja sa šećerom. Dodati ulje, mleko, koricu i sok od limuna, a zatim brašno pomešano sa praškom za pecivo. Varjačom dobro izmešati masu i podeliti je na dva jednaka dela. U jedan deo testa umešati kakao.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje dobro umutiti jaja sa šećerom. Dodati ulje, mleko, koricu i sok od limuna, a zatim brašno pomešano sa praškom za pecivo. Varjačom dobro izmešati masu i podeliti je na dva jednaka dela. U jedan deo testa umešati kakao.
 
 <span id="step-2"></span>**Korak 2.** U pleh prekriven papirom za pečenje sipati žuto testo, pa preko njega tamno. Kolač staviti u pećnicu zagrejanu na 200 stepeni i peći oko 45 minuta.
 

@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: DžIGERICA U MARAMICI
+title: DŽIGERICA U MARAMICI
 date: 2020-01-03
 author: sneki
 layout: post

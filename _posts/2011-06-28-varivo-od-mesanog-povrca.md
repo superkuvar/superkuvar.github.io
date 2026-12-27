@@ -26,7 +26,7 @@ ingredients:
   - 1 dl kisele pavlake
   - kašika seckane mirođije
 instructions:
-  - šargarepu i tikvice oprati, oljuštiti i iseći na kockice. U posudu sa zagrejanim uljem staviti grašak, isitnjenu šargarepu i tikvice, pa poklopljeno dinstati, uz dolivanje po malo vode. Posoliti i pobiberiti. Povremeno promešati da povrće ne zagori.
+  - Šargarepu i tikvice oprati, oljuštiti i iseći na kockice. U posudu sa zagrejanim uljem staviti grašak, isitnjenu šargarepu i tikvice, pa poklopljeno dinstati, uz dolivanje po malo vode. Posoliti i pobiberiti. Povremeno promešati da povrće ne zagori.
   - Kada povrće sasvim omekša, posuti ga brašnom, kašičicom suvog biljnog začina i naliti mlakom vodom, ali ne mnogo, da varivo ne bi postalo čorbasto. Dinstati još desetak minuta.
   - Varivo začiniti pavlakom i seckanom mirođijom i poslužiti uz meso, a može i samostalno.
 image: /wp-content/uploads/2011/06/varivo.od.mesanog.povrca.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu i tikvice oprati, oljuštiti i iseći na kockice. U posudu sa zagrejanim uljem staviti grašak, isitnjenu šargarepu i tikvice, pa poklopljeno dinstati, uz dolivanje po malo vode. Posoliti i pobiberiti. Povremeno promešati da povrće ne zagori.
+<span id="step-1"></span>**Korak 1.** Šargarepu i tikvice oprati, oljuštiti i iseći na kockice. U posudu sa zagrejanim uljem staviti grašak, isitnjenu šargarepu i tikvice, pa poklopljeno dinstati, uz dolivanje po malo vode. Posoliti i pobiberiti. Povremeno promešati da povrće ne zagori.
 
 <span id="step-2"></span>**Korak 2.** Kada povrće sasvim omekša, posuti ga brašnom, kašičicom suvog biljnog začina i naliti mlakom vodom, ali ne mnogo, da varivo ne bi postalo čorbasto. Dinstati još desetak minuta.
 

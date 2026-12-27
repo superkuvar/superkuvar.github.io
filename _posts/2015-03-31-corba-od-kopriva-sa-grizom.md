@@ -26,7 +26,7 @@ ingredients:
   - 1 jaje
   - ulje
 instructions:
-  - koprive očistiti, oprati, preliti ključalom vodom, a zatim ocediti. Kada se ohlade iseckati ih.
+  - Koprive očistiti, oprati, preliti ključalom vodom, a zatim ocediti. Kada se ohlade iseckati ih.
   - Luk očistiti, oprati i sitno iseći (iseći i perca), pa ga propržiti na malo zagrejanog ulja. U luk dodati isečene koprive i sipati oko litar i po vode ili supe od povrća. Staviti na štednjak i kada čorba proključa lagano sipati griz, mešajući da se ne bi zgrudvao. Čorbu posoliti, dodati biber i kuvati na umerenoj temperaturi oko 15 minuta, češće mešajući. Na kraju, u čorbu dodati umućeno jaje.
 image: /wp-content/uploads/2015/03/corba.od.kopriva.sa.grizom.hero.jpg
 og_image: /wp-content/uploads/2015/03/corba.od.kopriva.sa.grizom.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** koprive očistiti, oprati, preliti ključalom vodom, a zatim ocediti. Kada se ohlade iseckati ih.
+<span id="step-1"></span>**Korak 1.** Koprive očistiti, oprati, preliti ključalom vodom, a zatim ocediti. Kada se ohlade iseckati ih.
 
 <span id="step-2"></span>**Korak 2.** Luk očistiti, oprati i sitno iseći (iseći i perca), pa ga propržiti na malo zagrejanog ulja. U luk dodati isečene koprive i sipati oko litar i po vode ili supe od povrća. Staviti na štednjak i kada čorba proključa lagano sipati griz, mešajući da se ne bi zgrudvao. Čorbu posoliti, dodati biber i kuvati na umerenoj temperaturi oko 15 minuta, češće mešajući. Na kraju, u čorbu dodati umućeno jaje.
 

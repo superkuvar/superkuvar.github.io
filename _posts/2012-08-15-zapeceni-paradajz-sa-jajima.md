@@ -22,7 +22,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - paradajz oprati, odseći gornji deo i kašičicom pažljivo izdubiti. Unutrašljost svakog paradajza premazati sa malo ulja, posoliti i pobiberiti.
+  - Paradajz oprati, odseći gornji deo i kašičicom pažljivo izdubiti. Unutrašljost svakog paradajza premazati sa malo ulja, posoliti i pobiberiti.
   - U podmazanu posudu za pečenje poređati izdubljeni paradajz, u svaki razbiti po jedno jaje i staviti u zagrejanu pećnicu. Peći na umerenoj temperaturi dok belanca ne očvrsnu.
   - Pečen paradajz posuti seckanim peršunovim listom i poslužiti uz pire od krompira, bareni pirinač ili testeninu.
 image: /wp-content/uploads/2012/08/zapeceni.paradajz.sa.jajima.hero.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paradajz oprati, odseći gornji deo i kašičicom pažljivo izdubiti. Unutrašljost svakog paradajza premazati sa malo ulja, posoliti i pobiberiti.
+<span id="step-1"></span>**Korak 1.** Paradajz oprati, odseći gornji deo i kašičicom pažljivo izdubiti. Unutrašljost svakog paradajza premazati sa malo ulja, posoliti i pobiberiti.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu posudu za pečenje poređati izdubljeni paradajz, u svaki razbiti po jedno jaje i staviti u zagrejanu pećnicu. Peći na umerenoj temperaturi dok belanca ne očvrsnu.
 

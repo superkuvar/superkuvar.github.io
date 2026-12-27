@@ -28,7 +28,7 @@ ingredients:
   - "ulje"
   - "kisela pavlaka"
 instructions:
-  - "bundevu, krompir i šargarepu oljuštiti, oprati i iseći na sitnije kocke."
+  - "Bundevu, krompir i šargarepu oljuštiti, oprati i iseći na sitnije kocke."
   - "Na zagrejanom ulju propržiti iseckan crni luk, dodati bundevu, šargarepu i krompir, pa još malo dinstati na laganoj vatri, uz dolivanje po malo vode."
   - "U izdinstano povrće sipati litar i po vode ili supe od kocke."
   - "Kada čorba provri, dodati suvi biljni začin ili so i muskatni oraščić, pa nastaviti sa kuvanjem dok povrće ne omekša."
@@ -48,7 +48,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu, krompir i šargarepu oljuštiti, oprati i iseći na sitnije kocke.
+<span id="step-1"></span>**Korak 1.** Bundevu, krompir i šargarepu oljuštiti, oprati i iseći na sitnije kocke.
 
 <span id="step-2"></span>**Korak 2.** Na zagrejanom ulju propržiti iseckan crni luk, dodati bundevu, šargarepu i krompir, pa još malo dinstati na laganoj vatri, uz dolivanje po malo vode.
 

@@ -21,7 +21,7 @@ ingredients:
   - kesica cimeta
   - šećer u prahu
 instructions:
-  - u šerpi, na slaboj vatri istopiti i zagrejati margarin, a zatim dodati griz. Pržiti, uz neprestano mešanje da griz ne bi zagoreo.
+  - U šerpi, na slaboj vatri istopiti i zagrejati margarin, a zatim dodati griz. Pržiti, uz neprestano mešanje da griz ne bi zagoreo.
   - Na drugoj ringli skuvati mleko sa šećerom. Kada griz dobije zlatastu boju, preliti ga vrelim zašećerenim mlekom. Kuvati na tihoj vatri još dvadesetak minuta, uz neprestano mešanje. Na kraju u alvu dodati cimet.
   - Alvu skloniti sa štednjaka, vaditi kašičicom i ređati na tanjir.
   - Kada se alva ohladi, posuti je šećerom u prahu (po želji) i poslužiti.
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpi, na slaboj vatri istopiti i zagrejati margarin, a zatim dodati griz. Pržiti, uz neprestano mešanje da griz ne bi zagoreo.
+<span id="step-1"></span>**Korak 1.** U šerpi, na slaboj vatri istopiti i zagrejati margarin, a zatim dodati griz. Pržiti, uz neprestano mešanje da griz ne bi zagoreo.
 
 <span id="step-2"></span>**Korak 2.** Na drugoj ringli skuvati mleko sa šećerom. Kada griz dobije zlatastu boju, preliti ga vrelim zašećerenim mlekom. Kuvati na tihoj vatri još dvadesetak minuta, uz neprestano mešanje. Na kraju u alvu dodati cimet.
 

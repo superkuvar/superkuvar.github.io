@@ -33,7 +33,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - tikvice i šargarepu oprati, oljuštiti i izrendati. Crni luk očistiti i takođe izrendati. Tikvice posoliti i ostaviti da odstoje 15-20 minuta, a zatim ocediti od vode koju su pustile.
+  - Tikvice i šargarepu oprati, oljuštiti i izrendati. Crni luk očistiti i takođe izrendati. Tikvice posoliti i ostaviti da odstoje 15-20 minuta, a zatim ocediti od vode koju su pustile.
   - U posudu staviti tikvice, šargarepu i crni luk, pa dodati umućena jaja, suvi biljni začin, iseckani peršunov list, malo bosiljka i biber. Masu promešati a zatim dodati pola kašičice praška za pecivo i brašna toliko da se dobije srednje gusta masa.
   - U posudu sipati ulje i zagrejati ga na umerenoj temperaturi. Kašikom zahvatati smesu i stavljati u vrelo ulje. Krokete okretati viljuškom, da se ravnomerno isprže i dobiju rumenu boju.
   - Pržene krokete staviti na papirni ubrus da upije masnoću, a zatim u činiju i posuti ih sitno seckanim belim lukom. Ostaviti na kratko poklopljene, da upiju aromu belog luka.
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice i šargarepu oprati, oljuštiti i izrendati. Crni luk očistiti i takođe izrendati. Tikvice posoliti i ostaviti da odstoje 15-20 minuta, a zatim ocediti od vode koju su pustile.
+<span id="step-1"></span>**Korak 1.** Tikvice i šargarepu oprati, oljuštiti i izrendati. Crni luk očistiti i takođe izrendati. Tikvice posoliti i ostaviti da odstoje 15-20 minuta, a zatim ocediti od vode koju su pustile.
 
 <span id="step-2"></span>**Korak 2.** U posudu staviti tikvice, šargarepu i crni luk, pa dodati umućena jaja, suvi biljni začin, iseckani peršunov list, malo bosiljka i biber. Masu promešati a zatim dodati pola kašičice praška za pecivo i brašna toliko da se dobije srednje gusta masa.
 

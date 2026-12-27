@@ -1,6 +1,6 @@
 ---
 id: 1946
-title: PEČENE PAPRIKE U SIRĆETU I ULjU
+title: PEČENE PAPRIKE U SIRĆETU I ULJU
 date: 2011-11-28T13:51:41+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - veza celerovog lista
   - kesica konzervansa
 instructions:
-  - paprike oprati i ispeći u pećnici, na električnom roštilju ili na ploči štednjaka.
+  - Paprike oprati i ispeći u pećnici, na električnom roštilju ili na ploči štednjaka.
   - Pečene paprike nasložiti u dublju posudu i poklopiti ili staviti u plastičnu kesu i ostaviti da se "potpare", kako bi se lakše oljuštile.
   - Ohlađene paprike oljuštiti, očistiti od peteljki i semena i ostaviti da se ocede.
   - U međuvremenu izmešati sirće, ulje, so, biber, konzervans i seckan celerov list, pa u ovako pripremljenu mešavinu (marinat) uvaljati svaku papriku i ređati u pripremljene tegle.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati i ispeći u pećnici, na električnom roštilju ili na ploči štednjaka.
+<span id="step-1"></span>**Korak 1.** Paprike oprati i ispeći u pećnici, na električnom roštilju ili na ploči štednjaka.
 
 <span id="step-2"></span>**Korak 2.** Pečene paprike nasložiti u dublju posudu i poklopiti ili staviti u plastičnu kesu i ostaviti da se "potpare", kako bi se lakše oljuštile.
 

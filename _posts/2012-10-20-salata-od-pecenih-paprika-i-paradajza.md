@@ -26,7 +26,7 @@ ingredients:
   - so
   - peršunov list
 instructions:
-  - paprike oprati i ispeći na ploči štednjaka ili u pećnici. Kada se paprike prohlade oljuštiti ih, ukloniti seme, iskidati na rezance i staviti u činiju. Po želji, mogu se dodati dve-tri iseckane ljute papričice radi pikantnog ukusa. Paprike posoliti, dodati malo peršunovog lista i preliti uljem.
+  - Paprike oprati i ispeći na ploči štednjaka ili u pećnici. Kada se paprike prohlade oljuštiti ih, ukloniti seme, iskidati na rezance i staviti u činiju. Po želji, mogu se dodati dve-tri iseckane ljute papričice radi pikantnog ukusa. Paprike posoliti, dodati malo peršunovog lista i preliti uljem.
   - Paradajz oprati, iseći na kriške, pomešati sa isitnjenim belim lukom, posoliti, dodati malo ulja, pa sipati preko paprika. Salatu posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2012/10/salata.od.pecenih.paprika.i.paradajza.hero.jpg
 og_image: /wp-content/uploads/2012/10/salata.od.pecenih.paprika.i.paradajza.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati i ispeći na ploči štednjaka ili u pećnici. Kada se paprike prohlade oljuštiti ih, ukloniti seme, iskidati na rezance i staviti u činiju. Po želji, mogu se dodati dve-tri iseckane ljute papričice radi pikantnog ukusa. Paprike posoliti, dodati malo peršunovog lista i preliti uljem.
+<span id="step-1"></span>**Korak 1.** Paprike oprati i ispeći na ploči štednjaka ili u pećnici. Kada se paprike prohlade oljuštiti ih, ukloniti seme, iskidati na rezance i staviti u činiju. Po želji, mogu se dodati dve-tri iseckane ljute papričice radi pikantnog ukusa. Paprike posoliti, dodati malo peršunovog lista i preliti uljem.
 
 <span id="step-2"></span>**Korak 2.** Paradajz oprati, iseći na kriške, pomešati sa isitnjenim belim lukom, posoliti, dodati malo ulja, pa sipati preko paprika. Salatu posuti seckanim peršunovim listom.
 

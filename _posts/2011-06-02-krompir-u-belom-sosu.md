@@ -28,7 +28,7 @@ ingredients:
   - ulje (6 kašika)
   - peršunov list
 instructions:
-  - krompir oprati, oljuštiti i iseći na kolutove.
+  - Krompir oprati, oljuštiti i iseći na kolutove.
   - Od ulja i brašna napraviti bledu zapršku, a zatim naliti mlekom i čašom i po vode. Neprestano mešati žicom za mućenje, da se brašno ne bi zgrudvalo i kuvati na umerenoj vatri. Kada sos provri, smanjiti temperaturu i spustiti kolutove krompira. Dodati list lovora.
   - Krompir kuvati oko trideset minuta, posoliti, pobiberiti i posuti iseckanim peršunovim listom.
 categories:
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Od ulja i brašna napraviti bledu zapršku, a zatim naliti mlekom i čašom i po vode. Neprestano mešati žicom za mućenje, da se brašno ne bi zgrudvalo i kuvati na umerenoj vatri. Kada sos provri, smanjiti temperaturu i spustiti kolutove krompira. Dodati list lovora.
 

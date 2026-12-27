@@ -30,7 +30,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - šargarepu oprati, očistiti, iseći na štapiće ili kolutove i dinstati na ulju, uz dolivanje po malo tople vode. Kada je šargarepa upola izdinstana, dodati brašno razmućeno u malo hladne vode, promešati i kratko propržiti, a zatim naliti mlekom.
+  - Šargarepu oprati, očistiti, iseći na štapiće ili kolutove i dinstati na ulju, uz dolivanje po malo tople vode. Kada je šargarepa upola izdinstana, dodati brašno razmućeno u malo hladne vode, promešati i kratko propržiti, a zatim naliti mlekom.
   - Pri kraju dinstanja šargarepu posoliti, dodati suvi biljni začin, majoran, biber, sitno seckani peršunov list i beli luk. šargarepa je gotova kada mleko skoro uvri i upije masnoću.
 image: /wp-content/uploads/2012/07/sargarepa.u.mleku.hero.jpg
 og_image: /wp-content/uploads/2012/07/sargarepa.u.mleku.og.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu oprati, očistiti, iseći na štapiće ili kolutove i dinstati na ulju, uz dolivanje po malo tople vode. Kada je šargarepa upola izdinstana, dodati brašno razmućeno u malo hladne vode, promešati i kratko propržiti, a zatim naliti mlekom.
+<span id="step-1"></span>**Korak 1.** Šargarepu oprati, očistiti, iseći na štapiće ili kolutove i dinstati na ulju, uz dolivanje po malo tople vode. Kada je šargarepa upola izdinstana, dodati brašno razmućeno u malo hladne vode, promešati i kratko propržiti, a zatim naliti mlekom.
 
 <span id="step-2"></span>**Korak 2.** Pri kraju dinstanja šargarepu posoliti, dodati suvi biljni začin, majoran, biber, sitno seckani peršunov list i beli luk. šargarepa je gotova kada mleko skoro uvri i upije masnoću.
 

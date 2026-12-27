@@ -29,7 +29,7 @@ ingredients:
   - 1 kesica vanilin šećera
   - 250 g jagoda
 instructions:
-  - penasto umutiti margarin sa šećerom i žumancetom. Dodati mleko i brašno pomešano sa praškom za pecivo. Testo izmešati i sipati u pleh prekriven papirom za pečenje. Staviti u pećnicu zagrejanu na 180 stepeni.
+  - Penasto umutiti margarin sa šećerom i žumancetom. Dodati mleko i brašno pomešano sa praškom za pecivo. Testo izmešati i sipati u pleh prekriven papirom za pečenje. Staviti u pećnicu zagrejanu na 180 stepeni.
   - "U međuvremenu pripremiti fil na sledeći način: umuti žumanca sa šećerom i vanilom, a zatim dodati brašno i sneg od belanaca. Lagano izmešati."
   - Kada je testo napola pečeno, izvaditi ga iz pećnice i preliti pripremljenim filom. Odozgo poređati jagode isečene na polovine i vratiti u pećnicu da se kolač dopeče.
   - Pečen kolač, kada se ohladi, iseći na kocke i posuti šećerom u prahu.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti margarin sa šećerom i žumancetom. Dodati mleko i brašno pomešano sa praškom za pecivo. Testo izmešati i sipati u pleh prekriven papirom za pečenje. Staviti u pećnicu zagrejanu na 180 stepeni.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti margarin sa šećerom i žumancetom. Dodati mleko i brašno pomešano sa praškom za pecivo. Testo izmešati i sipati u pleh prekriven papirom za pečenje. Staviti u pećnicu zagrejanu na 180 stepeni.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu pripremiti fil na sledeći način: umuti žumanca sa šećerom i vanilom, a zatim dodati brašno i sneg od belanaca. Lagano izmešati.
 

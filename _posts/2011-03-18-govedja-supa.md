@@ -25,7 +25,7 @@ ingredients:
   - 2 litra vode
   - peršunov list
 instructions:
-  - oprati meso, staviti u lonac, naliti hladnom vodom i kuvati na tihoj vatri.
+  - Oprati meso, staviti u lonac, naliti hladnom vodom i kuvati na tihoj vatri.
   - Kada je meso upola kuvano, dodati očišćenu zelen, so i nekoliko zrna bibera.
   - Crni luk oljuštiti, preseći na pola, zapeći na ringli i dodati u supu.
   - Proceđenu supu vratiti na štednjak, dodati knedle od griza ili rezance i ostaviti da se kuva još desetak minuta.
@@ -44,7 +44,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprati meso, staviti u lonac, naliti hladnom vodom i kuvati na tihoj vatri.
+<span id="step-1"></span>**Korak 1.** Oprati meso, staviti u lonac, naliti hladnom vodom i kuvati na tihoj vatri.
 
 <span id="step-2"></span>**Korak 2.** Kada je meso upola kuvano, dodati očišćenu zelen, so i nekoliko zrna bibera.
 

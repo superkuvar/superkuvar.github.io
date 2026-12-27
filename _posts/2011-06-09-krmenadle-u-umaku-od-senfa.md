@@ -26,7 +26,7 @@ ingredients:
   - brašno
   - čaša kisele pavlake (po želji)
 instructions:
-  - krmenadle malo izlupati tučkom za meso i posoliti. Ostaviti da kratko odstoje, a zatim staviti u tiganj sa vrelim uljem i pržiti sa obe strane, da porumene.
+  - Krmenadle malo izlupati tučkom za meso i posoliti. Ostaviti da kratko odstoje, a zatim staviti u tiganj sa vrelim uljem i pržiti sa obe strane, da porumene.
   - Senf izmešati sa malo mlevenog bibera, kašikom brašna i konjakom, preliti krmenadle i na tihoj vatri dinstati dok se sos ne zgusne. Po potrebi dolivati po malo tople vode. Na kraju malo posoliti i preliti kiselom pavlakom, po želji.
 categories:
   - jela od mesa
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krmenadle malo izlupati tučkom za meso i posoliti. Ostaviti da kratko odstoje, a zatim staviti u tiganj sa vrelim uljem i pržiti sa obe strane, da porumene.
+<span id="step-1"></span>**Korak 1.** Krmenadle malo izlupati tučkom za meso i posoliti. Ostaviti da kratko odstoje, a zatim staviti u tiganj sa vrelim uljem i pržiti sa obe strane, da porumene.
 
 <span id="step-2"></span>**Korak 2.** Senf izmešati sa malo mlevenog bibera, kašikom brašna i konjakom, preliti krmenadle i na tihoj vatri dinstati dok se sos ne zgusne. Po potrebi dolivati po malo tople vode. Na kraju malo posoliti i preliti kiselom pavlakom, po želji.
 

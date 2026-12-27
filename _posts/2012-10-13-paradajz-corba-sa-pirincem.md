@@ -29,7 +29,7 @@ ingredients:
   - biber
   - peršunov list
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na malo ulja. Krompir oprati, oljuštiti, krupno iseći, dodati u propržen luk, naliti litrom vode i kuvati dok ne omekša. Skuvan krompir izvaditi, propasirati i vratiti u posudu sa vodom i lukom.
+  - Crni luk očistiti, sitno iseckati i propržiti na malo ulja. Krompir oprati, oljuštiti, krupno iseći, dodati u propržen luk, naliti litrom vode i kuvati dok ne omekša. Skuvan krompir izvaditi, propasirati i vratiti u posudu sa vodom i lukom.
   - Paradajz oprati, oljuštiti, ukloniti seme, isitniti i dodati u čorbu. Pirinač oprati i umešati u čorbu. Posoliti, pobiberiti i dodati suvi biljni začin. Čorbu kuvati na umerenoj temperaturi dok pirinač ne omekša i nabubri.
   - Gotovu čorbu posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2012/10/paradajz.corba.sa.pirincem.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na malo ulja. Krompir oprati, oljuštiti, krupno iseći, dodati u propržen luk, naliti litrom vode i kuvati dok ne omekša. Skuvan krompir izvaditi, propasirati i vratiti u posudu sa vodom i lukom.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na malo ulja. Krompir oprati, oljuštiti, krupno iseći, dodati u propržen luk, naliti litrom vode i kuvati dok ne omekša. Skuvan krompir izvaditi, propasirati i vratiti u posudu sa vodom i lukom.
 
 <span id="step-2"></span>**Korak 2.** Paradajz oprati, oljuštiti, ukloniti seme, isitniti i dodati u čorbu. Pirinač oprati i umešati u čorbu. Posoliti, pobiberiti i dodati suvi biljni začin. Čorbu kuvati na umerenoj temperaturi dok pirinač ne omekša i nabubri.
 

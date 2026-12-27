@@ -25,7 +25,7 @@ ingredients:
   - biber
   - kisela pavlaka
 instructions:
-  - mladi crni luk očistiti, oprati, isitniti i staviti na zagrejano ulje da se malo proprži. U propržen luk umešati brašno, iseckan spanać i crvenu mlevenu papriku. Izmešati, još kratko propržiti pa naliti toplom vodom i staviti da se kuva na umerenoj temperaturi.
+  - Mladi crni luk očistiti, oprati, isitniti i staviti na zagrejano ulje da se malo proprži. U propržen luk umešati brašno, iseckan spanać i crvenu mlevenu papriku. Izmešati, još kratko propržiti pa naliti toplom vodom i staviti da se kuva na umerenoj temperaturi.
   - Kada spanać provri, dodati prethodno očišćen i na kockice isečen krompir, posoliti i pobiberiti. Varivo kuvati dok krompir ne omekša.
 image: /wp-content/uploads/2011/05/varivo.od.spanaca.i.krompira.hero.jpg
 og_image: /wp-content/uploads/2011/05/varivo.od.spanaca.i.krompira.og.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** mladi crni luk očistiti, oprati, isitniti i staviti na zagrejano ulje da se malo proprži. U propržen luk umešati brašno, iseckan spanać i crvenu mlevenu papriku. Izmešati, još kratko propržiti pa naliti toplom vodom i staviti da se kuva na umerenoj temperaturi.
+<span id="step-1"></span>**Korak 1.** Mladi crni luk očistiti, oprati, isitniti i staviti na zagrejano ulje da se malo proprži. U propržen luk umešati brašno, iseckan spanać i crvenu mlevenu papriku. Izmešati, još kratko propržiti pa naliti toplom vodom i staviti da se kuva na umerenoj temperaturi.
 
 <span id="step-2"></span>**Korak 2.** Kada spanać provri, dodati prethodno očišćen i na kockice isečen krompir, posoliti i pobiberiti. Varivo kuvati dok krompir ne omekša.
 

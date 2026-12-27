@@ -26,7 +26,7 @@ ingredients:
   - 2 jajeta
   - ulje
 instructions:
-  - krompir oprati i skuvati u ljusci. Kada je kuvan, oljuštiti ga i iseći na kolutove.
+  - Krompir oprati i skuvati u ljusci. Kada je kuvan, oljuštiti ga i iseći na kolutove.
   - Crni luk očistiti, sitno iseckati i propržiti na ulju.
   - Pečurke oprati i iseći na tanke listiće, pa ih dodati u prodinstan luk. Kada pečurke omekšaju i kad uvri voda koju su pustile, posoliti ih, pobiberiti i dodati seckani peršunov list.
   - U podmazanu vatrostalnu posudu ređati red krompira, red proprženih pečuraka. U poslednjem redu traba da bude krompir. Svaki red preliti sa malo ulja.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati i skuvati u ljusci. Kada je kuvan, oljuštiti ga i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir oprati i skuvati u ljusci. Kada je kuvan, oljuštiti ga i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseckati i propržiti na ulju.
 

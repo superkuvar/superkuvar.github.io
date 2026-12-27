@@ -14,7 +14,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT30M
 total_time: PT50M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 180 kalorija po porciji
 ingredients:
   - 2 jajeta
@@ -30,7 +30,7 @@ ingredients:
   - susam
   - muskatni oraščić
 instructions:
-  - umutiti žumanca viljuškom, pa dodati ulje, jogurt i kiselu pavlaku. Izmešati, a zatim dodati brašno pomešano sa solju, praškom za pecivo i narendanim muskatnim oraščićem. Izmešati a zatim dodati sneg od belanaca i narendanu bundevu. Testo još jednom izmešati varjačom.
+  - Umutiti žumanca viljuškom, pa dodati ulje, jogurt i kiselu pavlaku. Izmešati, a zatim dodati brašno pomešano sa solju, praškom za pecivo i narendanim muskatnim oraščićem. Izmešati a zatim dodati sneg od belanaca i narendanu bundevu. Testo još jednom izmešati varjačom.
   - Kalup za projice obložiti papirnim korpicama i u svaku sipati testo do 2/3 visine kalupa. Projice peći oko 30 minuta u pećnici zagrejanoj na 200 stepeni.
 image: /wp-content/uploads/2014/03/projice.sa.bundevom.hero.jpg
 og_image: /wp-content/uploads/2014/03/projice.sa.bundevom.og.jpg
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti žumanca viljuškom, pa dodati ulje, jogurt i kiselu pavlaku. Izmešati, a zatim dodati brašno pomešano sa solju, praškom za pecivo i narendanim muskatnim oraščićem. Izmešati a zatim dodati sneg od belanaca i narendanu bundevu. Testo još jednom izmešati varjačom.
+<span id="step-1"></span>**Korak 1.** Umutiti žumanca viljuškom, pa dodati ulje, jogurt i kiselu pavlaku. Izmešati, a zatim dodati brašno pomešano sa solju, praškom za pecivo i narendanim muskatnim oraščićem. Izmešati a zatim dodati sneg od belanaca i narendanu bundevu. Testo još jednom izmešati varjačom.
 
 <span id="step-2"></span>**Korak 2.** Kalup za projice obložiti papirnim korpicama i u svaku sipati testo do 2/3 visine kalupa. Projice peći oko 30 minuta u pećnici zagrejanoj na 200 stepeni.
 

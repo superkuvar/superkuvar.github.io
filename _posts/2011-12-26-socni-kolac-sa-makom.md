@@ -29,7 +29,7 @@ instructions:
   - Brašno izmešati sa praškom za pecivo i postepeno dodavati u masu.
   - Sipati ulje, ujednačiti varjačom i sipati testo u podmazan i brašnom posut pleh.
   - Peći oko 40 minuta na 200 °C.
-  - Za preliv: u šerpu sipati šećer, preliti vodom, dodati vanilin šećer i kuvati desetak minuta od ključanja.
+  - "Za preliv: u šerpu sipati šećer, preliti vodom, dodati vanilin šećer i kuvati desetak minuta od ključanja."
   - Hladan kolač preliti vrućim sirupom, ostaviti da upije i seći na kocke.
 categories:
   - kolači

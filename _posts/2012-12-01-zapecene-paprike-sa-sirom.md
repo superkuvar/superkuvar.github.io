@@ -27,7 +27,7 @@ ingredients:
   - 3 dl kisele pavlake ili milerama
   - ulje
 instructions:
-  - paprike oprati, ispeći u pećnici, pa kada se prohlade oljuštiti i očistiti od peteljki i semena. Mogu se koristiti i pečene paprike iz zamrzivača.
+  - Paprike oprati, ispeći u pećnici, pa kada se prohlade oljuštiti i očistiti od peteljki i semena. Mogu se koristiti i pečene paprike iz zamrzivača.
   - Sir izmrviti viljuškom, posoliti ukoliko nije dovoljno slan i izmešati sa dva umućena jajeta. Za punjenje paprika može se koristiti i sitan sir.
   - Očišćene paprike puniti nadevom od sira i ređati u podmazanu vatrostalnu posudu, jednu do druge. Pripremljene paprike preliti sa malo ulja i posuti prezlom.
   - Preostala dva jajeta umutiti viljuškom, dodati kašičicu suvog biljnog začina i pavlaku ili mileram. Masu dobro izmešati i preliti preko paprika. Peći na 180 stepeni oko 20 minuta.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, ispeći u pećnici, pa kada se prohlade oljuštiti i očistiti od peteljki i semena. Mogu se koristiti i pečene paprike iz zamrzivača.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, ispeći u pećnici, pa kada se prohlade oljuštiti i očistiti od peteljki i semena. Mogu se koristiti i pečene paprike iz zamrzivača.
 
 <span id="step-2"></span>**Korak 2.** Sir izmrviti viljuškom, posoliti ukoliko nije dovoljno slan i izmešati sa dva umućena jajeta. Za punjenje paprika može se koristiti i sitan sir.
 

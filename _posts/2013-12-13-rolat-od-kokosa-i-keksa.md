@@ -23,7 +23,7 @@ ingredients:
   - kokosovo brašno (200 g)
   - 100 g žele bombona
 instructions:
-  - keks, 150 grama šećera i kakao izmešati sa mlekom da se dobije masa ni mnogo gusta ni retka. Masu podeliti na dva jednaka dela, da bi se dobila dva rolata. Svaki deo rastanjiti na aluminijumskoj foliji do debljine od pola santimetra. Foliju prethodno posuti šećerom u prahu, da se testo ne bi lepilo.
+  - Keks, 150 grama šećera i kakao izmešati sa mlekom da se dobije masa ni mnogo gusta ni retka. Masu podeliti na dva jednaka dela, da bi se dobila dva rolata. Svaki deo rastanjiti na aluminijumskoj foliji do debljine od pola santimetra. Foliju prethodno posuti šećerom u prahu, da se testo ne bi lepilo.
   - Penasto umutiti maslac ili margarin sa ostatkom šećera, a zatim dodati kokosovo brašno.
   - Polovinom fila premazati tamnu koru i uz ivicu, dužinom cele kore, poređati žele bombone isečene na uske trake. Uviti rolat i posuti ga kokosovim brašnom. Tako postupiti i sa drugom polovinom testa i fila i formirati drugi rolat. Rolate staviti u frižider i kada se stegnu iseći.
 image: /wp-content/uploads/2013/12/rolat.od.kokosa.i.keksa.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** keks, 150 grama šećera i kakao izmešati sa mlekom da se dobije masa ni mnogo gusta ni retka. Masu podeliti na dva jednaka dela, da bi se dobila dva rolata. Svaki deo rastanjiti na aluminijumskoj foliji do debljine od pola santimetra. Foliju prethodno posuti šećerom u prahu, da se testo ne bi lepilo.
+<span id="step-1"></span>**Korak 1.** Keks, 150 grama šećera i kakao izmešati sa mlekom da se dobije masa ni mnogo gusta ni retka. Masu podeliti na dva jednaka dela, da bi se dobila dva rolata. Svaki deo rastanjiti na aluminijumskoj foliji do debljine od pola santimetra. Foliju prethodno posuti šećerom u prahu, da se testo ne bi lepilo.
 
 <span id="step-2"></span>**Korak 2.** Penasto umutiti maslac ili margarin sa ostatkom šećera, a zatim dodati kokosovo brašno.
 

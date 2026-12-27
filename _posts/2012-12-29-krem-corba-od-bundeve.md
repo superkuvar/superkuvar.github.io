@@ -31,7 +31,7 @@ ingredients:
   - ulje
   - kisela pavlaka
 instructions:
-  - na malo ulja propržiti sitno iseckan crni luk, dodati šargarepu isečenu na kolutove i kratko propržiti.
+  - Na malo ulja propržiti sitno iseckan crni luk, dodati šargarepu isečenu na kolutove i kratko propržiti.
   - Bundevu, krompir i paškanat oljuštiti, iseći na kockice, dodati u luk i šargarepu pa naliti litrom i po tople vode. Čorbu kuvati 30 minuta. Pred kraj kuvanja dodati so, suvi biljni začin, biber i korijander.
   - Čorbu, odnosno povrće izmiksati u blenderu ili ručnim mikserom, umešati kiselu pavlaku i poslužiti.
 image: /wp-content/uploads/2012/12/krem.corba.od.bundeve.hero.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na malo ulja propržiti sitno iseckan crni luk, dodati šargarepu isečenu na kolutove i kratko propržiti.
+<span id="step-1"></span>**Korak 1.** Na malo ulja propržiti sitno iseckan crni luk, dodati šargarepu isečenu na kolutove i kratko propržiti.
 
 <span id="step-2"></span>**Korak 2.** Bundevu, krompir i paškanat oljuštiti, iseći na kockice, dodati u luk i šargarepu pa naliti litrom i po tople vode. Čorbu kuvati 30 minuta. Pred kraj kuvanja dodati so, suvi biljni začin, biber i korijander.
 

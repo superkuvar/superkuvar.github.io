@@ -27,7 +27,7 @@ ingredients:
   - 2 kesice vanilin šećera
   - kesica praška za pecivo
 instructions:
-  - bundevu oljuštiti, ukloniti semenke, oprati i narendati. Umutiti jaja sa šećerom, dodati ulje, mleko, vanilin šećer, narendanu bundevu, griz, kokosovo brašno i prašak za pecivo. Testo dobro izmešati varjačom.
+  - Bundevu oljuštiti, ukloniti semenke, oprati i narendati. Umutiti jaja sa šećerom, dodati ulje, mleko, vanilin šećer, narendanu bundevu, griz, kokosovo brašno i prašak za pecivo. Testo dobro izmešati varjačom.
   - U pleh obložen papirom za pečenje sipati pripremljeno testo. Pleh sa testom staviti u pećnicu zagrejanu na 200 stepeni. Prvih 15 minuta kolač peći na ovoj temperaturi, a zatim smanjiti na 180 stepeni i nastaviti sa pečenjem još 30 minuta.
   - Pečen kolač, kada se ohladi, iseći na kocke i po želji posuti šećerom u prahu.
 image: /wp-content/uploads/2012/12/socni.kolac.od.bundeve.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu oljuštiti, ukloniti semenke, oprati i narendati. Umutiti jaja sa šećerom, dodati ulje, mleko, vanilin šećer, narendanu bundevu, griz, kokosovo brašno i prašak za pecivo. Testo dobro izmešati varjačom.
+<span id="step-1"></span>**Korak 1.** Bundevu oljuštiti, ukloniti semenke, oprati i narendati. Umutiti jaja sa šećerom, dodati ulje, mleko, vanilin šećer, narendanu bundevu, griz, kokosovo brašno i prašak za pecivo. Testo dobro izmešati varjačom.
 
 <span id="step-2"></span>**Korak 2.** U pleh obložen papirom za pečenje sipati pripremljeno testo. Pleh sa testom staviti u pećnicu zagrejanu na 200 stepeni. Prvih 15 minuta kolač peći na ovoj temperaturi, a zatim smanjiti na 180 stepeni i nastaviti sa pečenjem još 30 minuta.
 

@@ -25,7 +25,7 @@ ingredients:
   - malo soli
   - kim ili susam
 instructions:
-  - umutiti margarin sa dva jajeta, dodati sir izgnječen viljuškom, malo soli i brašno pomešano sa praškom za pecivo.
+  - Umutiti margarin sa dva jajeta, dodati sir izgnječen viljuškom, malo soli i brašno pomešano sa praškom za pecivo.
   - Testo dobro izraditi rukama i razviti na debljinu prsta, premazati umućenim žumancetom, posuti kimom ili susamom i seći na malo duže štapiće. Poređati ih u pleh podmazan uljem ili obložen papirom za pečenje i peći oko 15 minuta na 200 stepeni.
 image: /wp-content/uploads/2011/12/slani.stapici.sa.sirom.hero.jpg
 og_image: /wp-content/uploads/2011/12/slani.stapici.sa.sirom.og.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti margarin sa dva jajeta, dodati sir izgnječen viljuškom, malo soli i brašno pomešano sa praškom za pecivo.
+<span id="step-1"></span>**Korak 1.** Umutiti margarin sa dva jajeta, dodati sir izgnječen viljuškom, malo soli i brašno pomešano sa praškom za pecivo.
 
 <span id="step-2"></span>**Korak 2.** Testo dobro izraditi rukama i razviti na debljinu prsta, premazati umućenim žumancetom, posuti kimom ili susamom i seći na malo duže štapiće. Poređati ih u pleh podmazan uljem ili obložen papirom za pečenje i peći oko 15 minuta na 200 stepeni.
 

@@ -30,7 +30,7 @@ ingredients:
   - kašika soka od limuna
   - kisela pavlaka
 instructions:
-  - na ulju propržiti sitno seckani crni luk, pa dodati očišćenu i na krupno rende struganu šargarepu. Kratko propržiti, uz mešanje, da šargarepa malo omekša, a zatim naliti litrom vode i dodati kocku za supu.
+  - Na ulju propržiti sitno seckani crni luk, pa dodati očišćenu i na krupno rende struganu šargarepu. Kratko propržiti, uz mešanje, da šargarepa malo omekša, a zatim naliti litrom vode i dodati kocku za supu.
   - Kada čorba proključa, dodati opran pirinač. Kuvati 30 minuta na umerenoj temperaturi. Dodati majoran i eventualno malo posoliti, ukoliko čorba nije dovoljno slana. Kada je čorba gotova dodati sok od limuna i iseckan peršunov list.
 image: /wp-content/uploads/2012/06/krem.corba.od.sargarepe.hero.jpg
 og_image: /wp-content/uploads/2012/06/krem.corba.od.sargarepe.og.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju propržiti sitno seckani crni luk, pa dodati očišćenu i na krupno rende struganu šargarepu. Kratko propržiti, uz mešanje, da šargarepa malo omekša, a zatim naliti litrom vode i dodati kocku za supu.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti sitno seckani crni luk, pa dodati očišćenu i na krupno rende struganu šargarepu. Kratko propržiti, uz mešanje, da šargarepa malo omekša, a zatim naliti litrom vode i dodati kocku za supu.
 
 <span id="step-2"></span>**Korak 2.** Kada čorba proključa, dodati opran pirinač. Kuvati 30 minuta na umerenoj temperaturi. Dodati majoran i eventualno malo posoliti, ukoliko čorba nije dovoljno slana. Kada je čorba gotova dodati sok od limuna i iseckan peršunov list.
 

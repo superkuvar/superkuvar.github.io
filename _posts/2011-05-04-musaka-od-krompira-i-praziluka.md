@@ -23,7 +23,7 @@ ingredients:
   - suvi biljni začin
   - ulje
 instructions:
-  - očišćen i opran praziluk iseći na kolutove, po ukusu posoliti, pa ga propržiti na ulju. Oprati krompir i neoljušten obariti. Kad se krompir prohladi, oljuštiti ga i iseći na kolutove.
+  - Očišćen i opran praziluk iseći na kolutove, po ukusu posoliti, pa ga propržiti na ulju. Oprati krompir i neoljušten obariti. Kad se krompir prohladi, oljuštiti ga i iseći na kolutove.
   - U podmazan sud ređati red krompira, red proprženog praziluka. Redove krompira posoliti i pobiberiti. U poslednjem redu treba da bude krompir.
   - Umutiti jaja, kašiku i po brašna i mleko, dodati malo suvog biljnog začina, pa preliti preko musake. Pripremljenu musaku staviti u prethodno zagrejanu rernu da se zapeče na umeranoj temperaturi.
 image: /wp-content/uploads/2011/05/musaka.od.krompira.i.praziluka.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćen i opran praziluk iseći na kolutove, po ukusu posoliti, pa ga propržiti na ulju. Oprati krompir i neoljušten obariti. Kad se krompir prohladi, oljuštiti ga i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Očišćen i opran praziluk iseći na kolutove, po ukusu posoliti, pa ga propržiti na ulju. Oprati krompir i neoljušten obariti. Kad se krompir prohladi, oljuštiti ga i iseći na kolutove.
 
 ![Korak 1 — musaka od krompira i praziluka](/wp-content/uploads/2011/05/musaka.od.krompira.i.praziluka.korak1.jpg)
 

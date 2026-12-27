@@ -26,7 +26,7 @@ ingredients:
   - kari začin
   - ulje
 instructions:
-  - opran pirinač skuvati u slanoj vodi, ali voditi računa da se ne raskuva.
+  - Opran pirinač skuvati u slanoj vodi, ali voditi računa da se ne raskuva.
   - Obaren pirinač ocediti, a zatim mu dodati umućena žumanca, malo ulja, začine, mleko, narendani kačkavalj i na kraju čvrsto umućen sneg od belanaca.
   - Masu lagano izmešati i sipati u podmazanu vatrostalnu posudu. Koh od pirinča peći 30 minuta u pećnici zagrejanoj na 200 stepeni, dok ne dobije zlatno mrku koricu.
 image: /wp-content/uploads/2013/04/slani.koh.od.pirinca.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** opran pirinač skuvati u slanoj vodi, ali voditi računa da se ne raskuva.
+<span id="step-1"></span>**Korak 1.** Opran pirinač skuvati u slanoj vodi, ali voditi računa da se ne raskuva.
 
 <span id="step-2"></span>**Korak 2.** Obaren pirinač ocediti, a zatim mu dodati umućena žumanca, malo ulja, začine, mleko, narendani kačkavalj i na kraju čvrsto umućen sneg od belanaca.
 

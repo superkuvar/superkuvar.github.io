@@ -29,7 +29,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - crni luk ili praziluk očistiti, sitno iseckati i propržiti na malo ulja. Očišćen, opran i na cvetiće izdeljen karfiol dodati u luk, kratko prodinstati, naliti sa litar i po vode i kuvati.
+  - Crni luk ili praziluk očistiti, sitno iseckati i propržiti na malo ulja. Očišćen, opran i na cvetiće izdeljen karfiol dodati u luk, kratko prodinstati, naliti sa litar i po vode i kuvati.
   - Kada čorba proključa, smanjiti temperaturu, posoliti, dodati suvi biljni začin, kim i mleveni biber. Čorbu kuvati na tihoj vatri dok karfiol ne omekša.
   - U malo hladne vode razmutiti brašno i sipati u čorbu, pa kuvati na umerenoj temperaturi još nekoliko minuta, često mešajući.
   - Umutiti kiselu pavlaku, žumace i dve-tri kašike supe i sipati u gotovu čorbu, sve vreme mešajući. Posuti seckanim peršunovim listom i odmah skloniti sa vatre.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk ili praziluk očistiti, sitno iseckati i propržiti na malo ulja. Očišćen, opran i na cvetiće izdeljen karfiol dodati u luk, kratko prodinstati, naliti sa litar i po vode i kuvati.
+<span id="step-1"></span>**Korak 1.** Crni luk ili praziluk očistiti, sitno iseckati i propržiti na malo ulja. Očišćen, opran i na cvetiće izdeljen karfiol dodati u luk, kratko prodinstati, naliti sa litar i po vode i kuvati.
 
 <span id="step-2"></span>**Korak 2.** Kada čorba proključa, smanjiti temperaturu, posoliti, dodati suvi biljni začin, kim i mleveni biber. Čorbu kuvati na tihoj vatri dok karfiol ne omekša.
 

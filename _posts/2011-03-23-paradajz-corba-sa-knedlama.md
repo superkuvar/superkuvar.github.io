@@ -30,7 +30,7 @@ ingredients:
   - 1 kašičica margarina
   - 3 kašike griza
 instructions:
-  - paradajz oljuštiti i iseći na komade a luk na kolutove, naliti litar i po vode i lagano kuvati dok paradajz ne omekša.
+  - Paradajz oljuštiti i iseći na komade a luk na kolutove, naliti litar i po vode i lagano kuvati dok paradajz ne omekša.
   - U zagrejano ulje staviti brašno, napraviti zapršku, dodati propasirani paradajz i luk, suvi biljni začin i malo šećera, pa naliti vodom u kojoj se paradajz kuvao.
   - Čorbu kuvati na tihoj vatri i kada se izjednači, zakuvati knedle.
   - "Knedle napraviti ovako: penasto umutiti margarin i jaje, malo posoliti, pa postepeno dodavati griz i dobro umutiti."
@@ -52,7 +52,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paradajz oljuštiti i iseći na komade a luk na kolutove, naliti litar i po vode i lagano kuvati dok paradajz ne omekša.
+<span id="step-1"></span>**Korak 1.** Paradajz oljuštiti i iseći na komade a luk na kolutove, naliti litar i po vode i lagano kuvati dok paradajz ne omekša.
 
 <span id="step-2"></span>**Korak 2.** U zagrejano ulje staviti brašno, napraviti zapršku, dodati propasirani paradajz i luk, suvi biljni začin i malo šećera, pa naliti vodom u kojoj se paradajz kuvao.
 

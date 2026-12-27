@@ -23,7 +23,7 @@ ingredients:
   - biber
   - suvi biljni začin
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na ulju. Kupus očistiti, oprati, iseći na rezance i dodati u luk. Promešati, poklopiti i dinstati uz povremeno mešanje i dolivanje po malo tople vode.
+  - Crni luk očistiti, sitno iseckati i propržiti na ulju. Kupus očistiti, oprati, iseći na rezance i dodati u luk. Promešati, poklopiti i dinstati uz povremeno mešanje i dolivanje po malo tople vode.
   - Pri kraju dinstanja kupus posoliti, dodati suvi biljni začin, crvenu mlevenu papriku i biber, izmešati i dinstati dok potpuno ne omekša.
   - U međuvremenu, skuvati makarone, ocediti ih i preliti vrelim uljem. Pomešati makarone i dinstani kupus i dobro izmešati.
 image: /wp-content/uploads/2012/06/dinstani.kupus.sa.makaronama.hero.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na ulju. Kupus očistiti, oprati, iseći na rezance i dodati u luk. Promešati, poklopiti i dinstati uz povremeno mešanje i dolivanje po malo tople vode.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na ulju. Kupus očistiti, oprati, iseći na rezance i dodati u luk. Promešati, poklopiti i dinstati uz povremeno mešanje i dolivanje po malo tople vode.
 
 <span id="step-2"></span>**Korak 2.** Pri kraju dinstanja kupus posoliti, dodati suvi biljni začin, crvenu mlevenu papriku i biber, izmešati i dinstati dok potpuno ne omekša.
 

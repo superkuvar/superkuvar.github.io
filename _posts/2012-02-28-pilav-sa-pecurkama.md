@@ -24,7 +24,7 @@ ingredients:
   - ulje
   - margarin
 instructions:
-  - praziluk oprati i sitno iseckati, pa ga propržiti na malo ulja. Dodati opran pirinač, naliti toplom vodom, da ogrezne, i dinstati dok pirinač ne bude polukuvan. Začiniti solju i suvim biljnim začinom.
+  - Praziluk oprati i sitno iseckati, pa ga propržiti na malo ulja. Dodati opran pirinač, naliti toplom vodom, da ogrezne, i dinstati dok pirinač ne bude polukuvan. Začiniti solju i suvim biljnim začinom.
   - U drugoj posudi, na malo ulja ili margarina, izdinstati pečurke isečene na listiće. Kad uvri voda koju su pečurke pustile, izmešati ih sa pirinčem i dodati kari začin po ukusu (oko pola kašičice).
   - Pripremljeno jelo naliti sa pola šolje tople vode. Odozgo rasporediti margarin isečen na listiće.
   - Pilav staviti u pećnicu da se zapeče. Po potrebi dolivati po malo tople vode, da se pirinač ne bi osušio. Pilav je gotov kada pirinač postane mekan i kada voda uvri.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk oprati i sitno iseckati, pa ga propržiti na malo ulja. Dodati opran pirinač, naliti toplom vodom, da ogrezne, i dinstati dok pirinač ne bude polukuvan. Začiniti solju i suvim biljnim začinom.
+<span id="step-1"></span>**Korak 1.** Praziluk oprati i sitno iseckati, pa ga propržiti na malo ulja. Dodati opran pirinač, naliti toplom vodom, da ogrezne, i dinstati dok pirinač ne bude polukuvan. Začiniti solju i suvim biljnim začinom.
 
 <span id="step-2"></span>**Korak 2.** U drugoj posudi, na malo ulja ili margarina, izdinstati pečurke isečene na listiće. Kad uvri voda koju su pečurke pustile, izmešati ih sa pirinčem i dodati kari začin po ukusu (oko pola kašičice).
 

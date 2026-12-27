@@ -31,7 +31,7 @@ ingredients:
   - majoran
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseći i propržiti na malo ulja. šargarepu oprati, oljuštiti i narendati. Paprike oprati i iseći na rezance. Tikvice oprati, oljuštiti i iseći na kolutove.
+  - Crni luk očistiti, sitno iseći i propržiti na malo ulja. šargarepu oprati, oljuštiti i narendati. Paprike oprati i iseći na rezance. Tikvice oprati, oljuštiti i iseći na kolutove.
   - Pripremljeno povrće sjediniti sa proprženim lukom, naliti šoljom tople vode i poklopljeno dinstati na tihoj vatri.
   - Kada povrće omekša dodati so, suvi biljni začin, biber, majoran i seckani peršunov list.
   - Izdinstano povrće preručiti u podmazanu posudu, preliti mešavinom kisele pavlake i rendanog kačkavalja i zapeći u pećnici na umerenoj temperaturi.
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseći i propržiti na malo ulja. šargarepu oprati, oljuštiti i narendati. Paprike oprati i iseći na rezance. Tikvice oprati, oljuštiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseći i propržiti na malo ulja. šargarepu oprati, oljuštiti i narendati. Paprike oprati i iseći na rezance. Tikvice oprati, oljuštiti i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Pripremljeno povrće sjediniti sa proprženim lukom, naliti šoljom tople vode i poklopljeno dinstati na tihoj vatri.
 

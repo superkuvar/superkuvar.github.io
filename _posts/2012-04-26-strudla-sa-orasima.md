@@ -13,7 +13,7 @@ description: >-
 prep_time: PT1H20M
 cook_time: PT35M
 total_time: PT1H55M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 360 kalorija po porciji
 ingredients:
   - 100 g margarina

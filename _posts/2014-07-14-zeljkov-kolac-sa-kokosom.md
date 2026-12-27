@@ -1,6 +1,6 @@
 ---
 id: 9218
-title: ŽELjKOV KOLAČ SA KOKOSOM
+title: ŽELJKOV KOLAČ SA KOKOSOM
 date: 2014-07-14T06:11:44+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - komadić margarina ili kašika ulja
   - 2 kašike mleka
 instructions:
-  - u malo hladnog mleka razmutiti brašno, da nema grudvica. Ostatak mleka, u koje je dodat šećer, staviti da se kuva. Kada mleko provri skloniti ga sa vatre, sipati razmućeno brašno, vratiti na štednjak i kuvati dva-tri minuta na tihoj vatri, da se zgusne. U gotov krem dodati kokosovo brašno i izmešati.
+  - U malo hladnog mleka razmutiti brašno, da nema grudvica. Ostatak mleka, u koje je dodat šećer, staviti da se kuva. Kada mleko provri skloniti ga sa vatre, sipati razmućeno brašno, vratiti na štednjak i kuvati dva-tri minuta na tihoj vatri, da se zgusne. U gotov krem dodati kokosovo brašno i izmešati.
   - Umutiti mikserom tri jajeta sa pet kašika šećera, pa dodati tri kašike ulja, četiri kašike mleka i pet kašika brašna pomešanog sa kašičicom praška za pecivo i kakaom. Testo izmešati, sipati u pleh prekriven papirom za pečenje i staviti u pećnicu zagrejanu na 180 stepeni. Peći desetak minuta, samo toliko da se uhvati korica, da bi mogao preko testa da se premaže krem sa kokosom.
   - U međuvremenu, dok je testo u pećnici, na isti način pripremiti drugu polovinu testa, samo što ne treba stavljati kakao, jer testo treba da bude žuto.
   - Izvaditi pleh iz pećnice, pa preko tamnog testa premazati krem od kokosa, a zatim odozgo sipati žuto testo. Vratiti kolač u pećnicu i ostaviti da se peče oko 30 minuta.
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u malo hladnog mleka razmutiti brašno, da nema grudvica. Ostatak mleka, u koje je dodat šećer, staviti da se kuva. Kada mleko provri skloniti ga sa vatre, sipati razmućeno brašno, vratiti na štednjak i kuvati dva-tri minuta na tihoj vatri, da se zgusne. U gotov krem dodati kokosovo brašno i izmešati.
+<span id="step-1"></span>**Korak 1.** U malo hladnog mleka razmutiti brašno, da nema grudvica. Ostatak mleka, u koje je dodat šećer, staviti da se kuva. Kada mleko provri skloniti ga sa vatre, sipati razmućeno brašno, vratiti na štednjak i kuvati dva-tri minuta na tihoj vatri, da se zgusne. U gotov krem dodati kokosovo brašno i izmešati.
 
 <span id="step-2"></span>**Korak 2.** Umutiti mikserom tri jajeta sa pet kašika šećera, pa dodati tri kašike ulja, četiri kašike mleka i pet kašika brašna pomešanog sa kašičicom praška za pecivo i kakaom. Testo izmešati, sipati u pleh prekriven papirom za pečenje i staviti u pećnicu zagrejanu na 180 stepeni. Peći desetak minuta, samo toliko da se uhvati korica, da bi mogao preko testa da se premaže krem sa kokosom.
 

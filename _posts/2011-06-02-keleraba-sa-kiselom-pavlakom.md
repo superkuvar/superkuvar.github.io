@@ -24,7 +24,7 @@ ingredients:
   - kašika brašna
   - so
 instructions:
-  - kelerabu oljuštiti i iseći na kolutove, pa kuvati u slanoj vodi kojoj se doda komadić margarina. Kada keleraba omekša, vodu od kuvanja ocediti u drugi sud.
+  - Kelerabu oljuštiti i iseći na kolutove, pa kuvati u slanoj vodi kojoj se doda komadić margarina. Kada keleraba omekša, vodu od kuvanja ocediti u drugi sud.
   - U drugoj posudi prokuvati pavlaku, spustiti kolutove kelerabe, dodati ulje i brašno, pa naliti sa malo vode u kojoj je keleraba kuvana. Poklopiti sud i ostaviti da jelo lagano krčka, oko pola sata.
 image: /wp-content/uploads/2011/06/keleraba.sa.kiselom.pavlakom.hero.jpg
 og_image: /wp-content/uploads/2011/06/keleraba.sa.kiselom.pavlakom.og.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelerabu oljuštiti i iseći na kolutove, pa kuvati u slanoj vodi kojoj se doda komadić margarina. Kada keleraba omekša, vodu od kuvanja ocediti u drugi sud.
+<span id="step-1"></span>**Korak 1.** Kelerabu oljuštiti i iseći na kolutove, pa kuvati u slanoj vodi kojoj se doda komadić margarina. Kada keleraba omekša, vodu od kuvanja ocediti u drugi sud.
 
 <span id="step-2"></span>**Korak 2.** U drugoj posudi prokuvati pavlaku, spustiti kolutove kelerabe, dodati ulje i brašno, pa naliti sa malo vode u kojoj je keleraba kuvana. Poklopiti sud i ostaviti da jelo lagano krčka, oko pola sata.
 

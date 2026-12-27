@@ -1,6 +1,6 @@
 ---
 id: 1017
-title: MUSAKA OD KELjA
+title: MUSAKA OD KELJA
 date: 2011-06-08T11:46:09+00:00
 author: mila
 layout: post
@@ -16,7 +16,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT1H
 total_time: PT1H30M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 380 kalorija po porciji
 ingredients:
   - kelj (glavica oko 1 kg)
@@ -32,7 +32,7 @@ ingredients:
   - 3 dl mleka
   - ulje
 instructions:
-  - oprati kelj, odvojiti ga na listove i obariti u slanoj vodi u koju je dodato malo sirćeta. Kada kelj omekša ocediti ga, ostaviti da se ohladi pa iseći na rezance.
+  - Oprati kelj, odvojiti ga na listove i obariti u slanoj vodi u koju je dodato malo sirćeta. Kada kelj omekša ocediti ga, ostaviti da se ohladi pa iseći na rezance.
   - Iseckan crni luk propržiti na malo ulja, da postane staklast, dodati izrendanu šargarepu i još malo pržiti. U luk i šargarepu dodati mleveno meso, posoliti i pobiberiti i pržiti 2-3 minuta.
   - Pirinač oprati, obariti u slanoj vodi i ocediti ga.
   - U dobro podmazanu posudu za pečenje ređati red kelja, red mesa, pa pirinač, a zatim kelj.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprati kelj, odvojiti ga na listove i obariti u slanoj vodi u koju je dodato malo sirćeta. Kada kelj omekša ocediti ga, ostaviti da se ohladi pa iseći na rezance.
+<span id="step-1"></span>**Korak 1.** Oprati kelj, odvojiti ga na listove i obariti u slanoj vodi u koju je dodato malo sirćeta. Kada kelj omekša ocediti ga, ostaviti da se ohladi pa iseći na rezance.
 
 <span id="step-2"></span>**Korak 2.** Iseckan crni luk propržiti na malo ulja, da postane staklast, dodati izrendanu šargarepu i još malo pržiti. U luk i šargarepu dodati mleveno meso, posoliti i pobiberiti i pržiti 2-3 minuta.
 

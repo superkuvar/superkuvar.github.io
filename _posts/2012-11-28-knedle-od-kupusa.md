@@ -24,7 +24,7 @@ ingredients:
   - ulje
   - 100 grama kačkavalja
 instructions:
-  - kupus očistiti, oprati i iseći na sitne rezance ili istrugati sitno na trenici.
+  - Kupus očistiti, oprati i iseći na sitne rezance ili istrugati sitno na trenici.
   - Odvojiti kilogram kupusa, posoliti i ostaviti petnaestak minuta da odstoji, a zatim izgnječiti rukama i ocediti sok koji je pustio. U oceđeni kupus dodati jaja umućena viljuškom, kašičicu masti ili margarina, biber i brašno, pa zamesiti testo. Testo ostaviti da odstoji desetak minuta.
   - Ostatak kupusa izdinstati.
   - U lonac sipati dva litra vode, posoliti, staviti na štednjak i sačekati da provri.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti, oprati i iseći na sitne rezance ili istrugati sitno na trenici.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti, oprati i iseći na sitne rezance ili istrugati sitno na trenici.
 
 <span id="step-2"></span>**Korak 2.** Odvojiti kilogram kupusa, posoliti i ostaviti petnaestak minuta da odstoji, a zatim izgnječiti rukama i ocediti sok koji je pustio. U oceđeni kupus dodati jaja umućena viljuškom, kašičicu masti ili margarina, biber i brašno, pa zamesiti testo. Testo ostaviti da odstoji desetak minuta.
 

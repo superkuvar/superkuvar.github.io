@@ -25,7 +25,7 @@ ingredients:
   - ravna kašičica vinobrana
   - ulje
 instructions:
-  - zdrav, zreo paradajz, po mogućnosti "jabučar", oprati i samleti na mašini za mlevenje mesa. Dodati so i vinobran i dobro izmešati.
+  - Zdrav, zreo paradajz, po mogućnosti "jabučar", oprati i samleti na mašini za mlevenje mesa. Dodati so i vinobran i dobro izmešati.
   - U dobro oprane i sterilisane flaše sipati paradajz, dodati peršunov i celerov list i po želji seckane ljute papričice, pa odozgo naliti kašičicom ulja. Flaše dobro zatvoriti i odložiti u ostavu.
 image: /wp-content/uploads/2011/09/nekuvani.mleveni.paradajz.hero.jpg
 og_image: /wp-content/uploads/2011/09/nekuvani.mleveni.paradajz.og.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** zdrav, zreo paradajz, po mogućnosti "jabučar", oprati i samleti na mašini za mlevenje mesa. Dodati so i vinobran i dobro izmešati.
+<span id="step-1"></span>**Korak 1.** Zdrav, zreo paradajz, po mogućnosti "jabučar", oprati i samleti na mašini za mlevenje mesa. Dodati so i vinobran i dobro izmešati.
 
 <span id="step-2"></span>**Korak 2.** U dobro oprane i sterilisane flaše sipati paradajz, dodati peršunov i celerov list i po želji seckane ljute papričice, pa odozgo naliti kašičicom ulja. Flaše dobro zatvoriti i odložiti u ostavu.
 

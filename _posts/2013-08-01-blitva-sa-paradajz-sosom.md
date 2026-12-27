@@ -25,7 +25,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - blitvu oprati, očistiti od belih delova i obariti u ključaloj vodi, a zatim ocediti.
+  - Blitvu oprati, očistiti od belih delova i obariti u ključaloj vodi, a zatim ocediti.
   - Na ulju propržiti sitno seckani crni luk, pa dodati oljušten i sitnije isečen paradajz. Dinstati na laganoj vatri, dok sos ne postane gust. Pri kraju dinstanja sos posoliti, pobiberiti i dodati sitno seckani beli luk.
   - Ohlađenu blitvu preliti paradajz sosom.
 image: /wp-content/uploads/2013/08/blitva.sa.paradajz.sosom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** blitvu oprati, očistiti od belih delova i obariti u ključaloj vodi, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Blitvu oprati, očistiti od belih delova i obariti u ključaloj vodi, a zatim ocediti.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti sitno seckani crni luk, pa dodati oljušten i sitnije isečen paradajz. Dinstati na laganoj vatri, dok sos ne postane gust. Pri kraju dinstanja sos posoliti, pobiberiti i dodati sitno seckani beli luk.
 

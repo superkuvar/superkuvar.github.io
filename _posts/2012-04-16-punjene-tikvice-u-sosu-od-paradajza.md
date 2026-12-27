@@ -1,6 +1,6 @@
 ---
 id: 2953
-title: PUNjENE TIKVICE U SOSU OD PARADAJZA
+title: PUNJENE TIKVICE U SOSU OD PARADAJZA
 date: 2012-04-16T13:05:54+00:00
 author: mila
 layout: post
@@ -14,7 +14,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT50M
 total_time: PT1H20M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 280 kalorija po porciji
 ingredients:
   - 1,5 kg tikvica
@@ -30,7 +30,7 @@ ingredients:
   - ulje
   - mirođija ili peršunov list
 instructions:
-  - na ulju propržiti sitno seckani crni luk, da blago porumeni. Dodati mleveno meso i kratko propržiti. Posoliti, dodati crvenu mlevenu papriku, suvi biljni začin, biber i sitno seckanu mirođiju ili peršunov list. Još malo propržiti, skloniti sa vatre, pa dodati opran pirinač.
+  - Na ulju propržiti sitno seckani crni luk, da blago porumeni. Dodati mleveno meso i kratko propržiti. Posoliti, dodati crvenu mlevenu papriku, suvi biljni začin, biber i sitno seckanu mirođiju ili peršunov list. Još malo propržiti, skloniti sa vatre, pa dodati opran pirinač.
   - Pripremljenim nadevom puniti oprane, oljuštene i izdubljene tikvice. Zatvoriti ih kolutovima tikvica i ređati u šerpu. Ukoliko nisu zatvorene, tikvice ređati uspravno.
   - U međuvremenu, na vrelom ulju propržiti brašno da blago porumeni. Dodati sitno seckanu mirođiju ili peršunov list, sok od paradajza i dobro promešati. Naliti sa otprilike tri decilitra ključale vode i kuvati desetak minuta, da se sos zgusne.
   - Punjene tikvice naliti sa malo vode, da pri kuvanju ne bi zagorele, pa zaliti pripremljenim sosom, da ogreznu. Poklopiti šerpu i kuvati na tihoj vatri, dok tikvice ne omekšaju.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju propržiti sitno seckani crni luk, da blago porumeni. Dodati mleveno meso i kratko propržiti. Posoliti, dodati crvenu mlevenu papriku, suvi biljni začin, biber i sitno seckanu mirođiju ili peršunov list. Još malo propržiti, skloniti sa vatre, pa dodati opran pirinač.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti sitno seckani crni luk, da blago porumeni. Dodati mleveno meso i kratko propržiti. Posoliti, dodati crvenu mlevenu papriku, suvi biljni začin, biber i sitno seckanu mirođiju ili peršunov list. Još malo propržiti, skloniti sa vatre, pa dodati opran pirinač.
 
 <span id="step-2"></span>**Korak 2.** Pripremljenim nadevom puniti oprane, oljuštene i izdubljene tikvice. Zatvoriti ih kolutovima tikvica i ređati u šerpu. Ukoliko nisu zatvorene, tikvice ređati uspravno.
 

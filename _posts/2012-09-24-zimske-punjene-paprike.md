@@ -1,6 +1,6 @@
 ---
 id: 4366
-title: ZIMSKE PUNjENE PAPRIKE
+title: ZIMSKE PUNJENE PAPRIKE
 date: 2012-09-24T14:37:52+00:00
 author: mila
 layout: post
@@ -24,7 +24,7 @@ ingredients:
   - 1 litar ulja
   - kesica vinobrana
 instructions:
-  - peršun i beli luk očistiti i samleti na mašini za mlevenje mesa. Izmešati so, ulje, esenciju, beli luk, peršun i vinobran.
+  - Peršun i beli luk očistiti i samleti na mašini za mlevenje mesa. Izmešati so, ulje, esenciju, beli luk, peršun i vinobran.
   - Paprike oprati, očistiti od peteljki i semena i ostaviti da se osuše od vode. U svaku staviti pola kašičice pripremljene smese i ređati vodoravno u pogodnu posudu (može i u posudu od plastike).
   - Posudu sa paprikama prekriti krpom i ostaviti da prenoće, a povremeno ih pritiskati. Ujutru paprike padnu na dno posude. Ređati ih u sterilisane tegle i naliti sokom koji su pustile dok su stajale. Tegle zatvoriti i odložiti u ostavu.
 image: /wp-content/uploads/2012/09/zimske.punjene.paprike.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** peršun i beli luk očistiti i samleti na mašini za mlevenje mesa. Izmešati so, ulje, esenciju, beli luk, peršun i vinobran.
+<span id="step-1"></span>**Korak 1.** Peršun i beli luk očistiti i samleti na mašini za mlevenje mesa. Izmešati so, ulje, esenciju, beli luk, peršun i vinobran.
 
 <span id="step-2"></span>**Korak 2.** Paprike oprati, očistiti od peteljki i semena i ostaviti da se osuše od vode. U svaku staviti pola kašičice pripremljene smese i ređati vodoravno u pogodnu posudu (može i u posudu od plastike).
 

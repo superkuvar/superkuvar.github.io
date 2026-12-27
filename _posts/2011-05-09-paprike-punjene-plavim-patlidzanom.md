@@ -26,7 +26,7 @@ ingredients:
   - 1 kašika brašna
   - malo crvene sitne paprike
 instructions:
-  - patlidžan oprati, oljuštiti i iseći na kockice, posoliti i ostaviti da pusti vodu.
+  - Patlidžan oprati, oljuštiti i iseći na kockice, posoliti i ostaviti da pusti vodu.
   - Na ulju propržiti seckan crni luk, dodati oceđen patlidžan, pa pirjaniti dok ne omekša. Tome dodati opran pirinač, još malo pirjaniti i skloniti sa vatre. Posoliti i pobiberiti po ukusu, dodati malo suvog biljnog začina, seckani peršunov list i oljušten paradajz isečen na manje komade.
   - Nadev dobro izmešati, a zatim puniti paprike. Svaku zatvoriti kolutom paradajza, ređati u dublju šerpu, naliti vodom da ogreznu i kuvati na tihoj vatri.
   - Pri kraju kuvanja paprike preliti zaprškom pripremljenom od ulja, brašna i malo crvene sitne paprike. Sud sa paprikama vratiti na štednjak i kuvati još desetak minuta.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** patlidžan oprati, oljuštiti i iseći na kockice, posoliti i ostaviti da pusti vodu.
+<span id="step-1"></span>**Korak 1.** Patlidžan oprati, oljuštiti i iseći na kockice, posoliti i ostaviti da pusti vodu.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti seckan crni luk, dodati oceđen patlidžan, pa pirjaniti dok ne omekša. Tome dodati opran pirinač, još malo pirjaniti i skloniti sa vatre. Posoliti i pobiberiti po ukusu, dodati malo suvog biljnog začina, seckani peršunov list i oljušten paradajz isečen na manje komade.
 

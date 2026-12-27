@@ -29,7 +29,7 @@ ingredients:
   - kesica vanilin šećera
   - 100 g čokolade za kuvanje (po želji)
 instructions:
-  - umutiti jaja sa šećerom, pa dodati ulje, mleko, mak, struganu limunovu koru i brašno pomešano sa praškom za pecivo. Izmešati testo varjačom i sipati u podmazan i brašnom posut pleh. Kolač peći oko 30 minuta u pećnici zagrejanoj na 200 stepeni.
+  - Umutiti jaja sa šećerom, pa dodati ulje, mleko, mak, struganu limunovu koru i brašno pomešano sa praškom za pecivo. Izmešati testo varjačom i sipati u podmazan i brašnom posut pleh. Kolač peći oko 30 minuta u pećnici zagrejanoj na 200 stepeni.
   - Gotov kolač ohladiti, iseći na kocke i posuti šećerom u prahu pomešanim sa vanilom.
   - Po želji, umesto šećera u prahu, kolač sa makom se može preliti glazurom od čokolade ( na slaboj vatri istopiti izdrobljenu čokoladu sa kašikom mleka i komadom margarina veličine oraha).
 image: /wp-content/uploads/2011/08/kolac.sa.makom.2.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, pa dodati ulje, mleko, mak, struganu limunovu koru i brašno pomešano sa praškom za pecivo. Izmešati testo varjačom i sipati u podmazan i brašnom posut pleh. Kolač peći oko 30 minuta u pećnici zagrejanoj na 200 stepeni.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, pa dodati ulje, mleko, mak, struganu limunovu koru i brašno pomešano sa praškom za pecivo. Izmešati testo varjačom i sipati u podmazan i brašnom posut pleh. Kolač peći oko 30 minuta u pećnici zagrejanoj na 200 stepeni.
 
 <span id="step-2"></span>**Korak 2.** Gotov kolač ohladiti, iseći na kocke i posuti šećerom u prahu pomešanim sa vanilom.
 

@@ -29,7 +29,7 @@ ingredients:
   - mleveni biber
   - ulje
 instructions:
-  - sočivo oprati, staviti u lonac, naliti hladnom vodom, pa kada provri ocediti vodu u kojoj se kuvalo. Zatim ga naliti vrelom vodom, da ogrezne, dodati sitno seckani crni luk i staviti da se kuva, uz povremeno dolivanje po malo tople vode.
+  - Sočivo oprati, staviti u lonac, naliti hladnom vodom, pa kada provri ocediti vodu u kojoj se kuvalo. Zatim ga naliti vrelom vodom, da ogrezne, dodati sitno seckani crni luk i staviti da se kuva, uz povremeno dolivanje po malo tople vode.
   - U malo zagrejanog ulja dodati šargarepu, sečenu na kolutove ili rendanu, i pržiti da malo omekša. Kada je sočivo upola kuvano, dodati krompir isečen na kockice, proprženu šargarepu i dva lovorova lista.
   - Kada je sočivo skoro kuvano, posoliti ga i dodati sok od kuvanog paradajza.
   - Pripremiti zapršku od dve-tri kašike ulja i kašike brašna, a zatim joj dodati kašičicu crvene sitne paprike i sitno seckani beli luk. Zapržiti sočivo uz stalno mešanje, da se zaprška ne bi zgrudvala.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sočivo oprati, staviti u lonac, naliti hladnom vodom, pa kada provri ocediti vodu u kojoj se kuvalo. Zatim ga naliti vrelom vodom, da ogrezne, dodati sitno seckani crni luk i staviti da se kuva, uz povremeno dolivanje po malo tople vode.
+<span id="step-1"></span>**Korak 1.** Sočivo oprati, staviti u lonac, naliti hladnom vodom, pa kada provri ocediti vodu u kojoj se kuvalo. Zatim ga naliti vrelom vodom, da ogrezne, dodati sitno seckani crni luk i staviti da se kuva, uz povremeno dolivanje po malo tople vode.
 
 <span id="step-2"></span>**Korak 2.** U malo zagrejanog ulja dodati šargarepu, sečenu na kolutove ili rendanu, i pržiti da malo omekša. Kada je sočivo upola kuvano, dodati krompir isečen na kockice, proprženu šargarepu i dva lovorova lista.
 

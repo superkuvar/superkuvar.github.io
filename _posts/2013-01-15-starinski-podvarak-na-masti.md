@@ -25,7 +25,7 @@ ingredients:
   - pirinač
   - fileti ribe (450 gr)
 instructions:
-  - glavicu kisela kupusa od 2 kg sitno iseckati na dasci. U šerpu staviti punu varijaču masti (100 gr) da se mast dobro zagreje.
+  - Glavicu kisela kupusa od 2 kg sitno iseckati na dasci. U šerpu staviti punu varijaču masti (100 gr) da se mast dobro zagreje.
   - Iseći sitno 2-3 glavice crna luka, spustiti na mast i upola ispržiti. Sad izručiti u luk kupus, dobro promešati i pirjaniti ga dok kupus ne postane mek i blago rumen.
   - Dobro je, za vreme pirjanjenja, dolivati pomalo supe, dok kupus ne bude potpuno gotov. Usuti u kupus na vrh noža crvene sitne paprike, malo bibera i 1 šoljicu za crnu kafu oprana pirinča.
   - Za kraj dodati filete ribe i sjediniti mešanjem.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** glavicu kisela kupusa od 2 kg sitno iseckati na dasci. U šerpu staviti punu varijaču masti (100 gr) da se mast dobro zagreje.
+<span id="step-1"></span>**Korak 1.** Glavicu kisela kupusa od 2 kg sitno iseckati na dasci. U šerpu staviti punu varijaču masti (100 gr) da se mast dobro zagreje.
 
 <span id="step-2"></span>**Korak 2.** Iseći sitno 2-3 glavice crna luka, spustiti na mast i upola ispržiti. Sad izručiti u luk kupus, dobro promešati i pirjaniti ga dok kupus ne postane mek i blago rumen.
 

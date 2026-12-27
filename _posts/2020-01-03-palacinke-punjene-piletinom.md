@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: PALAČINKE PUNjENE PILETINOM
+title: PALAČINKE PUNJENE PILETINOM
 date: 2020-01-03
 author: sneki
 layout: post

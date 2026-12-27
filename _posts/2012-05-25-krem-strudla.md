@@ -30,12 +30,12 @@ ingredients:
   - 2 čaše vode
   - 2 kesice vanilin šećera
 instructions:
-  - podeliti kore na tri jednaka dela. Umutiti jaja sa šećerom, dodati brašno i narendanu koru od limuna.
+  - Podeliti kore na tri jednaka dela. Umutiti jaja sa šećerom, dodati brašno i narendanu koru od limuna.
   - Uzeti četiri kore, ređati ih jednu preko druge, svaku poprskati uljem i posuti šećerom. Preko četvrte kore premazati trećinu krem fila, posuti oljuštenim izrendanim jabukama, suvim grožđem, mlevenim orasima i grizom. Uviti kao savijaču. Tako uraditi još dva puta.
   - U podmazan pleh staviti pripremljenu štrudlu, a odozgo je poprskati sa malo ulja.
   - Krem štrudlu peći oko 40 minuta na 200 stepeni, u prethodno zagrejanoj pećnici.
   - Pečenu štrudlu, kada se ohladi, preliti vrelim sirupom. Ostaviti je da upije sirup, pa onda seći na parčiće.
-  - Sirup pripremiti na sledeći način: šećer preliti vodom i staviti na štednjak da se kuva na umerenoj temperaturi. Kada sirup provri, dodati vanilin šećer i kuvati desetak minuta.
+  - "Sirup pripremiti na sledeći način: šećer preliti vodom i staviti na štednjak da se kuva na umerenoj temperaturi. Kada sirup provri, dodati vanilin šećer i kuvati desetak minuta."
 image: /wp-content/uploads/2012/05/krem.strudla.hero.jpg
 og_image: /wp-content/uploads/2012/05/krem.strudla.og.jpg
 card_image: /wp-content/uploads/2012/05/krem.strudla.kartica.jpg
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** podeliti kore na tri jednaka dela. Umutiti jaja sa šećerom, dodati brašno i narendanu koru od limuna.
+<span id="step-1"></span>**Korak 1.** Podeliti kore na tri jednaka dela. Umutiti jaja sa šećerom, dodati brašno i narendanu koru od limuna.
 
 ![Korak 1 — krem štrudla](/wp-content/uploads/2012/05/krem.strudla.korak1.jpg)
 

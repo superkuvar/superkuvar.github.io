@@ -21,7 +21,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - praziluk oprati, očistiti, iseći na tanje kolutove i propržiti na ulju. U propržen praziluk dodati opran pirinač, so i suvi biljni začin, pa naliti toplom vodom da pirinač ogrezne.
+  - Praziluk oprati, očistiti, iseći na tanje kolutove i propržiti na ulju. U propržen praziluk dodati opran pirinač, so i suvi biljni začin, pa naliti toplom vodom da pirinač ogrezne.
   - Jelo dinstati na tihoj vatri i po potrebi dolivati po malo tople vode. Pri kraju dinstanja u praziluk i pirinač dodati biber i origano po ukusu. Jelo je gotovo kada pirinač postane mekan.
 image: /wp-content/uploads/2011/04/praziluk.sa.pirincem.hero.jpg
 og_image: /wp-content/uploads/2011/04/praziluk.sa.pirincem.og.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk oprati, očistiti, iseći na tanje kolutove i propržiti na ulju. U propržen praziluk dodati opran pirinač, so i suvi biljni začin, pa naliti toplom vodom da pirinač ogrezne.
+<span id="step-1"></span>**Korak 1.** Praziluk oprati, očistiti, iseći na tanje kolutove i propržiti na ulju. U propržen praziluk dodati opran pirinač, so i suvi biljni začin, pa naliti toplom vodom da pirinač ogrezne.
 
 ![Korak 1 — praziluk sa pirinčem](/wp-content/uploads/2011/04/praziluk.sa.pirincem.korak1.jpg)
 

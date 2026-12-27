@@ -25,9 +25,9 @@ ingredients:
   - susam
   - nemleveni mak
 instructions:
-  - izmešati brašno sa solju i praškom za pecivo, pa dodati belo vino i ulje. Zamesiti testo, dobro ga izraditi rukama a zatim podeliti na tri jufkice. Svaku jufkicu razvući oklagijom u dužinu i oko deset santimetara širine. Testo treba da bude debljine prsta.
+  - Izmešati brašno sa solju i praškom za pecivo, pa dodati belo vino i ulje. Zamesiti testo, dobro ga izraditi rukama a zatim podeliti na tri jufkice. Svaku jufkicu razvući oklagijom u dužinu i oko deset santimetara širine. Testo treba da bude debljine prsta.
   - Razmutiti žumance, pa njime premazati razvučenu jufku i posuti je susamom. Prevući oklagijom preko testa, ne pritiskajući mnogo, da se susam zalepi. Zatim testo okrenuti, opet premazati žumancetom i posuti nemlevenim makom. I ovu stranu testa prevući oklagijom. Seći trake širine oko jedan santimetar i uvrtati ih kao spiralu. Ovako uraditi i sa ostale dve jufkice.
-  - tapiće stavljati u podmazan pleh i peći u pećnici zagrejanoj na 180 stepeni, dok ne porumene.
+  - Štapiće stavljati u podmazan pleh i peći u pećnici zagrejanoj na 180 stepeni, dok ne porumene.
 image: /wp-content/uploads/2014/08/sareni.slani.stapici.hero.jpg
 og_image: /wp-content/uploads/2014/08/sareni.slani.stapici.og.jpg
 card_image: /wp-content/uploads/2014/08/sareni.slani.stapici.kartica.jpg
@@ -42,10 +42,10 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** izmešati brašno sa solju i praškom za pecivo, pa dodati belo vino i ulje. Zamesiti testo, dobro ga izraditi rukama a zatim podeliti na tri jufkice. Svaku jufkicu razvući oklagijom u dužinu i oko deset santimetara širine. Testo treba da bude debljine prsta.
+<span id="step-1"></span>**Korak 1.** Izmešati brašno sa solju i praškom za pecivo, pa dodati belo vino i ulje. Zamesiti testo, dobro ga izraditi rukama a zatim podeliti na tri jufkice. Svaku jufkicu razvući oklagijom u dužinu i oko deset santimetara širine. Testo treba da bude debljine prsta.
 
 <span id="step-2"></span>**Korak 2.** Razmutiti žumance, pa njime premazati razvučenu jufku i posuti je susamom. Prevući oklagijom preko testa, ne pritiskajući mnogo, da se susam zalepi. Zatim testo okrenuti, opet premazati žumancetom i posuti nemlevenim makom. I ovu stranu testa prevući oklagijom. Seći trake širine oko jedan santimetar i uvrtati ih kao spiralu. Ovako uraditi i sa ostale dve jufkice.
 
-<span id="step-3"></span>**Korak 3.** tapiće stavljati u podmazan pleh i peći u pećnici zagrejanoj na 180 stepeni, dok ne porumene.
+<span id="step-3"></span>**Korak 3.** Štapiće stavljati u podmazan pleh i peći u pećnici zagrejanoj na 180 stepeni, dok ne porumene.
 
 Ovi štapići su jednostavni za pripremu, a ukusna su grickalica uz pivo. Susam i mak na obe strane daju im prepoznatljiv šaren izgled i hrskavu koricu.

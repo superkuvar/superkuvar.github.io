@@ -14,7 +14,7 @@ description: >-
 prep_time: PT40M
 cook_time: PT30M
 total_time: PT1H10M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 380 kalorija po porciji
 ingredients:
   - "Za testo: 200 ml vode"
@@ -29,10 +29,10 @@ ingredients:
   - komad margarina ili maslaca
   - šećer u prahu
 instructions:
-  - u sud sipati vodu i ulje i staviti na štednjak. Kada provri, dodati meko brašno, skloniti sa štednjaka i mešati varjačom, da se dobije masa bez grudvica. Vratiti na tihu vatru, nastaviti sa mešanjem dok se testo ne odvoji od suda i ne formira loptu. Skloniti sa vatre i u prohlađeno testo dodati, jedno po jedno, sedam komada jaja. Posle dodavanja svakog jajeta masu mutiti tri-četiri minuta, da se dobije sjajno i glatko testo.
+  - U sud sipati vodu i ulje i staviti na štednjak. Kada provri, dodati meko brašno, skloniti sa štednjaka i mešati varjačom, da se dobije masa bez grudvica. Vratiti na tihu vatru, nastaviti sa mešanjem dok se testo ne odvoji od suda i ne formira loptu. Skloniti sa vatre i u prohlađeno testo dodati, jedno po jedno, sedam komada jaja. Posle dodavanja svakog jajeta masu mutiti tri-četiri minuta, da se dobije sjajno i glatko testo.
   - U pleh obložen papirom za pečenje stavljati kašičicom testo veličine oraha. Između krofni treba da bude malo razmaka, jer tokom pečenja narastu.
   - Zagrejati pećnicu na 250 stepeni i staviti pleh sa princes krofnama. Prvih desetak minuta ne treba otvarati vrata pećnice. Princes krofne peći dvadesetak minuta, dok ne dobiju zlatno žutu boju.
-  - Krem: u mleko dodati 250 grama šećera i staviti na štednjak da provri. Skloniti sa vatre i lagano sipati masu od žumanaca prethodno umućenih sa 50 grama šećera, 2 kesice vanilin šećera i 150 grama oštrog brašna (razmutiti kao za puding). Uz stalno mešanje, vratiti na štednjak i kuvati na tihoj vatri dok se krem ne zgusne. U vreo krem dodati komad margarina ili maslaca.
+  - "Krem: u mleko dodati 250 grama šećera i staviti na štednjak da provri. Skloniti sa vatre i lagano sipati masu od žumanaca prethodno umućenih sa 50 grama šećera, 2 kesice vanilin šećera i 150 grama oštrog brašna (razmutiti kao za puding). Uz stalno mešanje, vratiti na štednjak i kuvati na tihoj vatri dok se krem ne zgusne. U vreo krem dodati komad margarina ili maslaca."
   - Ohlađene krofne preseći oštrim nožem na pola i puniti pripremljenim kremom. Odozgo posuti šećerom u prahu.
 categories:
   - kolači
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sud sipati vodu i ulje i staviti na štednjak. Kada provri, dodati meko brašno, skloniti sa štednjaka i mešati varjačom, da se dobije masa bez grudvica. Vratiti na tihu vatru, nastaviti sa mešanjem dok se testo ne odvoji od suda i ne formira loptu. Skloniti sa vatre i u prohlađeno testo dodati, jedno po jedno, sedam komada jaja. Posle dodavanja svakog jajeta masu mutiti tri-četiri minuta, da se dobije sjajno i glatko testo.
+<span id="step-1"></span>**Korak 1.** U sud sipati vodu i ulje i staviti na štednjak. Kada provri, dodati meko brašno, skloniti sa štednjaka i mešati varjačom, da se dobije masa bez grudvica. Vratiti na tihu vatru, nastaviti sa mešanjem dok se testo ne odvoji od suda i ne formira loptu. Skloniti sa vatre i u prohlađeno testo dodati, jedno po jedno, sedam komada jaja. Posle dodavanja svakog jajeta masu mutiti tri-četiri minuta, da se dobije sjajno i glatko testo.
 
 <span id="step-2"></span>**Korak 2.** U pleh obložen papirom za pečenje stavljati kašičicom testo veličine oraha. Između krofni treba da bude malo razmaka, jer tokom pečenja narastu.
 

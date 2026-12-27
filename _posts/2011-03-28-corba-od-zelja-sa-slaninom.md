@@ -1,6 +1,6 @@
 ---
 id: 284
-title: "ČORBA OD ZELjA SA SLANINOM"
+title: "ČORBA OD ZELJA SA SLANINOM"
 date: "2011-03-28T09:02:46+00:00"
 author: mila
 layout: post

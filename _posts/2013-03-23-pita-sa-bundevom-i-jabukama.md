@@ -21,7 +21,7 @@ ingredients:
   - ulje
   - šećer u prahu
 instructions:
-  - bundevu oljuštiti, oprati i narendati, a zatim prodinstati na malo ulja. Kada je bundeva omekšala dodati šećer, cimet i narendane oljuštene jabuke. Dinstati još dva-tri minuta, pa skloniti sa vatre.
+  - Bundevu oljuštiti, oprati i narendati, a zatim prodinstati na malo ulja. Kada je bundeva omekšala dodati šećer, cimet i narendane oljuštene jabuke. Dinstati još dva-tri minuta, pa skloniti sa vatre.
   - U pleh obložen papirom za pečenje ili podmazan uljem, staviti tri kore. Svaku poprskati kašikom ulja, a na treću staviti sloj nadeva, pa dve kore poprskane uljem, pa sloj nadeva. Ređati tako dok se ne utroše kore i fil. Odozgo treba da budu tri kore.
   - Pripremljenu pitu iseći, poprskati mlakom vodom i uljem i staviti u zagrejanu pećnicu. Peći na 200 stepeni dok ne porumeni.
   - Pečenu pitu prekriti platnenom salvetom i ostaviti da se prohladi. Po želji posuti šećerom u prahu.
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu oljuštiti, oprati i narendati, a zatim prodinstati na malo ulja. Kada je bundeva omekšala dodati šećer, cimet i narendane oljuštene jabuke. Dinstati još dva-tri minuta, pa skloniti sa vatre.
+<span id="step-1"></span>**Korak 1.** Bundevu oljuštiti, oprati i narendati, a zatim prodinstati na malo ulja. Kada je bundeva omekšala dodati šećer, cimet i narendane oljuštene jabuke. Dinstati još dva-tri minuta, pa skloniti sa vatre.
 
 ![Korak 1 — pita od bundeve i jabuka](/wp-content/uploads/2013/03/pita.od.bundeve.i.jabuka.korak1.jpg)
 

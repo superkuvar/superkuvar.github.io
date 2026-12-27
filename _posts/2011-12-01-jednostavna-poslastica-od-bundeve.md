@@ -24,7 +24,7 @@ ingredients:
   - 3 decilitra mleka
   - 1 jaje
 instructions:
-  - oljuštiti, oprati i izrendati na krupno rende bundevu, a zatim dodati šećer, cimet, vanilu i griz. Sve dobro izmešati i sipati u podmazan vatrostalni sud ili pleh i staviti u pećnicu zagrejanu na 220 stepeni.
+  - Oljuštiti, oprati i izrendati na krupno rende bundevu, a zatim dodati šećer, cimet, vanilu i griz. Sve dobro izmešati i sipati u podmazan vatrostalni sud ili pleh i staviti u pećnicu zagrejanu na 220 stepeni.
   - Nakon 10-15 minuta izvaditi bundevu iz pećnice i preliti je mlekom u kome je razmućeno jaje (jaje dobro razmutiti žicom za mućenje). Vratiti bundevu u pećnicu i peći još dvadesetak minuta.
   - Kada se poslastica ohladi, iseći je i servirati u činijice ili tanjiriće. Po želji, može se posuti mlevenim orasima.
 image: /wp-content/uploads/2011/12/jednostavna.poslastica.od.bundeve.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oljuštiti, oprati i izrendati na krupno rende bundevu, a zatim dodati šećer, cimet, vanilu i griz. Sve dobro izmešati i sipati u podmazan vatrostalni sud ili pleh i staviti u pećnicu zagrejanu na 220 stepeni.
+<span id="step-1"></span>**Korak 1.** Oljuštiti, oprati i izrendati na krupno rende bundevu, a zatim dodati šećer, cimet, vanilu i griz. Sve dobro izmešati i sipati u podmazan vatrostalni sud ili pleh i staviti u pećnicu zagrejanu na 220 stepeni.
 
 <span id="step-2"></span>**Korak 2.** Nakon 10-15 minuta izvaditi bundevu iz pećnice i preliti je mlekom u kome je razmućeno jaje (jaje dobro razmutiti žicom za mućenje). Vratiti bundevu u pećnicu i peći još dvadesetak minuta.
 

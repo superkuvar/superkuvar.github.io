@@ -24,7 +24,7 @@ ingredients:
   - pola kašičice kari začina
   - 1 kašika gustina (skroba)
 instructions:
-  - belo meso iseći na kockice. Pečurke oprati i iseći na listiće. Staviti u tiganj margarin ili ulje, zagrejati ga i dodati meso i pečurke. Dinstati na umerenoj temperaturi. Ukoliko je potrebno, dolivati po malo tople vode.
+  - Belo meso iseći na kockice. Pečurke oprati i iseći na listiće. Staviti u tiganj margarin ili ulje, zagrejati ga i dodati meso i pečurke. Dinstati na umerenoj temperaturi. Ukoliko je potrebno, dolivati po malo tople vode.
   - Pri kraju dinstanja jelo posoliti, pobiberiti, dodati suvi biljni začin, kari i gustin. Promešati, doliti još malo tople vode, ako je potrebno, i dinstati još nekoliko minuta.
 image: /wp-content/uploads/2012/02/belo.meso.u.sosu.od.pecuraka.hero.jpg
 og_image: /wp-content/uploads/2012/02/belo.meso.u.sosu.od.pecuraka.og.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** belo meso iseći na kockice. Pečurke oprati i iseći na listiće. Staviti u tiganj margarin ili ulje, zagrejati ga i dodati meso i pečurke. Dinstati na umerenoj temperaturi. Ukoliko je potrebno, dolivati po malo tople vode.
+<span id="step-1"></span>**Korak 1.** Belo meso iseći na kockice. Pečurke oprati i iseći na listiće. Staviti u tiganj margarin ili ulje, zagrejati ga i dodati meso i pečurke. Dinstati na umerenoj temperaturi. Ukoliko je potrebno, dolivati po malo tople vode.
 
 <span id="step-2"></span>**Korak 2.** Pri kraju dinstanja jelo posoliti, pobiberiti, dodati suvi biljni začin, kari i gustin. Promešati, doliti još malo tople vode, ako je potrebno, i dinstati još nekoliko minuta.
 

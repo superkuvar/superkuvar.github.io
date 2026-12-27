@@ -24,7 +24,7 @@ ingredients:
   - "so"
   - "suvi biljni začin"
 instructions:
-  - "šargarepu oprati, oljuštiti i narendati."
+  - "Šargarepu oprati, oljuštiti i narendati."
   - "U lonac staviti malo margarina i rastopiti ga na laganoj vatri, a zatim dodati šargarepu i kratko je propržiti."
   - "Proprženu šargarepu naliti litrom tople vode i dodati šećer."
   - "Supu kuvati na umerenoj temperaturi 30 minuta."
@@ -43,7 +43,7 @@ card_image: /wp-content/uploads/2011/03/supa.od.sargarepe.kartica.jpg
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu oprati, oljuštiti i narendati.
+<span id="step-1"></span>**Korak 1.** Šargarepu oprati, oljuštiti i narendati.
 
 <span id="step-2"></span>**Korak 2.** U lonac staviti malo margarina i rastopiti ga na laganoj vatri, a zatim dodati šargarepu i kratko je propržiti.
 

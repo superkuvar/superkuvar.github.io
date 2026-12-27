@@ -26,7 +26,7 @@ ingredients:
   - 5 dl mleka
   - ulje
 instructions:
-  - crni luk očistiti i iseckati, pa ga propržiti na ulju. Kada luk postane staklast, dodati mleveno meso i dinstati dok tečnost ne ispari. U meso dodati prokuvan i oceđen pirinač, posoliti i pobiberiti, pa lagano izmešati.
+  - Crni luk očistiti i iseckati, pa ga propržiti na ulju. Kada luk postane staklast, dodati mleveno meso i dinstati dok tečnost ne ispari. U meso dodati prokuvan i oceđen pirinač, posoliti i pobiberiti, pa lagano izmešati.
   - U podmazanu posudu sipati masu od mlevenog mesa i pirinča, poravnati i preliti umućenim jajima pomešanim sa mlekom i suvim biljnim začinom.
   - Musaku peći na 200 stepeni oko 30 minuta.
 image: /wp-content/uploads/2011/06/musaka.od.mlevenog.mesa.i.pirinca.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti i iseckati, pa ga propržiti na ulju. Kada luk postane staklast, dodati mleveno meso i dinstati dok tečnost ne ispari. U meso dodati prokuvan i oceđen pirinač, posoliti i pobiberiti, pa lagano izmešati.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti i iseckati, pa ga propržiti na ulju. Kada luk postane staklast, dodati mleveno meso i dinstati dok tečnost ne ispari. U meso dodati prokuvan i oceđen pirinač, posoliti i pobiberiti, pa lagano izmešati.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu posudu sipati masu od mlevenog mesa i pirinča, poravnati i preliti umućenim jajima pomešanim sa mlekom i suvim biljnim začinom.
 

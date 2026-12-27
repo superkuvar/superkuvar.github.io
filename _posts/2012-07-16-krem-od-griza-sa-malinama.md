@@ -22,7 +22,7 @@ ingredients:
   - 100 grama šećera
   - jedan limun
 instructions:
-  - sipati šećer u posudu, preliti ga sa pola litra vode i staviti na štednjak. Kada proključa umešati griz i kuvati pet-šest minuta na slabijoj vatri, uz stalno mešanje.
+  - Sipati šećer u posudu, preliti ga sa pola litra vode i staviti na štednjak. Kada proključa umešati griz i kuvati pet-šest minuta na slabijoj vatri, uz stalno mešanje.
   - U prohlađen griz sipati sok od jednog limuna, a zatim mutiti mikserom dok masa ne pobeli. Dodati maline, prethodno izgnječene viljuškom, pa mutiti mikserom još malo da se masa homogenizuje.
   - Gotov krem sipati u staklene činijice ili čaše za sladoled i staviti u frižider da se dobro ohladi. Pred služenje krem ukrasiti celim plodovima malina.
 image: /wp-content/uploads/2012/07/krem.od.griza.sa.malinama.hero.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sipati šećer u posudu, preliti ga sa pola litra vode i staviti na štednjak. Kada proključa umešati griz i kuvati pet-šest minuta na slabijoj vatri, uz stalno mešanje.
+<span id="step-1"></span>**Korak 1.** Sipati šećer u posudu, preliti ga sa pola litra vode i staviti na štednjak. Kada proključa umešati griz i kuvati pet-šest minuta na slabijoj vatri, uz stalno mešanje.
 
 <span id="step-2"></span>**Korak 2.** U prohlađen griz sipati sok od jednog limuna, a zatim mutiti mikserom dok masa ne pobeli. Dodati maline, prethodno izgnječene viljuškom, pa mutiti mikserom još malo da se masa homogenizuje.
 

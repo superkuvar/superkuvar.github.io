@@ -25,8 +25,8 @@ ingredients:
   - limunov sok (1 kašika)
   - margarin ili maslac (50 grama)
 instructions:
-  - krompir oprati, neoljušten naliti hladnom vodom, posoliti i staviti da se kuva. Kuvan krompir ocediti i topao oljuštiti, a zatim iseći na kolutove.
-  - U međuvremenu napraviti bešamel sos: u većem tiganju rastopiti margarin, dodati brašno i pržiti na umerenoj vatri uz neprestano mešanje, ali paziti da brašno ostane belo. Uliti mleko, pa žicom za mućenje dobro promešati da se brašno ne bi zgrudvalo. Sos kuvati oko 10 minuta, uz neprestano mešanje žicom. Pri kraju posoliti i dodati šećer. Sos skloniti sa štednjaka pa umešati 2-3 kašike narendanog rena i limunov sok.
+  - Krompir oprati, neoljušten naliti hladnom vodom, posoliti i staviti da se kuva. Kuvan krompir ocediti i topao oljuštiti, a zatim iseći na kolutove.
+  - "U međuvremenu napraviti bešamel sos: u većem tiganju rastopiti margarin, dodati brašno i pržiti na umerenoj vatri uz neprestano mešanje, ali paziti da brašno ostane belo. Uliti mleko, pa žicom za mućenje dobro promešati da se brašno ne bi zgrudvalo. Sos kuvati oko 10 minuta, uz neprestano mešanje žicom. Pri kraju posoliti i dodati šećer. Sos skloniti sa štednjaka pa umešati 2-3 kašike narendanog rena i limunov sok."
   - Krompir poređati u dublju činiju i preliti toplim sosom.
 image: /wp-content/uploads/2015/03/krompir.sa.sosom.od.rena.hero.jpg
 og_image: /wp-content/uploads/2015/03/krompir.sa.sosom.od.rena.og.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, neoljušten naliti hladnom vodom, posoliti i staviti da se kuva. Kuvan krompir ocediti i topao oljuštiti, a zatim iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, neoljušten naliti hladnom vodom, posoliti i staviti da se kuva. Kuvan krompir ocediti i topao oljuštiti, a zatim iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu napraviti bešamel sos: u većem tiganju rastopiti margarin, dodati brašno i pržiti na umerenoj vatri uz neprestano mešanje, ali paziti da brašno ostane belo. Uliti mleko, pa žicom za mućenje dobro promešati da se brašno ne bi zgrudvalo. Sos kuvati oko 10 minuta, uz neprestano mešanje žicom. Pri kraju posoliti i dodati šećer. Sos skloniti sa štednjaka pa umešati 2-3 kašike narendanog rena i limunov sok.
 

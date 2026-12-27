@@ -28,7 +28,7 @@ ingredients:
   - komad margarina
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseći i propržiti na malo ulja.
+  - Crni luk očistiti, sitno iseći i propržiti na malo ulja.
   - Celer oprati, očistiti, iseći na kocke, naliti vodom da ogrezne, posoliti, dodati list lovora i kuvati dok ne omekša. Kada je celer kuvan ocediti ga.
   - Krompir oprati, oljuštiti, isitniti na kockice, naliti hladnom vodom da ogrezne, posoliti i staviti da se kuva. Kuvan krompir ocediti.
   - Krompir i celer izgnječiti viljuškom. Pomešati propržen luk, celer i krompir, dodati komad margarina, vrelo mleko i kiselu pavlaku pa dobro umutiti mikserom.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseći i propržiti na malo ulja.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseći i propržiti na malo ulja.
 
 <span id="step-2"></span>**Korak 2.** Celer oprati, očistiti, iseći na kocke, naliti vodom da ogrezne, posoliti, dodati list lovora i kuvati dok ne omekša. Kada je celer kuvan ocediti ga.
 

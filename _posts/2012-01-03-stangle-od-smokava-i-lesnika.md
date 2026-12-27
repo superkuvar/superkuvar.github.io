@@ -25,7 +25,7 @@ ingredients:
   - šećer u prahu
   - kesica vanilin šećera
 instructions:
-  - suve smokve samleti na mašini za mlevenje mesa. U posudu za mešenje staviti belanca i šećer i mutiti dok se ne dobije čvrst sneg. U umućena belanca dodati samlevene smokve, mlevene lešnike, brašno i malo narendane kore od prethodno dobro opranog limuna.
+  - Suve smokve samleti na mašini za mlevenje mesa. U posudu za mešenje staviti belanca i šećer i mutiti dok se ne dobije čvrst sneg. U umućena belanca dodati samlevene smokve, mlevene lešnike, brašno i malo narendane kore od prethodno dobro opranog limuna.
   - Masu lagano izmešati i sipati u pleh prekriven pek papirom podmazanim uljem. Kolač peći oko 30 minuta u pećnici zagrejanoj na 180 stepeni.
   - Pečen kolač, kada se ohladi, iseći na štangle i posuti šećerom u prahu zamirisanim vanilom.
 image: /wp-content/uploads/2012/01/stangle.od.smokava.i.lesnika.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** suve smokve samleti na mašini za mlevenje mesa. U posudu za mešenje staviti belanca i šećer i mutiti dok se ne dobije čvrst sneg. U umućena belanca dodati samlevene smokve, mlevene lešnike, brašno i malo narendane kore od prethodno dobro opranog limuna.
+<span id="step-1"></span>**Korak 1.** Suve smokve samleti na mašini za mlevenje mesa. U posudu za mešenje staviti belanca i šećer i mutiti dok se ne dobije čvrst sneg. U umućena belanca dodati samlevene smokve, mlevene lešnike, brašno i malo narendane kore od prethodno dobro opranog limuna.
 
 <span id="step-2"></span>**Korak 2.** Masu lagano izmešati i sipati u pleh prekriven pek papirom podmazanim uljem. Kolač peći oko 30 minuta u pećnici zagrejanoj na 180 stepeni.
 

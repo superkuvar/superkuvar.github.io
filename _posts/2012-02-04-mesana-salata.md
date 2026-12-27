@@ -27,7 +27,7 @@ ingredients:
   - sok od limuna
   - so
 instructions:
-  - povrće oprati i očistiti. šargarepu i celer sitno izrendati, praziluk iseći na kolutove, a zelenu salatu na rezance.
+  - Povrće oprati i očistiti. šargarepu i celer sitno izrendati, praziluk iseći na kolutove, a zelenu salatu na rezance.
   - Pomešati mileram i majonez, dodati sok od limuna i seckani peršunov list. Pripremljeno povrće posoliti po ukusu.
   - Neposredno pre služenja iseckano povrće preliti mešavinom milerama i majoneza, pa lagano izmešati. Salatu sipati u staklenu činiju i poslužiti.
 image: /wp-content/uploads/2012/02/mesana.salata.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** povrće oprati i očistiti. šargarepu i celer sitno izrendati, praziluk iseći na kolutove, a zelenu salatu na rezance.
+<span id="step-1"></span>**Korak 1.** Povrće oprati i očistiti. šargarepu i celer sitno izrendati, praziluk iseći na kolutove, a zelenu salatu na rezance.
 
 <span id="step-2"></span>**Korak 2.** Pomešati mileram i majonez, dodati sok od limuna i seckani peršunov list. Pripremljeno povrće posoliti po ukusu.
 

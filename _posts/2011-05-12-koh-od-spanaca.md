@@ -26,7 +26,7 @@ ingredients:
   - malo narendanog morskog oraščića (po želji)
   - prezle
 instructions:
-  - spanać očistiti, oprati, iseći na rezance i malo propržiti na ulju. Pirinač oprati i skuvati u slanoj vodi, ali paziti da se ne prekuva, a zatim ocediti.
+  - Spanać očistiti, oprati, iseći na rezance i malo propržiti na ulju. Pirinač oprati i skuvati u slanoj vodi, ali paziti da se ne prekuva, a zatim ocediti.
   - Posebno penasto umutiti žumanca sa margarinom, pa u njih dodati hladan obaren pirinač, ohlađen spanać i narendani kačkavalj. Začiniti i dodati sneg od belanaca. Sve lagano izmešati.
   - U podmazan i prezlom posut vatrostalni sud izručiti pripremljenu masu za koh i staviti u zagrejanu pećnicu. Koh peći na **200 stepeni** **oko 30 minuta**.
 image: /wp-content/uploads/2011/05/koh.od.spanaca.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati, iseći na rezance i malo propržiti na ulju. Pirinač oprati i skuvati u slanoj vodi, ali paziti da se ne prekuva, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati, iseći na rezance i malo propržiti na ulju. Pirinač oprati i skuvati u slanoj vodi, ali paziti da se ne prekuva, a zatim ocediti.
 
 <span id="step-2"></span>**Korak 2.** Posebno penasto umutiti žumanca sa margarinom, pa u njih dodati hladan obaren pirinač, ohlađen spanać i narendani kačkavalj. Začiniti i dodati sneg od belanaca. Sve lagano izmešati.
 

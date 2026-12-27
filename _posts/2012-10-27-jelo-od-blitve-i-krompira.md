@@ -27,7 +27,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - blitvu oprati, očistiti, kratko obariti u ključaloj vodi, a zatim ocediti. Kada se blitva malo ohladi iseći je na krupnije rezance.
+  - Blitvu oprati, očistiti, kratko obariti u ključaloj vodi, a zatim ocediti. Kada se blitva malo ohladi iseći je na krupnije rezance.
   - Krompir oprati, oljuštiti i iseći na krupnije kocke. Isečen krompir naliti hladnom vodom da ogrezne, malo posoliti i staviti da se kuva. Paziti da se ne prekuva. Krompir zatim ocediti od vode u kojoj se kuvao.
   - Paradajz oprati, oljuštiti i iseći na komade.
   - Na zagrejanom ulju propržiti sitno iseckan crni luk i paradajz. Dodati blitvu, krompir, izgnječen beli luk, biber i iseckan peršunov list. Promešati i doliti malo tople vode.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** blitvu oprati, očistiti, kratko obariti u ključaloj vodi, a zatim ocediti. Kada se blitva malo ohladi iseći je na krupnije rezance.
+<span id="step-1"></span>**Korak 1.** Blitvu oprati, očistiti, kratko obariti u ključaloj vodi, a zatim ocediti. Kada se blitva malo ohladi iseći je na krupnije rezance.
 
 <span id="step-2"></span>**Korak 2.** Krompir oprati, oljuštiti i iseći na krupnije kocke. Isečen krompir naliti hladnom vodom da ogrezne, malo posoliti i staviti da se kuva. Paziti da se ne prekuva. Krompir zatim ocediti od vode u kojoj se kuvao.
 

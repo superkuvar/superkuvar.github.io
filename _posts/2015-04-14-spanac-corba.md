@@ -25,7 +25,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - spanać očistiti, oprati i kratko obariti u ključaloj vodi. Obaren spanać ocediti i kada se ohladi iseći na rezance.
+  - Spanać očistiti, oprati i kratko obariti u ključaloj vodi. Obaren spanać ocediti i kada se ohladi iseći na rezance.
   - Na malo ulja propržiti brašno i sitno iseckan beli luk. Paziti da brašno ostane svetle boje. U proprženo brašno dodati iseckan spanać, promešati i sipati litar i po vode. Kada čorba proključa dodati opran pirinač.
   - Čorbu kuvati na umerenoj temperaturi dok pirinač ne omekša (oko 20 minuta). Pri kraju kuvanja u čorbu dodati so i biber po ukusu.
 image: /wp-content/uploads/2015/04/spanac.corba.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati i kratko obariti u ključaloj vodi. Obaren spanać ocediti i kada se ohladi iseći na rezance.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati i kratko obariti u ključaloj vodi. Obaren spanać ocediti i kada se ohladi iseći na rezance.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti brašno i sitno iseckan beli luk. Paziti da brašno ostane svetle boje. U proprženo brašno dodati iseckan spanać, promešati i sipati litar i po vode. Kada čorba proključa dodati opran pirinač.
 

@@ -22,7 +22,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - kelerabu očistiti, oprati, iseći na komade i dinstati na ulju.
+  - Kelerabu očistiti, oprati, iseći na komade i dinstati na ulju.
   - Kada keleraba omekša, dodati pire od paradajza i brašno, pa naliti toplom vodom, da ogrezne.
   - Posoliti i pobiberiti po ukusu. Kelerabu dinstati dok ne uvri tečnost.
 image: /wp-content/uploads/2012/11/varivo.od.kelerabe.sa.paradajzom.hero.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelerabu očistiti, oprati, iseći na komade i dinstati na ulju.
+<span id="step-1"></span>**Korak 1.** Kelerabu očistiti, oprati, iseći na komade i dinstati na ulju.
 
 <span id="step-2"></span>**Korak 2.** Kada keleraba omekša, dodati pire od paradajza i brašno, pa naliti toplom vodom, da ogrezne.
 

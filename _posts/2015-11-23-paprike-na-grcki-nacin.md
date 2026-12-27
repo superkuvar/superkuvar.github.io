@@ -21,7 +21,7 @@ ingredients:
   - ulje
   - so
 instructions:
-  - očistiti crni luk i iseći ga sitno na listiće. Paprike oprati, očistiti od peteljki i semena i iseći na kolutove, ne mnogo tanke.
+  - Očistiti crni luk i iseći ga sitno na listiće. Paprike oprati, očistiti od peteljki i semena i iseći na kolutove, ne mnogo tanke.
   - U šerpu sipati ulje, pa kad se zagreje dodati isečen crni luk i paprike. Posoliti i dinstati na umerenoj vatri dok paprike i luk ne omekšaju. Jelo treba češće mešati da ne bi zagorelo.
   - Paprike sipati u činiju i poslužiti uz pire krompir i meso. Paprike na grčki način mogu se jesti i hladne, a mogu da stoje dva-tri dana.
 image: /wp-content/uploads/2015/11/paprike.na.grcki.nacin.hero.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očistiti crni luk i iseći ga sitno na listiće. Paprike oprati, očistiti od peteljki i semena i iseći na kolutove, ne mnogo tanke.
+<span id="step-1"></span>**Korak 1.** Očistiti crni luk i iseći ga sitno na listiće. Paprike oprati, očistiti od peteljki i semena i iseći na kolutove, ne mnogo tanke.
 
 <span id="step-2"></span>**Korak 2.** U šerpu sipati ulje, pa kad se zagreje dodati isečen crni luk i paprike. Posoliti i dinstati na umerenoj vatri dok paprike i luk ne omekšaju. Jelo treba češće mešati da ne bi zagorelo.
 

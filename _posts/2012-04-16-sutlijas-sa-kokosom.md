@@ -25,7 +25,7 @@ ingredients:
   - kesica vanilin šećera
   - šolja kokosovog brašna
 instructions:
-  - u posudu za kuvanje sipati tri šolje vode, dodati vrlo malo soli i staviti na štednjak. Kada voda provri, sipati opran pirinač i kuvati na tihoj vatri desetak minuta. Povremeno promešati, da pirinač ne bi zagoreo.
+  - U posudu za kuvanje sipati tri šolje vode, dodati vrlo malo soli i staviti na štednjak. Kada voda provri, sipati opran pirinač i kuvati na tihoj vatri desetak minuta. Povremeno promešati, da pirinač ne bi zagoreo.
   - U drugi sud sipati mleko i staviti na štednjak. U provrelo mleko dodati oceđen pirinač i kokos. Kuvati 15-20 minuta na tihoj vatri, dok se sutlijaš ne zgusne. Sutlijaš mešati češće da ne bi zagoreo. U skuvan sutlijaš dodati šećer i vanilu, pustiti da ključa još minut-dva, a zatim skloniti sa vatre.
   - Gotov sutlijaš sipati u činijice i posuti kokosom ili cimetom.
 image: /wp-content/uploads/2012/04/sutlijas.sa.kokosom.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za kuvanje sipati tri šolje vode, dodati vrlo malo soli i staviti na štednjak. Kada voda provri, sipati opran pirinač i kuvati na tihoj vatri desetak minuta. Povremeno promešati, da pirinač ne bi zagoreo.
+<span id="step-1"></span>**Korak 1.** U posudu za kuvanje sipati tri šolje vode, dodati vrlo malo soli i staviti na štednjak. Kada voda provri, sipati opran pirinač i kuvati na tihoj vatri desetak minuta. Povremeno promešati, da pirinač ne bi zagoreo.
 
 <span id="step-2"></span>**Korak 2.** U drugi sud sipati mleko i staviti na štednjak. U provrelo mleko dodati oceđen pirinač i kokos. Kuvati 15-20 minuta na tihoj vatri, dok se sutlijaš ne zgusne. Sutlijaš mešati češće da ne bi zagoreo. U skuvan sutlijaš dodati šećer i vanilu, pustiti da ključa još minut-dva, a zatim skloniti sa vatre.
 

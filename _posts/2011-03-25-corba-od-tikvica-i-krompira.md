@@ -26,7 +26,7 @@ ingredients:
   - "1 kašika seckanog peršunovog lista ili mirođije"
   - "5 kašika struganog sira (stari beli ili kačkavalj)"
 instructions:
-  - "tikvice oprati, oljuštiti i očistiti od semena."
+  - "Tikvice oprati, oljuštiti i očistiti od semena."
   - "U lonac sipati ulje, pa na njemu ispržiti sitno seckani crni luk, da bude staklast."
   - "Dodati tikvice i krompir, pa sve zajedno pirjaniti, stalno mešajući."
   - "Preliti supom od kocke i kuvati 30 minuta."
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti i očistiti od semena.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti i očistiti od semena.
 
 <span id="step-2"></span>**Korak 2.** U lonac sipati ulje, pa na njemu ispržiti sitno seckani crni luk, da bude staklast.
 

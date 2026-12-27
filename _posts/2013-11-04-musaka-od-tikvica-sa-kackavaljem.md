@@ -1,6 +1,6 @@
 ---
 id: 6229
-title: MUSAKA OD TIKVICA SA KAČKAVALjEM
+title: MUSAKA OD TIKVICA SA KAČKAVALJEM
 date: 2013-11-04T16:00:43+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - origano
   - ulje
 instructions:
-  - tikvice oljuštiti, oprati, iseći na režnjeve, kratko obariti u posoljenoj vodi, a zatim ocediti. Kada se tikvice ohlade, uvaljati ih u brašno.
+  - Tikvice oljuštiti, oprati, iseći na režnjeve, kratko obariti u posoljenoj vodi, a zatim ocediti. Kada se tikvice ohlade, uvaljati ih u brašno.
   - U podmazanu posudu za pečenje staviti red tikvica, pa ih posuti sirom i origanom. Tako ređati dok se ne utroši materijal.
   - Umutiti jaja sa mlekom i dve kašike brašna, dodati malo bibera i suvog biljnog začina, pa ovom masom preliti tikvice. Odozgo posuti kačkavaljem.
   - Musaku staviti u pećnicu zagrejanu na 200 stepeni i zapeći.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oljuštiti, oprati, iseći na režnjeve, kratko obariti u posoljenoj vodi, a zatim ocediti. Kada se tikvice ohlade, uvaljati ih u brašno.
+<span id="step-1"></span>**Korak 1.** Tikvice oljuštiti, oprati, iseći na režnjeve, kratko obariti u posoljenoj vodi, a zatim ocediti. Kada se tikvice ohlade, uvaljati ih u brašno.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu posudu za pečenje staviti red tikvica, pa ih posuti sirom i origanom. Tako ređati dok se ne utroši materijal.
 

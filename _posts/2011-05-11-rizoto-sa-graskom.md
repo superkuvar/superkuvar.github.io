@@ -25,7 +25,7 @@ ingredients:
   - 50 grama slanine
   - parmezan ili rendani kačkavalj (nije obavezno)
 instructions:
-  - na ulju propržiti glavicu crnog luka, a zatim dodati opran pirinač. Čim pirinač upije masnoću naliti ga toplom vodom, ali ne mnogo.
+  - Na ulju propržiti glavicu crnog luka, a zatim dodati opran pirinač. Čim pirinač upije masnoću naliti ga toplom vodom, ali ne mnogo.
   - Pirinač posoliti i dinstati na tihoj vatri, uz često mešanje i dolivanje tople vode po potrebi.
   - Grašak sipati u drugu posudu, na već zagrejano ulje na kome se pržila slanina. Posoliti, dodati biber i malo suvog biljnog začina.
   - Dinstati uz dolivanje po malo vode, dok grašak sasvim ne omekša i dok voda ne uvri.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju propržiti glavicu crnog luka, a zatim dodati opran pirinač. Čim pirinač upije masnoću naliti ga toplom vodom, ali ne mnogo.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti glavicu crnog luka, a zatim dodati opran pirinač. Čim pirinač upije masnoću naliti ga toplom vodom, ali ne mnogo.
 
 ![Korak 1 — rižoto sa graškom](/wp-content/uploads/2011/05/rizoto.sa.graskom.korak1.jpg)
 

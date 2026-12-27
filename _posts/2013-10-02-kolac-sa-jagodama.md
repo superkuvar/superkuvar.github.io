@@ -29,7 +29,7 @@ ingredients:
   - narendana kora od limuna
   - šećer u prahu
 instructions:
-  - ulupati belanca u čvrst sneg. Posebno umutiti žumanca sa šećerom, pa dodati ulje, kiselu pavlaku, mleko, narendanu koricu od limuna, prethodno dobro opranog i brašno pomešano sa praškom za pecivo. Izmešati, pa sjediniti sa snegom od belanaca i još jednom lagano izmešati da se testo ujednači.
+  - Ulupati belanca u čvrst sneg. Posebno umutiti žumanca sa šećerom, pa dodati ulje, kiselu pavlaku, mleko, narendanu koricu od limuna, prethodno dobro opranog i brašno pomešano sa praškom za pecivo. Izmešati, pa sjediniti sa snegom od belanaca i još jednom lagano izmešati da se testo ujednači.
   - Uski pleh namazati uljem i posuti brašnom, pa sipati pripremljeno testo. Odozgo rasporediti oprane jagode. Kolač peći 35 minuta u pećnici zagrejanoj na 200 stepeni.
   - Pečen kolač iseći na šnite i posuti šećerom u prahu zamirisanim vanilom.
 image: /wp-content/uploads/2013/09/kolac.sa.jagodama.hero.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** ulupati belanca u čvrst sneg. Posebno umutiti žumanca sa šećerom, pa dodati ulje, kiselu pavlaku, mleko, narendanu koricu od limuna, prethodno dobro opranog i brašno pomešano sa praškom za pecivo. Izmešati, pa sjediniti sa snegom od belanaca i još jednom lagano izmešati da se testo ujednači.
+<span id="step-1"></span>**Korak 1.** Ulupati belanca u čvrst sneg. Posebno umutiti žumanca sa šećerom, pa dodati ulje, kiselu pavlaku, mleko, narendanu koricu od limuna, prethodno dobro opranog i brašno pomešano sa praškom za pecivo. Izmešati, pa sjediniti sa snegom od belanaca i još jednom lagano izmešati da se testo ujednači.
 
 <span id="step-2"></span>**Korak 2.** Uski pleh namazati uljem i posuti brašnom, pa sipati pripremljeno testo. Odozgo rasporediti oprane jagode. Kolač peći 35 minuta u pećnici zagrejanoj na 200 stepeni.
 

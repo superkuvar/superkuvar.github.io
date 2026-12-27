@@ -25,7 +25,7 @@ ingredients:
   - soli po ukusu
   - sirće
 instructions:
-  - oprane paprike staviti u pećnicu da se ispeku. Vruće staviti u lonac, poklopiti i ostaviti da se prohlade. Ohlađene paprike oljuštiti i očistiti od semena.
+  - Oprane paprike staviti u pećnicu da se ispeku. Vruće staviti u lonac, poklopiti i ostaviti da se prohlade. Ohlađene paprike oljuštiti i očistiti od semena.
   - U međuvremenu nastrugati ren, isitniti peršunov list i beli luk, pa sve to izmešati i posoliti. Skuvati presolac od vode, soli i sirćeta.
   - Paprike ređati u tegle i svaki red posuti mešavinom začina. Svaku teglu zaliti presolcem, tako da obrazuje sloj od dva prsta iznad paprika i sipati po malo konzervansa. Tegle povezati i odložiti u ostavu.
 image: /wp-content/uploads/2011/12/paprike.sa.renom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprane paprike staviti u pećnicu da se ispeku. Vruće staviti u lonac, poklopiti i ostaviti da se prohlade. Ohlađene paprike oljuštiti i očistiti od semena.
+<span id="step-1"></span>**Korak 1.** Oprane paprike staviti u pećnicu da se ispeku. Vruće staviti u lonac, poklopiti i ostaviti da se prohlade. Ohlađene paprike oljuštiti i očistiti od semena.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu nastrugati ren, isitniti peršunov list i beli luk, pa sve to izmešati i posoliti. Skuvati presolac od vode, soli i sirćeta.
 

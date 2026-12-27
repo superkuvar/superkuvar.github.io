@@ -27,7 +27,7 @@ ingredients:
   - čaša ulja
   - so
 instructions:
-  - spanać očistiti, oprati i u ključaloj vodi bariti 2-3 minuta. Obaren spanać ocediti i sitno iseckati. Praziluk očistiti, oprati i iseckati (ne pržiti ga).
+  - Spanać očistiti, oprati i u ključaloj vodi bariti 2-3 minuta. Obaren spanać ocediti i sitno iseckati. Praziluk očistiti, oprati i iseckati (ne pržiti ga).
   - Izmrvljen sir pomešati sa umućenim jajima, dodati ulje, kiselo mleko, so, iseckan praziluk i spanać.
   - Po četiri-pet kora ređati jednu preko druge, svaku poprskati mešavinom ulja i vode, pa preko pete stavljati pripremljeni nadev. Uviti ih u rolnu i ređati u podmazan pleh. Pre pečenja pitu poprskati mešavinom ulja i vode.
   - Pitu staviti u pećnicu zagrejanu na 200 stepeni i peći oko 35 minuta, dok ne porumeni.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati i u ključaloj vodi bariti 2-3 minuta. Obaren spanać ocediti i sitno iseckati. Praziluk očistiti, oprati i iseckati (ne pržiti ga).
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati i u ključaloj vodi bariti 2-3 minuta. Obaren spanać ocediti i sitno iseckati. Praziluk očistiti, oprati i iseckati (ne pržiti ga).
 
 <span id="step-2"></span>**Korak 2.** Izmrvljen sir pomešati sa umućenim jajima, dodati ulje, kiselo mleko, so, iseckan praziluk i spanać.
 

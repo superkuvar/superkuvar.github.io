@@ -22,7 +22,7 @@ ingredients:
   - prezle
   - ulje za prženje
 instructions:
-  - tikvice oprati, oljuštiti, iseći uzdužno na tanje režnjeve i posoliti. Ostaviti tikvice da odstoje dvadesetak minuta, a zatim ih ocediti od vode koju su pustile.
+  - Tikvice oprati, oljuštiti, iseći uzdužno na tanje režnjeve i posoliti. Ostaviti tikvice da odstoje dvadesetak minuta, a zatim ih ocediti od vode koju su pustile.
   - Svaki komad tikvica uvaljati u brašno, umočiti u razmućena jaja, pa ovlaš provući kroz prezle. Pržiti na zagrejanom ulju, da porumene sa obe strane. Pohovane tikvice poređati na papirni ubrus da upije suvišnu masnoću.
 image: /wp-content/uploads/2012/07/pohovane.tikvice.hero.jpg
 og_image: /wp-content/uploads/2012/07/pohovane.tikvice.og.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, iseći uzdužno na tanje režnjeve i posoliti. Ostaviti tikvice da odstoje dvadesetak minuta, a zatim ih ocediti od vode koju su pustile.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, iseći uzdužno na tanje režnjeve i posoliti. Ostaviti tikvice da odstoje dvadesetak minuta, a zatim ih ocediti od vode koju su pustile.
 
 <span id="step-2"></span>**Korak 2.** Svaki komad tikvica uvaljati u brašno, umočiti u razmućena jaja, pa ovlaš provući kroz prezle. Pržiti na zagrejanom ulju, da porumene sa obe strane. Pohovane tikvice poređati na papirni ubrus da upije suvišnu masnoću.
 

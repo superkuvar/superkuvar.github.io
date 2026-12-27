@@ -28,7 +28,7 @@ ingredients:
   - kesica praška za pecivo
   - kesica vanilin šećera
 instructions:
-  - umutiti žumanca sa pet kašika šećera, pa tome dodati ulje, mleko, kakao i brašno pomešano sa praškom za pecivo. Izmešati i sipati u podmazan i brašnom posut pleh. Kolač peći na umerenoj temperaturi dvadesetak minuta.
+  - Umutiti žumanca sa pet kašika šećera, pa tome dodati ulje, mleko, kakao i brašno pomešano sa praškom za pecivo. Izmešati i sipati u podmazan i brašnom posut pleh. Kolač peći na umerenoj temperaturi dvadesetak minuta.
   - U međuvremenu, umutiti belanca sa 10 kašika šećera i kesicom vanilin šećera.
   - Kada je kolač skoro pečen, izaditi ga iz pećnice, pa preko njega premazati sneg od belanaca i vratiti da se zapeče. Peći na tihoj vatri, da belanca zadrže belu boju.
 image: /wp-content/uploads/2011/08/brzi.kolac.sa.samom.od.belanaca.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti žumanca sa pet kašika šećera, pa tome dodati ulje, mleko, kakao i brašno pomešano sa praškom za pecivo. Izmešati i sipati u podmazan i brašnom posut pleh. Kolač peći na umerenoj temperaturi dvadesetak minuta.
+<span id="step-1"></span>**Korak 1.** Umutiti žumanca sa pet kašika šećera, pa tome dodati ulje, mleko, kakao i brašno pomešano sa praškom za pecivo. Izmešati i sipati u podmazan i brašnom posut pleh. Kolač peći na umerenoj temperaturi dvadesetak minuta.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, umutiti belanca sa 10 kašika šećera i kesicom vanilin šećera.
 

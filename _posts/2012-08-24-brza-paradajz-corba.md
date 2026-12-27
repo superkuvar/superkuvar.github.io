@@ -28,7 +28,7 @@ ingredients:
   - fida (rezanci)
   - peršunov list
 instructions:
-  - u lonac sipati ulje, dobro ga zagrejati, dodati šećer i pržiti da postane smeđe boje. Zatim dodati paradajz pire i litar vode.
+  - U lonac sipati ulje, dobro ga zagrejati, dodati šećer i pržiti da postane smeđe boje. Zatim dodati paradajz pire i litar vode.
   - Luk očistiti, sitno iseckati i dodati u čorbu. Istovremeno, dodati kašičicu crvene sitne paprike, so, malo bosiljka i fidu ili neku drugu testeninu za supu. Kuvati 10-15 minuta na umerenoj temperaturi.
   - Gotovu čorbu posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2012/08/brza.paradajz.corba.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u lonac sipati ulje, dobro ga zagrejati, dodati šećer i pržiti da postane smeđe boje. Zatim dodati paradajz pire i litar vode.
+<span id="step-1"></span>**Korak 1.** U lonac sipati ulje, dobro ga zagrejati, dodati šećer i pržiti da postane smeđe boje. Zatim dodati paradajz pire i litar vode.
 
 <span id="step-2"></span>**Korak 2.** Luk očistiti, sitno iseckati i dodati u čorbu. Istovremeno, dodati kašičicu crvene sitne paprike, so, malo bosiljka i fidu ili neku drugu testeninu za supu. Kuvati 10-15 minuta na umerenoj temperaturi.
 

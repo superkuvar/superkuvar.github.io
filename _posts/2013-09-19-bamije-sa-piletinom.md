@@ -32,7 +32,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - ukloniti peteljke sa bamija. Mekom četkom, pod mlazom vode, ukloniti dlačice. Ukoliko su bamije mlade nije potrebno. Ako su veće preseći ih na pola.
+  - Ukloniti peteljke sa bamija. Mekom četkom, pod mlazom vode, ukloniti dlačice. Ukoliko su bamije mlade nije potrebno. Ako su veće preseći ih na pola.
   - Oprane bamije staviti u posudu sa ključalom vodom kojoj su dodate 3-4 kašike sirćeta i kuvati 5 minuta. Zatim ih ocediti i ostaviti da se ohlade. Sirće se dodaje da se bamije tokom kuvanja ne raspadnu.
   - Na ulju propržiti sitno seckani crni luk, šargarepu isečenu na kolutove i tikvicu isečenu na kocke. Dinstati desetak minuta, pa dodati pileće belo meso isečeno na kockice i oljušten paradajz isečen na komadiće. Nastaviti sa dinstanjem. Posoliti, pobiberiti i dodati suvi biljni začin. Dinstati dok ne postane gusto.
   - Dodati oceđene bamije, sipati šolju tople vode i kuvati još tridesetak minuta, do željene gustine.
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** ukloniti peteljke sa bamija. Mekom četkom, pod mlazom vode, ukloniti dlačice. Ukoliko su bamije mlade nije potrebno. Ako su veće preseći ih na pola.
+<span id="step-1"></span>**Korak 1.** Ukloniti peteljke sa bamija. Mekom četkom, pod mlazom vode, ukloniti dlačice. Ukoliko su bamije mlade nije potrebno. Ako su veće preseći ih na pola.
 
 <span id="step-2"></span>**Korak 2.** Oprane bamije staviti u posudu sa ključalom vodom kojoj su dodate 3-4 kašike sirćeta i kuvati 5 minuta. Zatim ih ocediti i ostaviti da se ohlade. Sirće se dodaje da se bamije tokom kuvanja ne raspadnu.
 

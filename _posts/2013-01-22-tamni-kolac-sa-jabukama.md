@@ -32,9 +32,9 @@ ingredients:
   - 3 nakisele jabuke
   - sok od pola limuna
 instructions:
-  - u posudi za mešenje umutiti žumaca sa šećerom, dodati ulje, jogurt i malo narendane korice od dobro opranog limuna. Pomešati brašno sa praškom za pecivo, kakaom i cimetom.
+  - U posudi za mešenje umutiti žumaca sa šećerom, dodati ulje, jogurt i malo narendane korice od dobro opranog limuna. Pomešati brašno sa praškom za pecivo, kakaom i cimetom.
   - Sjediniti mokre i suve sastojke. Masu dobro izmešati varjačom i sipati u pleh prekriven papirom za pečenje. Kolač peći oko 30 minuta u pećnici zagrejanoj na 180 stepeni.
-  - jabuke oprati, oljuštiti, narendati na krupno rende, dodati 100 grama šećera i sok od pola limuna. Propržiti ih na umerenoj temperaturi, dok ne uvri sok.
+  - Jabuke oprati, oljuštiti, narendati na krupno rende, dodati 100 grama šećera i sok od pola limuna. Propržiti ih na umerenoj temperaturi, dok ne uvri sok.
   - Umutiti belanca sa 50 grama šećera u čvrst sneg, dodati ohlađene izdinstane jabuke i lagano izmešati.
   - Pečen kolač izvaditi iz pećnice, premazati filom od belanaca i jabuka i vratiti u pećnicu da se belanca prosuše, odnosno zapeku na 150 stepeni.
 image: /wp-content/uploads/2013/01/tamni.kolac.sa.jabukama.hero.jpg
@@ -54,11 +54,11 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje umutiti žumaca sa šećerom, dodati ulje, jogurt i malo narendane korice od dobro opranog limuna. Pomešati brašno sa praškom za pecivo, kakaom i cimetom.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti žumaca sa šećerom, dodati ulje, jogurt i malo narendane korice od dobro opranog limuna. Pomešati brašno sa praškom za pecivo, kakaom i cimetom.
 
 <span id="step-2"></span>**Korak 2.** Sjediniti mokre i suve sastojke. Masu dobro izmešati varjačom i sipati u pleh prekriven papirom za pečenje. Kolač peći oko 30 minuta u pećnici zagrejanoj na 180 stepeni.
 
-<span id="step-3"></span>**Korak 3.** jabuke oprati, oljuštiti, narendati na krupno rende, dodati 100 grama šećera i sok od pola limuna. Propržiti ih na umerenoj temperaturi, dok ne uvri sok.
+<span id="step-3"></span>**Korak 3.** Jabuke oprati, oljuštiti, narendati na krupno rende, dodati 100 grama šećera i sok od pola limuna. Propržiti ih na umerenoj temperaturi, dok ne uvri sok.
 
 <span id="step-4"></span>**Korak 4.** Umutiti belanca sa 50 grama šećera u čvrst sneg, dodati ohlađene izdinstane jabuke i lagano izmešati.
 

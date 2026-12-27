@@ -1,6 +1,6 @@
 ---
 id: 9261
-title: PROKELj SA KROMPIROM I SLANINOM
+title: PROKELJ SA KROMPIROM I SLANINOM
 date: 2014-09-16T13:45:37+00:00
 author: mila
 layout: post

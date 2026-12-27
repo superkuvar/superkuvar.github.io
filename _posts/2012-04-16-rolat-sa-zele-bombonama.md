@@ -30,7 +30,7 @@ ingredients:
   - 2 kašike šećera
   - komad margarina
 instructions:
-  - penasto umutiti jaja sa šećerom, pa dodati jednu po jednu kašiku brašna, lagano mešajući varjačom. Masu sipati u četvrtast pleh (za rernu) prekriven papirom za pečenje. Peći na 180 stepeni 15-20 minuta. Ispečenu koru za rolat izručiti na vlažnu platnenu salvetu ili na veći papir posut kristal šećerom i uviti.
+  - Penasto umutiti jaja sa šećerom, pa dodati jednu po jednu kašiku brašna, lagano mešajući varjačom. Masu sipati u četvrtast pleh (za rernu) prekriven papirom za pečenje. Peći na 180 stepeni 15-20 minuta. Ispečenu koru za rolat izručiti na vlažnu platnenu salvetu ili na veći papir posut kristal šećerom i uviti.
   - "U međuvremenu, pripremiti fil na sledeći način: pomešati meko i oštro brašno, uliti malo mleka i napraviti smesu kao za puding. Sud sa ostatkom mleka staviti na štednjak. Kada provri, skloniti sa vatre i lagano umešati masu od brašna. Vratiti na štednjak i na laganoj vatri, uz neprestano mešanje, kuvati 3-4 minuta. Voditi računa da ne zagori. Ostaviti da se ohladi. Povremeno promešati, da se ne bi stvorila korica."
   - Penasto umutiti margarin sa šećerom u prahu, pa dodati desetak kapi ekstrakta kruškovca ili pola čašice likera od kruške. Umućeni margarin dodati u ohlađeno brašno i umutiti mikserom, da se masa ujednači i postane kremasta. Dodati žele bombone isečene na kockice i izmešati.
   - Rolat odmotati iz salvete ili papira, pa po sredini naneti fil, ne razmazujući ga. Rolat ne uvijati, već spojiti njegove krajeve.  Staviti na duži poslužavnik, tako da rolat bude okrenut spojenim delom prema dnu poslužavnika.
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti jaja sa šećerom, pa dodati jednu po jednu kašiku brašna, lagano mešajući varjačom. Masu sipati u četvrtast pleh (za rernu) prekriven papirom za pečenje. Peći na 180 stepeni 15-20 minuta. Ispečenu koru za rolat izručiti na vlažnu platnenu salvetu ili na veći papir posut kristal šećerom i uviti.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti jaja sa šećerom, pa dodati jednu po jednu kašiku brašna, lagano mešajući varjačom. Masu sipati u četvrtast pleh (za rernu) prekriven papirom za pečenje. Peći na 180 stepeni 15-20 minuta. Ispečenu koru za rolat izručiti na vlažnu platnenu salvetu ili na veći papir posut kristal šećerom i uviti.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, pripremiti fil na sledeći način: pomešati meko i oštro brašno, uliti malo mleka i napraviti smesu kao za puding. Sud sa ostatkom mleka staviti na štednjak. Kada provri, skloniti sa vatre i lagano umešati masu od brašna. Vratiti na štednjak i na laganoj vatri, uz neprestano mešanje, kuvati 3-4 minuta. Voditi računa da ne zagori. Ostaviti da se ohladi. Povremeno promešati, da se ne bi stvorila korica.
 

@@ -30,7 +30,7 @@ ingredients:
   - 2 dl mleka
   - ulje
 instructions:
-  - na malo ulja izdinstati sitno seckani crni luk, dodati šargarepu isečenu na kolutove, krompir isečen na kockice i grašak.
+  - Na malo ulja izdinstati sitno seckani crni luk, dodati šargarepu isečenu na kolutove, krompir isečen na kockice i grašak.
   - Nakon pet minuta sipati litar i po tople vode, posoliti i kuvati dok povrće ne omekša.
   - Pri kraju kuvanja čorbu začiniti suvim biljnim začinom i biberom.
   - U čorbu sipati mleko u kome je razmućen gustin, promešati da se ne bi zgrudvalo i kuvati još pet minuta na tihoj vatri.
@@ -49,7 +49,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na malo ulja izdinstati sitno seckani crni luk, dodati šargarepu isečenu na kolutove, krompir isečen na kockice i grašak.
+<span id="step-1"></span>**Korak 1.** Na malo ulja izdinstati sitno seckani crni luk, dodati šargarepu isečenu na kolutove, krompir isečen na kockice i grašak.
 
 <span id="step-2"></span>**Korak 2.** Nakon pet minuta sipati litar i po tople vode, posoliti i kuvati dok povrće ne omekša.
 

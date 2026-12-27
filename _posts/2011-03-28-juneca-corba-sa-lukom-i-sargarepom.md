@@ -28,7 +28,7 @@ ingredients:
   - "seckani peršunov list"
   - "biber u zrnu"
 instructions:
-  - "juneće meso i šargarepu isitniti na kocke, a luk na listiće, pa sve dinstati na laganoj vatri dok luk ne postane staklast."
+  - "Juneće meso i šargarepu isitniti na kocke, a luk na listiće, pa sve dinstati na laganoj vatri dok luk ne postane staklast."
   - "Zatim meso i povrće naliti sa pola litra vode, dodati suvi biljni začin i nekoliko zrna bibera."
   - "Čorbu kuvati na umerenoj temperaturi dok meso ne bude mekano."
   - "Pri kraju kuvanja, u čorbu dodati razmućeno jaje sa grizom, vrelu vodu do željene gustine i ostaviti da vri još nekoliko minuta na laganoj vatri."
@@ -46,7 +46,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** juneće meso i šargarepu isitniti na kocke, a luk na listiće, pa sve dinstati na laganoj vatri dok luk ne postane staklast.
+<span id="step-1"></span>**Korak 1.** Juneće meso i šargarepu isitniti na kocke, a luk na listiće, pa sve dinstati na laganoj vatri dok luk ne postane staklast.
 
 <span id="step-2"></span>**Korak 2.** Zatim meso i povrće naliti sa pola litra vode, dodati suvi biljni začin i nekoliko zrna bibera.
 

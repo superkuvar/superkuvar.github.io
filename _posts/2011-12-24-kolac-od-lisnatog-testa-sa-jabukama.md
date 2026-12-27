@@ -30,7 +30,7 @@ ingredients:
   - 3 kašike marmelade – džema od kajsija ili šipka
   - šećer u prahu
 instructions:
-  - jabuke oprati, oljuštiti, izrendati i preliti rumom. Suvo grožđe oprati i dodati u jabuke. Pomešati prezle, šećer i cimet, pa sve kratko propržiti na margarinu.
+  - Jabuke oprati, oljuštiti, izrendati i preliti rumom. Suvo grožđe oprati i dodati u jabuke. Pomešati prezle, šećer i cimet, pa sve kratko propržiti na margarinu.
   - Odleđeno lisnato testo rastanjiti (da ne bude mnogo tanko) i staviti u podmazan pleh. Preko njega staviti rendane jabuke, ravnomerno ih rasporediti, pa preliti proprženom masom. Preko fila mestimično staviti po malo džema.
   - Pre pečenja kolač iseći na kocke. Peći na 220 stepeni oko 30 minuta.
   - Pečen kolač posuti šećerom u prahu.
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jabuke oprati, oljuštiti, izrendati i preliti rumom. Suvo grožđe oprati i dodati u jabuke. Pomešati prezle, šećer i cimet, pa sve kratko propržiti na margarinu.
+<span id="step-1"></span>**Korak 1.** Jabuke oprati, oljuštiti, izrendati i preliti rumom. Suvo grožđe oprati i dodati u jabuke. Pomešati prezle, šećer i cimet, pa sve kratko propržiti na margarinu.
 
 <span id="step-2"></span>**Korak 2.** Odleđeno lisnato testo rastanjiti (da ne bude mnogo tanko) i staviti u podmazan pleh. Preko njega staviti rendane jabuke, ravnomerno ih rasporediti, pa preliti proprženom masom. Preko fila mestimično staviti po malo džema.
 

@@ -28,7 +28,7 @@ ingredients:
   - 2 žumanca
   - 6-7 dl vode u kojoj se kuvao karfiol
 instructions:
-  - karfiol očistiti, oprati, iskidati na cvetiće, obariti u vodi u koju su dodati so i šećer, a zatim ocediti. Paziti da se ne prekuva. Vodu u kojoj se karfiol kuvao sačuvati.
+  - Karfiol očistiti, oprati, iskidati na cvetiće, obariti u vodi u koju su dodati so i šećer, a zatim ocediti. Paziti da se ne prekuva. Vodu u kojoj se karfiol kuvao sačuvati.
   - Na zagrejanom margarinu propržiti brašno, pa u njega postepeno sipati vodu u kojoj se kuvao karfiol. Mešati žicom za mućenje da se ne bi stvorile grudvice. Bešamel sos kuvati desetak minuta na umerenoj temperaturi.
   - Pripremljen sos skloniti sa vatre, posoliti, dodati biber, malo narendanog muskatnog oraščića, narendani kačkavalj i žumanca. U bešamel ubaciti cvetiće karfiola, izmešati i prokuvati još minut-dva na slaboj vatri.
 image: /wp-content/uploads/2013/11/karfiol.u.besamelu.sa.sirom.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati, iskidati na cvetiće, obariti u vodi u koju su dodati so i šećer, a zatim ocediti. Paziti da se ne prekuva. Vodu u kojoj se karfiol kuvao sačuvati.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati, iskidati na cvetiće, obariti u vodi u koju su dodati so i šećer, a zatim ocediti. Paziti da se ne prekuva. Vodu u kojoj se karfiol kuvao sačuvati.
 
 <span id="step-2"></span>**Korak 2.** Na zagrejanom margarinu propržiti brašno, pa u njega postepeno sipati vodu u kojoj se kuvao karfiol. Mešati žicom za mućenje da se ne bi stvorile grudvice. Bešamel sos kuvati desetak minuta na umerenoj temperaturi.
 

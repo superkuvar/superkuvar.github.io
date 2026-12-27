@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: PALAČINKE PUNjENE PEČURKAMA
+title: PALAČINKE PUNJENE PEČURKAMA
 date: 2020-01-03
 author: sneki
 layout: post

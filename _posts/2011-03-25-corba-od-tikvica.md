@@ -28,7 +28,7 @@ ingredients:
   - "so"
   - "crvena mlevena paprika"
 instructions:
-  - "mladi crni luk očistiti, oprati, iseći na tanke kolutove i propržiti na zagrejanom ulju."
+  - "Mladi crni luk očistiti, oprati, iseći na tanke kolutove i propržiti na zagrejanom ulju."
   - "Dodati crvenu mlevenu papriku, promešati i naliti nekoliko čaša vrele vode (oko litar i po)."
   - "Tikvice oprati, oljuštiti i iseći na kockice."
   - "Kada voda za čorbu provri, dodati isečene tikvice i opran pirinač i posoliti."
@@ -49,7 +49,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** mladi crni luk očistiti, oprati, iseći na tanke kolutove i propržiti na zagrejanom ulju.
+<span id="step-1"></span>**Korak 1.** Mladi crni luk očistiti, oprati, iseći na tanke kolutove i propržiti na zagrejanom ulju.
 
 <span id="step-2"></span>**Korak 2.** Dodati crvenu mlevenu papriku, promešati i naliti nekoliko čaša vrele vode (oko litar i po).
 

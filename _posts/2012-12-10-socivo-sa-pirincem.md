@@ -26,7 +26,7 @@ ingredients:
   - suvi biljni začin
   - ulje
 instructions:
-  - sočivo oprati, naliti vodom i staviti da se kuva. Kada voda provri, ocediti je i sočivo naliti novom toplom vodom, da ogrezne. Sočivo kuvati na tihoj vatri, uz povremeno dolivanje po malo tople vode, ako je potrebno.
+  - Sočivo oprati, naliti vodom i staviti da se kuva. Kada voda provri, ocediti je i sočivo naliti novom toplom vodom, da ogrezne. Sočivo kuvati na tihoj vatri, uz povremeno dolivanje po malo tople vode, ako je potrebno.
   - Kada sočivo omekša (otprilike 80%), posoliti ga i dodati suvi biljni začin. Na malo ulja propržiti sitno iseckan crni i beli luk, dodati pire od paradajza i sipati u sočivo, promešati i kuvati još dvadesetak minuta.
   - U kuvano sočivo dodati iseckan peršunov list i kuvan i oceđen pirinač i dobro izmešati.
 image: /wp-content/uploads/2012/12/socivo.sa.pirincem.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sočivo oprati, naliti vodom i staviti da se kuva. Kada voda provri, ocediti je i sočivo naliti novom toplom vodom, da ogrezne. Sočivo kuvati na tihoj vatri, uz povremeno dolivanje po malo tople vode, ako je potrebno.
+<span id="step-1"></span>**Korak 1.** Sočivo oprati, naliti vodom i staviti da se kuva. Kada voda provri, ocediti je i sočivo naliti novom toplom vodom, da ogrezne. Sočivo kuvati na tihoj vatri, uz povremeno dolivanje po malo tople vode, ako je potrebno.
 
 <span id="step-2"></span>**Korak 2.** Kada sočivo omekša (otprilike 80%), posoliti ga i dodati suvi biljni začin. Na malo ulja propržiti sitno iseckan crni i beli luk, dodati pire od paradajza i sipati u sočivo, promešati i kuvati još dvadesetak minuta.
 

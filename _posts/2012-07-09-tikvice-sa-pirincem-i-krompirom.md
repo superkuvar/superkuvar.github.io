@@ -31,7 +31,7 @@ ingredients:
   - seckani peršunov list
   - ulje
 instructions:
-  - tikvice i krompir oprati, oljuštiti i iseći (tikvice na kolutove a krompir na kocke). Na ulju propržiti sitno seckani crni luk, dodati krompir, naliti malo tople vode i dinstati desetak minuta.
+  - Tikvice i krompir oprati, oljuštiti i iseći (tikvice na kolutove a krompir na kocke). Na ulju propržiti sitno seckani crni luk, dodati krompir, naliti malo tople vode i dinstati desetak minuta.
   - Zatim dodati tikvice i opran pirinač, lagano izmešati, naliti sa sedam-osam decilitara vode, posoliti, dodati suvi biljni začin i poklopljeno kuvati na laganoj vatri.
   - Jelo povremeno promešati, da pirinač ne bi zagoreo. Pri kraju kuvanja dodati biber, majoran, seckani beli luk i peršunov list. Jelo je gotovo kada voda skoro uvri.
 image: /wp-content/uploads/2012/07/tikvice.sa.pirincem.i.krompirom.hero.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice i krompir oprati, oljuštiti i iseći (tikvice na kolutove a krompir na kocke). Na ulju propržiti sitno seckani crni luk, dodati krompir, naliti malo tople vode i dinstati desetak minuta.
+<span id="step-1"></span>**Korak 1.** Tikvice i krompir oprati, oljuštiti i iseći (tikvice na kolutove a krompir na kocke). Na ulju propržiti sitno seckani crni luk, dodati krompir, naliti malo tople vode i dinstati desetak minuta.
 
 <span id="step-2"></span>**Korak 2.** Zatim dodati tikvice i opran pirinač, lagano izmešati, naliti sa sedam-osam decilitara vode, posoliti, dodati suvi biljni začin i poklopljeno kuvati na laganoj vatri.
 

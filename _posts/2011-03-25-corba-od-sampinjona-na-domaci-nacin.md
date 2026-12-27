@@ -1,6 +1,6 @@
 ---
 id: 259
-title: "ČORBA OD ŠAMPINjONA NA DOMAĆI NAČIN"
+title: "ČORBA OD ŠAMPINJONA NA DOMAĆI NAČIN"
 date: "2011-03-25T11:11:48+00:00"
 author: mila
 layout: post

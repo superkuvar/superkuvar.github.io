@@ -32,7 +32,7 @@ ingredients:
   - 20 kašika integralnog pšeničnog brašna
   - kesica praška za pecivo
 instructions:
-  - umutiti jaja sa šećerom, pa dodati ostale sastojke i dobro izmešati, da se dobije žitko testo. Ukoliko je testo previše žitko, dodati još malo brašna.
+  - Umutiti jaja sa šećerom, pa dodati ostale sastojke i dobro izmešati, da se dobije žitko testo. Ukoliko je testo previše žitko, dodati još malo brašna.
   - Kašičicom vaditi masu (kao puslice) i ređati u pleh prekriven papirom za pečenje.
   - Integralne kolačiće peći kratko u rerni zagrejanoj na 200 stepeni. Voditi računa da se kolačići ne prepeku, jer će postati tvrdi.
   - Pečene integralne kolačiće, po želji, umočiti u šerbet pripremljen od 5 kašika šećera i malo vode.
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, pa dodati ostale sastojke i dobro izmešati, da se dobije žitko testo. Ukoliko je testo previše žitko, dodati još malo brašna.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, pa dodati ostale sastojke i dobro izmešati, da se dobije žitko testo. Ukoliko je testo previše žitko, dodati još malo brašna.
 
 <span id="step-2"></span>**Korak 2.** Kašičicom vaditi masu (kao puslice) i ređati u pleh prekriven papirom za pečenje.
 

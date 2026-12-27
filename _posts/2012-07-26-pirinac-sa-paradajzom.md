@@ -24,7 +24,7 @@ ingredients:
   - origano
   - ulje
 instructions:
-  - pirinač oprati i skuvati u posoljenoj vodi, a zatim ocediti. Paradajz oprati, oljuštiti i iseći na manje komade.
+  - Pirinač oprati i skuvati u posoljenoj vodi, a zatim ocediti. Paradajz oprati, oljuštiti i iseći na manje komade.
   - Zagrejati ulje, pa dodati isečen paradajz. Pirjaniti dok tečnost koju je paradajz pustio ne uvri, a pred sam kraj posoliti i dodati origano ili bosiljak. Skloniti sa vatre, dodati pirinač i dobro izmešati.
 image: /wp-content/uploads/2012/07/pirinac.sa.paradajzom.hero.jpg
 og_image: /wp-content/uploads/2012/07/pirinac.sa.paradajzom.og.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** pirinač oprati i skuvati u posoljenoj vodi, a zatim ocediti. Paradajz oprati, oljuštiti i iseći na manje komade.
+<span id="step-1"></span>**Korak 1.** Pirinač oprati i skuvati u posoljenoj vodi, a zatim ocediti. Paradajz oprati, oljuštiti i iseći na manje komade.
 
 <span id="step-2"></span>**Korak 2.** Zagrejati ulje, pa dodati isečen paradajz. Pirjaniti dok tečnost koju je paradajz pustio ne uvri, a pred sam kraj posoliti i dodati origano ili bosiljak. Skloniti sa vatre, dodati pirinač i dobro izmešati.
 

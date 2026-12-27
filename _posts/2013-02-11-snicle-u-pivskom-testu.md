@@ -24,9 +24,9 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - meso iseći na šnicle. Svaku šniclu izlupati tučkom, da bude debljine oko jedan santimetar, posoliti i posuti mlevenim biberom.
+  - Meso iseći na šnicle. Svaku šniclu izlupati tučkom, da bude debljine oko jedan santimetar, posoliti i posuti mlevenim biberom.
   - Jaja umutiti viljuškom, posoliti, dodati brašno i pivo, da se dobije testo gušće nego za palačinke. Testo ujednačiti žicom za mućenje, da ne bude grudvica.
-  - nicle umakati u pripremljeno testo i pržiti na umereno zagrejanoj masnoći, dok ne porumene. Svaku šniclu okrenuti i na drugu stranu pa i nju ispržiti.
+  - Šnicle umakati u pripremljeno testo i pržiti na umereno zagrejanoj masnoći, dok ne porumene. Svaku šniclu okrenuti i na drugu stranu pa i nju ispržiti.
 image: /wp-content/uploads/2013/02/snicle.u.pivskom.testu.hero.jpg
 og_image: /wp-content/uploads/2013/02/snicle.u.pivskom.testu.og.jpg
 card_image: /wp-content/uploads/2013/02/snicle.u.pivskom.testu.kartica.jpg
@@ -39,10 +39,10 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** meso iseći na šnicle. Svaku šniclu izlupati tučkom, da bude debljine oko jedan santimetar, posoliti i posuti mlevenim biberom.
+<span id="step-1"></span>**Korak 1.** Meso iseći na šnicle. Svaku šniclu izlupati tučkom, da bude debljine oko jedan santimetar, posoliti i posuti mlevenim biberom.
 
 <span id="step-2"></span>**Korak 2.** Jaja umutiti viljuškom, posoliti, dodati brašno i pivo, da se dobije testo gušće nego za palačinke. Testo ujednačiti žicom za mućenje, da ne bude grudvica.
 
-<span id="step-3"></span>**Korak 3.** nicle umakati u pripremljeno testo i pržiti na umereno zagrejanoj masnoći, dok ne porumene. Svaku šniclu okrenuti i na drugu stranu pa i nju ispržiti.
+<span id="step-3"></span>**Korak 3.** Šnicle umakati u pripremljeno testo i pržiti na umereno zagrejanoj masnoći, dok ne porumene. Svaku šniclu okrenuti i na drugu stranu pa i nju ispržiti.
 
 Služiti uz bareni pirinač, testeninu, restovani ili pire krompir i salatu. na ovaj način mogu se pripremiti i šnicle od belog pilećeg ili ćurećeg mesa. Hrskava pivska kora dobro drži sočnost mesa, pa jelo ostaje puno ukusa i kad se ohladi.

@@ -1,6 +1,6 @@
 ---
 id: 501
-title: LETNjE BRZO JELO SA POVRĆEM I JAJIMA
+title: LETNJE BRZO JELO SA POVRĆEM I JAJIMA
 date: 2011-05-10T08:53:29+00:00
 author: mila
 layout: post
@@ -23,7 +23,7 @@ ingredients:
   - peršunov list (po želji)
   - ulje
 instructions:
-  - paprike oprati, očistiti od peteljki i semena i izrezati na kolutove. Paradajz takođe oprati i iseći na kolutove.
+  - Paprike oprati, očistiti od peteljki i semena i izrezati na kolutove. Paradajz takođe oprati i iseći na kolutove.
   - U šerpi zagrejati ulje, dodati paprike, kratko ih propržiti, pa preko njih poređati kolutove paradajza.
   - Sve zajedno pržiti još petnaestak minuta, koliko da povrće omekša. Posoliti, pobiberiti i posuti seckanim peršunovim listom, pa onda između paprika i paradajza razbiti jaja. Jelo pržiti koliko da se jaja stegnu.
 image: /wp-content/uploads/2011/05/letnje.brzo.jelo.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, očistiti od peteljki i semena i izrezati na kolutove. Paradajz takođe oprati i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, očistiti od peteljki i semena i izrezati na kolutove. Paradajz takođe oprati i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** U šerpi zagrejati ulje, dodati paprike, kratko ih propržiti, pa preko njih poređati kolutove paradajza.
 

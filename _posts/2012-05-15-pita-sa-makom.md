@@ -26,7 +26,7 @@ ingredients:
   - ulje
   - šećer u prahu
 instructions:
-  - pomešati mak sa šećerom i kesicom vanilin šećera, preliti ključalim mlekom, staviti na štednjak i kratko prokuvati. Prokuvani mak skloniti sa štednjaka, dodati cimet i suvo grožđe prethodno natopljeno rumom. Izmešati i ostaviti da se ohladi.
+  - Pomešati mak sa šećerom i kesicom vanilin šećera, preliti ključalim mlekom, staviti na štednjak i kratko prokuvati. Prokuvani mak skloniti sa štednjaka, dodati cimet i suvo grožđe prethodno natopljeno rumom. Izmešati i ostaviti da se ohladi.
   - U pleh podmazan uljem ređati po 3-4 kore, svaku poprskati mešavinom vode i ulja, pa preko četvrte premazati fil od maka. Postupak ponavljati dok se ne utroše kore i fil.
   - Pitu preliti masom od jaja umućenih sa mileramom. Peći na 200 stepeni oko 40 minuta.
   - Pečenu pitu, kada se ohladi, posuti šećerom u prahu pomašanim sa vanilom i iseći na kocke.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** pomešati mak sa šećerom i kesicom vanilin šećera, preliti ključalim mlekom, staviti na štednjak i kratko prokuvati. Prokuvani mak skloniti sa štednjaka, dodati cimet i suvo grožđe prethodno natopljeno rumom. Izmešati i ostaviti da se ohladi.
+<span id="step-1"></span>**Korak 1.** Pomešati mak sa šećerom i kesicom vanilin šećera, preliti ključalim mlekom, staviti na štednjak i kratko prokuvati. Prokuvani mak skloniti sa štednjaka, dodati cimet i suvo grožđe prethodno natopljeno rumom. Izmešati i ostaviti da se ohladi.
 
 ![Korak 1 — pita sa makom](/wp-content/uploads/2012/05/pita.sa.makom.korak1.jpg)
 

@@ -1,6 +1,6 @@
 ---
 id: 2799
-title: PITA SA ZELjEM
+title: PITA SA ZELJEM
 date: 2012-03-26T10:47:47+00:00
 author: mila
 layout: post
@@ -23,7 +23,7 @@ ingredients:
   - ulje
   - so
 instructions:
-  - zelje oprati, staviti u ključalu vodu i kratko obariti. Ohlađeno zelje ocediti i isitniti nožem.
+  - Zelje oprati, staviti u ključalu vodu i kratko obariti. Ohlađeno zelje ocediti i isitniti nožem.
   - Sir izmrviti viljuškom, pa ga pomešati sa jajima, dodati decilitar ulja i malo soli, ukoliko je potrebno. Dodati isitnjeno zelje i izmešati.
   - U podmazanu tepsiju ili pleh staviti dve-tri kore, poprskati ih mešavinom ulja i vode, pa premazati sa malo nadeva, pa opet dve kore poprskane uljem i vodom, pa nadev, dok se sve ne utroši. Gornju koru takođe poprskati mešavinom ulja i vode, a zatim pitu iseći na kocke. Peći oko 40 minuta u pećnici zagrejanoj na 200 stepeni.
   - Pečenu pitu poprskati vodom, prekriti platnenom salvetom i ostaviti da se malo ohladi.
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** zelje oprati, staviti u ključalu vodu i kratko obariti. Ohlađeno zelje ocediti i isitniti nožem.
+<span id="step-1"></span>**Korak 1.** Zelje oprati, staviti u ključalu vodu i kratko obariti. Ohlađeno zelje ocediti i isitniti nožem.
 
 <span id="step-2"></span>**Korak 2.** Sir izmrviti viljuškom, pa ga pomešati sa jajima, dodati decilitar ulja i malo soli, ukoliko je potrebno. Dodati isitnjeno zelje i izmešati.
 

@@ -30,7 +30,7 @@ ingredients:
   - biber
   - peršunov list
 instructions:
-  - ispržiti palačinke na uobičajen način.
+  - Ispržiti palačinke na uobičajen način.
   - "Nadev pripremiti na sledeći način: propržiti na ulju iseckan crni luk. Dodati pečurke isečene na listiće i dinstati desetak minuta. Dodati pola čaše milerama, jaje, so, biber i seckani peršunov list. Sve izmešati i premazati svaku palačinku."
   - Urolane palačinke poređati u podmazan vatrostalni sud.
   - Preostalu količinu milerama i mleko izmešati sa dva umućena jajeta, pa tom mešavinom preliti palačinke. Zapeći.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** ispržiti palačinke na uobičajen način.
+<span id="step-1"></span>**Korak 1.** Ispržiti palačinke na uobičajen način.
 
 <span id="step-2"></span>**Korak 2.** Nadev pripremiti na sledeći način: propržiti na ulju iseckan crni luk. Dodati pečurke isečene na listiće i dinstati desetak minuta. Dodati pola čaše milerama, jaje, so, biber i seckani peršunov list. Sve izmešati i premazati svaku palačinku.
 

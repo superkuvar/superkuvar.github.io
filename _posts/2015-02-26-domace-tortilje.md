@@ -1,6 +1,6 @@
 ---
 id: 9436
-title: DOMAĆE TORTILjE
+title: DOMAĆE TORTILJE
 date: 2015-02-26T07:34:49+00:00
 author: mila
 layout: post
@@ -23,7 +23,7 @@ ingredients:
   - voda (oko 3,5 dl)
   - ulje
 instructions:
-  - u posudi za mešenje pomešati kukuruzno i pšenično brašno, dodati maslinovo ulje i posoliti po ukusu. Izmešati, a zatim uz dolivanje po malo mlake vode žicom za mućenje zamesiti testo kao za palačinke. Testo za tortilje ostaviti da odstoji oko 40 minuta.
+  - U posudi za mešenje pomešati kukuruzno i pšenično brašno, dodati maslinovo ulje i posoliti po ukusu. Izmešati, a zatim uz dolivanje po malo mlake vode žicom za mućenje zamesiti testo kao za palačinke. Testo za tortilje ostaviti da odstoji oko 40 minuta.
   - U dobro zagrejan veći tiganj sipati malo ulja, pa kutlačom usuti testo i peći na umerenoj vatri kao palačinke.
 image: /wp-content/uploads/2015/02/domace.tortilje.hero.jpg
 og_image: /wp-content/uploads/2015/02/domace.tortilje.og.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje pomešati kukuruzno i pšenično brašno, dodati maslinovo ulje i posoliti po ukusu. Izmešati, a zatim uz dolivanje po malo mlake vode žicom za mućenje zamesiti testo kao za palačinke. Testo za tortilje ostaviti da odstoji oko 40 minuta.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje pomešati kukuruzno i pšenično brašno, dodati maslinovo ulje i posoliti po ukusu. Izmešati, a zatim uz dolivanje po malo mlake vode žicom za mućenje zamesiti testo kao za palačinke. Testo za tortilje ostaviti da odstoji oko 40 minuta.
 
 <span id="step-2"></span>**Korak 2.** U dobro zagrejan veći tiganj sipati malo ulja, pa kutlačom usuti testo i peći na umerenoj vatri kao palačinke.
 

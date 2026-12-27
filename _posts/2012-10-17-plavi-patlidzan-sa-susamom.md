@@ -1,6 +1,6 @@
 ---
 id: 4501
-title: PLAVI PATLIDžAN SA SUSAMOM
+title: PLAVI PATLIDŽAN SA SUSAMOM
 date: 2012-10-17T10:25:30+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - origano
   - ulje
 instructions:
-  - plavi patlidžan oprati, neoljušten iseći uzdužno na polovine i kašičicom malo izdubiti. Crni luk oljuštiti, sitno iseckati, pa na malo ulja, zajedno sa isitnjenom izdubljenom sredinom patlidžana, propržiti da omekša. Dodati sitno seckani beli luk, so, biber, origano, susam i izmrvljeni sir. Masu izmešati, pa puniti izdubljene patlidžane.
+  - Plavi patlidžan oprati, neoljušten iseći uzdužno na polovine i kašičicom malo izdubiti. Crni luk oljuštiti, sitno iseckati, pa na malo ulja, zajedno sa isitnjenom izdubljenom sredinom patlidžana, propržiti da omekša. Dodati sitno seckani beli luk, so, biber, origano, susam i izmrvljeni sir. Masu izmešati, pa puniti izdubljene patlidžane.
   - U podmazanu posudu za pečenje staviti napunjene polovine patlidžana i preliti ih pireom od paradajza i uljem. Patlidžan posuti susamom i peći oko 25 minuta u pećnici zagrejanoj na 200 stepeni.
 categories:
   - jela bez mesa
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, neoljušten iseći uzdužno na polovine i kašičicom malo izdubiti. Crni luk oljuštiti, sitno iseckati, pa na malo ulja, zajedno sa isitnjenom izdubljenom sredinom patlidžana, propržiti da omekša. Dodati sitno seckani beli luk, so, biber, origano, susam i izmrvljeni sir. Masu izmešati, pa puniti izdubljene patlidžane.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, neoljušten iseći uzdužno na polovine i kašičicom malo izdubiti. Crni luk oljuštiti, sitno iseckati, pa na malo ulja, zajedno sa isitnjenom izdubljenom sredinom patlidžana, propržiti da omekša. Dodati sitno seckani beli luk, so, biber, origano, susam i izmrvljeni sir. Masu izmešati, pa puniti izdubljene patlidžane.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu posudu za pečenje staviti napunjene polovine patlidžana i preliti ih pireom od paradajza i uljem. Patlidžan posuti susamom i peći oko 25 minuta u pećnici zagrejanoj na 200 stepeni.
 

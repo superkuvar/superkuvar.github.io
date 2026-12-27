@@ -28,7 +28,7 @@ ingredients:
   - peršunov list
   - čaša milerama
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati boraniju i uz dolivanje po malo tople vode, dinstati dok ne omekša. Tada u boraniju dodati so, suvi biljni začin, biber, sitno seckani beli luk i peršunov list.
+  - Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati boraniju i uz dolivanje po malo tople vode, dinstati dok ne omekša. Tada u boraniju dodati so, suvi biljni začin, biber, sitno seckani beli luk i peršunov list.
   - Jaja tvrdo skuvati, oljuštiti i iseći na kolutove.
   - U pouljenu posudu za pečenje sipati polovinu boranije, preliti je sa malo ulja, preko poređati kolutove jaja, prekriti ostatkom boranije, preliti uljem a zatim mileramom. Boraniju staviti u pećnicu i zapeći na umerenoj temperaturi.
 image: /wp-content/uploads/2012/boranija.sa.jajima.i.mileramom.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati boraniju i uz dolivanje po malo tople vode, dinstati dok ne omekša. Tada u boraniju dodati so, suvi biljni začin, biber, sitno seckani beli luk i peršunov list.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati boraniju i uz dolivanje po malo tople vode, dinstati dok ne omekša. Tada u boraniju dodati so, suvi biljni začin, biber, sitno seckani beli luk i peršunov list.
 
 <span id="step-2"></span>**Korak 2.** Jaja tvrdo skuvati, oljuštiti i iseći na kolutove.
 

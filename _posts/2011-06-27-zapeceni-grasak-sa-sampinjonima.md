@@ -1,6 +1,6 @@
 ---
 id: 1292
-title: ZAPEČENI GRAŠAK SA ŠAMPINjONIMA
+title: ZAPEČENI GRAŠAK SA ŠAMPINJONIMA
 date: 2011-06-27T12:23:23+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - suvi biljni začin
   - čaša kisele pavlake
 instructions:
-  - posebno obariti pirinač i grašak.  ampinjone oprati, iseći na listiće i izdinstati na margarinu ili ulju sa glavicom sitno seckanog crnog luka. Kada šampinjoni omekšaju i uvri sok koji su pustili, dodati so, suvi biljni začin, biber, bosiljak i sitno seckani peršunov list.
+  - Posebno obariti pirinač i grašak. Šampinjone oprati, iseći na listiće i izdinstati na margarinu ili ulju sa glavicom sitno seckanog crnog luka. Kada šampinjoni omekšaju i uvri sok koji su pustili, dodati so, suvi biljni začin, biber, bosiljak i sitno seckani peršunov list.
   - Sjediniti grašak, pirinač i šampinjone. Na kraju dodati sneg od belanaca i lagano promešati.
   - Vatrostalni sud namazati margarinom, sipati u njega ovu masu i preliti žumancima umućenim sa pavlakom. Peći na 220 stepeni oko 35 minuta.
 categories:
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** posebno obariti pirinač i grašak.  ampinjone oprati, iseći na listiće i izdinstati na margarinu ili ulju sa glavicom sitno seckanog crnog luka. Kada šampinjoni omekšaju i uvri sok koji su pustili, dodati so, suvi biljni začin, biber, bosiljak i sitno seckani peršunov list.
+<span id="step-1"></span>**Korak 1.** Posebno obariti pirinač i grašak. Šampinjone oprati, iseći na listiće i izdinstati na margarinu ili ulju sa glavicom sitno seckanog crnog luka. Kada šampinjoni omekšaju i uvri sok koji su pustili, dodati so, suvi biljni začin, biber, bosiljak i sitno seckani peršunov list.
 
 <span id="step-2"></span>**Korak 2.** Sjediniti grašak, pirinač i šampinjone. Na kraju dodati sneg od belanaca i lagano promešati.
 

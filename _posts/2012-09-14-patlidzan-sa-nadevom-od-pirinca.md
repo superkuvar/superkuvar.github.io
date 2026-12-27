@@ -1,6 +1,6 @@
 ---
 id: 4273
-title: PATLIDžAN SA NADEVOM OD PIRINČA
+title: PATLIDŽAN SA NADEVOM OD PIRINČA
 date: 2012-09-14T10:59:55+00:00
 author: mila
 layout: post
@@ -31,7 +31,7 @@ ingredients:
   - 2 dl kisele pavlake
   - 1 jaje
 instructions:
-  - plavi patlidžan oprati, iseći uzdužno na pola i kašičicom pažljivo izdubiti sredinu. Na ulju izdinstati iseckanu sredinu patlidžana, oljušten i na komade isečen paradajz i narendanu šargarepu.
+  - Plavi patlidžan oprati, iseći uzdužno na pola i kašičicom pažljivo izdubiti sredinu. Na ulju izdinstati iseckanu sredinu patlidžana, oljušten i na komade isečen paradajz i narendanu šargarepu.
   - Pirinač oprati i obariti u slanoj vodi. Kada je pirinač kuvan, ali ne prekuvan, ocediti ga i dodati u prethodnu masu. Posoliti, pobiberiti, dodati suvi biljni začin i origano, izmešati i propržiti još minut-dva.
   - U podmazanu vatrostalnu posudu poređati polovine patlidžana, napuniti ih pripremljenim nadevom i preliti pavlakom u kojoj je razmućeno jaje. Jelo peći na 200 stepeni oko 30 minuta.
 image: /wp-content/uploads/2012/09/patlidzan.sa.nadevom.od.pirinca.hero.jpg
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, iseći uzdužno na pola i kašičicom pažljivo izdubiti sredinu. Na ulju izdinstati iseckanu sredinu patlidžana, oljušten i na komade isečen paradajz i narendanu šargarepu.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, iseći uzdužno na pola i kašičicom pažljivo izdubiti sredinu. Na ulju izdinstati iseckanu sredinu patlidžana, oljušten i na komade isečen paradajz i narendanu šargarepu.
 
 <span id="step-2"></span>**Korak 2.** Pirinač oprati i obariti u slanoj vodi. Kada je pirinač kuvan, ali ne prekuvan, ocediti ga i dodati u prethodnu masu. Posoliti, pobiberiti, dodati suvi biljni začin i origano, izmešati i propržiti još minut-dva.
 

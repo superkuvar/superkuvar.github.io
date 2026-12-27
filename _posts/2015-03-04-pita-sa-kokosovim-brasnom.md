@@ -26,7 +26,7 @@ ingredients:
   - šećer u prahu
   - ulje
 instructions:
-  - umutiti jaja sa šećerom, dodati kašiku brašna i malo hladnog mleka i dobro razmutiti. Ostatak mleka staviti da provri, skloniti sa vatre i sipati umućena jaja, uz stalno mešanje da se ne zgrudva. Krem kuvati na tihoj vatri, stalno mešajući da ne zagori. Skloniti sa štednjaka i dodati margarin. Kada se krem ohladi, dodati kiselu pavlaku, kokosovo brašno i oprano suvo grožđe.
+  - Umutiti jaja sa šećerom, dodati kašiku brašna i malo hladnog mleka i dobro razmutiti. Ostatak mleka staviti da provri, skloniti sa vatre i sipati umućena jaja, uz stalno mešanje da se ne zgrudva. Krem kuvati na tihoj vatri, stalno mešajući da ne zagori. Skloniti sa štednjaka i dodati margarin. Kada se krem ohladi, dodati kiselu pavlaku, kokosovo brašno i oprano suvo grožđe.
   - Odvojiti po četiri kore, svaku poprskati mešavinom ulja i tople vode, pa preko četvrte premazati fil-krem, a zatim urolati kao štrudlu. Poređati u podmazan pleh, a odozgo premazati mešavinom vode i ulja.
   - Pitu peći 35 minuta u pećnici zagrejanoj na 200 stepeni.
   - Pečenu pitu prekriti platnenom salvetom. Kada se pita ohladi iseći je na parčad i posuti šećerom u prahu pomašenim sa vanilom.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, dodati kašiku brašna i malo hladnog mleka i dobro razmutiti. Ostatak mleka staviti da provri, skloniti sa vatre i sipati umućena jaja, uz stalno mešanje da se ne zgrudva. Krem kuvati na tihoj vatri, stalno mešajući da ne zagori. Skloniti sa štednjaka i dodati margarin. Kada se krem ohladi, dodati kiselu pavlaku, kokosovo brašno i oprano suvo grožđe.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, dodati kašiku brašna i malo hladnog mleka i dobro razmutiti. Ostatak mleka staviti da provri, skloniti sa vatre i sipati umućena jaja, uz stalno mešanje da se ne zgrudva. Krem kuvati na tihoj vatri, stalno mešajući da ne zagori. Skloniti sa štednjaka i dodati margarin. Kada se krem ohladi, dodati kiselu pavlaku, kokosovo brašno i oprano suvo grožđe.
 
 ![Korak 1 — pita sa kokosovim brašnom](/wp-content/uploads/2015/03/pita.sa.kokosovim.brasnom.korak1.jpg)
 

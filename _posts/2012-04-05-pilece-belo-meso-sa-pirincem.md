@@ -26,7 +26,7 @@ ingredients:
   - kari
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na malo ulja. šargarepu oprati, očistiti i izrendati. Kada luk postane staklast dodati narendanu šargarepu i još malo dinstati, uz dolivanje po malo vode.
+  - Crni luk očistiti, sitno iseckati i propržiti na malo ulja. šargarepu oprati, očistiti i izrendati. Kada luk postane staklast dodati narendanu šargarepu i još malo dinstati, uz dolivanje po malo vode.
   - Belo meso iseći na komadiće i dodati u šargarepu i luk. Nastaviti sa dinstanjem. Posoliti, pobiberiti i dodati suvi biljni začin.
   - Pirinač oprati i staviti da se kuva u malo posoljenoj vodi. Kada je pirinač kuvan, ocediti ga i pomešati sa belim mesom. Dinstati još desetak minuta na slabijoj temperaturi, uz dolivanje po malo tople vode, ukoliko je potrebno. Pred kraj u pirinač i meso dodati kari začin, po ukusu.
 image: /wp-content/uploads/2012/04/pilece.belo.meso.sa.pirincem.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na malo ulja. šargarepu oprati, očistiti i izrendati. Kada luk postane staklast dodati narendanu šargarepu i još malo dinstati, uz dolivanje po malo vode.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na malo ulja. šargarepu oprati, očistiti i izrendati. Kada luk postane staklast dodati narendanu šargarepu i još malo dinstati, uz dolivanje po malo vode.
 
 <span id="step-2"></span>**Korak 2.** Belo meso iseći na komadiće i dodati u šargarepu i luk. Nastaviti sa dinstanjem. Posoliti, pobiberiti i dodati suvi biljni začin.
 

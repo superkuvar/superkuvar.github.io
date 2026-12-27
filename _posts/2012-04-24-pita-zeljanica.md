@@ -1,6 +1,6 @@
 ---
 id: 3046
-title: 'PITA SA ZELjEM &#8211; ZELjANICA'
+title: 'PITA SA ZELJEM – ZELJANICA'
 date: 2012-04-24T11:50:38+00:00
 author: mila
 layout: post
@@ -22,7 +22,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - zelje oprati i kratko obariti, a zatim iseckati. Sir izmrviti viljuškom, pomešati sa umućenim jajima, dodati zelje, so i malo ulja.
+  - Zelje oprati i kratko obariti, a zatim iseckati. Sir izmrviti viljuškom, pomešati sa umućenim jajima, dodati zelje, so i malo ulja.
   - Po tri-četiri kore ređati jednu preko druge, svaku poprskati uljem, pa preko četvrte stavljati pripremljeni nadev od zelja. Uviti ih u rolnu i ređati u podmazan pleh.
   - Pripremljenu pitu, pre pečenja, poprskati mešavinom vode i ulja. Peći oko 40 minuta u pećnici zagrejanoj na 200 stepeni.
 image: /wp-content/uploads/2012/04/pita.zeljanica.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** zelje oprati i kratko obariti, a zatim iseckati. Sir izmrviti viljuškom, pomešati sa umućenim jajima, dodati zelje, so i malo ulja.
+<span id="step-1"></span>**Korak 1.** Zelje oprati i kratko obariti, a zatim iseckati. Sir izmrviti viljuškom, pomešati sa umućenim jajima, dodati zelje, so i malo ulja.
 
 <span id="step-2"></span>**Korak 2.** Po tri-četiri kore ređati jednu preko druge, svaku poprskati uljem, pa preko četvrte stavljati pripremljeni nadev od zelja. Uviti ih u rolnu i ređati u podmazan pleh.
 

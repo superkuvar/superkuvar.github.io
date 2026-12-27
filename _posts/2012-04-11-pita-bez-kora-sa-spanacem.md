@@ -26,7 +26,7 @@ ingredients:
   - 300 grama belog starijeg sira
   - kesica praška za pecivo
 instructions:
-  - spanać očistiti, oprati i iseći na rezance. Odvojiti žumanca od belanaca, pa žumanca umutiti viljuškom.
+  - Spanać očistiti, oprati i iseći na rezance. Odvojiti žumanca od belanaca, pa žumanca umutiti viljuškom.
   - U posudu za mešenje sipati brašno i prašak za pecivo. Dodati umućena žumanca, mleko, kiselu pavlaku, sir izdrobljen viljuškom, ulje i spanać. Promešati varjačom, a zatim lagano umešati sneg od belanca.
   - Pripremljeno testo sipati u podmazan pleh. Pitu peći oko 40 minuta u pećnici zagrejanoj na 200 stepeni, dok ne dobije zlatno rumenu koricu.
   - Pečenu pitu, kada se malo ohladi, iseći na kocke.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati i iseći na rezance. Odvojiti žumanca od belanaca, pa žumanca umutiti viljuškom.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati i iseći na rezance. Odvojiti žumanca od belanaca, pa žumanca umutiti viljuškom.
 
 <span id="step-2"></span>**Korak 2.** U posudu za mešenje sipati brašno i prašak za pecivo. Dodati umućena žumanca, mleko, kiselu pavlaku, sir izdrobljen viljuškom, ulje i spanać. Promešati varjačom, a zatim lagano umešati sneg od belanca.
 

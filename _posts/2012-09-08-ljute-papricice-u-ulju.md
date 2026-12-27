@@ -1,6 +1,6 @@
 ---
 id: 4235
-title: LjUTE PAPRIČICE U ULjU
+title: LJUTE PAPRIČICE U ULJU
 date: 2012-09-08T16:09:39+00:00
 author: mila
 layout: post
@@ -22,7 +22,7 @@ ingredients:
   - so
   - sirće
 instructions:
-  - feferone, žute i zelene, oprati, posušiti i iseći im peteljke. Feferone kratko propržiti na zagrejanom ulju, a zatim ređati u manje tegle. Svaki red feferona posuti sa malo soli i poprskati sirćetom.
+  - Feferone, žute i zelene, oprati, posušiti i iseći im peteljke. Feferone kratko propržiti na zagrejanom ulju, a zatim ređati u manje tegle. Svaki red feferona posuti sa malo soli i poprskati sirćetom.
   - Kada su tegle skoro pune, feferone zaliti uljem u kojem su se pržili, samo da ogreznu. Ostaviti da se ohlade, a zatim tegle povezati.
 image: /wp-content/uploads/2012/09/ljute.papricice.u.ulju.hero.jpg
 og_image: /wp-content/uploads/2012/09/ljute.papricice.u.ulju.og.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** feferone, žute i zelene, oprati, posušiti i iseći im peteljke. Feferone kratko propržiti na zagrejanom ulju, a zatim ređati u manje tegle. Svaki red feferona posuti sa malo soli i poprskati sirćetom.
+<span id="step-1"></span>**Korak 1.** Feferone, žute i zelene, oprati, posušiti i iseći im peteljke. Feferone kratko propržiti na zagrejanom ulju, a zatim ređati u manje tegle. Svaki red feferona posuti sa malo soli i poprskati sirćetom.
 
 <span id="step-2"></span>**Korak 2.** Kada su tegle skoro pune, feferone zaliti uljem u kojem su se pržili, samo da ogreznu. Ostaviti da se ohlade, a zatim tegle povezati.
 

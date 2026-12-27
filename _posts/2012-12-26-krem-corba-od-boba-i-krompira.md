@@ -32,7 +32,7 @@ ingredients:
   - peršunov list
   - čaša kisele pavlake
 instructions:
-  - bob, ukoliko je neoljušten, preliti toplom vodom i ostaviti preko noći da nabubri. Sutradan bob ocediti i sa svakog zrna ukloniti ljusku. šargarepu i krompir oprati, oljuštiti i iseći na kockice. Praziluk oljuštiti i sitno iseckati.
+  - Bob, ukoliko je neoljušten, preliti toplom vodom i ostaviti preko noći da nabubri. Sutradan bob ocediti i sa svakog zrna ukloniti ljusku. šargarepu i krompir oprati, oljuštiti i iseći na kockice. Praziluk oljuštiti i sitno iseckati.
   - U lonac staviti očišćen bob, praziluk, krompir, šargarepu, list lovora i naliti litrom vode. Čorbu kuvati na umerenoj temperaturi dok povrće ne omekša, a bob se raspadne.
   - Na malo ulja propržiti brašno, dodati pola kašičice crvene sitne paprike i napraviti zapršku. Čorbu posoliti, pobiberiti, sipati pripremljenu zapršku i kuvati još desetak minuta na slabijoj vatri.
   - Kada je čorba kuvana, povrće u čorbi ispasirati štapnim mikserom ili pomoću "gnječilice" za pire krompir. Posuti seckanim peršunovim listom.
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bob, ukoliko je neoljušten, preliti toplom vodom i ostaviti preko noći da nabubri. Sutradan bob ocediti i sa svakog zrna ukloniti ljusku. šargarepu i krompir oprati, oljuštiti i iseći na kockice. Praziluk oljuštiti i sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Bob, ukoliko je neoljušten, preliti toplom vodom i ostaviti preko noći da nabubri. Sutradan bob ocediti i sa svakog zrna ukloniti ljusku. šargarepu i krompir oprati, oljuštiti i iseći na kockice. Praziluk oljuštiti i sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** U lonac staviti očišćen bob, praziluk, krompir, šargarepu, list lovora i naliti litrom vode. Čorbu kuvati na umerenoj temperaturi dok povrće ne omekša, a bob se raspadne.
 

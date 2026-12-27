@@ -30,7 +30,7 @@ ingredients:
   - 2 kašike mleka (za glazuru)
   - kašika šećera (za glazuru)
 instructions:
-  - mlevene orahe preliti sa sedam kašika vrele vode i prokuvati na tihoj vatri minut-dva. Dodati vanilin šećer, rum, sitno seckane smokve i razmekšali margarin, pa masu dobro sjediniti.
+  - Mlevene orahe preliti sa sedam kašika vrele vode i prokuvati na tihoj vatri minut-dva. Dodati vanilin šećer, rum, sitno seckane smokve i razmekšali margarin, pa masu dobro sjediniti.
   - Listove oblande staviti na vlažnu salvetu da odstoje desetak minuta da omekšaju, ali ne previše, da se prilikom uvijanja ne bi kidali. Oblande zatim premazati pripremljenim filom, urolati i preseći na pola, da se dobiju četiri manja rolata.
   - Po želji, dva rolata mogu se preliti glazurom od čokolade. Seći kada se dobro ohlade i stegnu.
 image: /wp-content/uploads/2012/01/oblanda.rolat.sa.orasima.i.smokvama.hero.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** mlevene orahe preliti sa sedam kašika vrele vode i prokuvati na tihoj vatri minut-dva. Dodati vanilin šećer, rum, sitno seckane smokve i razmekšali margarin, pa masu dobro sjediniti.
+<span id="step-1"></span>**Korak 1.** Mlevene orahe preliti sa sedam kašika vrele vode i prokuvati na tihoj vatri minut-dva. Dodati vanilin šećer, rum, sitno seckane smokve i razmekšali margarin, pa masu dobro sjediniti.
 
 <span id="step-2"></span>**Korak 2.** Listove oblande staviti na vlažnu salvetu da odstoje desetak minuta da omekšaju, ali ne previše, da se prilikom uvijanja ne bi kidali. Oblande zatim premazati pripremljenim filom, urolati i preseći na pola, da se dobiju četiri manja rolata.
 

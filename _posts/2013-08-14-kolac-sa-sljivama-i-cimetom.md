@@ -1,6 +1,6 @@
 ---
 id: 6005
-title: KOLAČ SA ŠLjIVAMA I CIMETOM
+title: KOLAČ SA ŠLJIVAMA I CIMETOM
 date: 2013-08-14T14:33:40+00:00
 author: mila
 layout: post
@@ -32,7 +32,7 @@ ingredients:
   - đumbir
   - šećer u prahu
 instructions:
-  - šljive oprati i očistiti od koštica. U pleh prekriven papirom za pečenje poređati šljive iscepkane na polovine, tako da kora bude dole, prema dnu pleha. Svaku šljivu posuti sa malo šećera pomešanog sa cimetom i đumbirom u prahu.
+  - Šljive oprati i očistiti od koštica. U pleh prekriven papirom za pečenje poređati šljive iscepkane na polovine, tako da kora bude dole, prema dnu pleha. Svaku šljivu posuti sa malo šećera pomešanog sa cimetom i đumbirom u prahu.
   - Umutiti penasto margarin sa šećerom i žumancima. Dodati ulje, mleko, so i brašno pomešano sa praškom za pecivo. Testo dobro izmešati varjačom, da se sastojci sjedine. Umutiti belanca u čvrst sneg, pa dodati u testo. Lagano izmešati.
   - Pripremljeno testo sipati preko šljiva i staviti u pećnicu zagrejanu na 200 stepeni. Kolač peći 40 minuta.
   - Pečen kolač prevrnuti na poslužavnik, da šljive budu gore.
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šljive oprati i očistiti od koštica. U pleh prekriven papirom za pečenje poređati šljive iscepkane na polovine, tako da kora bude dole, prema dnu pleha. Svaku šljivu posuti sa malo šećera pomešanog sa cimetom i đumbirom u prahu.
+<span id="step-1"></span>**Korak 1.** Šljive oprati i očistiti od koštica. U pleh prekriven papirom za pečenje poređati šljive iscepkane na polovine, tako da kora bude dole, prema dnu pleha. Svaku šljivu posuti sa malo šećera pomešanog sa cimetom i đumbirom u prahu.
 
 <span id="step-2"></span>**Korak 2.** Umutiti penasto margarin sa šećerom i žumancima. Dodati ulje, mleko, so i brašno pomešano sa praškom za pecivo. Testo dobro izmešati varjačom, da se sastojci sjedine. Umutiti belanca u čvrst sneg, pa dodati u testo. Lagano izmešati.
 

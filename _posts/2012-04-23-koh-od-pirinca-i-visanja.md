@@ -1,6 +1,6 @@
 ---
 id: 2998
-title: KOH OD PIRINČA I VIŠANjA
+title: KOH OD PIRINČA I VIŠANJA
 date: 2012-04-23T10:57:37+00:00
 author: mila
 layout: post
@@ -27,7 +27,7 @@ ingredients:
   - kašika margarina
   - 2 kesice vanilin šećera
 instructions:
-  - u posudu sipati tri šolje vode i na vrh noža soli i staviti na štednjak. Kada voda proključa, sipati opran pirinač i kuvati desetak minuta. Nakon toga pirinač ocediti.
+  - U posudu sipati tri šolje vode i na vrh noža soli i staviti na štednjak. Kada voda proključa, sipati opran pirinač i kuvati desetak minuta. Nakon toga pirinač ocediti.
   - U drugu posudu sipati mleko, dodati kašiku margarina, pirinač i šećer pomešan sa grizom i kesicom vanilin šećera. Kuvati na tihoj vatri desetak minuta, uz povremeno mešanje. Skloniti sa štednjaka i kad se ohladi umešati žumanca.
   - Vatrostalnu posudu podmazati margarinom, pa sipati polovinu kuvanog pirinča, odozgo poređati višnje očišćene od koštica, pa ostatak pirinča. Koh peći oko 20 minuta na umerenoj temperaturi.
   - U međuvremenu, umutiti belanca sa tri kašike šećera i kesicom vanilin šećera. Izvaditi koh iz pećnice i premazati ga snegom od belanaca. Vratiti u pećnicu i peći još desetak minuta, na tihoj vatri, dok belanca ne porumene.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu sipati tri šolje vode i na vrh noža soli i staviti na štednjak. Kada voda proključa, sipati opran pirinač i kuvati desetak minuta. Nakon toga pirinač ocediti.
+<span id="step-1"></span>**Korak 1.** U posudu sipati tri šolje vode i na vrh noža soli i staviti na štednjak. Kada voda proključa, sipati opran pirinač i kuvati desetak minuta. Nakon toga pirinač ocediti.
 
 <span id="step-2"></span>**Korak 2.** U drugu posudu sipati mleko, dodati kašiku margarina, pirinač i šećer pomešan sa grizom i kesicom vanilin šećera. Kuvati na tihoj vatri desetak minuta, uz povremeno mešanje. Skloniti sa štednjaka i kad se ohladi umešati žumanca.
 

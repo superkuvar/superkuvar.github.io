@@ -25,7 +25,7 @@ ingredients:
   - 2 kašike skroba (gustina)
   - ulje
 instructions:
-  - crni luk i šargarepu očistiti, oprati i iseći, luk na rebarca a šargarepu na kolutove. Krompir oprati, oljuštiti i iseći na kockice.
+  - Crni luk i šargarepu očistiti, oprati i iseći, luk na rebarca a šargarepu na kolutove. Krompir oprati, oljuštiti i iseći na kockice.
   - Na malo zagrejanog ulja propržiti crni luk zajedno sa šargarepom, dodati krompir i naliti sa oko 6-7 decilitara tople vode, da ogrezne. Kada voda provri dodati boraniju i komadiće soje. Kuvati na umerenoj temperaturi dok krompir i boranija ne omekšaju. Pri kraju kuvanja jelo posoliti i dodati bosiljak.
   - U malo hladne vode razmutiti skrob i crvenu mlevenu papriku, pa sipati u boraniju. Ostaviti da se kuva na trihoj vatri još oko pet minuta.
 image: /wp-content/uploads/2015/07/boranija.sa.krompirom.sojom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk i šargarepu očistiti, oprati i iseći, luk na rebarca a šargarepu na kolutove. Krompir oprati, oljuštiti i iseći na kockice.
+<span id="step-1"></span>**Korak 1.** Crni luk i šargarepu očistiti, oprati i iseći, luk na rebarca a šargarepu na kolutove. Krompir oprati, oljuštiti i iseći na kockice.
 
 <span id="step-2"></span>**Korak 2.** Na malo zagrejanog ulja propržiti crni luk zajedno sa šargarepom, dodati krompir i naliti sa oko 6-7 decilitara tople vode, da ogrezne. Kada voda provri dodati boraniju i komadiće soje. Kuvati na umerenoj temperaturi dok krompir i boranija ne omekšaju. Pri kraju kuvanja jelo posoliti i dodati bosiljak.
 

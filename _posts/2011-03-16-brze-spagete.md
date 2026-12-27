@@ -1,6 +1,6 @@
 ---
 id: 109
-title: "BRZE ŠPAGETE SA TUNjEVINOM"
+title: "BRZE ŠPAGETE SA TUNJEVINOM"
 date: "2011-03-16T11:59:29+00:00"
 author: mila
 layout: post
@@ -20,7 +20,7 @@ ingredients:
   - paradajz pire (300 grama)
   - manja glavica crnog luka
 instructions:
-  - sipati vodu u dublju posudu i dodati so i kašiku ulja.
+  - Sipati vodu u dublju posudu i dodati so i kašiku ulja.
   - Staviti vodu na štednjak da proključa, pa ubaciti špagete.
   - U zagrejan tiganj staviti ulje iz konzerve tunjevine, dodati luk i propržiti ga, da omekne.
   - U propržen luk ubaciti komade tunjevine, promešati a zatim dodati paradajz pire.
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sipati vodu u dublju posudu i dodati so i kašiku ulja.
+<span id="step-1"></span>**Korak 1.** Sipati vodu u dublju posudu i dodati so i kašiku ulja.
 
 <span id="step-2"></span>**Korak 2.** Staviti vodu na štednjak da proključa, pa ubaciti špagete.
 

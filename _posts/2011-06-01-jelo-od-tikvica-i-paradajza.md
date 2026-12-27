@@ -26,7 +26,7 @@ ingredients:
   - peršunov list
   - 1 kašika griza
 instructions:
-  - tikvice oprati, oljuštiti, iseći na kocke i staviti u podmazanu posudu. Odozgo sipati oljušten i narendan paradajz, posoliti, pobiberiti, dodati suvi biljni začin i seckani beli luk. Doliti još malo ulja i decilitar tople vode.
+  - Tikvice oprati, oljuštiti, iseći na kocke i staviti u podmazanu posudu. Odozgo sipati oljušten i narendan paradajz, posoliti, pobiberiti, dodati suvi biljni začin i seckani beli luk. Doliti još malo ulja i decilitar tople vode.
   - Posudu sa jelom poklopiti i dinstati na umerenoj vatri. Pri kraju dodati kašiku griza, malo majorana i secakani peršunov list. Jelo promešati i dinstati još pet-šest minuta.
 image: /wp-content/uploads/2011/06/jelo.od.tikvica.i.paradajza.hero.jpg
 og_image: /wp-content/uploads/2011/06/jelo.od.tikvica.i.paradajza.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, iseći na kocke i staviti u podmazanu posudu. Odozgo sipati oljušten i narendan paradajz, posoliti, pobiberiti, dodati suvi biljni začin i seckani beli luk. Doliti još malo ulja i decilitar tople vode.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, iseći na kocke i staviti u podmazanu posudu. Odozgo sipati oljušten i narendan paradajz, posoliti, pobiberiti, dodati suvi biljni začin i seckani beli luk. Doliti još malo ulja i decilitar tople vode.
 
 <span id="step-2"></span>**Korak 2.** Posudu sa jelom poklopiti i dinstati na umerenoj vatri. Pri kraju dodati kašiku griza, malo majorana i secakani peršunov list. Jelo promešati i dinstati još pet-šest minuta.
 

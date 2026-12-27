@@ -31,7 +31,7 @@ ingredients:
   - kisela pavlaka
   - ulje
 instructions:
-  - očišćen crni luk sitno iseckati i propržiti na ulju. Dodati šargarepu isitnjenu na kockice i još malo pržiti.
+  - Očišćen crni luk sitno iseckati i propržiti na ulju. Dodati šargarepu isitnjenu na kockice i još malo pržiti.
   - Blitvu oprati, očistiti, iseći na rezance i dodati u luk i šargarepu i pržiti dok blitva malo ne omekša. Posoliti, dodati malo crvene sitne paprike i brašno, promešati i naliti toplom vodom (litar do litar i po). Čorbu kuvati na umerenoj temperaturi.
   - Pri kraju kuvanja u čorbu dodati biber, muskatni oraščić i iseckani beli luk (po želji).
   - Kada je čorba gotova, u nju ubaciti ispasirani kuvani krompir i kiselu pavlaku, izmešati i poslužiti.
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćen crni luk sitno iseckati i propržiti na ulju. Dodati šargarepu isitnjenu na kockice i još malo pržiti.
+<span id="step-1"></span>**Korak 1.** Očišćen crni luk sitno iseckati i propržiti na ulju. Dodati šargarepu isitnjenu na kockice i još malo pržiti.
 
 <span id="step-2"></span>**Korak 2.** Blitvu oprati, očistiti, iseći na rezance i dodati u luk i šargarepu i pržiti dok blitva malo ne omekša. Posoliti, dodati malo crvene sitne paprike i brašno, promešati i naliti toplom vodom (litar do litar i po). Čorbu kuvati na umerenoj temperaturi.
 

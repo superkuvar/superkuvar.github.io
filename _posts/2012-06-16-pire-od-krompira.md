@@ -21,7 +21,7 @@ ingredients:
   - ulje ili margarin (oko 50 grama)
   - so
 instructions:
-  - krompir oprati, oljuštiti, iseći na četvrtine ili na kockice, naliti hladnom vodom, da ogrezne, malo posoliti i kuvati oko 20 minuta, dok ne omekša. U toku kuvanja u krompir ne dolivati vodu.
+  - Krompir oprati, oljuštiti, iseći na četvrtine ili na kockice, naliti hladnom vodom, da ogrezne, malo posoliti i kuvati oko 20 minuta, dok ne omekša. U toku kuvanja u krompir ne dolivati vodu.
   - Kuvan krompir ocediti, vratiti u vreo lonac u kome se kuvao i staviti na još vruću ringlu da vlaga ispari. Zatim ga izgnječiti kašikom za gnječenje krompira. U propasiran krompir dodati vrelo mleko i maslac (margarin) ili ulje i po potrebi dosoliti. Sve dobro izmešati, da se dobije glatka, ujednačena penasta masa.
   - Ukoliko se ne dobije željena gustina pirea prilikom dodavanja mleka, može se umesto mleka dodati malo vode u kojoj se krompir kuvao. Ne sipati odjednom svu količinu mleka u krompir, već postepeno da bi se dobila željena gustina pirea.
 image: /wp-content/uploads/2012/06/pire.od.krompira.hero.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti, iseći na četvrtine ili na kockice, naliti hladnom vodom, da ogrezne, malo posoliti i kuvati oko 20 minuta, dok ne omekša. U toku kuvanja u krompir ne dolivati vodu.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti, iseći na četvrtine ili na kockice, naliti hladnom vodom, da ogrezne, malo posoliti i kuvati oko 20 minuta, dok ne omekša. U toku kuvanja u krompir ne dolivati vodu.
 
 <span id="step-2"></span>**Korak 2.** Kuvan krompir ocediti, vratiti u vreo lonac u kome se kuvao i staviti na još vruću ringlu da vlaga ispari. Zatim ga izgnječiti kašikom za gnječenje krompira. U propasiran krompir dodati vrelo mleko i maslac (margarin) ili ulje i po potrebi dosoliti. Sve dobro izmešati, da se dobije glatka, ujednačena penasta masa.
 

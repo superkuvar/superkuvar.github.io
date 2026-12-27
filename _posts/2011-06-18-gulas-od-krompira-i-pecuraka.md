@@ -29,7 +29,7 @@ ingredients:
   - čaša kisele pavlake
   - seckani peršunov list
 instructions:
-  - krompir oprati, oljuštiti i iseći na kriške. Na ulju propržiti sitno seckan crni luk. Kada postane staklast, dodati krompir. Propržiti sve zajedno, dodati crvenu mlevenu papriku, promešati, posuti brašnom i naliti vodom, da ogrezne. Kuvati na tihoj vatri, uz dolivanje po malo tople vode, ukoliko je potrebno. Češće mešati, vodeći računa da ne zagori.
+  - Krompir oprati, oljuštiti i iseći na kriške. Na ulju propržiti sitno seckan crni luk. Kada postane staklast, dodati krompir. Propržiti sve zajedno, dodati crvenu mlevenu papriku, promešati, posuti brašnom i naliti vodom, da ogrezne. Kuvati na tihoj vatri, uz dolivanje po malo tople vode, ukoliko je potrebno. Češće mešati, vodeći računa da ne zagori.
   - Na ulju propržiti pečurke isečene na listiće, pa kad sok uvri, sipati ih u krompir i lagano promešati. Gulaš posoliti, dodati suvi biljni začin i biber. Kada provri, umešati kiselu pavlaku.
   - Gotov gulaš posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2011/06/gulas.od.krompira.i.pecuraka.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti i iseći na kriške. Na ulju propržiti sitno seckan crni luk. Kada postane staklast, dodati krompir. Propržiti sve zajedno, dodati crvenu mlevenu papriku, promešati, posuti brašnom i naliti vodom, da ogrezne. Kuvati na tihoj vatri, uz dolivanje po malo tople vode, ukoliko je potrebno. Češće mešati, vodeći računa da ne zagori.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti i iseći na kriške. Na ulju propržiti sitno seckan crni luk. Kada postane staklast, dodati krompir. Propržiti sve zajedno, dodati crvenu mlevenu papriku, promešati, posuti brašnom i naliti vodom, da ogrezne. Kuvati na tihoj vatri, uz dolivanje po malo tople vode, ukoliko je potrebno. Češće mešati, vodeći računa da ne zagori.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti pečurke isečene na listiće, pa kad sok uvri, sipati ih u krompir i lagano promešati. Gulaš posoliti, dodati suvi biljni začin i biber. Kada provri, umešati kiselu pavlaku.
 

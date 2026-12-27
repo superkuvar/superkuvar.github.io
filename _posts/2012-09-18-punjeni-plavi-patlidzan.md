@@ -1,6 +1,6 @@
 ---
 id: 4312
-title: PUNjENI PLAVI PATLIDžAN
+title: PUNJENI PLAVI PATLIDŽAN
 date: 2012-09-18T10:10:42+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - ulje
   - 100 grama kačkavalja
 instructions:
-  - plavi patlidžan oprati, neoljušten prepoloviti po dužini, kašičicom izdubiti sredinu, a zatim kratko izblanširati u slanoj vodi i ocediti.
+  - Plavi patlidžan oprati, neoljušten prepoloviti po dužini, kašičicom izdubiti sredinu, a zatim kratko izblanširati u slanoj vodi i ocediti.
   - Crni luk očistiti, sitno iseckati i propržiti na ulju, dodati sitno isečen oljušten paradajz i pirjaniti desetak minuta.
   - Na malo ulja, na tihoj vatri propržiti mleveno meso i isitnjenu sredinu patlidžana. Meso posoliti, dodati suvi biljni začin, biber, kašičicu karija i kiselu pavlaku.
   - Sjediniti luk i meso, pa toplom masom puniti polovine patlidžana i ređati u podmazanu vatrostalnu posudu. Odozgo preliti sa malo ulja i posuti narendanim kačkavaljem. Peći oko 30 minuta na 200 stepeni, u prethodno zagrejanoj pećnici.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, neoljušten prepoloviti po dužini, kašičicom izdubiti sredinu, a zatim kratko izblanširati u slanoj vodi i ocediti.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, neoljušten prepoloviti po dužini, kašičicom izdubiti sredinu, a zatim kratko izblanširati u slanoj vodi i ocediti.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseckati i propržiti na ulju, dodati sitno isečen oljušten paradajz i pirjaniti desetak minuta.
 

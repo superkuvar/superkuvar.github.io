@@ -1,6 +1,6 @@
 ---
 id: 178
-title: ČORBA OD JAGNjEĆEG MESA
+title: ČORBA OD JAGNJEĆEG MESA
 date: 2011-03-22T09:07:50+00:00
 author: admin
 layout: post

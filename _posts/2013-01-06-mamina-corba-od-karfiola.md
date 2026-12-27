@@ -27,7 +27,7 @@ ingredients:
   - muskatni oraščić
   - kisela pavlaka
 instructions:
-  - karfiol oprati, izdeliti na cvetiće, naliti sa litar i po vode, posoliti i staviti da se kuva. Obaren karfiol izgnječiti ,,gnječilicom" za pire krompir (nije potrebno da se vadi iz vode u kojoj se kuvao) ili štapnim mikserom.
+  - Karfiol oprati, izdeliti na cvetiće, naliti sa litar i po vode, posoliti i staviti da se kuva. Obaren karfiol izgnječiti ,,gnječilicom" za pire krompir (nije potrebno da se vadi iz vode u kojoj se kuvao) ili štapnim mikserom.
   - Na malo ulja propržiti kašiku brašna, dodati oprano i sitno iseckano lišće karfiola i pržiti dva-tri minuta. Sipati u čorbu, uz mešanje, da se brašno ne bi zgrudvalo, pa dodati suvi biljni začin i malo narendanog muskatnog oraščića. Čorbu kuvati još 10 minuta na tihoj vatri. Po želji, u čorbu umešati kiselu pavlaku.
 image: /wp-content/uploads/2013/01/mamina.corba.od.karfiola.hero.jpg
 og_image: /wp-content/uploads/2013/01/mamina.corba.od.karfiola.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol oprati, izdeliti na cvetiće, naliti sa litar i po vode, posoliti i staviti da se kuva. Obaren karfiol izgnječiti ,,gnječilicom" za pire krompir (nije potrebno da se vadi iz vode u kojoj se kuvao) ili štapnim mikserom.
+<span id="step-1"></span>**Korak 1.** Karfiol oprati, izdeliti na cvetiće, naliti sa litar i po vode, posoliti i staviti da se kuva. Obaren karfiol izgnječiti ,,gnječilicom" za pire krompir (nije potrebno da se vadi iz vode u kojoj se kuvao) ili štapnim mikserom.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti kašiku brašna, dodati oprano i sitno iseckano lišće karfiola i pržiti dva-tri minuta. Sipati u čorbu, uz mešanje, da se brašno ne bi zgrudvalo, pa dodati suvi biljni začin i malo narendanog muskatnog oraščića. Čorbu kuvati još 10 minuta na tihoj vatri. Po želji, u čorbu umešati kiselu pavlaku.
 

@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: PAPRIKE PUNjENE PAVLAKOM
+title: PAPRIKE PUNJENE PAVLAKOM
 date: 2020-01-03
 author: sneki
 layout: post
@@ -13,7 +13,7 @@ description: >-
 prep_time: PT40M
 cook_time: P30D
 total_time: P30DT40M
-servings: 10 porcije
+servings: 10 porcija
 nutrition: oko 340 kalorija po porciji
 ingredients:
   - 20 paprika

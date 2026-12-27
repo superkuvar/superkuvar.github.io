@@ -22,7 +22,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - skuvati makarone u slanoj vodi kojoj je dodata kašika ulja. Makarone zatim ocediti i staviti u posudu sa malo vrelog ulja.
+  - Skuvati makarone u slanoj vodi kojoj je dodata kašika ulja. Makarone zatim ocediti i staviti u posudu sa malo vrelog ulja.
   - Izgnječiti sir viljuškom pa dodati žumanca, malo soli i kiselu pavlaku. Pomešati makarone i sir. Belanca umutiti u čvrst sneg i lagano ih umešati u makarone.
   - Pripremljene makarone sipati u podmazanu posudu za pečenje. Odozgo ih preliti sa malo ulja. Makarone staviti u pećnicu zagrejanu na 180 stepeni i peći 10-15 minuta, dok ne porumene.
 image: /wp-content/uploads/2013/04/testenina.sa.sirom.i.jajima.hero.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** skuvati makarone u slanoj vodi kojoj je dodata kašika ulja. Makarone zatim ocediti i staviti u posudu sa malo vrelog ulja.
+<span id="step-1"></span>**Korak 1.** Skuvati makarone u slanoj vodi kojoj je dodata kašika ulja. Makarone zatim ocediti i staviti u posudu sa malo vrelog ulja.
 
 <span id="step-2"></span>**Korak 2.** Izgnječiti sir viljuškom pa dodati žumanca, malo soli i kiselu pavlaku. Pomešati makarone i sir. Belanca umutiti u čvrst sneg i lagano ih umešati u makarone.
 

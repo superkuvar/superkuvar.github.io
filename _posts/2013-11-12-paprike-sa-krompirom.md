@@ -25,7 +25,7 @@ ingredients:
   - biber
   - peršunov list
 instructions:
-  - paprike oprati i ispeći u pećnici. Kada se ohlade oljuštiti ih i iseći na rezance.
+  - Paprike oprati i ispeći u pećnici. Kada se ohlade oljuštiti ih i iseći na rezance.
   - Krompir oprati, oljuštiti, iseći na kockice, naliti vodom da ogrezne, posoliti i skuvati, a zatim ocediti.
   - Očišćen i iseckan luk propržiti na ulju, dodati paprike i pržiti 10 minuta na umerenoj temperaturi. Posoliti, pobiberiti, dodati krompir i nastaviti sa prženjem još desetak minuta. Na kraju dodati iseckan peršunov list.
 image: /wp-content/uploads/2013/11/paprike.sa.krompirom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati i ispeći u pećnici. Kada se ohlade oljuštiti ih i iseći na rezance.
+<span id="step-1"></span>**Korak 1.** Paprike oprati i ispeći u pećnici. Kada se ohlade oljuštiti ih i iseći na rezance.
 
 <span id="step-2"></span>**Korak 2.** Krompir oprati, oljuštiti, iseći na kockice, naliti vodom da ogrezne, posoliti i skuvati, a zatim ocediti.
 

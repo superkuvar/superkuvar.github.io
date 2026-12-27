@@ -23,7 +23,7 @@ ingredients:
   - mleko ili voda
   - pistaći (po želji)
 instructions:
-  - kivi oprati, oljuštiti i izgnječiti viljuškom. U posudu za mućenje sipati šlag, šećer i mleko i umutiti prema uputstvu na kesici. Umesto šlaga može se koristiti slatka pavlaka.
+  - Kivi oprati, oljuštiti i izgnječiti viljuškom. U posudu za mućenje sipati šlag, šećer i mleko i umutiti prema uputstvu na kesici. Umesto šlaga može se koristiti slatka pavlaka.
   - U umućeni šlag dodati izgnječen kivi, pa još malo izmešati mikserom, da se izjednači.
   - Masu za sladoled sipati u pogodnu posudu i staviti u zamrzivač da se stegne.
   - Posle dvadesetak minuta promešati sladoled, da se ne bi stvorili krupni kristali. Postupak ponoviti još jednom.
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kivi oprati, oljuštiti i izgnječiti viljuškom. U posudu za mućenje sipati šlag, šećer i mleko i umutiti prema uputstvu na kesici. Umesto šlaga može se koristiti slatka pavlaka.
+<span id="step-1"></span>**Korak 1.** Kivi oprati, oljuštiti i izgnječiti viljuškom. U posudu za mućenje sipati šlag, šećer i mleko i umutiti prema uputstvu na kesici. Umesto šlaga može se koristiti slatka pavlaka.
 
 <span id="step-2"></span>**Korak 2.** U umućeni šlag dodati izgnječen kivi, pa još malo izmešati mikserom, da se izjednači.
 

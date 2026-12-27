@@ -21,7 +21,7 @@ ingredients:
   - ulje
   - seckana mirođija ili peršun
 instructions:
-  - paprike ispeći, oljuštiti, iseći na rezance i propržiti na ulju. U zimskom periodu mogu poslužiti i zamrznute pečene paprike. Dodati čen iseckanog belog luka.
+  - Paprike ispeći, oljuštiti, iseći na rezance i propržiti na ulju. U zimskom periodu mogu poslužiti i zamrznute pečene paprike. Dodati čen iseckanog belog luka.
   - Umutiti jaja, posoliti ih i pobiberiti, dodati kašiku milerama ili mleka pa preliti preko paprika. Ispeći omlet. Posuti ga seckanom mirođijom ili peršunom.
   - Omlet poslužiti dok je topao, uz sir.
 image: /wp-content/uploads/2011/06/omlet.sa.pecenim.paprikama.hero.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike ispeći, oljuštiti, iseći na rezance i propržiti na ulju. U zimskom periodu mogu poslužiti i zamrznute pečene paprike. Dodati čen iseckanog belog luka.
+<span id="step-1"></span>**Korak 1.** Paprike ispeći, oljuštiti, iseći na rezance i propržiti na ulju. U zimskom periodu mogu poslužiti i zamrznute pečene paprike. Dodati čen iseckanog belog luka.
 
 ![Korak 1 — omlet sa pečenim paprikama](/wp-content/uploads/2011/06/omlet.sa.pecenim.paprikama.korak1.jpg)
 

@@ -30,7 +30,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - karfiol očistiti, oprati i obariti u posoljenoj vodi. Na zagrejanom ulju propržiti iseckan luk, dodati prethodno obaren pirinač, karfiol izdeljen na cvetiće, paradajz pire, biber, so i seckani peršunov list. Sve dobro izmešati, sipati u podmazanu posudu za pečenje i naliti sa malo vode.
+  - Karfiol očistiti, oprati i obariti u posoljenoj vodi. Na zagrejanom ulju propržiti iseckan luk, dodati prethodno obaren pirinač, karfiol izdeljen na cvetiće, paradajz pire, biber, so i seckani peršunov list. Sve dobro izmešati, sipati u podmazanu posudu za pečenje i naliti sa malo vode.
   - Musaku staviti u pećnicu, prethodno zagrejanu na 200 stepeni. Kada je musaka napola pečena, preliti je jajima umućenim sa mlekom i brašnom u koje je dodato malo suvog biljnog začina. Jelo vratiti u pećnicu i zapeći.
 image: /wp-content/uploads/2011/05/musaka.od.karfiola.i.pirinca.hero.jpg
 og_image: /wp-content/uploads/2011/05/musaka.od.karfiola.i.pirinca.og.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati i obariti u posoljenoj vodi. Na zagrejanom ulju propržiti iseckan luk, dodati prethodno obaren pirinač, karfiol izdeljen na cvetiće, paradajz pire, biber, so i seckani peršunov list. Sve dobro izmešati, sipati u podmazanu posudu za pečenje i naliti sa malo vode.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati i obariti u posoljenoj vodi. Na zagrejanom ulju propržiti iseckan luk, dodati prethodno obaren pirinač, karfiol izdeljen na cvetiće, paradajz pire, biber, so i seckani peršunov list. Sve dobro izmešati, sipati u podmazanu posudu za pečenje i naliti sa malo vode.
 
 <span id="step-2"></span>**Korak 2.** Musaku staviti u pećnicu, prethodno zagrejanu na 200 stepeni. Kada je musaka napola pečena, preliti je jajima umućenim sa mlekom i brašnom u koje je dodato malo suvog biljnog začina. Jelo vratiti u pećnicu i zapeći.
 

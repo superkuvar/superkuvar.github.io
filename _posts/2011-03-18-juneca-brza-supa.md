@@ -24,7 +24,7 @@ ingredients:
   - so
   - peršunov list
 instructions:
-  - mleveno juneće meso staviti u lonac, naliti hladnom vodom i kuvati 20 minuta na umerenoj temperaturi.
+  - Mleveno juneće meso staviti u lonac, naliti hladnom vodom i kuvati 20 minuta na umerenoj temperaturi.
   - Crni luk očistiti, sitno iseckati i propržiti na malo zagrejanog ulja.
   - U propržen luk dodati izrendanu zelen i još kratko pržiti, da malo omekne.
   - Proprženu zelen i luk dodati u supu, posoliti i kuvati još 10 minuta.
@@ -40,7 +40,7 @@ card_image: /wp-content/uploads/2011/03/juneca.brza.supa.kartica.jpg
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** mleveno juneće meso staviti u lonac, naliti hladnom vodom i kuvati 20 minuta na umerenoj temperaturi.
+<span id="step-1"></span>**Korak 1.** Mleveno juneće meso staviti u lonac, naliti hladnom vodom i kuvati 20 minuta na umerenoj temperaturi.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseckati i propržiti na malo zagrejanog ulja.
 

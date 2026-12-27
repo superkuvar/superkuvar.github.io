@@ -1,6 +1,6 @@
 ---
 id: 3838
-title: 'POHOVANI  PATLIDžAN'
+title: 'POHOVANI  PATLIDŽAN'
 date: 2012-07-28T15:10:59+00:00
 author: mila
 layout: post
@@ -21,7 +21,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - patlidžan oprati, oljuštiti, iseći na režnjeve (ili kolutove) debljine oko pola santimetra, posoliti i ostaviti da odstoji 30 minuta. Nakon toga režnjeve patlidžana malo pritisnuti između dlanova, da bi se ocedili od vode koju su pustili.
+  - Patlidžan oprati, oljuštiti, iseći na režnjeve (ili kolutove) debljine oko pola santimetra, posoliti i ostaviti da odstoji 30 minuta. Nakon toga režnjeve patlidžana malo pritisnuti između dlanova, da bi se ocedili od vode koju su pustili.
   - Svaki režanj patlidžana uvaljati u brašno, a zatim u malo posoljena umućena jaja. Pržiti na zagrejanom ulju, sa obe strane, da dobiju zlatno žutu boju.
   - Pohovani plavi patlidžan staviti na tanjir prekriven papirnim ubrusom ili salvetom, da upije suvišnu masnoću.
 image: /wp-content/uploads/2012/07/pohovani.patlidzan.hero.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** patlidžan oprati, oljuštiti, iseći na režnjeve (ili kolutove) debljine oko pola santimetra, posoliti i ostaviti da odstoji 30 minuta. Nakon toga režnjeve patlidžana malo pritisnuti između dlanova, da bi se ocedili od vode koju su pustili.
+<span id="step-1"></span>**Korak 1.** Patlidžan oprati, oljuštiti, iseći na režnjeve (ili kolutove) debljine oko pola santimetra, posoliti i ostaviti da odstoji 30 minuta. Nakon toga režnjeve patlidžana malo pritisnuti između dlanova, da bi se ocedili od vode koju su pustili.
 
 <span id="step-2"></span>**Korak 2.** Svaki režanj patlidžana uvaljati u brašno, a zatim u malo posoljena umućena jaja. Pržiti na zagrejanom ulju, sa obe strane, da dobiju zlatno žutu boju.
 

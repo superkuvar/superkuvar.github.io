@@ -24,7 +24,7 @@ ingredients:
   - pileća kocka za supu
   - ulje
 instructions:
-  - na zagrejanom ulju propržiti pileće meso, da malo porumeni, a zatim ga izvaditi iz posude. Na istom ulju na kome se pržilo meso, propržiti očišćen praziluk isečen na komade veličine oko dva santimetra. Dinstati poklopljeno.
+  - Na zagrejanom ulju propržiti pileće meso, da malo porumeni, a zatim ga izvaditi iz posude. Na istom ulju na kome se pržilo meso, propržiti očišćen praziluk isečen na komade veličine oko dva santimetra. Dinstati poklopljeno.
   - U podmazanu posudu za pečenje sipati izdinstan praziluk, dodati opran pirinač, izmešati, a odozgo poređati meso.
   - Od kocke skuvati supu, u nju dodati biber i kari po ukusu, pa sipati preko jela, da ogrezne (otprilike tri šolje supe). Staviti u pećnicu zagrejanu na 200 stepeni i peći dok voda ne uvri.
 image: /wp-content/uploads/2014/07/praziluk.sa.pirincem.pilecim.mesom.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na zagrejanom ulju propržiti pileće meso, da malo porumeni, a zatim ga izvaditi iz posude. Na istom ulju na kome se pržilo meso, propržiti očišćen praziluk isečen na komade veličine oko dva santimetra. Dinstati poklopljeno.
+<span id="step-1"></span>**Korak 1.** Na zagrejanom ulju propržiti pileće meso, da malo porumeni, a zatim ga izvaditi iz posude. Na istom ulju na kome se pržilo meso, propržiti očišćen praziluk isečen na komade veličine oko dva santimetra. Dinstati poklopljeno.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu posudu za pečenje sipati izdinstan praziluk, dodati opran pirinač, izmešati, a odozgo poređati meso.
 

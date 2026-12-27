@@ -1,6 +1,6 @@
 ---
 id: 353
-title: PLAVI PATLIDžAN SA POVRĆEM
+title: PLAVI PATLIDŽAN SA POVRĆEM
 date: 2011-03-30T10:05:17+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseckati i dinstati na ulju, da postane staklast.
+  - Crni luk očistiti, sitno iseckati i dinstati na ulju, da postane staklast.
   - U proprženi luk dodati oljušten plavi patlidžan isečen na rezance, papriku takođe isečenu na rezance i oljušten paradajz isečen na komade.
   - Dinstati dok povrće ne omekša.
   - Začiniti solju, suvim biljnim začinom, biberom i seckanim peršunovim listom.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i dinstati na ulju, da postane staklast.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i dinstati na ulju, da postane staklast.
 
 ![Korak 1 — plavi patlidžan sa povrćem](/wp-content/uploads/2011/03/plavi.patlidzan.sa.povrcem.korak1.jpg)
 

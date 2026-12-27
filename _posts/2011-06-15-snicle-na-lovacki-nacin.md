@@ -24,7 +24,7 @@ ingredients:
   - 1,5 dl belog vina
   - 2 kašike senfa
 instructions:
-  - šnicle zaseći na nekoliko mesta po ivici, izlupati tučkom da budu tanke, utrljati so i biber i ostaviti da odstoje u frižideru dvadesetak minuta. Potom svaku šniclu uvaljati u brašno i pržiti na prethodno zagrejanom ulju. Gotove šnicle izvaditi na tanjir.
+  - Šnicle zaseći na nekoliko mesta po ivici, izlupati tučkom da budu tanke, utrljati so i biber i ostaviti da odstoje u frižideru dvadesetak minuta. Potom svaku šniclu uvaljati u brašno i pržiti na prethodno zagrejanom ulju. Gotove šnicle izvaditi na tanjir.
   - U ulje od prženja staviti list lovora, 4-5 zrna bibera, kašiku brašna, vino i malo vode. U taj sos vratiti šnicle i ostaviti da se dinstaju na tihoj vatri.
   - Gotove šnicle poređati na dublji tanjir, pa preliti sosom u koji su umešane dve kašike senfa.
 image: /wp-content/uploads/2011/06/snicle.na.lovacki.nacin.hero.jpg
@@ -40,10 +40,10 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šnicle zaseći na nekoliko mesta po ivici, izlupati tučkom da budu tanke, utrljati so i biber i ostaviti da odstoje u frižideru dvadesetak minuta. Potom svaku šniclu uvaljati u brašno i pržiti na prethodno zagrejanom ulju. Gotove šnicle izvaditi na tanjir.
+<span id="step-1"></span>**Korak 1.** Šnicle zaseći na nekoliko mesta po ivici, izlupati tučkom da budu tanke, utrljati so i biber i ostaviti da odstoje u frižideru dvadesetak minuta. Potom svaku šniclu uvaljati u brašno i pržiti na prethodno zagrejanom ulju. Gotove šnicle izvaditi na tanjir.
 
 <span id="step-2"></span>**Korak 2.** U ulje od prženja staviti list lovora, 4-5 zrna bibera, kašiku brašna, vino i malo vode. U taj sos vratiti šnicle i ostaviti da se dinstaju na tihoj vatri.
 
 <span id="step-3"></span>**Korak 3.** Gotove šnicle poređati na dublji tanjir, pa preliti sosom u koji su umešane dve kašike senfa.
 
-nicle na lovački način služiti sa krompirom ili testeninom i salatom. Klasičan domaći obrok — šnicle u vinskom sosu sa senfom odlično idu uz pire krompir, kuvanu testeninu ili svežu salatu.
+Šnicle na lovački način služiti sa krompirom ili testeninom i salatom. Klasičan domaći obrok — šnicle u vinskom sosu sa senfom odlično idu uz pire krompir, kuvanu testeninu ili svežu salatu.

@@ -30,7 +30,7 @@ ingredients:
   - limun
   - margarin
 instructions:
-  - u posudi za mešenje umutiti penasto margarin sa šećerom, pa dodati žumanca, mleko i brašno pomešano sa praškom za pecivo. Umesiti testo i podeliti ga na dva dela.
+  - U posudi za mešenje umutiti penasto margarin sa šećerom, pa dodati žumanca, mleko i brašno pomešano sa praškom za pecivo. Umesiti testo i podeliti ga na dva dela.
   - Prvi deo testa rastanjiti po dnu podmazanog i brašnom posutog pleha. Preko njega rasporediti narendane jabuke, prethodno prodinstane na margarinu sa malo soka od limuna. Po želji, pre fila od jabuka, testo se može premazati pekmezom ili džemom.
   - Belanca penasto umutiti sa šećerom, pa umešati kokosovo brašno. Preko jabuka rasporediti šam od belanaca. Drugi deo testa narendati na krupno rende preko belanaca.
   - Pripremljen kolač staviti u pećnicu, prethodno zagrejanu na 200 stepeni i peći oko 40 minuta.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje umutiti penasto margarin sa šećerom, pa dodati žumanca, mleko i brašno pomešano sa praškom za pecivo. Umesiti testo i podeliti ga na dva dela.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti penasto margarin sa šećerom, pa dodati žumanca, mleko i brašno pomešano sa praškom za pecivo. Umesiti testo i podeliti ga na dva dela.
 
 <span id="step-2"></span>**Korak 2.** Prvi deo testa rastanjiti po dnu podmazanog i brašnom posutog pleha. Preko njega rasporediti narendane jabuke, prethodno prodinstane na margarinu sa malo soka od limuna. Po želji, pre fila od jabuka, testo se može premazati pekmezom ili džemom.
 

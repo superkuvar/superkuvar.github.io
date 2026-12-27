@@ -25,7 +25,7 @@ ingredients:
   - ulje
   - 2 dl kisele pavlake
 instructions:
-  - brokoli oprati i odvojiti na cvetiće, a listove sitno iseckati.
+  - Brokoli oprati i odvojiti na cvetiće, a listove sitno iseckati.
   - U posudi u kojoj će se kuvati čorba, na malo ulja propržiti kašiku brašna. Dodati isitnjene listove brokola i kratko propržiti. Naliti litrom i po vode i staviti da se kuva.
   - Kada čorba proključa dodati opran pirinač. Kuvati na umerenoj temperaturi, dok pirinač ne omekša. Zatim u čorbu dodati brokoli iskidan na cvetiće i nastaviti sa kuvanjem još 5-6 minuta. Posoliti, dodati biber i narendani muskatni oraščić.
   - U gotovu čorbu umešati pavlaku.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** brokoli oprati i odvojiti na cvetiće, a listove sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Brokoli oprati i odvojiti na cvetiće, a listove sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** U posudi u kojoj će se kuvati čorba, na malo ulja propržiti kašiku brašna. Dodati isitnjene listove brokola i kratko propržiti. Naliti litrom i po vode i staviti da se kuva.
 

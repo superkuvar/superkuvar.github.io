@@ -30,7 +30,7 @@ ingredients:
   - 2 jajeta
   - ulje
 instructions:
-  - krompir oprati i neoljušten obariti u slanoj vodi. Voditi računa da se ne raskuva, treba da ostane čvršći. Kada se krompir ohladi oljuštiti ga i iseći na kolutove.
+  - Krompir oprati i neoljušten obariti u slanoj vodi. Voditi računa da se ne raskuva, treba da ostane čvršći. Kada se krompir ohladi oljuštiti ga i iseći na kolutove.
   - Pirinač oprati i napola obariti u slanoj vodi, a zatim ocediti.
   - Praziluk oljuštiti, sitno iseckati i propržiti na ulju. U propržen praziluk dodati so, biber, malo crvene sitne paprike i sitno iseckan peršunov list.
   - Na dno dobro podmazane posude za pečenje rasporediti obaren krompir, a preko njega propržen praziluk. Praziluk prekriti slaninom isečenom na rezance, a odozgo rasporediti deo obarenog pirinča. Tako uraditi i sa ostatkom materijala. Odozgo treba da bude krompir.
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati i neoljušten obariti u slanoj vodi. Voditi računa da se ne raskuva, treba da ostane čvršći. Kada se krompir ohladi oljuštiti ga i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir oprati i neoljušten obariti u slanoj vodi. Voditi računa da se ne raskuva, treba da ostane čvršći. Kada se krompir ohladi oljuštiti ga i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Pirinač oprati i napola obariti u slanoj vodi, a zatim ocediti.
 

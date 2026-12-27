@@ -25,7 +25,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - na zagrejanom ulju propržiti sitno seckani crni luk, dodati narendanu šargarepu, mleveno meso, malo crvene sitne paprike i bibera, pa još malo pržiti. Na kraju dodati so i suvi biljni začin po ukusu.
+  - Na zagrejanom ulju propržiti sitno seckani crni luk, dodati narendanu šargarepu, mleveno meso, malo crvene sitne paprike i bibera, pa još malo pržiti. Na kraju dodati so i suvi biljni začin po ukusu.
   - Krompir oprati, oljuštiti i iseći na kolutove. U nauljenu posudu ređati red kolutova krompira, red proprženog mesa, dok se sav materijal ne utroši. U poslednjem sloju treba da bude krompir.
   - Musaku naliti toplom vodom, da ogrezne, i staviti u pećnicu zagrejanu na 220 stepeni. Musaku peći dok voda ne uvri a krompir postane mekan.
 image: /wp-content/uploads/2012/02/musaka.od.krompira.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na zagrejanom ulju propržiti sitno seckani crni luk, dodati narendanu šargarepu, mleveno meso, malo crvene sitne paprike i bibera, pa još malo pržiti. Na kraju dodati so i suvi biljni začin po ukusu.
+<span id="step-1"></span>**Korak 1.** Na zagrejanom ulju propržiti sitno seckani crni luk, dodati narendanu šargarepu, mleveno meso, malo crvene sitne paprike i bibera, pa još malo pržiti. Na kraju dodati so i suvi biljni začin po ukusu.
 
 <span id="step-2"></span>**Korak 2.** Krompir oprati, oljuštiti i iseći na kolutove. U nauljenu posudu ređati red kolutova krompira, red proprženog mesa, dok se sav materijal ne utroši. U poslednjem sloju treba da bude krompir.
 

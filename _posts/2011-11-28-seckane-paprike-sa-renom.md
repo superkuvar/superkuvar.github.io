@@ -24,7 +24,7 @@ ingredients:
   - 150 grama šećera
   - soli po ukusu
 instructions:
-  - paprike oprati, očistiti od semena i iseći na rezance. Ren očistiti i istrugati.
+  - Paprike oprati, očistiti od semena i iseći na rezance. Ren očistiti i istrugati.
   - Prokuvati 4 litra vode, sirće, biber, šećer i so, pa u ovom presolcu kratko obariti paprike i ocediti.
   - Ređati u tegle red paprika, red struganog rena, pa zatim paprike, dok se sve ne utroši. Odozgo staviti dva očišćena korena rena, unakrst, pa naliti presolcem da paprike ogreznu. Tegle povezati celofanom i odložiti sa ostalom zimnicom.
 image: /wp-content/uploads/2011/11/seckane.paprike.sa.renom.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, očistiti od semena i iseći na rezance. Ren očistiti i istrugati.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, očistiti od semena i iseći na rezance. Ren očistiti i istrugati.
 
 <span id="step-2"></span>**Korak 2.** Prokuvati 4 litra vode, sirće, biber, šećer i so, pa u ovom presolcu kratko obariti paprike i ocediti.
 

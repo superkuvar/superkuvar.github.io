@@ -13,7 +13,7 @@ description: >-
 prep_time: PT15M
 cook_time: PT25M
 total_time: PT40M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 640 kalorija po porciji
 ingredients:
   - 3 jajeta

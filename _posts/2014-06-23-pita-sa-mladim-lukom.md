@@ -23,7 +23,7 @@ ingredients:
   - 3 jajeta
   - ulje
 instructions:
-  - mladi crni luk očistiti, oprati i zajedno sa perima sitno iseći i propržiti na malo ulja. Kada luk omekša dodati so i biber po ukusu. U prohlađen luk dodati jaja, prethodno umućena viljuškom. Lagano izmešati.
+  - Mladi crni luk očistiti, oprati i zajedno sa perima sitno iseći i propržiti na malo ulja. Kada luk omekša dodati so i biber po ukusu. U prohlađen luk dodati jaja, prethodno umućena viljuškom. Lagano izmešati.
   - Podmazati tepsiju (veću šerpu) ili pleh i staviti jednu koru, poprskati je sa malo ulja, staviti drugu koru, ponovo poprskati uljem, premazati sa malo fila, pa opet ređati kore, poprskati uljem, premazati filom i tako dok se ne utroši materijal. Poslednji sloj treba da su kore. Pitu odozgo poprskati uljem, a zatim staviti u pećnicu zagrejanu na 220 stepeni. Peći oko 40 minuta, dok pita ne porumeni.
   - Kada je pita pečena izvaditi je iz pećnice, prekriti vlažnom krpom ili malo poprskati vodom i pustiti da se prohladi pre sečenja.
 image: /wp-content/uploads/2014/06/pita.sa.mladim.lukom.hero.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** mladi crni luk očistiti, oprati i zajedno sa perima sitno iseći i propržiti na malo ulja. Kada luk omekša dodati so i biber po ukusu. U prohlađen luk dodati jaja, prethodno umućena viljuškom. Lagano izmešati.
+<span id="step-1"></span>**Korak 1.** Mladi crni luk očistiti, oprati i zajedno sa perima sitno iseći i propržiti na malo ulja. Kada luk omekša dodati so i biber po ukusu. U prohlađen luk dodati jaja, prethodno umućena viljuškom. Lagano izmešati.
 
 <span id="step-2"></span>**Korak 2.** Podmazati tepsiju (veću šerpu) ili pleh i staviti jednu koru, poprskati je sa malo ulja, staviti drugu koru, ponovo poprskati uljem, premazati sa malo fila, pa opet ređati kore, poprskati uljem, premazati filom i tako dok se ne utroši materijal. Poslednji sloj treba da su kore. Pitu odozgo poprskati uljem, a zatim staviti u pećnicu zagrejanu na 220 stepeni. Peći oko 40 minuta, dok pita ne porumeni.
 

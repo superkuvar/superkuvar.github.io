@@ -24,7 +24,7 @@ ingredients:
   - soli po ukusu
   - kesica konzervansa
 instructions:
-  - paprike oprati, ostaviti da se ocede od vode, a zatim očistiti od semena i žilica i samleti na mašini za mlevenje mesa.
+  - Paprike oprati, ostaviti da se ocede od vode, a zatim očistiti od semena i žilica i samleti na mašini za mlevenje mesa.
   - Samlevene paprike staviti u veću širu šerpu i pržiti dok ne uvri sok koji su pustile. Tokom prženja paprike često mešati drvenom varjačom. Dodati so, ulje i sirće pa još kratko pržiti. Zatim dodati narendan ren, izmešati, skloniti sa vatre i dodati konzervans. Još jednom ajvar dobro izmešati.
   - Vruć ajvar sipati u zagrejane sterilisane tegle, staviti ih u toplu pećnicu (zagrejanu na 100 stepeni) i ostaviti dok se ne uhvati korica na površini ajvara.
   - Kada se ajvar ohladi, u svaku teglu sipati po kašičicu ulja, povezati celofanom i odložiti u ostavu.
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, ostaviti da se ocede od vode, a zatim očistiti od semena i žilica i samleti na mašini za mlevenje mesa.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, ostaviti da se ocede od vode, a zatim očistiti od semena i žilica i samleti na mašini za mlevenje mesa.
 
 <span id="step-2"></span>**Korak 2.** Samlevene paprike staviti u veću širu šerpu i pržiti dok ne uvri sok koji su pustile. Tokom prženja paprike često mešati drvenom varjačom. Dodati so, ulje i sirće pa još kratko pržiti. Zatim dodati narendan ren, izmešati, skloniti sa vatre i dodati konzervans. Još jednom ajvar dobro izmešati.
 

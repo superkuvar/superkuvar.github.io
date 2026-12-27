@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: PLjESKAVICE OD KOPRIVE
+title: PLJESKAVICE OD KOPRIVE
 date: 2020-01-03
 author: sneki
 layout: post

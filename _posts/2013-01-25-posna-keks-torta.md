@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** prašak za puding razmutiti u tri-četiri kašike hladne vode. U drugu posudu sipati pola litra vode, dodati pet kašika šećera i staviti na štednjak. Kada voda proključa, skloniti je sa štednjaka i umešati razmućeni prašak za puding. Vratiti na ringlu i kuvati na slaboj vatri još minut-dva, uz neprestano mešanje. U vreo puding ubaciti izlomljenu čokoladu, da se istopi.
+<span id="step-1"></span>**Korak 1.** Prašak za puding razmutiti u tri-četiri kašike hladne vode. U drugu posudu sipati pola litra vode, dodati pet kašika šećera i staviti na štednjak. Kada voda proključa, skloniti je sa štednjaka i umešati razmućeni prašak za puding. Vratiti na ringlu i kuvati na slaboj vatri još minut-dva, uz neprestano mešanje. U vreo puding ubaciti izlomljenu čokoladu, da se istopi.
 
 ![Korak 1 — posna keks torta](/wp-content/uploads/2013/01/posna.keks.torta.korak1.jpg)
 

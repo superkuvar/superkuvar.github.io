@@ -28,7 +28,7 @@ ingredients:
   - crvena začinska paprika
   - malo muskatnog oraščića
 instructions:
-  - spanać očistiti od drški, oprati i izručiti u dublji pleh (listove ostaviti cele, bez seckanja). Posoliti, pobiberiti i dodati na vrh noža narendanog muskatnog oraščića. Preko spanaća posuti opran pirinač i malo crvene mlevene začinske paprike.
+  - Spanać očistiti od drški, oprati i izručiti u dublji pleh (listove ostaviti cele, bez seckanja). Posoliti, pobiberiti i dodati na vrh noža narendanog muskatnog oraščića. Preko spanaća posuti opran pirinač i malo crvene mlevene začinske paprike.
   - Spanać preliti sa pola decilitra ulja i šoljom vode. Peći oko 30 minuta na 180 stepeni. U toku pečenja spanać promešati dva-tri puta.
 image: /wp-content/uploads/2012/06/spanac.kao.prilog.hero.jpg
 og_image: /wp-content/uploads/2012/06/spanac.kao.prilog.og.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti od drški, oprati i izručiti u dublji pleh (listove ostaviti cele, bez seckanja). Posoliti, pobiberiti i dodati na vrh noža narendanog muskatnog oraščića. Preko spanaća posuti opran pirinač i malo crvene mlevene začinske paprike.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti od drški, oprati i izručiti u dublji pleh (listove ostaviti cele, bez seckanja). Posoliti, pobiberiti i dodati na vrh noža narendanog muskatnog oraščića. Preko spanaća posuti opran pirinač i malo crvene mlevene začinske paprike.
 
 <span id="step-2"></span>**Korak 2.** Spanać preliti sa pola decilitra ulja i šoljom vode. Peći oko 30 minuta na 180 stepeni. U toku pečenja spanać promešati dva-tri puta.
 

@@ -24,7 +24,7 @@ ingredients:
   - kašičica slatke crvene sitne paprike
   - 1 kocka za supu
 instructions:
-  - boraniju oprati, očistiti i iseći na manje komade, naliti vodom i kuvati na umerenoj temperaturi.
+  - Boraniju oprati, očistiti i iseći na manje komade, naliti vodom i kuvati na umerenoj temperaturi.
   - Kada je boranija upola kuvana, dodati izgnječen beli luk, crvenu mlevenu papriku i kocku za supu.
   - U međuvremenu, oprati krompir, oljuštiti, iseći na kocke, obariti, ocediti i izgnječiti viljuškom.
   - Kada je čorba kuvana dodati ispasiran krompir, pavlaku i iseckan peršunov list, izmešati i poslužiti.
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** boraniju oprati, očistiti i iseći na manje komade, naliti vodom i kuvati na umerenoj temperaturi.
+<span id="step-1"></span>**Korak 1.** Boraniju oprati, očistiti i iseći na manje komade, naliti vodom i kuvati na umerenoj temperaturi.
 
 <span id="step-2"></span>**Korak 2.** Kada je boranija upola kuvana, dodati izgnječen beli luk, crvenu mlevenu papriku i kocku za supu.
 

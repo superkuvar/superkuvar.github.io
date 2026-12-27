@@ -23,7 +23,7 @@ ingredients:
   - 5 kilograma šipurka (šipak)
   - 2 kilograma šećera
 instructions:
-  - oprati krupne zrele šipke, odseći im peteljke i crne kapice. Svaki prepoloviti oštrim nožićem i očistiti od semeniki i dlačica. Očišćen šipak oprati u hladnoj vodi, ocediti i ostaviti poklopljen u šerpi da prenoći. Sutradan ga preliti hladnom vodom da ogrezne i kuvati, stalno mešajući varjačom.
+  - Oprati krupne zrele šipke, odseći im peteljke i crne kapice. Svaki prepoloviti oštrim nožićem i očistiti od semeniki i dlačica. Očišćen šipak oprati u hladnoj vodi, ocediti i ostaviti poklopljen u šerpi da prenoći. Sutradan ga preliti hladnom vodom da ogrezne i kuvati, stalno mešajući varjačom.
   - Raskuvan i mekan šipak prohladiti i ispasirati. Ispasiranu masu vratiti u čistu šerpu i dodati šećer. Pekmez kuvati na jačoj vatri, uz stalno mešanje, dok se ne zgusne. Ako je pre kuvanja masa bila dosta gusta, onda je pekmezu dovoljno 30 minuta kuvanja.
   - Vruć pekmez sipati u sterilisane zagrejane tegle i staviti u mlaku pećnicu da se uhvati korica. Sutradan tegle povezati celofanom ili zatvoriti poklopcem.
 image: /wp-content/uploads/2012/09/pekmez.od.sipurka.hero.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprati krupne zrele šipke, odseći im peteljke i crne kapice. Svaki prepoloviti oštrim nožićem i očistiti od semeniki i dlačica. Očišćen šipak oprati u hladnoj vodi, ocediti i ostaviti poklopljen u šerpi da prenoći. Sutradan ga preliti hladnom vodom da ogrezne i kuvati, stalno mešajući varjačom.
+<span id="step-1"></span>**Korak 1.** Oprati krupne zrele šipke, odseći im peteljke i crne kapice. Svaki prepoloviti oštrim nožićem i očistiti od semeniki i dlačica. Očišćen šipak oprati u hladnoj vodi, ocediti i ostaviti poklopljen u šerpi da prenoći. Sutradan ga preliti hladnom vodom da ogrezne i kuvati, stalno mešajući varjačom.
 
 <span id="step-2"></span>**Korak 2.** Raskuvan i mekan šipak prohladiti i ispasirati. Ispasiranu masu vratiti u čistu šerpu i dodati šećer. Pekmez kuvati na jačoj vatri, uz stalno mešanje, dok se ne zgusne. Ako je pre kuvanja masa bila dosta gusta, onda je pekmezu dovoljno 30 minuta kuvanja.
 

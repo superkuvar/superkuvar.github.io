@@ -31,7 +31,7 @@ ingredients:
   - 100 grama čokolade
   - 150 grama kokosovog brašna
 instructions:
-  - umutiti jaja sa margarinom i šećerom, dodati kokosovo brašno, mleko, brašno i prašak za pecivo. Testo izmešati varajačom i sipati u dobro podmazan i brašnom posut pleh, pa ispeći.
+  - Umutiti jaja sa margarinom i šećerom, dodati kokosovo brašno, mleko, brašno i prašak za pecivo. Testo izmešati varajačom i sipati u dobro podmazan i brašnom posut pleh, pa ispeći.
   - "U međuvremenu, napraviti preliv na sledeći način: u sud sipati 10 kašika mleka i 250 grama šećera, pa staviti na štednjak da provri. Dodati 150 grama margarina i 100 grama čokolade. Kuvati još malo na tihoj vatri da se margarin i čokolada istope."
   - Vruć kolač iseći na sitnije kocke, umakati u preliv, a zatim uvaljati u kokos i ređati na tanjir.
 image: /wp-content/uploads/2011/08/cokoladni.cupavci.sa.kokosom.hero.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa margarinom i šećerom, dodati kokosovo brašno, mleko, brašno i prašak za pecivo. Testo izmešati varajačom i sipati u dobro podmazan i brašnom posut pleh, pa ispeći.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa margarinom i šećerom, dodati kokosovo brašno, mleko, brašno i prašak za pecivo. Testo izmešati varajačom i sipati u dobro podmazan i brašnom posut pleh, pa ispeći.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, napraviti preliv na sledeći način: u sud sipati 10 kašika mleka i 250 grama šećera, pa staviti na štednjak da provri. Dodati 150 grama margarina i 100 grama čokolade. Kuvati još malo na tihoj vatri da se margarin i čokolada istope.
 

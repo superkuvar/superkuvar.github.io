@@ -24,7 +24,7 @@ ingredients:
   - so
   - malo seckanog peršunovog lista
 instructions:
-  - opran celer oljuštiti i izrendati na trenici.
+  - Opran celer oljuštiti i izrendati na trenici.
   - Pomešati pavlaku i majonez, pa dodati sok od limuna i so. Ovom mešavinom preliti celer, a zatim dodati seckani peršunov list. Salatu lagano izmešati.
 image: /wp-content/uploads/2012/02/salata.od.celera.hero.jpg
 og_image: /wp-content/uploads/2012/02/salata.od.celera.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** opran celer oljuštiti i izrendati na trenici.
+<span id="step-1"></span>**Korak 1.** Opran celer oljuštiti i izrendati na trenici.
 
 <span id="step-2"></span>**Korak 2.** Pomešati pavlaku i majonez, pa dodati sok od limuna i so. Ovom mešavinom preliti celer, a zatim dodati seckani peršunov list. Salatu lagano izmešati.
 

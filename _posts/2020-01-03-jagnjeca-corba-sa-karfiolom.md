@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: JAGNjEĆA ČORBA SA KARFIOLOM
+title: JAGNJEĆA ČORBA SA KARFIOLOM
 date: 2020-01-03
 author: sneki
 layout: post

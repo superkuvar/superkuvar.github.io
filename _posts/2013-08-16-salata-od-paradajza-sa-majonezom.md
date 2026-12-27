@@ -24,7 +24,7 @@ ingredients:
   - so
   - peršunov list
 instructions:
-  - paradajz oprati i iseći na kriške. Tvrdo kuvana jaja iseći na kockice.
+  - Paradajz oprati i iseći na kriške. Tvrdo kuvana jaja iseći na kockice.
   - Crni luk očistiti, iseći na rebarca, malo posoliti i ovlaš iznječiti rukom. Peršunov list sitno iseckati.
   - Isečen paradajz, crni luk, peršun i jaja staviti u činiju, posoliti, dodati majonez i lagano promešati.
 image: /wp-content/uploads/2013/08/salata.od.paradajza.sa.majonezom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paradajz oprati i iseći na kriške. Tvrdo kuvana jaja iseći na kockice.
+<span id="step-1"></span>**Korak 1.** Paradajz oprati i iseći na kriške. Tvrdo kuvana jaja iseći na kockice.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, iseći na rebarca, malo posoliti i ovlaš iznječiti rukom. Peršunov list sitno iseckati.
 

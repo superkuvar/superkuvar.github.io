@@ -24,7 +24,7 @@ ingredients:
   - so
   - seckani peršunov list (po želji)
 instructions:
-  - paprike oprati, posušiti i ispeći na ploči štednjaka ili električnom roštilju. Treba ih okretati sa svih strana da bi se ravnomerno ispekle. Paprike se mogu ispeći i u rerni, ali tada neće imati lep miris kao one pečene na ploči. Staviti ih u šerpu i prekriti platnenom salvetom. Kada se paprike malo ohlade oljuštiti ih.
+  - Paprike oprati, posušiti i ispeći na ploči štednjaka ili električnom roštilju. Treba ih okretati sa svih strana da bi se ravnomerno ispekle. Paprike se mogu ispeći i u rerni, ali tada neće imati lep miris kao one pečene na ploči. Staviti ih u šerpu i prekriti platnenom salvetom. Kada se paprike malo ohlade oljuštiti ih.
   - Od ulja, sirćeta, soli i iseckanog peršunovog lista napraviti marinadu.
   - Pečene paprike složiti u dublju porcelansku ili staklenu činiju, pa ih preliti marinadom, vodeći računa da svaka paprika bude u njoj potopljena. Odozgo ih posuti iseckanim belim lukom. Paprike malo pomeriti, da bi luk pao između njih.
   - Paprike poklopiti i ostaviti da malo odstoje, da upiju marinadu. Mogu se čuvati nekoliko dana u frižideru.
@@ -41,7 +41,7 @@ card_image: /wp-content/uploads/2011/06/pecene.paprike.u.sircetu.kartica.jpg
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, posušiti i ispeći na ploči štednjaka ili električnom roštilju. Treba ih okretati sa svih strana da bi se ravnomerno ispekle. Paprike se mogu ispeći i u rerni, ali tada neće imati lep miris kao one pečene na ploči. Staviti ih u šerpu i prekriti platnenom salvetom. Kada se paprike malo ohlade oljuštiti ih.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, posušiti i ispeći na ploči štednjaka ili električnom roštilju. Treba ih okretati sa svih strana da bi se ravnomerno ispekle. Paprike se mogu ispeći i u rerni, ali tada neće imati lep miris kao one pečene na ploči. Staviti ih u šerpu i prekriti platnenom salvetom. Kada se paprike malo ohlade oljuštiti ih.
 
 <span id="step-2"></span>**Korak 2.** Od ulja, sirćeta, soli i iseckanog peršunovog lista napraviti marinadu.
 

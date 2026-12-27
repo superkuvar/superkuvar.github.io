@@ -1,6 +1,6 @@
 ---
 id: 5030
-title: SUVE PAPRIKE PUNjENE PIRINČEM
+title: SUVE PAPRIKE PUNJENE PIRINČEM
 date: 2013-01-05T16:25:34+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - 2 manja krompira
   - čaša ulja
 instructions:
-  - suve paprike oprati, preliti vrelom vodom i ostaviti petnaestak minuta da omekšaju, a zatim ocediti.
+  - Suve paprike oprati, preliti vrelom vodom i ostaviti petnaestak minuta da omekšaju, a zatim ocediti.
   - Crni luk i praziluk očistiti, sitno iseckati i propržiti na polovini predviđene količine ulja. Dodati so, crvenu mlevenu papriku, seckani peršunov list i opran pirinač. Izmešati i kratko propržiti.
   - Pripremljenim nadevom puniti oceđene paprike, svaku zatvoriti kolutom krompira i ređati u tavu ili posudu za đuveč.
   - Preostalo ulje zagrejati, dodati brašno, propržiti, dodati crvenu mlevenu papriku, promešati, a zatim sipati kuvani paradajz. Kratko prokuvati i preliti paprike. Doliti vrele vode da paprike ogreznu.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** suve paprike oprati, preliti vrelom vodom i ostaviti petnaestak minuta da omekšaju, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Suve paprike oprati, preliti vrelom vodom i ostaviti petnaestak minuta da omekšaju, a zatim ocediti.
 
 <span id="step-2"></span>**Korak 2.** Crni luk i praziluk očistiti, sitno iseckati i propržiti na polovini predviđene količine ulja. Dodati so, crvenu mlevenu papriku, seckani peršunov list i opran pirinač. Izmešati i kratko propržiti.
 

@@ -22,7 +22,7 @@ ingredients:
   - šlag krem
   - suvo grožđe (50 g)
 instructions:
-  - jabuke oprati, oljuštiti i izrendati. U šerpu staviti šećer, izrendane jabuke i šoljicu vode. Kuvati na umerenoj temperaturi, dok se jabuke ne zgusnu kao pire. U jabuke dodati malo cimeta i oprano suvo grožđe.
+  - Jabuke oprati, oljuštiti i izrendati. U šerpu staviti šećer, izrendane jabuke i šoljicu vode. Kuvati na umerenoj temperaturi, dok se jabuke ne zgusnu kao pire. U jabuke dodati malo cimeta i oprano suvo grožđe.
   - Pire od jabuka sipati u čaše ili staklene činijice i kada se ohladi staviti u frižider. Kada se pire dobro ohladi dekorisati ga umućenim šlag kremom i poslužiti.
 image: /wp-content/uploads/2015/02/pire.od.jabuka.hero.jpg
 og_image: /wp-content/uploads/2015/02/pire.od.jabuka.og.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jabuke oprati, oljuštiti i izrendati. U šerpu staviti šećer, izrendane jabuke i šoljicu vode. Kuvati na umerenoj temperaturi, dok se jabuke ne zgusnu kao pire. U jabuke dodati malo cimeta i oprano suvo grožđe.
+<span id="step-1"></span>**Korak 1.** Jabuke oprati, oljuštiti i izrendati. U šerpu staviti šećer, izrendane jabuke i šoljicu vode. Kuvati na umerenoj temperaturi, dok se jabuke ne zgusnu kao pire. U jabuke dodati malo cimeta i oprano suvo grožđe.
 
 <span id="step-2"></span>**Korak 2.** Pire od jabuka sipati u čaše ili staklene činijice i kada se ohladi staviti u frižider. Kada se pire dobro ohladi dekorisati ga umućenim šlag kremom i poslužiti.
 

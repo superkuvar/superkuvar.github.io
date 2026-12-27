@@ -1,6 +1,6 @@
 ---
 id: 4077
-title: DžEM OD BRESKVI
+title: DŽEM OD BRESKVI
 date: 2012-08-21T12:26:28+00:00
 author: mila
 layout: post
@@ -21,7 +21,7 @@ ingredients:
   - 1 kilogram šećera
   - limuntus
 instructions:
-  - breskeve oprati, oljuštiti i iseći na kriške. Od šećera i šolje vode skuvati gust sirup. U sirup ubaciti isečene breskve, po ukusu zakiseliti limuntusom i kuvati oko 40 minuta, uz stalno mešanje dok džem ne počne da se zgušnjava.
+  - Breskeve oprati, oljuštiti i iseći na kriške. Od šećera i šolje vode skuvati gust sirup. U sirup ubaciti isečene breskve, po ukusu zakiseliti limuntusom i kuvati oko 40 minuta, uz stalno mešanje dok džem ne počne da se zgušnjava.
   - Kada se džem skuva ukloniti penu, sipati ga u zagrejane tegle i staviti u mlaku pećnicu da se stvori korica. Ova korica pomaže da se džem održi preko cele zime, da se ne stvori buđ na površini.
   - Sutradan tegle povezati celofanom ili hermetički zatvoriti.
 image: /wp-content/uploads/2012/08/dzem.od.breskvi.hero.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** breskeve oprati, oljuštiti i iseći na kriške. Od šećera i šolje vode skuvati gust sirup. U sirup ubaciti isečene breskve, po ukusu zakiseliti limuntusom i kuvati oko 40 minuta, uz stalno mešanje dok džem ne počne da se zgušnjava.
+<span id="step-1"></span>**Korak 1.** Breskeve oprati, oljuštiti i iseći na kriške. Od šećera i šolje vode skuvati gust sirup. U sirup ubaciti isečene breskve, po ukusu zakiseliti limuntusom i kuvati oko 40 minuta, uz stalno mešanje dok džem ne počne da se zgušnjava.
 
 <span id="step-2"></span>**Korak 2.** Kada se džem skuva ukloniti penu, sipati ga u zagrejane tegle i staviti u mlaku pećnicu da se stvori korica. Ova korica pomaže da se džem održi preko cele zime, da se ne stvori buđ na površini.
 

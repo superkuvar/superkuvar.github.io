@@ -29,7 +29,7 @@ ingredients:
   - "seckana mirođija"
   - "ulje"
 instructions:
-  - "crni luk očistiti, sitno iseckati i staviti na zagrejano ulje da se malo proprži."
+  - "Crni luk očistiti, sitno iseckati i staviti na zagrejano ulje da se malo proprži."
   - "Šargarepu i tikvicu oprati, očistiti, izrendati i dodati u propržen luk."
   - "U povrće dodati griz i još kratko pržiti, mešajući, a zatim naliti toplom vodom."
   - "Čorbu kuvati na umerenoj temperaturi 30 minuta."
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i staviti na zagrejano ulje da se malo proprži.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i staviti na zagrejano ulje da se malo proprži.
 
 <span id="step-2"></span>**Korak 2.** Šargarepu i tikvicu oprati, očistiti, izrendati i dodati u propržen luk.
 

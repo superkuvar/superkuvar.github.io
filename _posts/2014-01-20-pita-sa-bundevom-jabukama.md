@@ -23,7 +23,7 @@ ingredients:
   - šećer u prahu
   - kesica vanilin šećera
 instructions:
-  - bundevu očistiti i narendati na krupno rende. Narendanu bundevu prodinstati na malo ulja, da omekša. Na kraju dinstanja dodati šećer po ukusu, a i u zavisnosti od toga koliko je sama bundeva slatka.
+  - Bundevu očistiti i narendati na krupno rende. Narendanu bundevu prodinstati na malo ulja, da omekša. Na kraju dinstanja dodati šećer po ukusu, a i u zavisnosti od toga koliko je sama bundeva slatka.
   - Jabuke oprati, oljuštiti i narendati, a zatim dodati u izdinstanu bundevu.
   - Kore ređati jednu preko druge, a između svake posuti po kašiku šećera. Treću koru poprskati sa malo ulja, a zatim staviti četvrtu i premazati je filom. Preko fila posuti suvo grožđe, prethodno oprano i malo odstajalo u vodi. Kore uviti u rolat.
   - Na isti način postupiti sa ostatkom kora i fila.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu očistiti i narendati na krupno rende. Narendanu bundevu prodinstati na malo ulja, da omekša. Na kraju dinstanja dodati šećer po ukusu, a i u zavisnosti od toga koliko je sama bundeva slatka.
+<span id="step-1"></span>**Korak 1.** Bundevu očistiti i narendati na krupno rende. Narendanu bundevu prodinstati na malo ulja, da omekša. Na kraju dinstanja dodati šećer po ukusu, a i u zavisnosti od toga koliko je sama bundeva slatka.
 
 ![Korak 1 — pita sa bundevom i jabukama](/wp-content/uploads/2014/01/pita.sa.bundevom.i.jabukama.korak1.jpg)
 

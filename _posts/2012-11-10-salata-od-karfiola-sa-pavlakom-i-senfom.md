@@ -25,7 +25,7 @@ ingredients:
   - so
   - peršunov list
 instructions:
-  - karfiol očistiti, oprati, izdeliti na cvetiće i obariti u slanoj vodi, ali da ne omekša previše. Obaren karfiol ocediti i staviti u činiju za salatu.
+  - Karfiol očistiti, oprati, izdeliti na cvetiće i obariti u slanoj vodi, ali da ne omekša previše. Obaren karfiol ocediti i staviti u činiju za salatu.
   - Kada se karfiol ohladi preko njega sipati preliv i posuti iseckanim peršunovim listom.
   - Za preliv umutiti kiselu pavlaku, majonez, ravnu kašičicu senfa i propržen susam.
 image: /wp-content/uploads/2012/11/salata.od.karfiola.sa.pavlakom.i.senfom.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati, izdeliti na cvetiće i obariti u slanoj vodi, ali da ne omekša previše. Obaren karfiol ocediti i staviti u činiju za salatu.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati, izdeliti na cvetiće i obariti u slanoj vodi, ali da ne omekša previše. Obaren karfiol ocediti i staviti u činiju za salatu.
 
 <span id="step-2"></span>**Korak 2.** Kada se karfiol ohladi preko njega sipati preliv i posuti iseckanim peršunovim listom.
 

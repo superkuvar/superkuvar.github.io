@@ -1,6 +1,6 @@
 ---
 id: 5018
-title: SUVE PAPRIKE PUNjENE PEČURKAMA
+title: SUVE PAPRIKE PUNJENE PEČURKAMA
 date: 2013-01-04T15:29:37+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - 2 manja krompira
   - 2 šoljice ulja
 instructions:
-  - suve paprike preliti vrelom vodom i ostaviti da odstoje dvadesetak minuta, da omekšaju, a zatim ih ocediti. Ukloniti drške i semene lože, ukoliko su paprike bile nanizane u venac.
+  - Suve paprike preliti vrelom vodom i ostaviti da odstoje dvadesetak minuta, da omekšaju, a zatim ih ocediti. Ukloniti drške i semene lože, ukoliko su paprike bile nanizane u venac.
   - Zagrejati polovinu predviđene količine ulja, pa dodati očišćen sitno iseckan crni luk, šampinjone takođe sitno isečene i izrendanu šargarepu, a zatim pržiti na umerenoj temperaturi.
   - Opran pirinač obariti i ocediti. Pirinač treba da bude napola kuvan.
   - Kada luk, šargarepa i šampinjoni budu dobro uprženi dodati so, biber i na kraju pirinač, seckani peršunov list i crvenu mlevenu papriku.
@@ -54,7 +54,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** suve paprike preliti vrelom vodom i ostaviti da odstoje dvadesetak minuta, da omekšaju, a zatim ih ocediti. Ukloniti drške i semene lože, ukoliko su paprike bile nanizane u venac.
+<span id="step-1"></span>**Korak 1.** Suve paprike preliti vrelom vodom i ostaviti da odstoje dvadesetak minuta, da omekšaju, a zatim ih ocediti. Ukloniti drške i semene lože, ukoliko su paprike bile nanizane u venac.
 
 <span id="step-2"></span>**Korak 2.** Zagrejati polovinu predviđene količine ulja, pa dodati očišćen sitno iseckan crni luk, šampinjone takođe sitno isečene i izrendanu šargarepu, a zatim pržiti na umerenoj temperaturi.
 

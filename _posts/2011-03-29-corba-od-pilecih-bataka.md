@@ -29,7 +29,7 @@ ingredients:
   - "rezanci za supu"
   - "list celera ili peršuna"
 instructions:
-  - "naliti u lonac litar i po vode, staviti povrće i pileće batake, pa kad voda proključa, posoliti i dodati malo suvog biljnog začina i bibera."
+  - "Naliti u lonac litar i po vode, staviti povrće i pileće batake, pa kad voda proključa, posoliti i dodati malo suvog biljnog začina i bibera."
   - "Meso odvojiti od kostiju i iseći na kocke. šargarepu i krompir takođe iseći na kockice, pa sve spustiti u proceđenu čorbu, dodati rezance i vratiti na štednjak da se kuva još 5 minuta."
   - "Skuvanu čorbu začiniti umućenom pavlakom i žumancetom i posuti seckanim listom celera ili peršuna."
 categories:
@@ -46,7 +46,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** naliti u lonac litar i po vode, staviti povrće i pileće batake, pa kad voda proključa, posoliti i dodati malo suvog biljnog začina i bibera.
+<span id="step-1"></span>**Korak 1.** Naliti u lonac litar i po vode, staviti povrće i pileće batake, pa kad voda proključa, posoliti i dodati malo suvog biljnog začina i bibera.
 
 <span id="step-2"></span>**Korak 2.** Meso odvojiti od kostiju i iseći na kocke. šargarepu i krompir takođe iseći na kockice, pa sve spustiti u proceđenu čorbu, dodati rezance i vratiti na štednjak da se kuva još 5 minuta.
 

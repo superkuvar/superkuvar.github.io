@@ -27,7 +27,7 @@ ingredients:
   - bosiljak
   - ulje
 instructions:
-  - tikvice oprati, oljuštiti, iseći na tanje režnjeve, posoliti i ostaviti da malo odstoje, da puste vodu. U međuvremenu, na malo ulja propržiti sitno seckani crni luk, dodati meso i kratko prodinstati. Posoliti i pobiberiti.
+  - Tikvice oprati, oljuštiti, iseći na tanje režnjeve, posoliti i ostaviti da malo odstoje, da puste vodu. U međuvremenu, na malo ulja propržiti sitno seckani crni luk, dodati meso i kratko prodinstati. Posoliti i pobiberiti.
   - U podmazanu posudu poređati sloj tikvica, pa preko sipati polovinu pripremljenog mesa. Umutiti jaja sa kiselom pavlakom i mlekom, dodati suvi biljni začin i bosiljak i polovinu mase sipati preko tikvica i mesa. Poređati drugi sloj tikvica i mesa, prekriti tikvicama, pa preliti ostatkom rojal mase.
   - Musaku staviti u pećnicu zagrejanu na 200 stepeni i peći dok gornji sloj tikvica ne porumeni.
 image: /wp-content/uploads/2012/06/musaka.od.tikvica.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, iseći na tanje režnjeve, posoliti i ostaviti da malo odstoje, da puste vodu. U međuvremenu, na malo ulja propržiti sitno seckani crni luk, dodati meso i kratko prodinstati. Posoliti i pobiberiti.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, iseći na tanje režnjeve, posoliti i ostaviti da malo odstoje, da puste vodu. U međuvremenu, na malo ulja propržiti sitno seckani crni luk, dodati meso i kratko prodinstati. Posoliti i pobiberiti.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu posudu poređati sloj tikvica, pa preko sipati polovinu pripremljenog mesa. Umutiti jaja sa kiselom pavlakom i mlekom, dodati suvi biljni začin i bosiljak i polovinu mase sipati preko tikvica i mesa. Poređati drugi sloj tikvica i mesa, prekriti tikvicama, pa preliti ostatkom rojal mase.
 

@@ -24,7 +24,7 @@ ingredients:
   - glavica crnog luka
   - ulje
 instructions:
-  - spanać očistiti, oprati, iseći na krupne rezance, posoliti, pa ostaviti desetak minuta, dok ne pusti zeleni sok. U međuvremenu, sitno iseckati glavicu crnog luka i propržiti na malo ulja.
+  - Spanać očistiti, oprati, iseći na krupne rezance, posoliti, pa ostaviti desetak minuta, dok ne pusti zeleni sok. U međuvremenu, sitno iseckati glavicu crnog luka i propržiti na malo ulja.
   - Spanać ocediti rukama od soka koji je pustio, pa dodati u luk i kratko propržiti. Kada je spanać omekšao, dodati opran pirinač, posoliti, pobiberiti i naliti sa malo tople vode, da ogrezne.
   - Pilav kuvati na umerenoj temperaturi oko 30 minuta. Po potrebi, dolivati po malo tople vode. Za vreme kuvanja pilav ne mešati, već šerpu povremeno protresti.
   - U pilav se može dodati i šoljica soka od paradajza. Gotovo jelo preliti sa malo vrelog ulja u koje je dodata kašičica crvene začinske paprike i ostaviti da vri još dva-tri minuta.
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati, iseći na krupne rezance, posoliti, pa ostaviti desetak minuta, dok ne pusti zeleni sok. U međuvremenu, sitno iseckati glavicu crnog luka i propržiti na malo ulja.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati, iseći na krupne rezance, posoliti, pa ostaviti desetak minuta, dok ne pusti zeleni sok. U međuvremenu, sitno iseckati glavicu crnog luka i propržiti na malo ulja.
 
 <span id="step-2"></span>**Korak 2.** Spanać ocediti rukama od soka koji je pustio, pa dodati u luk i kratko propržiti. Kada je spanać omekšao, dodati opran pirinač, posoliti, pobiberiti i naliti sa malo tople vode, da ogrezne.
 

@@ -23,7 +23,7 @@ ingredients:
   - 1 list lovora
   - ulje
 instructions:
-  - umesiti čvrsto testo od brašna, jaja, malo vode i soli. Dobro umešeno testo razviti u koru i ostaviti da se prosuši. Prosušenu koru oštrim nožem ili radlom za testo iseći na trake dužine oko deset santimetara, staviti jednu na drugu, pa iseći na rezance širine jedan santimetar. Rezance iseći na kvadratiće – flekice. Prosušene flekice obariti u posoljenoj vodi, ocediti, preliti hladnom vodom i ponovo ocediti.
+  - Umesiti čvrsto testo od brašna, jaja, malo vode i soli. Dobro umešeno testo razviti u koru i ostaviti da se prosuši. Prosušenu koru oštrim nožem ili radlom za testo iseći na trake dužine oko deset santimetara, staviti jednu na drugu, pa iseći na rezance širine jedan santimetar. Rezance iseći na kvadratiće – flekice. Prosušene flekice obariti u posoljenoj vodi, ocediti, preliti hladnom vodom i ponovo ocediti.
   - Očišćen i opran kupus sitno iseći, kao za salatu i kratko propržiti na ulju. Zatim ga posoliti, dodati šećer, mleveni biber, crvenu mlevenu papriku i list lovora. Kupus dinstati, uz dolivanje po malo tople vode, dok ne omekša.
   - Gotovom kupusu dodati flekice, dobro izmešati i poslužiti.
 image: /wp-content/uploads/2011/05/kupus.sa.flekicama.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umesiti čvrsto testo od brašna, jaja, malo vode i soli. Dobro umešeno testo razviti u koru i ostaviti da se prosuši. Prosušenu koru oštrim nožem ili radlom za testo iseći na trake dužine oko deset santimetara, staviti jednu na drugu, pa iseći na rezance širine jedan santimetar. Rezance iseći na kvadratiće – flekice. Prosušene flekice obariti u posoljenoj vodi, ocediti, preliti hladnom vodom i ponovo ocediti.
+<span id="step-1"></span>**Korak 1.** Umesiti čvrsto testo od brašna, jaja, malo vode i soli. Dobro umešeno testo razviti u koru i ostaviti da se prosuši. Prosušenu koru oštrim nožem ili radlom za testo iseći na trake dužine oko deset santimetara, staviti jednu na drugu, pa iseći na rezance širine jedan santimetar. Rezance iseći na kvadratiće – flekice. Prosušene flekice obariti u posoljenoj vodi, ocediti, preliti hladnom vodom i ponovo ocediti.
 
 ![Korak 1 — kupus sa flekicama](/wp-content/uploads/2011/05/kupus.sa.flekicama.korak1.jpg)
 

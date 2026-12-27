@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: ČORBA OD ŠAMPINjONA
+title: ČORBA OD ŠAMPINJONA
 date: 2020-01-03
 author: sneki
 layout: post
@@ -40,7 +40,7 @@ ingredients:
   - biber mleveni
   - so
 instructions:
-  - šampiljone oprati, očistiti, iseći na listiće, naliti litrom i po vode ili supe od kocke i staviti da se kuvaju. Nekoliko šampinjona ostaviti na stranu. Kada čorba provri dodati opran pirinač i lovorov list i nastaviti sa kuvanjem još 30 minuta.
+  - Šampiljone oprati, očistiti, iseći na listiće, naliti litrom i po vode ili supe od kocke i staviti da se kuvaju. Nekoliko šampinjona ostaviti na stranu. Kada čorba provri dodati opran pirinač i lovorov list i nastaviti sa kuvanjem još 30 minuta.
   - Kada su šampinjoni kuvani, sve propasirati, posoliti i pobiberiti po ukusu pa vratiti u tečnost. U čorbu dodati kiselu pavlaku u kojoj je razmućeno žumance i skloniti sa vatre.
   - Preostale šampinjone iseći na listiće, propržiti na margarinu i dodati u čorbu.
   - Na zagrejanom maslacu propržiti sitno iseckan mladi crni luk, dodati sitno iseckane šampinjone i iseckanu šunku, pa sve to dinstati oko 15 minuta.
@@ -58,7 +58,7 @@ tags:
 
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šampiljone oprati, očistiti, iseći na listiće, naliti litrom i po vode ili supe od kocke i staviti da se kuvaju. Nekoliko šampinjona ostaviti na stranu. Kada čorba provri dodati opran pirinač i lovorov list i nastaviti sa kuvanjem još 30 minuta.
+<span id="step-1"></span>**Korak 1.** Šampiljone oprati, očistiti, iseći na listiće, naliti litrom i po vode ili supe od kocke i staviti da se kuvaju. Nekoliko šampinjona ostaviti na stranu. Kada čorba provri dodati opran pirinač i lovorov list i nastaviti sa kuvanjem još 30 minuta.
 
 <span id="step-2"></span>**Korak 2.** Kada su šampinjoni kuvani, sve propasirati, posoliti i pobiberiti po ukusu pa vratiti u tečnost. U čorbu dodati kiselu pavlaku u kojoj je razmućeno žumance i skloniti sa vatre.
 

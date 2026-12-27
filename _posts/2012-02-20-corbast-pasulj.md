@@ -1,6 +1,6 @@
 ---
 id: 2519
-title: ČORBAST PASULj
+title: ČORBAST PASULJ
 date: 2012-02-20T13:11:08+00:00
 author: mila
 layout: post
@@ -14,7 +14,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT1H30M
 total_time: PT1H50M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 320 kalorija po porciji
 ingredients:
   - pasulj (1/2 kg)
@@ -28,7 +28,7 @@ ingredients:
   - brašno
   - crvena mlevena paprika
 instructions:
-  - pasulj prebrati, oprati, naliti hladnom vodom i ostaviti potopljen preko noći. Sutradan pasulj ocediti, staviti u dublju posudu, naliti vodom i kuvati.
+  - Pasulj prebrati, oprati, naliti hladnom vodom i ostaviti potopljen preko noći. Sutradan pasulj ocediti, staviti u dublju posudu, naliti vodom i kuvati.
   - Kada pasulj provri prosuti vodu, naliti ga drugom, toplom vodom i vratiti na štednjak da se kuva. Dodati šargarepu (celu), lovorov list, iseckan crni luk i iseckanu papriku. Pasulj kuvati na umerenoj temperaturi, dok zrna ne omekšaju.
   - Napraviti zapršku od malo ulja, kašike brašna i kašičice crvene sitne paprike. Zapržiti pasulj, dodati so i biber po ukusu i još malo kuvati.
 image: /wp-content/uploads/2012/corbast.pasulj.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** pasulj prebrati, oprati, naliti hladnom vodom i ostaviti potopljen preko noći. Sutradan pasulj ocediti, staviti u dublju posudu, naliti vodom i kuvati.
+<span id="step-1"></span>**Korak 1.** Pasulj prebrati, oprati, naliti hladnom vodom i ostaviti potopljen preko noći. Sutradan pasulj ocediti, staviti u dublju posudu, naliti vodom i kuvati.
 
 <span id="step-2"></span>**Korak 2.** Kada pasulj provri prosuti vodu, naliti ga drugom, toplom vodom i vratiti na štednjak da se kuva. Dodati šargarepu (celu), lovorov list, iseckan crni luk i iseckanu papriku. Pasulj kuvati na umerenoj temperaturi, dok zrna ne omekšaju.
 

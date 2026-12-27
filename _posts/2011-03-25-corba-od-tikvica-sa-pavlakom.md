@@ -26,7 +26,7 @@ ingredients:
   - "mirođija"
   - "čaša kisele pavlake"
 instructions:
-  - "tikvice oljuštiti, oprati, očistiti od semena ukoliko su zrelije, pa ih iseckati na kockice."
+  - "Tikvice oljuštiti, oprati, očistiti od semena ukoliko su zrelije, pa ih iseckati na kockice."
   - "Isečene tikvice staviti u lonac, naliti litrom i po vode i staviti na štednjak."
   - "Kuvati na umerenoj temperaturi."
   - "Kada su tikvice mekane, u čorbu sipati belu zapršku napravljenu od malo ulja i kašike brašna, dodati so i malo suvog biljnog začina i kuvati još desetak minuta."
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oljuštiti, oprati, očistiti od semena ukoliko su zrelije, pa ih iseckati na kockice.
+<span id="step-1"></span>**Korak 1.** Tikvice oljuštiti, oprati, očistiti od semena ukoliko su zrelije, pa ih iseckati na kockice.
 
 <span id="step-2"></span>**Korak 2.** Isečene tikvice staviti u lonac, naliti litrom i po vode i staviti na štednjak.
 

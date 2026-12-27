@@ -26,7 +26,7 @@ ingredients:
   - biber
   - kesica praška za pecivo
 instructions:
-  - u posudi za mešenje umutiti jaja, dodati pavlaku, izmrvljen sir, ulje, ajvar, so i malo bibera. Izmešati, pa dodati brašno pomešano sa praškom za pecivo.
+  - U posudi za mešenje umutiti jaja, dodati pavlaku, izmrvljen sir, ulje, ajvar, so i malo bibera. Izmešati, pa dodati brašno pomešano sa praškom za pecivo.
   - Testo dobro izmešati varjačom, a zatim sipati u pleh podmazan uljem i posut brašnom. Projaru peći 30 minuta u pećnici zagrejanoj na 200 stepeni, da dobije zlatno rumenkastu koricu.
   - Kada je projara pečena, izvaditi je iz pećnice, prekriti platnenom salvetom i ostavti da kratko odstoji. Zatim je iseći na parčiće i poslužiti uz kiselo mleko ili jogurt.
 image: /wp-content/uploads/2013/05/projara.sa.spanacem.i.ajvarom.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje umutiti jaja, dodati pavlaku, izmrvljen sir, ulje, ajvar, so i malo bibera. Izmešati, pa dodati brašno pomešano sa praškom za pecivo.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti jaja, dodati pavlaku, izmrvljen sir, ulje, ajvar, so i malo bibera. Izmešati, pa dodati brašno pomešano sa praškom za pecivo.
 
 ![Korak 1 — projara sa spanaćem i ajvarom](/wp-content/uploads/2013/05/projara.sa.spanacem.i.ajvarom.korak1.jpg)
 

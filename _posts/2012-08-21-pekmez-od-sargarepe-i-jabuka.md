@@ -24,7 +24,7 @@ ingredients:
   - 1 kg šećera
   - limun
 instructions:
-  - šargarepu oprati, očistiti, iseći na kolutove i kuvati u malo vode da omekša, zatim dodati oprane, oljuštene i na kriške isečene jabuke.
+  - Šargarepu oprati, očistiti, iseći na kolutove i kuvati u malo vode da omekša, zatim dodati oprane, oljuštene i na kriške isečene jabuke.
   - Sve zajedno kuvati dok jabuke ne omekšaju. Tada propasirati, pa dalje kuvati uz dodatak šećera. Kuvati kao i svaki pekmez, uz stalno mešanje. Pred kraj kuvanja u pekmez dodati sok od limuna.
   - Vruć pekmez sipati u zagrejane tegle i staviti u toplu pećnicu da se uhvati korica, pa kada se ohladi tegle povezati celofanom.
 image: /wp-content/uploads/2012/08/pekmez.od.sargarepe.i.jabuka.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu oprati, očistiti, iseći na kolutove i kuvati u malo vode da omekša, zatim dodati oprane, oljuštene i na kriške isečene jabuke.
+<span id="step-1"></span>**Korak 1.** Šargarepu oprati, očistiti, iseći na kolutove i kuvati u malo vode da omekša, zatim dodati oprane, oljuštene i na kriške isečene jabuke.
 
 <span id="step-2"></span>**Korak 2.** Sve zajedno kuvati dok jabuke ne omekšaju. Tada propasirati, pa dalje kuvati uz dodatak šećera. Kuvati kao i svaki pekmez, uz stalno mešanje. Pred kraj kuvanja u pekmez dodati sok od limuna.
 

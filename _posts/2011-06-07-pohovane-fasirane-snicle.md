@@ -28,7 +28,7 @@ ingredients:
   - brašno
   - ulje
 instructions:
-  - komad hleba bez korice potopiti u malo mleka. Crni luk očistiti i izrendati, pa ga dodati mlevenom mesu, kao i oceđen hleb. Dodati kašiku sitno seckanog peršunovog lista, so, biber i jaje, pa zamesiti. Pripremljenu smesu ostaviti da odstoji u frižideru 20 minuta.
+  - Komad hleba bez korice potopiti u malo mleka. Crni luk očistiti i izrendati, pa ga dodati mlevenom mesu, kao i oceđen hleb. Dodati kašiku sitno seckanog peršunovog lista, so, biber i jaje, pa zamesiti. Pripremljenu smesu ostaviti da odstoji u frižideru 20 minuta.
   - U međuvremenu, u tanjiru viljuškom razmutiti dva jajeta. Od pripremljene mase praviti šnicle, svaku uvaljati u brašno, zatim u jaja i pržiti na zagrejanom ulju sa obe strane.
 image: /wp-content/uploads/2011/06/pohovane.fasirane.snicle.hero.jpg
 og_image: /wp-content/uploads/2011/06/pohovane.fasirane.snicle.og.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** komad hleba bez korice potopiti u malo mleka. Crni luk očistiti i izrendati, pa ga dodati mlevenom mesu, kao i oceđen hleb. Dodati kašiku sitno seckanog peršunovog lista, so, biber i jaje, pa zamesiti. Pripremljenu smesu ostaviti da odstoji u frižideru 20 minuta.
+<span id="step-1"></span>**Korak 1.** Komad hleba bez korice potopiti u malo mleka. Crni luk očistiti i izrendati, pa ga dodati mlevenom mesu, kao i oceđen hleb. Dodati kašiku sitno seckanog peršunovog lista, so, biber i jaje, pa zamesiti. Pripremljenu smesu ostaviti da odstoji u frižideru 20 minuta.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, u tanjiru viljuškom razmutiti dva jajeta. Od pripremljene mase praviti šnicle, svaku uvaljati u brašno, zatim u jaja i pržiti na zagrejanom ulju sa obe strane.
 

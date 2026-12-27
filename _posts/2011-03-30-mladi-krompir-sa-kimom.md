@@ -18,7 +18,7 @@ ingredients:
   - so
   - kim
 instructions:
-  - krompir očistiti, oprati, dobro ocediti i raseći na polovine ili četvrtine.
+  - Krompir očistiti, oprati, dobro ocediti i raseći na polovine ili četvrtine.
   - Rasečene površine krompira premazati margarinom i posuti solju i kimom.
   - Krompir poređati u podmazan pleh, staviti u pećnicu zagrejanu na 200 stepeni i peći 30-40 minuta.
 image: /wp-content/uploads/2011/03/mladi.krompir.sa.kimom.hero.jpg
@@ -33,7 +33,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir očistiti, oprati, dobro ocediti i raseći na polovine ili četvrtine.
+<span id="step-1"></span>**Korak 1.** Krompir očistiti, oprati, dobro ocediti i raseći na polovine ili četvrtine.
 
 ![Korak 1 — mladi krompir sa kimom](/wp-content/uploads/2011/03/mladi.krompir.sa.kimom.korak1.jpg)
 

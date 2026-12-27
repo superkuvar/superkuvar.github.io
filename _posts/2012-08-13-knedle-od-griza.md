@@ -23,7 +23,7 @@ ingredients:
   - pšenični griz
   - so
 instructions:
-  - penasto umutiti margarin, dodati jaja i ulje, so po ukusu, pa dobro umutiti. U umućenu masu postepeno dodavati griz, uz stalno mešanje. Voditi računa da u testu ne bude previše griza, jer će knedle biti tvrde. Ostaviti testo da odstoji 10-15 minuta.
+  - Penasto umutiti margarin, dodati jaja i ulje, so po ukusu, pa dobro umutiti. U umućenu masu postepeno dodavati griz, uz stalno mešanje. Voditi računa da u testu ne bude previše griza, jer će knedle biti tvrde. Ostaviti testo da odstoji 10-15 minuta.
   - Kašičicom vaditi knedle i spuštati ih u ključalu supu. Ukoliko se prva knedla raspadne, u testo dodati još malo griza.
   - Prilikom kuvanja knedle će narasti i upiti supu, tako da treba staviti više nego uobičajeno bistre supe. Kuvati desetak minuta, odnosno kada se knedla preseče i unutra bude kuvana poslužiti supu.
 image: /wp-content/uploads/2012/08/knedle.od.griza.hero.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti margarin, dodati jaja i ulje, so po ukusu, pa dobro umutiti. U umućenu masu postepeno dodavati griz, uz stalno mešanje. Voditi računa da u testu ne bude previše griza, jer će knedle biti tvrde. Ostaviti testo da odstoji 10-15 minuta.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti margarin, dodati jaja i ulje, so po ukusu, pa dobro umutiti. U umućenu masu postepeno dodavati griz, uz stalno mešanje. Voditi računa da u testu ne bude previše griza, jer će knedle biti tvrde. Ostaviti testo da odstoji 10-15 minuta.
 
 <span id="step-2"></span>**Korak 2.** Kašičicom vaditi knedle i spuštati ih u ključalu supu. Ukoliko se prva knedla raspadne, u testo dodati još malo griza.
 

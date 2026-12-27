@@ -1,6 +1,6 @@
 ---
 id: 210
-title: "ČORBA OD ŠAMPINjONA I ZELENI"
+title: "ČORBA OD ŠAMPINJONA I ZELENI"
 date: "2011-03-23T11:07:38+00:00"
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - biber
   - so
 instructions:
-  - na ulju propržiti iseckan crni luk, dodati očišćene, oprane i na listiće isečene šampinjone i pirjaniti, dolivajući po malo vode.
+  - Na ulju propržiti iseckan crni luk, dodati očišćene, oprane i na listiće isečene šampinjone i pirjaniti, dolivajući po malo vode.
   - Posebno, u 2 litra vode, kuvati zelen (šargarepu, paškanat, celer) isečenu na kolutove a celer na kockice.
   - Kad su šampinjoni skoro gotovi, sipati ih u vodu u kojoj se kuvala zelen, posoliti, pobiberiti i kuvati još desetak minuta.
   - Napraviti tanku zapršku od malo ulja i kašike brašna, sipati u čorbu, kratko prokuvati i skloniti sa štednjaka.
@@ -42,7 +42,7 @@ tags:
 
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju propržiti iseckan crni luk, dodati očišćene, oprane i na listiće isečene šampinjone i pirjaniti, dolivajući po malo vode.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti iseckan crni luk, dodati očišćene, oprane i na listiće isečene šampinjone i pirjaniti, dolivajući po malo vode.
 
 <span id="step-2"></span>**Korak 2.** Posebno, u 2 litra vode, kuvati zelen (šargarepu, paškanat, celer) isečenu na kolutove a celer na kockice.
 

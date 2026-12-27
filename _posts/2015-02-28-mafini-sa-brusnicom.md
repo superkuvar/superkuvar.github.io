@@ -23,9 +23,9 @@ ingredients:
   - limun
   - brusnice kandirane (100 grama)
 instructions:
-  - penasto umutiti jaja sa 100 grama šećera, pa dodati ulje, mleko, malo soka od limuna i brašno pomešano sa praškom za pecivo. Izmešati a zatim dodati brusnice, prethodno uvaljane u brašno, da ne bi pale na dno kalupa.
+  - Penasto umutiti jaja sa 100 grama šećera, pa dodati ulje, mleko, malo soka od limuna i brašno pomešano sa praškom za pecivo. Izmešati a zatim dodati brusnice, prethodno uvaljane u brašno, da ne bi pale na dno kalupa.
   - Kalup za mafine obložiti papirnim korpicama, pa sipati testo do 2/3 visine kalupa. Peći oko 30 minuta na 200 stepeni.
-  - Kada su mafini pečeni izvaditi ih iz kalupa, ukloniti korpice i svaki preliti sa 2-3 kašike belog preliva pripremljenog na sledeći način: 100 grama šećera, 4 kašike vode i sok od jednog limuna kuvati na tihoj vatri dok se šećer ne rastopi, a zatim nastaviti sa kuvanjem još pet minuta.
+  - "Kada su mafini pečeni izvaditi ih iz kalupa, ukloniti korpice i svaki preliti sa 2-3 kašike belog preliva pripremljenog na sledeći način: 100 grama šećera, 4 kašike vode i sok od jednog limuna kuvati na tihoj vatri dok se šećer ne rastopi, a zatim nastaviti sa kuvanjem još pet minuta."
 image: /wp-content/uploads/2015/02/mafini.sa.brusnicom.hero.jpg
 og_image: /wp-content/uploads/2015/02/mafini.sa.brusnicom.og.jpg
 card_image: /wp-content/uploads/2015/02/mafini.sa.brusnicom.kartica.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti jaja sa 100 grama šećera, pa dodati ulje, mleko, malo soka od limuna i brašno pomešano sa praškom za pecivo. Izmešati a zatim dodati brusnice, prethodno uvaljane u brašno, da ne bi pale na dno kalupa.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti jaja sa 100 grama šećera, pa dodati ulje, mleko, malo soka od limuna i brašno pomešano sa praškom za pecivo. Izmešati a zatim dodati brusnice, prethodno uvaljane u brašno, da ne bi pale na dno kalupa.
 
 <span id="step-2"></span>**Korak 2.** Kalup za mafine obložiti papirnim korpicama, pa sipati testo do 2/3 visine kalupa. Peći oko 30 minuta na 200 stepeni.
 

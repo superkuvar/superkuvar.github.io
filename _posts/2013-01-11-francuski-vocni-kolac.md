@@ -16,7 +16,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT40M
 total_time: PT1H10M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 420 kalorija po porciji
 ingredients:
   - 250 margarina za mazanje
@@ -28,7 +28,7 @@ ingredients:
   - kesica šlaga
   - 2 štangle čokolade
 instructions:
-  - umutiti margarin za mazanje (tipa ”dobro jutro”) sa šećerom, dodati jaja i mutiti još malo. Pomešati prašak za pecivo sa brašnom, pa sipati u umućeni margarin i jaja i sve umutiti mikserom.
+  - Umutiti margarin za mazanje (tipa ”dobro jutro”) sa šećerom, dodati jaja i mutiti još malo. Pomešati prašak za pecivo sa brašnom, pa sipati u umućeni margarin i jaja i sve umutiti mikserom.
   - U podmazan pleh (ili prekriven papirom za pečenje) sipati polovinu mase, preko poređati polovinu oceđenog voća, pa ostatak testa, a preko ostatak voća i posuti sa malo šećera.
   - Pećnicu zagrejati na 220 stepeni, staviti pleh sa testom i kada počne da se hvata korica,  smanjiti temperaturu na 180 stepeni. Peći dok se testo ne odvoji od stranica pleha.
   - Pečen kolač, vreo, preliti sokom iz kompota. Tečnosti treba da bude oko pola litra. Ukoliko je nedovoljno soka, prokuvati malo vode sa malo šećera (po ukusu) i pomešati sa sokom iz kompota. Ovaj preliv bi trebalo pripremiti pre pravljenja kolača, da bi mogao da se ohladi.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti margarin za mazanje (tipa ”dobro jutro”) sa šećerom, dodati jaja i mutiti još malo. Pomešati prašak za pecivo sa brašnom, pa sipati u umućeni margarin i jaja i sve umutiti mikserom.
+<span id="step-1"></span>**Korak 1.** Umutiti margarin za mazanje (tipa ”dobro jutro”) sa šećerom, dodati jaja i mutiti još malo. Pomešati prašak za pecivo sa brašnom, pa sipati u umućeni margarin i jaja i sve umutiti mikserom.
 
 <span id="step-2"></span>**Korak 2.** U podmazan pleh (ili prekriven papirom za pečenje) sipati polovinu mase, preko poređati polovinu oceđenog voća, pa ostatak testa, a preko ostatak voća i posuti sa malo šećera.
 

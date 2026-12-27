@@ -1,6 +1,6 @@
 ---
 id: 950
-title: PASULj SA SUVIM REBRIMA
+title: PASULJ SA SUVIM REBRIMA
 date: 2011-06-06T11:44:09+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - biber
   - so
 instructions:
-  - pasulj očistiti, oprati, naliti hladnom vodom i ostaviti preko noći da nabubri. Sutradan, ocediti ga, naliti hladnom vodom i staviti da se kuva. Posle 20 minuta kuvanja ocediti vodu u kojoj se pasulj kuvao i naliti ga toplom vodom. Dodati oprana i isečena rebra, sitno iseckani crni luk i lorber. Kuvati dalje na umerenoj temperaturi, dok pasulj ne bude mekan.
+  - Pasulj očistiti, oprati, naliti hladnom vodom i ostaviti preko noći da nabubri. Sutradan, ocediti ga, naliti hladnom vodom i staviti da se kuva. Posle 20 minuta kuvanja ocediti vodu u kojoj se pasulj kuvao i naliti ga toplom vodom. Dodati oprana i isečena rebra, sitno iseckani crni luk i lorber. Kuvati dalje na umerenoj temperaturi, dok pasulj ne bude mekan.
   - Napraviti zapršku od brašna proprženog na ulju i u nju dodati malo crvene sitne paprike. Sipati zapršku u pasulj i ostaviti da se još malo krčka. Posoliti, ukoliko rebra nisu dovoljno slana. Pobiberiti po ukusu i služiti.
 image: /wp-content/uploads/2011/06/pasulj.sa.suvim.rebrima.hero.jpg
 og_image: /wp-content/uploads/2011/06/pasulj.sa.suvim.rebrima.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** pasulj očistiti, oprati, naliti hladnom vodom i ostaviti preko noći da nabubri. Sutradan, ocediti ga, naliti hladnom vodom i staviti da se kuva. Posle 20 minuta kuvanja ocediti vodu u kojoj se pasulj kuvao i naliti ga toplom vodom. Dodati oprana i isečena rebra, sitno iseckani crni luk i lorber. Kuvati dalje na umerenoj temperaturi, dok pasulj ne bude mekan.
+<span id="step-1"></span>**Korak 1.** Pasulj očistiti, oprati, naliti hladnom vodom i ostaviti preko noći da nabubri. Sutradan, ocediti ga, naliti hladnom vodom i staviti da se kuva. Posle 20 minuta kuvanja ocediti vodu u kojoj se pasulj kuvao i naliti ga toplom vodom. Dodati oprana i isečena rebra, sitno iseckani crni luk i lorber. Kuvati dalje na umerenoj temperaturi, dok pasulj ne bude mekan.
 
 <span id="step-2"></span>**Korak 2.** Napraviti zapršku od brašna proprženog na ulju i u nju dodati malo crvene sitne paprike. Sipati zapršku u pasulj i ostaviti da se još malo krčka. Posoliti, ukoliko rebra nisu dovoljno slana. Pobiberiti po ukusu i služiti.
 

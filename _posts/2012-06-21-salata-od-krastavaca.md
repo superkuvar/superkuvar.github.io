@@ -24,7 +24,7 @@ ingredients:
   - mleveni biber
   - so
 instructions:
-  - krastavce oprati, oljuštiti i iseći na kolutove. Beli luk očistiti i sitno iseckati.
+  - Krastavce oprati, oljuštiti i iseći na kolutove. Beli luk očistiti i sitno iseckati.
   - U poseban sud sipati sirće, so, ulje, biber, beli luk, dobro izmešati i preliti isečene krastavce neposredno pred služenje. Po želji, salatu posuti sa malo seckane mirođije.
 image: /wp-content/uploads/2012/06/salata.od.krastavaca.hero.jpg
 og_image: /wp-content/uploads/2012/06/salata.od.krastavaca.og.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krastavce oprati, oljuštiti i iseći na kolutove. Beli luk očistiti i sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Krastavce oprati, oljuštiti i iseći na kolutove. Beli luk očistiti i sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** U poseban sud sipati sirće, so, ulje, biber, beli luk, dobro izmešati i preliti isečene krastavce neposredno pred služenje. Po želji, salatu posuti sa malo seckane mirođije.
 

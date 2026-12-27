@@ -23,7 +23,7 @@ ingredients:
   - 200 g žele bombona
   - 150 g suvog grožđa
 instructions:
-  - umutiti margarin sa šećerom u prahu. Žele bombone sitno iseckati. Suvo grožđe oprati, iseckati i potopiti u malo ruma.
+  - Umutiti margarin sa šećerom u prahu. Žele bombone sitno iseckati. Suvo grožđe oprati, iseckati i potopiti u malo ruma.
   - U umućen margarin dodati mleveni keks, iseckane žele bombone i oceđeno suvo grožđe, izmešati i rukom umesiti da se masa lepo sjedini.
   - Trouglasti uski pleh obložiti folijom i napuniti ga pripremljenom masom. Pleh staviti u frižider da se masa ohladi i stegne. Nakon toga kolač izručiti iz pleha na radnu površinu i iseći na trouglove.
 image: /wp-content/uploads/2015/05/zele.trouglovi.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti margarin sa šećerom u prahu. Žele bombone sitno iseckati. Suvo grožđe oprati, iseckati i potopiti u malo ruma.
+<span id="step-1"></span>**Korak 1.** Umutiti margarin sa šećerom u prahu. Žele bombone sitno iseckati. Suvo grožđe oprati, iseckati i potopiti u malo ruma.
 
 <span id="step-2"></span>**Korak 2.** U umućen margarin dodati mleveni keks, iseckane žele bombone i oceđeno suvo grožđe, izmešati i rukom umesiti da se masa lepo sjedini.
 

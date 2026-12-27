@@ -14,7 +14,7 @@ description: >-
 prep_time: PT35M
 cook_time: PT0M
 total_time: PT35M
-servings: 10 porcije
+servings: 10 porcija
 nutrition: oko 370 kalorija po porciji
 ingredients:
   - suve smokve (1/2 kg)
@@ -24,7 +24,7 @@ ingredients:
   - veća pomorandža
   - 1 limun
 instructions:
-  - na mašini za mlevenje mesa samleti smokve dva puta. U posudi za mešenje izmešati samlevene smokve, mlevene orahe, šećer i rum, pa postepeno dodavati sok od pomorandže i limuna da se zamesi srednje tvrda masa.
+  - Na mašini za mlevenje mesa samleti smokve dva puta. U posudi za mešenje izmešati samlevene smokve, mlevene orahe, šećer i rum, pa postepeno dodavati sok od pomorandže i limuna da se zamesi srednje tvrda masa.
   - Od dobijene mase ovlaženim rukama otkidati komade veličine oraha i ovlaženim rukama oblikovati kuglice. Svaku kuglicu uvaljati u kristal šećer. Ostaviti kuglice preko noći da se prosuše.
   - Sutradan kuglice od smokava i oraha stavljati u papirne korpice i služiti.
 image: /wp-content/uploads/2011/12/kuglice.od.smokava.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na mašini za mlevenje mesa samleti smokve dva puta. U posudi za mešenje izmešati samlevene smokve, mlevene orahe, šećer i rum, pa postepeno dodavati sok od pomorandže i limuna da se zamesi srednje tvrda masa.
+<span id="step-1"></span>**Korak 1.** Na mašini za mlevenje mesa samleti smokve dva puta. U posudi za mešenje izmešati samlevene smokve, mlevene orahe, šećer i rum, pa postepeno dodavati sok od pomorandže i limuna da se zamesi srednje tvrda masa.
 
 <span id="step-2"></span>**Korak 2.** Od dobijene mase ovlaženim rukama otkidati komade veličine oraha i ovlaženim rukama oblikovati kuglice. Svaku kuglicu uvaljati u kristal šećer. Ostaviti kuglice preko noći da se prosuše.
 

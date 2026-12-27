@@ -27,7 +27,7 @@ ingredients:
   - biber
   - peršunov list
 instructions:
-  - pileće šnicle malo istanjiti tučkom, posoliti, pobiberiti i staviti u tiganj sa zagrejanim uljem. Pržiti dok ne omekšaju i porumene sa obe strane.
+  - Pileće šnicle malo istanjiti tučkom, posoliti, pobiberiti i staviti u tiganj sa zagrejanim uljem. Pržiti dok ne omekšaju i porumene sa obe strane.
   - U međuvremenu, na malo ulja izdinstati glavicu sitno isečenog crnog luka. Kada luk postane staklast, dodati pečurke isečene na listiće. Dinstati desetak minuta. Posoliti, pobiberiti, dodati malo seckanog peršuna, sipati kiselu pavlaku, pa kratko prokuvati.
   - Tople šnicle poređati na tanjir, preliti ih pripremljenim sosom i posuti struganim kačkavaljem (po želji).
 categories:
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** pileće šnicle malo istanjiti tučkom, posoliti, pobiberiti i staviti u tiganj sa zagrejanim uljem. Pržiti dok ne omekšaju i porumene sa obe strane.
+<span id="step-1"></span>**Korak 1.** Pileće šnicle malo istanjiti tučkom, posoliti, pobiberiti i staviti u tiganj sa zagrejanim uljem. Pržiti dok ne omekšaju i porumene sa obe strane.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, na malo ulja izdinstati glavicu sitno isečenog crnog luka. Kada luk postane staklast, dodati pečurke isečene na listiće. Dinstati desetak minuta. Posoliti, pobiberiti, dodati malo seckanog peršuna, sipati kiselu pavlaku, pa kratko prokuvati.
 

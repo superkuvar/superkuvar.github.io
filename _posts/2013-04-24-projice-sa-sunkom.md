@@ -16,7 +16,7 @@ description: >-
 prep_time: PT15M
 cook_time: PT30M
 total_time: PT45M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 320 kalorija po porciji
 ingredients:
   - 2 jajeta
@@ -29,7 +29,7 @@ ingredients:
   - biber
   - susam
 instructions:
-  - u posudi za mešenje umutiti jaja, dodati mleko, ulje, so, biber i brašno pomešano sa praškom za pecivo. Testo izmešati varjačom i dodati iseckanu šunku.
+  - U posudi za mešenje umutiti jaja, dodati mleko, ulje, so, biber i brašno pomešano sa praškom za pecivo. Testo izmešati varjačom i dodati iseckanu šunku.
   - Kalupe za projice obložiti papirnim korpicama, pa u svaku sipati testo do dve trećine visine kalupa. Odozgo posuti susamom.
   - Projice peći 30 minuta u pećnici zagrejanoj na 220 stepeni.
   - Pečene projice ostaviti u kalupu nekoliko minuta, da se malo ohlade, a zatim ih izvaditi iz papirnih korpica.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje umutiti jaja, dodati mleko, ulje, so, biber i brašno pomešano sa praškom za pecivo. Testo izmešati varjačom i dodati iseckanu šunku.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti jaja, dodati mleko, ulje, so, biber i brašno pomešano sa praškom za pecivo. Testo izmešati varjačom i dodati iseckanu šunku.
 
 <span id="step-2"></span>**Korak 2.** Kalupe za projice obložiti papirnim korpicama, pa u svaku sipati testo do dve trećine visine kalupa. Odozgo posuti susamom.
 

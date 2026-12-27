@@ -25,7 +25,7 @@ ingredients:
   - oraha po potrebi
   - čaša vode
 instructions:
-  - u posudu za mešenje sipati ulje, pivo i vanilin šećer, pa dodati brašno pomešano sa praškom za pecivo. Testo dobro umesiti, da bude srednje tvrdo.
+  - U posudu za mešenje sipati ulje, pivo i vanilin šećer, pa dodati brašno pomešano sa praškom za pecivo. Testo dobro umesiti, da bude srednje tvrdo.
   - Umešeno testo podeliti na tri jednaka dela i svaki razviti oklagijom u krug, pa iseći na 8 delova-trouglova. Od trouglova savijati kiflice. U širi deo kiflice može se staviti po malo mlevenih oraha.
   - Kiflice ređati u podmazan pleh i staviti u pećnicu zagrejanu na 180 stepeni. Peći oko 15 minuta.
   - U međuvremenu, skuvati sirup od šećera i čaše vode. U vreo sirup potapati pečene kiflice, držati ih u sirupu kratko a zatim vaditi na tanjir. Svaku kiflicu odmah uvaljati u mlevene orahe ili kokosovo brašno.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mešenje sipati ulje, pivo i vanilin šećer, pa dodati brašno pomešano sa praškom za pecivo. Testo dobro umesiti, da bude srednje tvrdo.
+<span id="step-1"></span>**Korak 1.** U posudu za mešenje sipati ulje, pivo i vanilin šećer, pa dodati brašno pomešano sa praškom za pecivo. Testo dobro umesiti, da bude srednje tvrdo.
 
 <span id="step-2"></span>**Korak 2.** Umešeno testo podeliti na tri jednaka dela i svaki razviti oklagijom u krug, pa iseći na 8 delova-trouglova. Od trouglova savijati kiflice. U širi deo kiflice može se staviti po malo mlevenih oraha.
 

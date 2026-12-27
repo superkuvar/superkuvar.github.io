@@ -1,6 +1,6 @@
 ---
 id: 1893
-title: AJVAR SA PATLIDžANOM
+title: AJVAR SA PATLIDŽANOM
 date: 2011-09-10T13:24:53+00:00
 author: mila
 layout: post
@@ -24,7 +24,7 @@ ingredients:
   - esencije po ukusu
   - 1,5 kesica konzervansa
 instructions:
-  - plavi patlidžan i paprike oprati i ispeći u pećnici zagrejanoj na 270 stepeni.
+  - Plavi patlidžan i paprike oprati i ispeći u pećnici zagrejanoj na 270 stepeni.
   - Ispečene paprike staviti u posudu sa poklopcem, da se potpare, kako bi se lakše oljuštile. Kada se ohlade oljuštiti ih, dobro očistiti od semena i staviti u rešetkastu posudu da se ocede do sutradan (najmanje 5-6 sati). Zatim paprike, zajedno sa oljuštenim patlidžanom, sitno iseckati ili samleti na mašini za mlevenje mesa.
   - U većoj šerpi zagrejati ulje, dodati samleveno povrće i pržiti ajvar dok ne uvri sok koji su paprike pustile. U ajvar zatim dodati konzervans, so i esenciju i vruć sipati u zagrejane tegle.
   - Tegle staviti u umereno zagrejanu pećnicu, da se na površini ajvara uhvati korica, a zatim ih umotati u ćebe i ostaviti do sutradan.
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan i paprike oprati i ispeći u pećnici zagrejanoj na 270 stepeni.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan i paprike oprati i ispeći u pećnici zagrejanoj na 270 stepeni.
 
 <span id="step-2"></span>**Korak 2.** Ispečene paprike staviti u posudu sa poklopcem, da se potpare, kako bi se lakše oljuštile. Kada se ohlade oljuštiti ih, dobro očistiti od semena i staviti u rešetkastu posudu da se ocede do sutradan (najmanje 5-6 sati). Zatim paprike, zajedno sa oljuštenim patlidžanom, sitno iseckati ili samleti na mašini za mlevenje mesa.
 

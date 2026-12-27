@@ -13,7 +13,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT50M
 total_time: PT1H10M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 550 kalorija po porciji
 ingredients:
   - 500 g kora

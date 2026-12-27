@@ -1,6 +1,6 @@
 ---
 id: 2128
-title: JEDNOSTAVNI KOLAČ SA PUDINGOM I VIŠNjAMA
+title: JEDNOSTAVNI KOLAČ SA PUDINGOM I VIŠNJAMA
 date: 2011-12-26T12:12:48+00:00
 author: mila
 layout: post

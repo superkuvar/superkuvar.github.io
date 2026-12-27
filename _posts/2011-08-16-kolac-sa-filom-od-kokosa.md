@@ -31,7 +31,7 @@ ingredients:
   - 6 kašika šećera
   - 150 grama kokosovog brašna
 instructions:
-  - umutiti jaja i šećer, a zatim dodati ulje, dve šoljice mleka, kakao, brašno i prašak za pecivo. Masu ujednačiti varjačom i sipati u podmazan pleh. Peći oko pola sata na 180 stepeni. Kada je kolač pečen, izvaditi ga iz pećnice i ohladiti.
+  - Umutiti jaja i šećer, a zatim dodati ulje, dve šoljice mleka, kakao, brašno i prašak za pecivo. Masu ujednačiti varjačom i sipati u podmazan pleh. Peći oko pola sata na 180 stepeni. Kada je kolač pečen, izvaditi ga iz pećnice i ohladiti.
   - U međuvremenu, na tihoj vatri istopiti margarin sa deset kašika mleka i šest kašika šećera, pa kada masa provri dodati kokos i skloniti s vatre.
   - Vreo fil sipati preko pečenog kolača i ravnomerno razmazati. Kada se kolač ohladi i fil stegne, seći u štanglice ili kocke.
 image: /wp-content/uploads/2011/08/kolac.sa.filom.od.kokosa.hero.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja i šećer, a zatim dodati ulje, dve šoljice mleka, kakao, brašno i prašak za pecivo. Masu ujednačiti varjačom i sipati u podmazan pleh. Peći oko pola sata na 180 stepeni. Kada je kolač pečen, izvaditi ga iz pećnice i ohladiti.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja i šećer, a zatim dodati ulje, dve šoljice mleka, kakao, brašno i prašak za pecivo. Masu ujednačiti varjačom i sipati u podmazan pleh. Peći oko pola sata na 180 stepeni. Kada je kolač pečen, izvaditi ga iz pećnice i ohladiti.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, na tihoj vatri istopiti margarin sa deset kašika mleka i šest kašika šećera, pa kada masa provri dodati kokos i skloniti s vatre.
 

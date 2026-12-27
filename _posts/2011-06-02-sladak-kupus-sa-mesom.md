@@ -12,7 +12,7 @@ description: >-
 prep_time: PT25M
 cook_time: PT1H20M
 total_time: PT1H45M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 280 kalorija po porciji
 ingredients:
   - 400 grama junećeg mesa ( za supu)
@@ -26,7 +26,7 @@ ingredients:
   - biber u zrnu
   - peršunov list
 instructions:
-  - meso oprati, naliti vodom i staviti da se kuva, kao za supu.
+  - Meso oprati, naliti vodom i staviti da se kuva, kao za supu.
   - Sladak (svež) kupus očistiti, oprati i iseći na komade.
   - Crni luk, šargarepu i papriku očistiti, oprati i iseći.
   - Kada je meso upola kuvano, dodati isečen kupus, luk, šargarepu i papriku, oljušten i iseckan paradajz, so, suvi biljni začin, biber i kuvati na tihoj vatri.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** meso oprati, naliti vodom i staviti da se kuva, kao za supu.
+<span id="step-1"></span>**Korak 1.** Meso oprati, naliti vodom i staviti da se kuva, kao za supu.
 
 <span id="step-2"></span>**Korak 2.** Sladak (svež) kupus očistiti, oprati i iseći na komade.
 

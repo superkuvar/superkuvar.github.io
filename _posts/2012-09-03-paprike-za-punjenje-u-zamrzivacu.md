@@ -1,6 +1,6 @@
 ---
 id: 4192
-title: PAPRIKE ZA PUNjENjE U ZAMRZIVAČU
+title: PAPRIKE ZA PUNJENJE U ZAMRZIVAČU
 date: 2012-09-03T15:18:32+00:00
 author: mila
 layout: post
@@ -22,7 +22,7 @@ ingredients:
   - paprike
   - so
 instructions:
-  - odabrati paprike srednje veličine, po mogućnosti babure, oprati ih i očistiti od peteljki i semena.
+  - Odabrati paprike srednje veličine, po mogućnosti babure, oprati ih i očistiti od peteljki i semena.
   - U veću posudu sipati vodu, posoliti je i staviti na štednjak. Kada voda provri, ubacivati paprike i blanširati oko tri minuta. Nakon toga vaditi ih rešetkastom kašikom, preliti hladnom vodom i ostaviti da se ocede.
   - Paprike slagati u polietilenske kese, onoliko komada koliko je potrebno za jedan obrok. Iz kesa istisnuti vazduh, zatvoriti ih i smestiti u zamrzivač.
 image: /wp-content/uploads/2012/09/paprike.za.punjenje.u.zamrzivacu.hero.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** odabrati paprike srednje veličine, po mogućnosti babure, oprati ih i očistiti od peteljki i semena.
+<span id="step-1"></span>**Korak 1.** Odabrati paprike srednje veličine, po mogućnosti babure, oprati ih i očistiti od peteljki i semena.
 
 <span id="step-2"></span>**Korak 2.** U veću posudu sipati vodu, posoliti je i staviti na štednjak. Kada voda provri, ubacivati paprike i blanširati oko tri minuta. Nakon toga vaditi ih rešetkastom kašikom, preliti hladnom vodom i ostaviti da se ocede.
 

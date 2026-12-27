@@ -1,6 +1,6 @@
 ---
 id: 869
-title: SUVE PAPRIKE PUNjENE ORASIMA
+title: SUVE PAPRIKE PUNJENE ORASIMA
 date: 2011-06-01T12:31:19+00:00
 author: mila
 layout: post
@@ -14,7 +14,7 @@ description: >-
 prep_time: PT25M
 cook_time: PT1H10M
 total_time: PT1H35M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 500 kalorija po porciji
 ingredients:
   - 20 suvih paprika
@@ -27,7 +27,7 @@ ingredients:
   - biber
   - crvena mlevena paprika
 instructions:
-  - suve paprike pre kuvanja potopiti u mlaku vodu. Crni luk i bele delove praziluka sitno iseckati, pa ih dinstati na ulju. Kada tečnost ispari i luk počne da dobija žućkastu boju, dodati opran pirinač i crvenu mlevenu papriku. Skloniti sa vatre, dodati mlevene orahe, posoliti i pobiberiti.
+  - Suve paprike pre kuvanja potopiti u mlaku vodu. Crni luk i bele delove praziluka sitno iseckati, pa ih dinstati na ulju. Kada tečnost ispari i luk počne da dobija žućkastu boju, dodati opran pirinač i crvenu mlevenu papriku. Skloniti sa vatre, dodati mlevene orahe, posoliti i pobiberiti.
   - Pripremljenim nadevom puniti paprike, ređati ih u šerpu, naliti vodom da ogreznu i poklopljene peći oko 60 minuta u rerni zagrejanoj na 200 stepeni. Nakon toga, skloniti poklopac sa šerpe i ostaviti da se paprike još malo zapeku.
 categories:
   - jela bez mesa
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** suve paprike pre kuvanja potopiti u mlaku vodu. Crni luk i bele delove praziluka sitno iseckati, pa ih dinstati na ulju. Kada tečnost ispari i luk počne da dobija žućkastu boju, dodati opran pirinač i crvenu mlevenu papriku. Skloniti sa vatre, dodati mlevene orahe, posoliti i pobiberiti.
+<span id="step-1"></span>**Korak 1.** Suve paprike pre kuvanja potopiti u mlaku vodu. Crni luk i bele delove praziluka sitno iseckati, pa ih dinstati na ulju. Kada tečnost ispari i luk počne da dobija žućkastu boju, dodati opran pirinač i crvenu mlevenu papriku. Skloniti sa vatre, dodati mlevene orahe, posoliti i pobiberiti.
 
 <span id="step-2"></span>**Korak 2.** Pripremljenim nadevom puniti paprike, ređati ih u šerpu, naliti vodom da ogreznu i poklopljene peći oko 60 minuta u rerni zagrejanoj na 200 stepeni. Nakon toga, skloniti poklopac sa šerpe i ostaviti da se paprike još malo zapeku.
 

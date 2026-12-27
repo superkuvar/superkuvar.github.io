@@ -24,7 +24,7 @@ ingredients:
   - "malo muskatnog oraščića"
   - "100 g margarina"
 instructions:
-  - "krompir oprati, oljuštiti, iseći na kocke, naliti vodom da ogrezne, posoliti i skuvati."
+  - "Krompir oprati, oljuštiti, iseći na kocke, naliti vodom da ogrezne, posoliti i skuvati."
   - "Obaren krompir ocediti, propasirati, dodati margarin, pa dobro umutiti."
   - "Začiniti sa malo bibera i na vrh noža muskatnog oraščića."
   - "Pire sipati u plitku posudu za pečenje, posuti struganim kačkavaljem i staviti u pećnicu, prethodno zagrejanu na 180 stepeni, da se zapeče, samo da sir požuti."
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti, iseći na kocke, naliti vodom da ogrezne, posoliti i skuvati.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti, iseći na kocke, naliti vodom da ogrezne, posoliti i skuvati.
 
 <span id="step-2"></span>**Korak 2.** Obaren krompir ocediti, propasirati, dodati margarin, pa dobro umutiti.
 

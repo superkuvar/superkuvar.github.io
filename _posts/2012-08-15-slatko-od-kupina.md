@@ -20,7 +20,7 @@ ingredients:
   - 1 kilogram kupina
   - 1,3 kg šećera
 instructions:
-  - odabrati krupnije i čvrste kupine. Staviti ih u cediljku ili đevđir i oprati hladnom vodom. Kupine ne prevrtati rukama, kako se ne bi izgnječile. Ostaviti ih da se ocede.
+  - Odabrati krupnije i čvrste kupine. Staviti ih u cediljku ili đevđir i oprati hladnom vodom. Kupine ne prevrtati rukama, kako se ne bi izgnječile. Ostaviti ih da se ocede.
   - Oprane i oceđene kupine složiti u šerpu, red kupina, red šećera, i tako dok se kupine ne utroše. Odozgo treba da bude šećer. Poklopiti šerpu ili je prekriti salvetom i ostaviti da prenoći.
   - Sutradan u šerpu sa kupinama sipati čašu vode i staviti je na štednjak. Slatko kuvati na jakoj vatri.
   - Slatko u toku kuvanja ne mešati, nego povremeno protresti šerpu. Kuvati sve dok kap po kap soka kanuta na hladan tanjirić ne počne da se želira.
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** odabrati krupnije i čvrste kupine. Staviti ih u cediljku ili đevđir i oprati hladnom vodom. Kupine ne prevrtati rukama, kako se ne bi izgnječile. Ostaviti ih da se ocede.
+<span id="step-1"></span>**Korak 1.** Odabrati krupnije i čvrste kupine. Staviti ih u cediljku ili đevđir i oprati hladnom vodom. Kupine ne prevrtati rukama, kako se ne bi izgnječile. Ostaviti ih da se ocede.
 
 <span id="step-2"></span>**Korak 2.** Oprane i oceđene kupine složiti u šerpu, red kupina, red šećera, i tako dok se kupine ne utroše. Odozgo treba da bude šećer. Poklopiti šerpu ili je prekriti salvetom i ostaviti da prenoći.
 

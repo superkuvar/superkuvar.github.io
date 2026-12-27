@@ -28,7 +28,7 @@ ingredients:
   - 50 grama kačkavalja
   - ulje
 instructions:
-  - crni luk  očistiti i sitno iseckati, pa  propržiti na ulju. U propržen luk dodati so, biber, crvenu mlevenu papriku i muskatni oraščić, po ukusu.
+  - Crni luk  očistiti i sitno iseckati, pa  propržiti na ulju. U propržen luk dodati so, biber, crvenu mlevenu papriku i muskatni oraščić, po ukusu.
   - Krompir oprati, oljuštiti i narendati na krupno rende.
   - U podmazanu vatrostalnu posudu staviti narendani krompir (polovinu količine), preko njega propržen luk, zatim jaja isečena na kolutove, pa ostatak krompira.
   - Umutiti jaje sa mlekom, dodati malo suvog biljnog začina i ovom masom preliti musaku. Odozgo posuti narendanim kačkavaljem.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk  očistiti i sitno iseckati, pa  propržiti na ulju. U propržen luk dodati so, biber, crvenu mlevenu papriku i muskatni oraščić, po ukusu.
+<span id="step-1"></span>**Korak 1.** Crni luk  očistiti i sitno iseckati, pa  propržiti na ulju. U propržen luk dodati so, biber, crvenu mlevenu papriku i muskatni oraščić, po ukusu.
 
 <span id="step-2"></span>**Korak 2.** Krompir oprati, oljuštiti i narendati na krupno rende.
 

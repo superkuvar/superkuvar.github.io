@@ -26,7 +26,7 @@ ingredients:
   - 1 decilitar sirćeta
   - 1 decilitar belog vina
 instructions:
-  - u posudu staviti senf, so i biber i lagano, uz mešanje, dodavati ulje, sirće i vino.
+  - U posudu staviti senf, so i biber i lagano, uz mešanje, dodavati ulje, sirće i vino.
   - Zatim dodati sitno iseckana tvrdo kuvana jaja i iseckan peršunov list. Promešati.
 image: /wp-content/uploads/2012/02/sos.vinegret.hero.jpg
 og_image: /wp-content/uploads/2012/02/sos.vinegret.og.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu staviti senf, so i biber i lagano, uz mešanje, dodavati ulje, sirće i vino.
+<span id="step-1"></span>**Korak 1.** U posudu staviti senf, so i biber i lagano, uz mešanje, dodavati ulje, sirće i vino.
 
 <span id="step-2"></span>**Korak 2.** Zatim dodati sitno iseckana tvrdo kuvana jaja i iseckan peršunov list. Promešati.
 

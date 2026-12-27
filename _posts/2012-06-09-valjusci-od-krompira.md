@@ -1,6 +1,6 @@
 ---
 id: 3417
-title: VALjUŠCI OD KROMPIRA
+title: VALJUŠCI OD KROMPIRA
 date: 2012-06-09T14:08:43+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - maslac ili margarin
   - so
 instructions:
-  - krompir oprati, neoljušten naliti vodom, malo posoliti i kuvati dok ne omekša. Skuvan krompir ocediti, oljuštiti i ispasirati dok je još topao.
+  - Krompir oprati, neoljušten naliti vodom, malo posoliti i kuvati dok ne omekša. Skuvan krompir ocediti, oljuštiti i ispasirati dok je još topao.
   - U ispasirani krompir dodati jaja, ulje, malo soli i brašna toliko da se dobije testo srednje tvrdoće. Dobro umesiti, da se sastojci sjedine.
   - Na radnoj površini posutoj brašnom od testa formirati manje valjke prečnika oko dva santimetra. Uvaljano testo seći nožem na komade-valjuške dužine oko tri santimetra i svaki malo razvaljati između dlanova.
   - Sipati u posudu dva litra vode i malo soli i staviti na štednjak. U ključalu vodu spuštati valjuške i kuvati dok ne isplivaju na površinu, a zatim ih vaditi rešetkastom kašikom.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, neoljušten naliti vodom, malo posoliti i kuvati dok ne omekša. Skuvan krompir ocediti, oljuštiti i ispasirati dok je još topao.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, neoljušten naliti vodom, malo posoliti i kuvati dok ne omekša. Skuvan krompir ocediti, oljuštiti i ispasirati dok je još topao.
 
 <span id="step-2"></span>**Korak 2.** U ispasirani krompir dodati jaja, ulje, malo soli i brašna toliko da se dobije testo srednje tvrdoće. Dobro umesiti, da se sastojci sjedine.
 

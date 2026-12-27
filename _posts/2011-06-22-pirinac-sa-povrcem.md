@@ -27,7 +27,7 @@ ingredients:
   - so
   - suvi biljni začin
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na malo ulja. Papriku iseći na kolutove, a krompir i paradajz (prethodno oljušten) na kockice.
+  - Crni luk očistiti, sitno iseckati i propržiti na malo ulja. Papriku iseći na kolutove, a krompir i paradajz (prethodno oljušten) na kockice.
   - U propržen luk dodati isitnjeno povrće i opran pirinač. Naliti vodom, posoliti, pobiberiti, dodati kašiku suvog biljnog začina i isitnjen beli luk. Kuvati na tihoj vatri dok povrće i pirinač ne omekšaju.
 image: /wp-content/uploads/2011/06/pirinac.sa.povrcem.hero.jpg
 og_image: /wp-content/uploads/2011/06/pirinac.sa.povrcem.og.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na malo ulja. Papriku iseći na kolutove, a krompir i paradajz (prethodno oljušten) na kockice.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na malo ulja. Papriku iseći na kolutove, a krompir i paradajz (prethodno oljušten) na kockice.
 
 <span id="step-2"></span>**Korak 2.** U propržen luk dodati isitnjeno povrće i opran pirinač. Naliti vodom, posoliti, pobiberiti, dodati kašiku suvog biljnog začina i isitnjen beli luk. Kuvati na tihoj vatri dok povrće i pirinač ne omekšaju.
 

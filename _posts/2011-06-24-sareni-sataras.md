@@ -27,7 +27,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - crni luk oljuštiti, iseckati i propržiti na zagrejanom ulju. Kada postane staklast, dodati očišćene i na kocke isečene paprike i šargarepu i sve zajedno malo propržiti.
+  - Crni luk oljuštiti, iseckati i propržiti na zagrejanom ulju. Kada postane staklast, dodati očišćene i na kocke isečene paprike i šargarepu i sve zajedno malo propržiti.
   - Patlidžan oljuštiti, iseći na kocke, malo posoliti i ostaviti da odstoji dvadesetak minuta. Ocediti ga od soka koji je pustio, pa dodati u paprike i šargarepu, zajedno sa oljuštenim i iseckanim tikvicama i paradajzom.
   - Sataraš dinstati oko četrdeset minuta na umerenoj vatri, uz povremeno dolivanje po malo tople vode, ukoliko je potrebno. Pred kraj pripreme sataraš posoliti, dodati začine i malo seckanog peršunovog lista.
 image: /wp-content/uploads/2011/06/sareni.sataras.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk oljuštiti, iseckati i propržiti na zagrejanom ulju. Kada postane staklast, dodati očišćene i na kocke isečene paprike i šargarepu i sve zajedno malo propržiti.
+<span id="step-1"></span>**Korak 1.** Crni luk oljuštiti, iseckati i propržiti na zagrejanom ulju. Kada postane staklast, dodati očišćene i na kocke isečene paprike i šargarepu i sve zajedno malo propržiti.
 
 <span id="step-2"></span>**Korak 2.** Patlidžan oljuštiti, iseći na kocke, malo posoliti i ostaviti da odstoji dvadesetak minuta. Ocediti ga od soka koji je pustio, pa dodati u paprike i šargarepu, zajedno sa oljuštenim i iseckanim tikvicama i paradajzom.
 

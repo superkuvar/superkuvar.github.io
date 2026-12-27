@@ -30,7 +30,7 @@ ingredients:
   - suvi biljni začin
   - ulje
 instructions:
-  - makarone skuvati prema uputstvu na ambalaži i ocediti ih. Šunku isitniti na kockice a kačkavalj izrendati.
+  - Makarone skuvati prema uputstvu na ambalaži i ocediti ih. Šunku isitniti na kockice a kačkavalj izrendati.
   - U šerpi zagrejati malo ulja, ubaciti oceđene makarone, a zatim dodati kockice šunke i narendani kačkavalj i sve izmešati.
   - Pripremljene makarone izručiti u podmazanu vatrostalnu posudu, a odozgo posuti ostatkom narendanog kačkavlja.
   - Umutiti jaja sa mileramom, dodati malo mleka, suvog biljnog začina i bibera po ukusu. Ovom masom preliti makarone. Zapeći petnaestak minuta na 200 stepeni, da makarone dobiju rumenu boju.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** makarone skuvati prema uputstvu na ambalaži i ocediti ih. Šunku isitniti na kockice a kačkavalj izrendati.
+<span id="step-1"></span>**Korak 1.** Makarone skuvati prema uputstvu na ambalaži i ocediti ih. Šunku isitniti na kockice a kačkavalj izrendati.
 
 <span id="step-2"></span>**Korak 2.** U šerpi zagrejati malo ulja, ubaciti oceđene makarone, a zatim dodati kockice šunke i narendani kačkavalj i sve izmešati.
 

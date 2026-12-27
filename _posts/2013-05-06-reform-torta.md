@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti belanca sa šećerom u prahu, da se dobije čvrst sneg. Polako umešati mlevene orahe i brašno, pa od ove mase ispeći tri četvrtaste kore jednake veličine. Svaku peći oko 20 minuta u pećnici zagrejanoj na 180 stepeni. Kore peći na poleđini pleha koji je obložen papirom za pečenje i namazan uljem. Skidati ih sa pleha kada se malo ohlade, jer se lako lome.
+<span id="step-1"></span>**Korak 1.** Umutiti belanca sa šećerom u prahu, da se dobije čvrst sneg. Polako umešati mlevene orahe i brašno, pa od ove mase ispeći tri četvrtaste kore jednake veličine. Svaku peći oko 20 minuta u pećnici zagrejanoj na 180 stepeni. Kore peći na poleđini pleha koji je obložen papirom za pečenje i namazan uljem. Skidati ih sa pleha kada se malo ohlade, jer se lako lome.
 
 ![Korak 1 — reform torta](/wp-content/uploads/2013/05/reform.torta.korak1.jpg)
 

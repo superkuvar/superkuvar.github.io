@@ -1,6 +1,6 @@
 ---
 id: 3399
-title: PLjESKAVICE OD TIKVICA
+title: PLJESKAVICE OD TIKVICA
 date: 2012-06-08T15:35:14+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - majoran
   - ulje
 instructions:
-  - tikvice oprati, oljuštiti i narendati na krupno rende, posoliti, staviti u cediljku i ostaviti dvadesetak minuta da se malo ocede.
+  - Tikvice oprati, oljuštiti i narendati na krupno rende, posoliti, staviti u cediljku i ostaviti dvadesetak minuta da se malo ocede.
   - Izmešati narendani kačkavalj i umućena jaja, dodati sitno iseckan crni i beli luk, iseckanu mirođiju, majoran i pola kašičice praška za pecivo. U ovu masu dodati oceđene tikvice i brašna onoliko koliko je potrebno da se zamesi malo ređe testo.
   - Kašikom zahvatati pripremljenu smesu i spuštati u vrelo ulje. Pljeskavice od tikvica pržiti na umerenoj temperaturi, dok ne porumene sa obe strane.
   - Ispržene pljeskavice od tikvica staviti na papirni ubrus da se ocede od ulja.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti i narendati na krupno rende, posoliti, staviti u cediljku i ostaviti dvadesetak minuta da se malo ocede.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti i narendati na krupno rende, posoliti, staviti u cediljku i ostaviti dvadesetak minuta da se malo ocede.
 
 <span id="step-2"></span>**Korak 2.** Izmešati narendani kačkavalj i umućena jaja, dodati sitno iseckan crni i beli luk, iseckanu mirođiju, majoran i pola kašičice praška za pecivo. U ovu masu dodati oceđene tikvice i brašna onoliko koliko je potrebno da se zamesi malo ređe testo.
 

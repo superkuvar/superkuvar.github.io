@@ -22,7 +22,7 @@ ingredients:
   - suvi biljni začin
   - ulje
 instructions:
-  - boraniju očistiti, oprati, iseći na polovine, staviti u dva litra ključale posoljene vode, dodati glavicu krupnije isečenog crnog luka i kuvati oko 15 minuta. Obareno povrće ocediti i staviti u podmazan vatrostalni sud.
+  - Boraniju očistiti, oprati, iseći na polovine, staviti u dva litra ključale posoljene vode, dodati glavicu krupnije isečenog crnog luka i kuvati oko 15 minuta. Obareno povrće ocediti i staviti u podmazan vatrostalni sud.
   - Umutiti mileram sa žumancima i malo suvog biljnog začina. Posebno umutiti belanca, pa pažljivo izmešati sa žumacima i mileramom. Preliti preko boranije, a odozgo posuti komadićima margarina.
   - Posudu sa boranijom staviti u rernu zagrejanu na 200 stepeni i zapeći dvadesetak minuta.
 image: /wp-content/uploads/2011/05/zapecena.boranija.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** boraniju očistiti, oprati, iseći na polovine, staviti u dva litra ključale posoljene vode, dodati glavicu krupnije isečenog crnog luka i kuvati oko 15 minuta. Obareno povrće ocediti i staviti u podmazan vatrostalni sud.
+<span id="step-1"></span>**Korak 1.** Boraniju očistiti, oprati, iseći na polovine, staviti u dva litra ključale posoljene vode, dodati glavicu krupnije isečenog crnog luka i kuvati oko 15 minuta. Obareno povrće ocediti i staviti u podmazan vatrostalni sud.
 
 ![Korak 1 — zapečena boranija](/wp-content/uploads/2011/05/zapecena.boranija.korak1.jpg)
 

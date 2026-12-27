@@ -28,7 +28,7 @@ ingredients:
   - prezle
   - ulje
 instructions:
-  - tikvice oprati, oljuštiti i iseći na kolutove. Propržiti ih na ulju sa seckanim belim lukom.
+  - Tikvice oprati, oljuštiti i iseći na kolutove. Propržiti ih na ulju sa seckanim belim lukom.
   - Pirinač oprati, skuvati, ocediti i dodati u tikvice. Posoliti, dodati suvi biljni začin, biber, seckani peršunov list, izmešati i sipati u podmazanu posudu za pečenje.
   - Tikvice i pirinač posuti narendanim sirom i prezlama, preliti uljem, staviti u prethodno zagrejanu pećnicu i peći na 180 stepeni oko 30 minuta.
 image: /wp-content/uploads/2012/07/zapecene.tikvice.sa.pirincem.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti i iseći na kolutove. Propržiti ih na ulju sa seckanim belim lukom.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti i iseći na kolutove. Propržiti ih na ulju sa seckanim belim lukom.
 
 <span id="step-2"></span>**Korak 2.** Pirinač oprati, skuvati, ocediti i dodati u tikvice. Posoliti, dodati suvi biljni začin, biber, seckani peršunov list, izmešati i sipati u podmazanu posudu za pečenje.
 

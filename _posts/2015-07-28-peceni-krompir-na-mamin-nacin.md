@@ -24,7 +24,7 @@ ingredients:
   - crvena mlevena paprika
   - ulje
 instructions:
-  - krompir i šargarepu oprati, oljuštiti i iseći, krompir na kriške a šargarepu na kolutove. Paprike oprati, očistiti od semena i iseći na krupnije komade.
+  - Krompir i šargarepu oprati, oljuštiti i iseći, krompir na kriške a šargarepu na kolutove. Paprike oprati, očistiti od semena i iseći na krupnije komade.
   - Crni luk iseći na rebarca, kratko propržiti na ulju, a zatim dodati šargarepu i paprike i kratko propržiti. Krompir posoliti, posuti alevom paprikom i izmešati da se so i crvena mlevena paprika ravnomerno rasporede.
   - U podmazan pleh sipati propržen crni luk sa šargarepom i paprikom, a odozgo rasporediti krompir. Posuti uljem i sipati šoljicu vode. Pripremljen krompir staviti u rernu zagrejanu na 220 stepeni i peći oko 60 minuta.
 image: /wp-content/uploads/2015/07/peceni.krompir.na.mamin.nacin.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir i šargarepu oprati, oljuštiti i iseći, krompir na kriške a šargarepu na kolutove. Paprike oprati, očistiti od semena i iseći na krupnije komade.
+<span id="step-1"></span>**Korak 1.** Krompir i šargarepu oprati, oljuštiti i iseći, krompir na kriške a šargarepu na kolutove. Paprike oprati, očistiti od semena i iseći na krupnije komade.
 
 <span id="step-2"></span>**Korak 2.** Crni luk iseći na rebarca, kratko propržiti na ulju, a zatim dodati šargarepu i paprike i kratko propržiti. Krompir posoliti, posuti alevom paprikom i izmešati da se so i crvena mlevena paprika ravnomerno rasporede.
 

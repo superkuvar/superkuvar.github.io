@@ -22,7 +22,7 @@ ingredients:
   - 7 decilitara vode
   - sok od jednog limuna ili pomorandže
 instructions:
-  - u sud sipati šećer, preliti ga vodom i skuvati gust sirup, kao za slatko. U ohlađen sirup sipati sok od limuna ili pomorandže, dodati ispasirane maline, sve dobro izmešati i staviti u zamrzivač.
+  - U sud sipati šećer, preliti ga vodom i skuvati gust sirup, kao za slatko. U ohlađen sirup sipati sok od limuna ili pomorandže, dodati ispasirane maline, sve dobro izmešati i staviti u zamrzivač.
   - Nekoliko puta u razmaku od sat-dva masu treba promešati, da se ne bi stvorili krupni kristali, pa je ponovo vratiti u zamrzivač.
   - Gotov desert sipati u čaše i ukrasiti celim plodovima malina.
 image: /wp-content/uploads/2011/08/ledeni.desert.od.jagoda.2.hero.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sud sipati šećer, preliti ga vodom i skuvati gust sirup, kao za slatko. U ohlađen sirup sipati sok od limuna ili pomorandže, dodati ispasirane maline, sve dobro izmešati i staviti u zamrzivač.
+<span id="step-1"></span>**Korak 1.** U sud sipati šećer, preliti ga vodom i skuvati gust sirup, kao za slatko. U ohlađen sirup sipati sok od limuna ili pomorandže, dodati ispasirane maline, sve dobro izmešati i staviti u zamrzivač.
 
 <span id="step-2"></span>**Korak 2.** Nekoliko puta u razmaku od sat-dva masu treba promešati, da se ne bi stvorili krupni kristali, pa je ponovo vratiti u zamrzivač.
 

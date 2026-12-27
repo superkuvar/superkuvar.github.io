@@ -27,8 +27,8 @@ ingredients:
   - 3 kisele jabuke srednje veličine
   - kesica vanilin šećera
 instructions:
-  - u posudu za mešenje staviti žumanca i 200 grama šećera i to dobro umutiti, pa dodati ulje, mleko, brašno, prašak za pecivo i kakao. Pleh prekriti papirom za pečenje ili podmazati i posuti brašnom, pa sipati pripremljeno testo. Zagrejati pećnicu na 200 stepeni i staviti testo da se peče.
-  - Kad je testo napola pečeno, izvaditi ga iz pećnice i premazati nadevom pripremljenim na sledeći način: umutiti čvrst sneg od belanaca i 200 grama šećera, pa u njega dodati mlevene orahe, kesicu vanilin šećera i rendane jabuke. Masu lagano izmešati varjačom i premazati preko testa. Vratiti u pećnicu da se kolač dopeče.
+  - U posudu za mešenje staviti žumanca i 200 grama šećera i to dobro umutiti, pa dodati ulje, mleko, brašno, prašak za pecivo i kakao. Pleh prekriti papirom za pečenje ili podmazati i posuti brašnom, pa sipati pripremljeno testo. Zagrejati pećnicu na 200 stepeni i staviti testo da se peče.
+  - "Kad je testo napola pečeno, izvaditi ga iz pećnice i premazati nadevom pripremljenim na sledeći način: umutiti čvrst sneg od belanaca i 200 grama šećera, pa u njega dodati mlevene orahe, kesicu vanilin šećera i rendane jabuke. Masu lagano izmešati varjačom i premazati preko testa. Vratiti u pećnicu da se kolač dopeče."
   - Gotov kolač, kad se ohladi, seći na kocke i služiti.
 image: /wp-content/uploads/2011/12/jednostavan.kolac.sa.orasima.i.jabukama.hero.jpg
 og_image: /wp-content/uploads/2011/12/jednostavan.kolac.sa.orasima.i.jabukama.og.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mešenje staviti žumanca i 200 grama šećera i to dobro umutiti, pa dodati ulje, mleko, brašno, prašak za pecivo i kakao. Pleh prekriti papirom za pečenje ili podmazati i posuti brašnom, pa sipati pripremljeno testo. Zagrejati pećnicu na 200 stepeni i staviti testo da se peče.
+<span id="step-1"></span>**Korak 1.** U posudu za mešenje staviti žumanca i 200 grama šećera i to dobro umutiti, pa dodati ulje, mleko, brašno, prašak za pecivo i kakao. Pleh prekriti papirom za pečenje ili podmazati i posuti brašnom, pa sipati pripremljeno testo. Zagrejati pećnicu na 200 stepeni i staviti testo da se peče.
 
 <span id="step-2"></span>**Korak 2.** Kad je testo napola pečeno, izvaditi ga iz pećnice i premazati nadevom pripremljenim na sledeći način: umutiti čvrst sneg od belanaca i 200 grama šećera, pa u njega dodati mlevene orahe, kesicu vanilin šećera i rendane jabuke. Masu lagano izmešati varjačom i premazati preko testa. Vratiti u pećnicu da se kolač dopeče.
 

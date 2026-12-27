@@ -23,7 +23,7 @@ ingredients:
   - biber
   - muskatni oraščić
 instructions:
-  - krupniji mladi krompir oljuštiti, oprati i iseći na režnjeve. Zatim ga posoliti, pobiberiti i posuti sa malo narendanog muskatnog oraščića.
+  - Krupniji mladi krompir oljuštiti, oprati i iseći na režnjeve. Zatim ga posoliti, pobiberiti i posuti sa malo narendanog muskatnog oraščića.
   - Vatrostalnu posudu premazati margarinom i istrljati belim lukom, pa izručiti isečen krompir.
   - Preliti rastopljenim margarinom i kiselom pavlakom.
   - Krompir staviti u pećnicu zagrejanu na 200 stepeni i peći oko 45 minuta.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krupniji mladi krompir oljuštiti, oprati i iseći na režnjeve. Zatim ga posoliti, pobiberiti i posuti sa malo narendanog muskatnog oraščića.
+<span id="step-1"></span>**Korak 1.** Krupniji mladi krompir oljuštiti, oprati i iseći na režnjeve. Zatim ga posoliti, pobiberiti i posuti sa malo narendanog muskatnog oraščića.
 
 ![Korak 1 — zapečeni mladi krompir](/wp-content/uploads/2011/03/zapeceni.mladi.krompir.korak1.jpg)
 

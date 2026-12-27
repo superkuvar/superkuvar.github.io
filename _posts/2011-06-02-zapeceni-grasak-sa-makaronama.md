@@ -25,7 +25,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - crni luk očistiti i isitniti na listiće, pa propržiti na ulju. U propržen luk dodati grašak i dinstati, uz dolivanje po malo vode, dok ne omekša. Pri kraju dinstanja grašak posoliti i pobiberiti.
+  - Crni luk očistiti i isitniti na listiće, pa propržiti na ulju. U propržen luk dodati grašak i dinstati, uz dolivanje po malo vode, dok ne omekša. Pri kraju dinstanja grašak posoliti i pobiberiti.
   - U međuvremenu, odvojeno skuvati makarone i ocediti ih.
   - U podmazan vatrostalni sud ređati grašak i obarene makarone. Umutiti jaje sa mileramom, dodati malo suvog biljnog začina, pa tom masom preliti grašak i makarone. Zapeći na umerenoj temperaturi, a pred služenje posuti struganim kačkavaljem ili sirom.
 image: /wp-content/uploads/2011/06/zapeceni.grasak.sa.makaronama.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti i isitniti na listiće, pa propržiti na ulju. U propržen luk dodati grašak i dinstati, uz dolivanje po malo vode, dok ne omekša. Pri kraju dinstanja grašak posoliti i pobiberiti.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti i isitniti na listiće, pa propržiti na ulju. U propržen luk dodati grašak i dinstati, uz dolivanje po malo vode, dok ne omekša. Pri kraju dinstanja grašak posoliti i pobiberiti.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, odvojeno skuvati makarone i ocediti ih.
 

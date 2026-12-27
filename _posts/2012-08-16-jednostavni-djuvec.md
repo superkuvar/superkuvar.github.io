@@ -27,7 +27,7 @@ ingredients:
   - majoran
   - mlevena začinska paprika
 instructions:
-  - povrće oprati, očistiti i iseći, krompir na kocke, a šargarepu i paprike na kolutove.
+  - Povrće oprati, očistiti i iseći, krompir na kocke, a šargarepu i paprike na kolutove.
   - U dublju posudu ili pekač sipati ulje, dodati sitno iseckan crni luk i pripremljeno povrće. Posoliti, pobiberiti, dodati majoran i kašiku mlevene začinske paprike pa dobro izmešati. Doliti vode toliko da povrće ogrezne i staviti u prethodno zagrejanu pećnicu.
   - Đuveč peći na umerenoj temperaturi dok povrće ne omekša, a voda uvri. Ukoliko se đuveč peče u pekaču, peći poklopljeno.
 image: /wp-content/uploads/2012/08/jednostavni.djuvec.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** povrće oprati, očistiti i iseći, krompir na kocke, a šargarepu i paprike na kolutove.
+<span id="step-1"></span>**Korak 1.** Povrće oprati, očistiti i iseći, krompir na kocke, a šargarepu i paprike na kolutove.
 
 <span id="step-2"></span>**Korak 2.** U dublju posudu ili pekač sipati ulje, dodati sitno iseckan crni luk i pripremljeno povrće. Posoliti, pobiberiti, dodati majoran i kašiku mlevene začinske paprike pa dobro izmešati. Doliti vode toliko da povrće ogrezne i staviti u prethodno zagrejanu pećnicu.
 

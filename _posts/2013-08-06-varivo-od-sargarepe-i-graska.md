@@ -27,7 +27,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - šargarepu i crni luk očistiti, oprati i iseći na kockice. Na malo ulja propržiti luk, dodati šargarepu i uz dolivanje po malo tople vode pirjaniti dok šargarepa ne omekša. Posoliti i dodati suvi biljni začin i kurkumu po ukusu.
+  - Šargarepu i crni luk očistiti, oprati i iseći na kockice. Na malo ulja propržiti luk, dodati šargarepu i uz dolivanje po malo tople vode pirjaniti dok šargarepa ne omekša. Posoliti i dodati suvi biljni začin i kurkumu po ukusu.
   - Posebno obariti pirinač i grašak, a zatim ocediti od vode.
   - U izdinstanu šargarepu dodati pirinač i grašak, promešati i dinastati još 5 minuta. Varivo skloniti sa vatre i posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2013/08/varivo.od.sargarepe.i.graska.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu i crni luk očistiti, oprati i iseći na kockice. Na malo ulja propržiti luk, dodati šargarepu i uz dolivanje po malo tople vode pirjaniti dok šargarepa ne omekša. Posoliti i dodati suvi biljni začin i kurkumu po ukusu.
+<span id="step-1"></span>**Korak 1.** Šargarepu i crni luk očistiti, oprati i iseći na kockice. Na malo ulja propržiti luk, dodati šargarepu i uz dolivanje po malo tople vode pirjaniti dok šargarepa ne omekša. Posoliti i dodati suvi biljni začin i kurkumu po ukusu.
 
 <span id="step-2"></span>**Korak 2.** Posebno obariti pirinač i grašak, a zatim ocediti od vode.
 

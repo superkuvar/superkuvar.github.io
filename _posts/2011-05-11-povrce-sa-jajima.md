@@ -25,7 +25,7 @@ ingredients:
   - belo vino (čaša od 2 dl)
   - peršunov list
 instructions:
-  - povrće (patlidžan, šargarepa, paprike, tikvica) oprati, oljuštiti, iseckati na kockice i propirjaniti na ulju. Dodati so, biber, iseckan peršunov list i belo vino, pa i dalje pirjaniti, dok povrće ne omekša.
+  - Povrće (patlidžan, šargarepa, paprike, tikvica) oprati, oljuštiti, iseckati na kockice i propirjaniti na ulju. Dodati so, biber, iseckan peršunov list i belo vino, pa i dalje pirjaniti, dok povrće ne omekša.
   - Kada je povrće gotovo preručiti ga u vatrostalnu posudu, odozgo razbiti jaja i staviti u pećnicu da se jelo zapeče.
 image: /wp-content/uploads/2011/05/povrce.sa.jajima.hero.jpg
 og_image: /wp-content/uploads/2011/05/povrce.sa.jajima.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** povrće (patlidžan, šargarepa, paprike, tikvica) oprati, oljuštiti, iseckati na kockice i propirjaniti na ulju. Dodati so, biber, iseckan peršunov list i belo vino, pa i dalje pirjaniti, dok povrće ne omekša.
+<span id="step-1"></span>**Korak 1.** Povrće (patlidžan, šargarepa, paprike, tikvica) oprati, oljuštiti, iseckati na kockice i propirjaniti na ulju. Dodati so, biber, iseckan peršunov list i belo vino, pa i dalje pirjaniti, dok povrće ne omekša.
 
 <span id="step-2"></span>**Korak 2.** Kada je povrće gotovo preručiti ga u vatrostalnu posudu, odozgo razbiti jaja i staviti u pećnicu da se jelo zapeče.
 

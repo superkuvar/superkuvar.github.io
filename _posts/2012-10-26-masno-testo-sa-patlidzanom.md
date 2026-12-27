@@ -1,6 +1,6 @@
 ---
 id: 4556
-title: 'MASNO TESTO SA  PATLIDžANOM'
+title: 'MASNO TESTO SA  PATLIDŽANOM'
 date: 2012-10-26T12:15:39+00:00
 author: mila
 layout: post
@@ -16,7 +16,7 @@ description: >-
 prep_time: PT45M
 cook_time: PT30M
 total_time: PT1H15M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 380 kalorija po porciji
 ingredients:
   - 250 grama brašna
@@ -32,7 +32,7 @@ ingredients:
   - 2-3 čena belog luka
   - ulje
 instructions:
-  - u posudu za mešenje sipati brašno, dodati so, izmrvljen margarin i malo vode. Umesiti testo i staviti ga u frižider da odstoji dvadesetak minuta.
+  - U posudu za mešenje sipati brašno, dodati so, izmrvljen margarin i malo vode. Umesiti testo i staviti ga u frižider da odstoji dvadesetak minuta.
   - Plavi patlidžan oljuštiti, iseći na kolutove i kratko propržiti na ulju. Posoliti i pobiberiti.
   - Paradajz oljuštiti, iseći na kockice i propržiti na malo ulja. Posoliti, dodati bosiljak i iseckan beli luk.
   - U podmazan pleh ili tepsiju staviti rastanjeno testo, pa poređati kolutove proprženog patlidžana. Preko patlidžana rasporediti izdinstani paradajz. Posuti narendanim kačkavaljem. Sve preliti sa malo ulja (može i maslinovog), staviti u pećnicu zagrejanu na 200 stepeni i peći oko 30 minuta.
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mešenje sipati brašno, dodati so, izmrvljen margarin i malo vode. Umesiti testo i staviti ga u frižider da odstoji dvadesetak minuta.
+<span id="step-1"></span>**Korak 1.** U posudu za mešenje sipati brašno, dodati so, izmrvljen margarin i malo vode. Umesiti testo i staviti ga u frižider da odstoji dvadesetak minuta.
 
 <span id="step-2"></span>**Korak 2.** Plavi patlidžan oljuštiti, iseći na kolutove i kratko propržiti na ulju. Posoliti i pobiberiti.
 

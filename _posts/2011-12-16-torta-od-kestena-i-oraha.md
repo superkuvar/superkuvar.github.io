@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kesten skuvati, oljuštiti (i koru i kožicu), a zatim ispasirati ili dobro izgnječiti viljuškom, da nema grudvica.
+<span id="step-1"></span>**Korak 1.** Kesten skuvati, oljuštiti (i koru i kožicu), a zatim ispasirati ili dobro izgnječiti viljuškom, da nema grudvica.
 
 ![Korak 1 — torta od kestena i oraha](/wp-content/uploads/2011/12/torta.od.kestena.i.oraha.korak1.jpg)
 

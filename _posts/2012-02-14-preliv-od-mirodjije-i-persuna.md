@@ -26,7 +26,7 @@ ingredients:
   - mileram (čaša)
   - sok od limuna
 instructions:
-  - mirođiju i peršunov list oprati i sitno iseckati. Belance sitno iseckati ili izgnječiti viljuškom.
+  - Mirođiju i peršunov list oprati i sitno iseckati. Belance sitno iseckati ili izgnječiti viljuškom.
   - Dodati ulje, mileram, kašiku soka od limuna, so i biber po ukusu. Sastojke dobro izmešati.
 image: /wp-content/uploads/2012/02/preliv.od.mirodjije.i.persuna.hero.jpg
 og_image: /wp-content/uploads/2012/02/preliv.od.mirodjije.i.persuna.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** mirođiju i peršunov list oprati i sitno iseckati. Belance sitno iseckati ili izgnječiti viljuškom.
+<span id="step-1"></span>**Korak 1.** Mirođiju i peršunov list oprati i sitno iseckati. Belance sitno iseckati ili izgnječiti viljuškom.
 
 <span id="step-2"></span>**Korak 2.** Dodati ulje, mileram, kašiku soka od limuna, so i biber po ukusu. Sastojke dobro izmešati.
 

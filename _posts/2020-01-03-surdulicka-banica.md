@@ -11,7 +11,7 @@ description: >-
 prep_time: PT1H30M
 cook_time: PT30M
 total_time: PT2H
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 660 kalorija po porciji
 ingredients:
   - 500 g brašna

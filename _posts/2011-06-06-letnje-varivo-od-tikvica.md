@@ -1,6 +1,6 @@
 ---
 id: 946
-title: LETNjE VARIVO OD TIKVICA
+title: LETNJE VARIVO OD TIKVICA
 date: 2011-06-06T10:37:40+00:00
 author: mila
 layout: post

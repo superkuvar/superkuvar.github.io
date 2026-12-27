@@ -1,6 +1,6 @@
 ---
 id: 9737
-title: ZAPEČENI PLAVI PATLIDžAN
+title: ZAPEČENI PLAVI PATLIDŽAN
 date: 2015-09-15T05:58:40+00:00
 author: mila
 layout: post
@@ -27,7 +27,7 @@ ingredients:
   - bosiljak
   - ulje
 instructions:
-  - plavi patlidžan oprati, oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji oko 30 minuta. Nakon toga plavi patlidžan dobro ocediti između dlanova.
+  - Plavi patlidžan oprati, oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji oko 30 minuta. Nakon toga plavi patlidžan dobro ocediti između dlanova.
   - U međuvremenu, oljuštiti crni luk i ispržiti na ulju da postane staklast. Na kraju prženja dodati šoljicu vode i pustiti da proključa. Posoliti, pobiberiti i dodati izmrvljen suvi bosiljak.
   - U podmazanu posudu za pečenje ređati red patlidžana prethodno uvaljanog u malo brašna. Preko patlidžana rasporediti prženi crni luk, pa opet patlidžan, pa odozgo prženi luk i tako redom dok se ne utroši materijal. Odozgo treba da bude crni luk. Umutiti jaja pa izmešati sa kiselom pavlakom i preliti patlidžan.
   - Plavi patlidžan peći u pećnici zagrejanoj na 250 stepeni oko 45 minuta.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji oko 30 minuta. Nakon toga plavi patlidžan dobro ocediti između dlanova.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji oko 30 minuta. Nakon toga plavi patlidžan dobro ocediti između dlanova.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, oljuštiti crni luk i ispržiti na ulju da postane staklast. Na kraju prženja dodati šoljicu vode i pustiti da proključa. Posoliti, pobiberiti i dodati izmrvljen suvi bosiljak.
 

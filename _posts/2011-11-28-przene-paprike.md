@@ -26,7 +26,7 @@ ingredients:
   - lovorov list
   - peršunov list
 instructions:
-  - paprike oprati, posušiti i iseći im drške. Paprike, svaku, na nekoliko mesta izbosti viljuškom i pržiti na vrelom ulju, sa svih strana.
+  - Paprike oprati, posušiti i iseći im drške. Paprike, svaku, na nekoliko mesta izbosti viljuškom i pržiti na vrelom ulju, sa svih strana.
   - Kada su paprike pržene, ređati ih u tegle i svaki red posuti mešavinom soli, iseckanog belog luka, bibera, lovorovog i peršunovog lista. U poslednjem redu treba da budu paprike. Sirće zagrejati do vrenja i preliti preko vrućih paprika.
   - Tegle povezati, prekriti ćebetom i ostaviti da se lagano hlade 24 sata, a zatim spremiti sa ostalom zimnicom.
 image: /wp-content/uploads/2011/11/przene.paprike.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, posušiti i iseći im drške. Paprike, svaku, na nekoliko mesta izbosti viljuškom i pržiti na vrelom ulju, sa svih strana.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, posušiti i iseći im drške. Paprike, svaku, na nekoliko mesta izbosti viljuškom i pržiti na vrelom ulju, sa svih strana.
 
 <span id="step-2"></span>**Korak 2.** Kada su paprike pržene, ređati ih u tegle i svaki red posuti mešavinom soli, iseckanog belog luka, bibera, lovorovog i peršunovog lista. U poslednjem redu treba da budu paprike. Sirće zagrejati do vrenja i preliti preko vrućih paprika.
 

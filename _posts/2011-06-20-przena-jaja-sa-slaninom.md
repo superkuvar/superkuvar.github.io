@@ -21,7 +21,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - u tiganju zagrejati malo ulja i na njemu propržiti slaninu isečenu na komadiće. Slanina se može iseći i na tanke režnjeve. Pržiti dok ne porumeni i pusti dovoljno masnoće.
+  - U tiganju zagrejati malo ulja i na njemu propržiti slaninu isečenu na komadiće. Slanina se može iseći i na tanke režnjeve. Pržiti dok ne porumeni i pusti dovoljno masnoće.
   - Umutiti jaja, vrlo malo posoliti i pobiberiti. Ukoliko je slanina malo više slana, ne treba soliti.
   - Tiganj sa slaninom skloniti sa ploče štednjaka. Preko slanine sipati jaja, odmah vratiti na štednjak i dalje mešati. Pržiti dok se jaja ne stegnu. Jaja će biti pržena za 2-3 sekunde. Odmah poslužiti.
 image: /wp-content/uploads/2011/06/przena.jaja.sa.slaninom.hero.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u tiganju zagrejati malo ulja i na njemu propržiti slaninu isečenu na komadiće. Slanina se može iseći i na tanke režnjeve. Pržiti dok ne porumeni i pusti dovoljno masnoće.
+<span id="step-1"></span>**Korak 1.** U tiganju zagrejati malo ulja i na njemu propržiti slaninu isečenu na komadiće. Slanina se može iseći i na tanke režnjeve. Pržiti dok ne porumeni i pusti dovoljno masnoće.
 
 ![Korak 1 — pržena jaja sa slaninom](/wp-content/uploads/2011/06/przena.jaja.sa.slaninom.korak1.jpg)
 

@@ -26,7 +26,7 @@ ingredients:
   - crvena mlevena paprika
   - ulje
 instructions:
-  - spanać očistiti, oprati i iseći na rezance. Crni luk očistiti, sitno iseći i propržiti na zagrejanom ulju. Dodati spanać i pržiti zajedno, dok spanać ne omekša.
+  - Spanać očistiti, oprati i iseći na rezance. Crni luk očistiti, sitno iseći i propržiti na zagrejanom ulju. Dodati spanać i pržiti zajedno, dok spanać ne omekša.
   - U propržen spanać dodati paradajz pire, so, crvenu mlevenu papriku i opran pirinač. Izmešati, sipati u podmazanu posudu za pečenje i naliti mlakom vodom, da ogrezne. Peći na umerenoj temperaturi, dok voda ne uvri.
 image: /wp-content/uploads/2012/zapeceni.spanac.hero.jpg
 og_image: /wp-content/uploads/2012/zapeceni.spanac.og.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati i iseći na rezance. Crni luk očistiti, sitno iseći i propržiti na zagrejanom ulju. Dodati spanać i pržiti zajedno, dok spanać ne omekša.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati i iseći na rezance. Crni luk očistiti, sitno iseći i propržiti na zagrejanom ulju. Dodati spanać i pržiti zajedno, dok spanać ne omekša.
 
 <span id="step-2"></span>**Korak 2.** U propržen spanać dodati paradajz pire, so, crvenu mlevenu papriku i opran pirinač. Izmešati, sipati u podmazanu posudu za pečenje i naliti mlakom vodom, da ogrezne. Peći na umerenoj temperaturi, dok voda ne uvri.
 

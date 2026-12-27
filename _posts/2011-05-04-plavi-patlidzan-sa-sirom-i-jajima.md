@@ -1,6 +1,6 @@
 ---
 id: 453
-title: PLAVI PATLIDžAN SA SIROM I JAJIMA
+title: PLAVI PATLIDŽAN SA SIROM I JAJIMA
 date: 2011-05-04T09:04:47+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - biljni začin
   - peršunov list
 instructions:
-  - crni luk očistiti i sitno iseckati. Plavi patlidžan oljuštiti, pa isitniti na kocke. Na zagrejanom margarinu ili ulju pržiti crni luk i patlidžan dok ne omekšaju, a zatim dodati kašiku brašna, izmešati i još malo propržiti. U plavi patlidžan i luk dodati oljušten iseckan paradajz. Skloniti sa štednjaka, dodati sir izmrvljen viljuškom, seckani peršunov list, biber, so, malo suvog biljnog začina, pa izmešati.
+  - Crni luk očistiti i sitno iseckati. Plavi patlidžan oljuštiti, pa isitniti na kocke. Na zagrejanom margarinu ili ulju pržiti crni luk i patlidžan dok ne omekšaju, a zatim dodati kašiku brašna, izmešati i još malo propržiti. U plavi patlidžan i luk dodati oljušten iseckan paradajz. Skloniti sa štednjaka, dodati sir izmrvljen viljuškom, seckani peršunov list, biber, so, malo suvog biljnog začina, pa izmešati.
   - Masu sa plavim patlidžanom sipati u podmazan vatrostalni sud, preliti razmućenim jajima i mlekom, a zatim staviti u pećnicu zagrejanu na 180 stepeni. Peći dok gornja površina jela ne porumeni.
 image: /wp-content/uploads/2011/05/plavi.patlidzan.sa.sirom.i.jajima.hero.jpg
 og_image: /wp-content/uploads/2011/05/plavi.patlidzan.sa.sirom.i.jajima.og.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti i sitno iseckati. Plavi patlidžan oljuštiti, pa isitniti na kocke. Na zagrejanom margarinu ili ulju pržiti crni luk i patlidžan dok ne omekšaju, a zatim dodati kašiku brašna, izmešati i još malo propržiti. U plavi patlidžan i luk dodati oljušten iseckan paradajz. Skloniti sa štednjaka, dodati sir izmrvljen viljuškom, seckani peršunov list, biber, so, malo suvog biljnog začina, pa izmešati.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti i sitno iseckati. Plavi patlidžan oljuštiti, pa isitniti na kocke. Na zagrejanom margarinu ili ulju pržiti crni luk i patlidžan dok ne omekšaju, a zatim dodati kašiku brašna, izmešati i još malo propržiti. U plavi patlidžan i luk dodati oljušten iseckan paradajz. Skloniti sa štednjaka, dodati sir izmrvljen viljuškom, seckani peršunov list, biber, so, malo suvog biljnog začina, pa izmešati.
 
 ![Korak 1 — plavi patlidžan sa sirom i jajima](/wp-content/uploads/2011/05/plavi.patlidzan.sa.sirom.i.jajima.korak1.jpg)
 

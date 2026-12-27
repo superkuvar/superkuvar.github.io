@@ -25,7 +25,7 @@ ingredients:
   - peršunov list
   - 100 grama izrendanog kačkavalja (po želji)
 instructions:
-  - crni luk očistiti, sitno iseckati i na zagrejanom ulju propržiti, da postane staklast. U izdinstan luk dodati prethodno opran pirinač, so, suvi biljni začin, biber i sitno seckani peršunov list.
+  - Crni luk očistiti, sitno iseckati i na zagrejanom ulju propržiti, da postane staklast. U izdinstan luk dodati prethodno opran pirinač, so, suvi biljni začin, biber i sitno seckani peršunov list.
   - Pirinač i luk naliti vodom, da ogrezne, i kuvati u poklopljenom sudu, uz dolivanje po malo vode ukoliko je potrebno. Pirinač prilikom kuvanja ne mešati.
   - Mekan, sočan pirinač izručiti u činiju, posuti izrendanim kačkavaljem i služiti uz neku sezonsku salatu i šnicle ili dinstano meso.
 image: /wp-content/uploads/2011/05/pirinac.za.rizoto.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i na zagrejanom ulju propržiti, da postane staklast. U izdinstan luk dodati prethodno opran pirinač, so, suvi biljni začin, biber i sitno seckani peršunov list.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i na zagrejanom ulju propržiti, da postane staklast. U izdinstan luk dodati prethodno opran pirinač, so, suvi biljni začin, biber i sitno seckani peršunov list.
 
 <span id="step-2"></span>**Korak 2.** Pirinač i luk naliti vodom, da ogrezne, i kuvati u poklopljenom sudu, uz dolivanje po malo vode ukoliko je potrebno. Pirinač prilikom kuvanja ne mešati.
 

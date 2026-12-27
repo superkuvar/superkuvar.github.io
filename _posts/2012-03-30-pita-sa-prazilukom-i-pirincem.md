@@ -26,7 +26,7 @@ ingredients:
   - 1 jaje
   - pola čaše mineralne vode
 instructions:
-  - praziluk oprati, očistiti, iseckati i propržiti na malo ulja. Pirinač oprati i skuvati u slanoj vodi, ali voditi računa da se ne prekuva, da zrna ostanu cela. Pomešati praziluk i oceđen pirinač, po ukusu posoliti i pobiberiti.
+  - Praziluk oprati, očistiti, iseckati i propržiti na malo ulja. Pirinač oprati i skuvati u slanoj vodi, ali voditi računa da se ne prekuva, da zrna ostanu cela. Pomešati praziluk i oceđen pirinač, po ukusu posoliti i pobiberiti.
   - Pleh podmazati uljem, staviti dve kore, odozgo staviti malo fila, pa opet dve-tri kore koje poprskati mešavinom ulja i vode, pa fil i tako naizmenično, dok se materijal ne utroši.
   - Pitu prekriti jednom korom, poprskati je uljem i iseći na kocke. Pomešati mileram, mineralnu vodu i jaje, pa ovim preliti pitu. Peći na 220 stepeni oko 30 minuta, u prethodno zagrejanoj pećnici.
   - Pečenu pitu prekriti platnenom salvetom i ostaviti da se malo ohladi, a zatim iseći na parčiće, idući nožem po rezovima kako je pita sečena pre pečenja.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk oprati, očistiti, iseckati i propržiti na malo ulja. Pirinač oprati i skuvati u slanoj vodi, ali voditi računa da se ne prekuva, da zrna ostanu cela. Pomešati praziluk i oceđen pirinač, po ukusu posoliti i pobiberiti.
+<span id="step-1"></span>**Korak 1.** Praziluk oprati, očistiti, iseckati i propržiti na malo ulja. Pirinač oprati i skuvati u slanoj vodi, ali voditi računa da se ne prekuva, da zrna ostanu cela. Pomešati praziluk i oceđen pirinač, po ukusu posoliti i pobiberiti.
 
 <span id="step-2"></span>**Korak 2.** Pleh podmazati uljem, staviti dve kore, odozgo staviti malo fila, pa opet dve-tri kore koje poprskati mešavinom ulja i vode, pa fil i tako naizmenično, dok se materijal ne utroši.
 

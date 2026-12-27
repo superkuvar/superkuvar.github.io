@@ -13,7 +13,7 @@ description: >-
 prep_time: PT1H40M
 cook_time: PT25M
 total_time: PT2H5M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 350 kalorija po porciji
 ingredients:
   - mleko (1/2 litra)
@@ -28,7 +28,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - u 2 decilitra mlakog mleka dodati kašičicu šećera i izmrvljen kvasac i ostaviti na toplom mestu da kvasac nadođe. U posudu za mešenje sipati polovinu brašna, dodati so po ukusu, ulje, dva jajeta, nadošli kvasac i preostalo mleko, pa varjačom dobro izmešati. Zatim postepeno dodavati brašno i mesiti da se dobije glatko testo, ne previše tvrdo.
+  - U 2 decilitra mlakog mleka dodati kašičicu šećera i izmrvljen kvasac i ostaviti na toplom mestu da kvasac nadođe. U posudu za mešenje sipati polovinu brašna, dodati so po ukusu, ulje, dva jajeta, nadošli kvasac i preostalo mleko, pa varjačom dobro izmešati. Zatim postepeno dodavati brašno i mesiti da se dobije glatko testo, ne previše tvrdo.
   - Umešeno testo prekriti platnenom salvetom i ostaviti na toplom mestu oko jedan sat, da nadođe.
   - U međuvremenu, dok testo narasta pripremiti kupus. Kupus kratko propržiti na malo ulja. Dodati lovorov list i dinstati, uz dolivanje po malo vode, po potrebi, dok kupus ne omekša a suvišna tečnost ne uvri. Pri kraju dinstanja dodati biber.
   - Nadošlo testo podeliti na pet jufki. Svaku jufku rastanjiti oklagijom i iseći na osam trouglova. Na svaki trougao, na širi deo, stavljati po kašičicu kupusa i uvijati kiflice.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u 2 decilitra mlakog mleka dodati kašičicu šećera i izmrvljen kvasac i ostaviti na toplom mestu da kvasac nadođe. U posudu za mešenje sipati polovinu brašna, dodati so po ukusu, ulje, dva jajeta, nadošli kvasac i preostalo mleko, pa varjačom dobro izmešati. Zatim postepeno dodavati brašno i mesiti da se dobije glatko testo, ne previše tvrdo.
+<span id="step-1"></span>**Korak 1.** U 2 decilitra mlakog mleka dodati kašičicu šećera i izmrvljen kvasac i ostaviti na toplom mestu da kvasac nadođe. U posudu za mešenje sipati polovinu brašna, dodati so po ukusu, ulje, dva jajeta, nadošli kvasac i preostalo mleko, pa varjačom dobro izmešati. Zatim postepeno dodavati brašno i mesiti da se dobije glatko testo, ne previše tvrdo.
 
 <span id="step-2"></span>**Korak 2.** Umešeno testo prekriti platnenom salvetom i ostaviti na toplom mestu oko jedan sat, da nadođe.
 

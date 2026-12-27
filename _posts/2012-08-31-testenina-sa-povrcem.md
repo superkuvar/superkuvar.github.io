@@ -28,7 +28,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - plavi patlidžan oprati, oljuštiti, isitniti na kockice i posoliti. Patlidžan ostaviti da odstoji dvadeset minuta, a zatim ocediti od soka koji je pustio. Paradajz oljuštiti i takođe iseći na kockice.
+  - Plavi patlidžan oprati, oljuštiti, isitniti na kockice i posoliti. Patlidžan ostaviti da odstoji dvadeset minuta, a zatim ocediti od soka koji je pustio. Paradajz oljuštiti i takođe iseći na kockice.
   - Na malo ulja propržiti patlidžan, dodati paradajz, biber, bosiljak, sitno iseckan beli luk i peršunov list, belo vino i manju kocku za supu (po želji). Dinstati na laganoj vatri, dok povrće ne omekša i ne uvri suvišna tečnost.
   - Rezance ili neku drugu testeninu skuvati, ocediti i pomešati sa izdinstanim povrćem. Odozgo, po želji, posuti struganim parmezanom.
 image: /wp-content/uploads/2012/08/testenina.sa.povrcem.hero.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, isitniti na kockice i posoliti. Patlidžan ostaviti da odstoji dvadeset minuta, a zatim ocediti od soka koji je pustio. Paradajz oljuštiti i takođe iseći na kockice.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, isitniti na kockice i posoliti. Patlidžan ostaviti da odstoji dvadeset minuta, a zatim ocediti od soka koji je pustio. Paradajz oljuštiti i takođe iseći na kockice.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti patlidžan, dodati paradajz, biber, bosiljak, sitno iseckan beli luk i peršunov list, belo vino i manju kocku za supu (po želji). Dinstati na laganoj vatri, dok povrće ne omekša i ne uvri suvišna tečnost.
 

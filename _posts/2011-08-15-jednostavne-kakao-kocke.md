@@ -25,7 +25,7 @@ ingredients:
   - šećer u prahu
   - kesica vanilin šećera
 instructions:
-  - penasto umutiti margarin sa šećerom, dodati jaja i još malo mutiti. U umućen margarin dodati mleko i brašno pomešano sa praškom za pecivo i kakaom. Sve dobro izmešati varjačom, da se dobije ređe testo.
+  - Penasto umutiti margarin sa šećerom, dodati jaja i još malo mutiti. U umućen margarin dodati mleko i brašno pomešano sa praškom za pecivo i kakaom. Sve dobro izmešati varjačom, da se dobije ređe testo.
   - Pleh podmazati uljem ili obložiti pek papirom i sipati pripremljeno testo. Kolač peći 35-40 minuta u pećnici zagrejanoj na 200 stepeni.
   - Kada se kolač ohladi, iseći ga na kocke i posuti šećerom u prahu zamirisanim vanilom.
 image: /wp-content/uploads/2011/08/jednostavne.kakao.kocke.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti margarin sa šećerom, dodati jaja i još malo mutiti. U umućen margarin dodati mleko i brašno pomešano sa praškom za pecivo i kakaom. Sve dobro izmešati varjačom, da se dobije ređe testo.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti margarin sa šećerom, dodati jaja i još malo mutiti. U umućen margarin dodati mleko i brašno pomešano sa praškom za pecivo i kakaom. Sve dobro izmešati varjačom, da se dobije ređe testo.
 
 <span id="step-2"></span>**Korak 2.** Pleh podmazati uljem ili obložiti pek papirom i sipati pripremljeno testo. Kolač peći 35-40 minuta u pećnici zagrejanoj na 200 stepeni.
 

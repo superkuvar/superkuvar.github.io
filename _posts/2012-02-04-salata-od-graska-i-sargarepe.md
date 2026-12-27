@@ -26,7 +26,7 @@ ingredients:
   - seckani peršunov list
   - 1 čaša milerama
 instructions:
-  - grašak skuvati, ocediti od vode i ostaviti da se ohladi. šargarepu oprati, očistiti i obariti u slanoj vodi. Kada se ohladi iseći je na kolutove. Pripremljeno povrće staviti u činiju.
+  - Grašak skuvati, ocediti od vode i ostaviti da se ohladi. šargarepu oprati, očistiti i obariti u slanoj vodi. Kada se ohladi iseći je na kolutove. Pripremljeno povrće staviti u činiju.
   - Pomešati ren (iz teglice – kupuje se u supermarketu), seckani peršunov list, sirće, ulje, malo bibera i soli. Preliti preko graška i šargarepe, pa lagano izmešati. Na kraju, u salatu umešati mileram, posuti seckanim peršunovim listom i poslužiti.
 image: /wp-content/uploads/2012/02/salata.od.graska.i.sargarepe.hero.jpg
 og_image: /wp-content/uploads/2012/02/salata.od.graska.i.sargarepe.og.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** grašak skuvati, ocediti od vode i ostaviti da se ohladi. šargarepu oprati, očistiti i obariti u slanoj vodi. Kada se ohladi iseći je na kolutove. Pripremljeno povrće staviti u činiju.
+<span id="step-1"></span>**Korak 1.** Grašak skuvati, ocediti od vode i ostaviti da se ohladi. šargarepu oprati, očistiti i obariti u slanoj vodi. Kada se ohladi iseći je na kolutove. Pripremljeno povrće staviti u činiju.
 
 <span id="step-2"></span>**Korak 2.** Pomešati ren (iz teglice – kupuje se u supermarketu), seckani peršunov list, sirće, ulje, malo bibera i soli. Preliti preko graška i šargarepe, pa lagano izmešati. Na kraju, u salatu umešati mileram, posuti seckanim peršunovim listom i poslužiti.
 

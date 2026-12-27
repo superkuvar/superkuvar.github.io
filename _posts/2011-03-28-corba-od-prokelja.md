@@ -1,6 +1,6 @@
 ---
 id: 296
-title: "ČORBA OD PROKELjA"
+title: "ČORBA OD PROKELJA"
 date: "2011-03-28T10:46:09+00:00"
 author: mila
 layout: post
@@ -29,7 +29,7 @@ ingredients:
   - "malo bibera"
   - "2 dl kisele pavlake"
 instructions:
-  - "crni luk očistiti, sitno iseckati, pa kratko propržiti na ulju. šargarepu i celer očistiti, oprati, iseći na kockice, dodati u luk i još malo pržiti."
+  - "Crni luk očistiti, sitno iseckati, pa kratko propržiti na ulju. šargarepu i celer očistiti, oprati, iseći na kockice, dodati u luk i još malo pržiti."
   - "Kad voda provri, dodati očišćen i opran prokelj isečen na polovine."
   - "Čorbu kuvati dok povrće ne omekne, začiniti je i posuti sitno seckanim peršunovim listom."
   - "Po želji, u čorbu dodati kiselu pavlaku."
@@ -47,7 +47,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati, pa kratko propržiti na ulju. šargarepu i celer očistiti, oprati, iseći na kockice, dodati u luk i još malo pržiti.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati, pa kratko propržiti na ulju. šargarepu i celer očistiti, oprati, iseći na kockice, dodati u luk i još malo pržiti.
 
 <span id="step-2"></span>**Korak 2.** Kad voda provri, dodati očišćen i opran prokelj isečen na polovine.
 

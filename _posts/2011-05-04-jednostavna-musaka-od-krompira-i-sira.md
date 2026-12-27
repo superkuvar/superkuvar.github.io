@@ -22,7 +22,7 @@ ingredients:
   - suvi biljni začin
   - biber
 instructions:
-  - krompir oprati i neoljušten obariti u malo posoljenoj vodi. Kada se krompir skuva, ocediti ga, oljuštiti i iseći na kolutove.
+  - Krompir oprati i neoljušten obariti u malo posoljenoj vodi. Kada se krompir skuva, ocediti ga, oljuštiti i iseći na kolutove.
   - Sir izdrobiti viljuškom. Može se upotrebiti i sitan sir.
   - U podmazan sud za pečenje ređati red krompira, red izdrobljenog sira, posoliti i pobiberiti. Tako ređati dok se materijal ne utroši. Odozgo treba da bude krompir.
   - Razmutiti jaja u mleku, dodati malo suvog biljnog začina i ovom masom preliti musaku. Peći oko 30 minuta u pećnici zagrejanoj na 200 stepeni.
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati i neoljušten obariti u malo posoljenoj vodi. Kada se krompir skuva, ocediti ga, oljuštiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir oprati i neoljušten obariti u malo posoljenoj vodi. Kada se krompir skuva, ocediti ga, oljuštiti i iseći na kolutove.
 
 ![Korak 1 — jednostavna musaka od krompira i sira](/wp-content/uploads/2011/05/jednostavna.musaka.od.krompira.i.sira.korak1.jpg)
 

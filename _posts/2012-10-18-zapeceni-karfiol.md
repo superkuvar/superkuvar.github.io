@@ -31,7 +31,7 @@ ingredients:
   - ulje
   - prezle
 instructions:
-  - karfiol očistiti, oprati, izdeliti na cvetiće i obariti u slanoj vodi, ali da bude upola kuvan. Obaren karfiol ocediti i ostaviti da se ohladi.
+  - Karfiol očistiti, oprati, izdeliti na cvetiće i obariti u slanoj vodi, ali da bude upola kuvan. Obaren karfiol ocediti i ostaviti da se ohladi.
   - U drugoj posudi umutiti margarin sa žumancima, dodati mleko, brašno, so, biber, narendani muskatni oraščić i seckani peršunov list. Sve dobro izmešati, pa dodati čvrsto ulupan sneg od belanaca. U ovu masu sipati cvetiće karfiola i pažljivo izmešati.
   - Posudu za pečenje podmazati uljem, posuti prezlom i izručiti pripremljenu masu. Karfiol peći 30 minuta u pećnici zagrejanoj na 200 stepeni.
 categories:
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati, izdeliti na cvetiće i obariti u slanoj vodi, ali da bude upola kuvan. Obaren karfiol ocediti i ostaviti da se ohladi.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati, izdeliti na cvetiće i obariti u slanoj vodi, ali da bude upola kuvan. Obaren karfiol ocediti i ostaviti da se ohladi.
 
 <span id="step-2"></span>**Korak 2.** U drugoj posudi umutiti margarin sa žumancima, dodati mleko, brašno, so, biber, narendani muskatni oraščić i seckani peršunov list. Sve dobro izmešati, pa dodati čvrsto ulupan sneg od belanaca. U ovu masu sipati cvetiće karfiola i pažljivo izmešati.
 

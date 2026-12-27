@@ -29,7 +29,7 @@ ingredients:
   - 1 jaje
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseći i propržiti na malo ulja. Opran i oljušten krompir iseći na kockice.
+  - Crni luk očistiti, sitno iseći i propržiti na malo ulja. Opran i oljušten krompir iseći na kockice.
   - U propržen luk dodati isitnjen krompir i naliti litrom i po vode. Kada čorba proključa, posoliti je i dodati suvi biljni začin. Nastaviti sa kuvanjem na umerenoj temperaturi, dok krompir ne omekša.
   - Kašiku brašna razmutiti u malo hladne vode, dobro izmešati da se ne zgrudva i sipati u čorbu, pa još kratko prokuvati.
   - Umutiti jaje sa jogurtom ili pavlakom, dodati kurkumu, pa sipati u čorbu. Promešati i odmah skloniti sa vatre.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseći i propržiti na malo ulja. Opran i oljušten krompir iseći na kockice.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseći i propržiti na malo ulja. Opran i oljušten krompir iseći na kockice.
 
 <span id="step-2"></span>**Korak 2.** U propržen luk dodati isitnjen krompir i naliti litrom i po vode. Kada čorba proključa, posoliti je i dodati suvi biljni začin. Nastaviti sa kuvanjem na umerenoj temperaturi, dok krompir ne omekša.
 

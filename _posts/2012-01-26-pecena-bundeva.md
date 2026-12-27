@@ -22,7 +22,7 @@ ingredients:
   - šećer
   - cimet
 instructions:
-  - bundevu iseći, skloniti semenke, pa kriške ili komade (zavisno od veličine bundeve) poređati u pleh. Bundevu ne treba ljuštiti, da prilikom pečenja ne bi zagorela. Peći na 220 stepeni oko 70 minuta.
+  - Bundevu iseći, skloniti semenke, pa kriške ili komade (zavisno od veličine bundeve) poređati u pleh. Bundevu ne treba ljuštiti, da prilikom pečenja ne bi zagorela. Peći na 220 stepeni oko 70 minuta.
   - Kada bundeva bude mekana i kada se na komadima uhvati tamnija korica, izvaditi je iz pećnice. Po želji, može se posuti šećerom i cimetom.
 image: /wp-content/uploads/2012/01/pecena.bundeva.hero.jpg
 og_image: /wp-content/uploads/2012/01/pecena.bundeva.og.jpg
@@ -41,7 +41,7 @@ Pečena bundeva je jedna jednostavno pripremljena poslastica.
 
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu iseći, skloniti semenke, pa kriške ili komade (zavisno od veličine bundeve) poređati u pleh. Bundevu ne treba ljuštiti, da prilikom pečenja ne bi zagorela. Peći na 220 stepeni oko 70 minuta.
+<span id="step-1"></span>**Korak 1.** Bundevu iseći, skloniti semenke, pa kriške ili komade (zavisno od veličine bundeve) poređati u pleh. Bundevu ne treba ljuštiti, da prilikom pečenja ne bi zagorela. Peći na 220 stepeni oko 70 minuta.
 
 <span id="step-2"></span>**Korak 2.** Kada bundeva bude mekana i kada se na komadima uhvati tamnija korica, izvaditi je iz pećnice. Po želji, može se posuti šećerom i cimetom.
 

@@ -24,7 +24,7 @@ ingredients:
   - esencije po ukusu
   - kesica konzervansa
 instructions:
-  - za spremanje ajvara treba odabrati crvene mesnate paprike. Oprati ih, poređati u pleh i ispeći u pećnici zagrejanoj na 270 stepeni ili na električnom roštilju.
+  - Za spremanje ajvara treba odabrati crvene mesnate paprike. Oprati ih, poređati u pleh i ispeći u pećnici zagrejanoj na 270 stepeni ili na električnom roštilju.
   - Ispečene paprike staviti u dublju posudu i poklopiti, da se potpare, kako bi se lakše oljuštile. Mogu se staviti i u plastične kese, dok se ne ohlade i omekšaju. Zatim ih oljuštiti i dobro očistiti od semena.
   - Oljuštene paprike staviti u rešetkastu posudu i ostaviti preko noći (najmanje 6-7 sati) da se ocede. Mogu se staviti i u plastični džakčić (od krompira ili luka), koji treba okačiti na pogodno mesto, a ispod njega obavezno staviti posudu u kojoj će se skupljati tečnost koju paprike budu pustile. Sutradan paprike iseckati.
   - U veću šerpu sipati ulje, zagrejati ga i dodati iseckane paprike. Pržiti, uz povremeno mešanje varjačom.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** za spremanje ajvara treba odabrati crvene mesnate paprike. Oprati ih, poređati u pleh i ispeći u pećnici zagrejanoj na 270 stepeni ili na električnom roštilju.
+<span id="step-1"></span>**Korak 1.** Za spremanje ajvara treba odabrati crvene mesnate paprike. Oprati ih, poređati u pleh i ispeći u pećnici zagrejanoj na 270 stepeni ili na električnom roštilju.
 
 <span id="step-2"></span>**Korak 2.** Ispečene paprike staviti u dublju posudu i poklopiti, da se potpare, kako bi se lakše oljuštile. Mogu se staviti i u plastične kese, dok se ne ohlade i omekšaju. Zatim ih oljuštiti i dobro očistiti od semena.
 

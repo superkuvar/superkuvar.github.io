@@ -30,7 +30,7 @@ ingredients:
   - kašičica crvene sitne paprike
   - peršunov list
 instructions:
-  - na ulju propržiti sitno seckani crni luk, pa dodati očišćen kupus isečen na manje komade i naliti vodom da ogrezne.
+  - Na ulju propržiti sitno seckani crni luk, pa dodati očišćen kupus isečen na manje komade i naliti vodom da ogrezne.
   - Krompir i šargarepu oprati, očistiti i iseći (šargarepu na kolutove, a krompir na četvrtine), pa dodati u kupus. Posoliti, dodati kratko prokuvane komadiće soje, suvi biljni začin, lovorov list, malo bibera i kuvati na tihoj vatri dok kupus ne omekša.
   - U malo vode razmutiti kašiku brašna i kašičicu crvene sitne paprike i sipati u kupus. Dodati sok od kuvanog paradajza ili kesicu kečapa, lagano promešati i vratiti na štednjak da se kuva još desetak minuta. Kuvan kupus posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2012/05/kupus.sa.sojom.hero.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju propržiti sitno seckani crni luk, pa dodati očišćen kupus isečen na manje komade i naliti vodom da ogrezne.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti sitno seckani crni luk, pa dodati očišćen kupus isečen na manje komade i naliti vodom da ogrezne.
 
 <span id="step-2"></span>**Korak 2.** Krompir i šargarepu oprati, očistiti i iseći (šargarepu na kolutove, a krompir na četvrtine), pa dodati u kupus. Posoliti, dodati kratko prokuvane komadiće soje, suvi biljni začin, lovorov list, malo bibera i kuvati na tihoj vatri dok kupus ne omekša.
 

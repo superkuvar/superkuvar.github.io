@@ -32,7 +32,7 @@ ingredients:
   - ulje
   - rezanci ili testenina
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati paradajz, prethodno oljušten i sitno iseckan i još malo pržiti.
+  - Crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati paradajz, prethodno oljušten i sitno iseckan i još malo pržiti.
   - Krompir, celer i šargarepu oprati, oljuštiti i isitniti na kockice, pa dodati u paradajz i luk. Pržiti 2-3 minuta, a zatim naliti litrom i po vode. Kada čorba provri, dodati list lovora. Kuvati oko 20 minuta.
   - Desetak minuta pre kraja kuvanja u čorbu ubaciti šaku testenine (fida, makarone ili školjkice), posoliti, dodati suvi biljni začin i malo bibera.
   - Gotovu čorbu posuti iseckanim peršunovim listom.
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati paradajz, prethodno oljušten i sitno iseckan i još malo pržiti.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati paradajz, prethodno oljušten i sitno iseckan i još malo pržiti.
 
 <span id="step-2"></span>**Korak 2.** Krompir, celer i šargarepu oprati, oljuštiti i isitniti na kockice, pa dodati u paradajz i luk. Pržiti 2-3 minuta, a zatim naliti litrom i po vode. Kada čorba provri, dodati list lovora. Kuvati oko 20 minuta.
 

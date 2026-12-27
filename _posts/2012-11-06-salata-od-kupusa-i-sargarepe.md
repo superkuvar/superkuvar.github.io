@@ -26,7 +26,7 @@ ingredients:
   - peršunov list
   - 3-4 kašike sirćeta ili soka od limuna
 instructions:
-  - kupus očistiti od spoljnih listova, iseći na četvrtine i izrendati na trenici. šargarepu oprati, očistiti i takođe izrendati.
+  - Kupus očistiti od spoljnih listova, iseći na četvrtine i izrendati na trenici. šargarepu oprati, očistiti i takođe izrendati.
   - Pomešati kupus i šargarepu, posoliti, pobiberiti, dodati seckani peršunov list, pa preliti mešavinom ulja i sirćeta ili limunovog soka. Salatu dobro izmešati, ostaviti u frižideru da se malo prohladi a zatim poslužiti.
 image: /wp-content/uploads/2012/11/salata.od.kupusa.i.sargarepe.hero.jpg
 og_image: /wp-content/uploads/2012/11/salata.od.kupusa.i.sargarepe.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti od spoljnih listova, iseći na četvrtine i izrendati na trenici. šargarepu oprati, očistiti i takođe izrendati.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti od spoljnih listova, iseći na četvrtine i izrendati na trenici. šargarepu oprati, očistiti i takođe izrendati.
 
 <span id="step-2"></span>**Korak 2.** Pomešati kupus i šargarepu, posoliti, pobiberiti, dodati seckani peršunov list, pa preliti mešavinom ulja i sirćeta ili limunovog soka. Salatu dobro izmešati, ostaviti u frižideru da se malo prohladi a zatim poslužiti.
 

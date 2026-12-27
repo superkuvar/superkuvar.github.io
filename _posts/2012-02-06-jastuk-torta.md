@@ -27,7 +27,7 @@ instructions:
   - Umutiti čvrst sneg od 6 belanaca, dodati 6 žumanaca umućenih sa 6 kašika šećera i lagano izmešati sa 6 kašika brašna.
   - Sipati testo u obložen pleh i peći na umerenoj temperaturi oko 20 minuta.
   - Ispečeno testo ostaviti do sutradan, zatim nožem iseći na trake širine prsta.
-  - Za fil: umutiti 5 žumanaca sa 5 kašika šećera, dodati 6 kašika oštrog brašna; u sud sipati mleko i 6 kašika šećera i staviti na štednjak.
+  - "Za fil: umutiti 5 žumanaca sa 5 kašika šećera, dodati 6 kašika oštrog brašna; u sud sipati mleko i 6 kašika šećera i staviti na štednjak."
   - Kada mleko provri, skloniti sa vatre, sipati masu od žumanaca i brašna, vratiti na tihu vatru i kuvati uz mešanje dok se krem ne zgusne; dodati vanilin šećer i margarin, pa ohladiti.
   - Na poslužavnik poređati trake od testa, poprskati rumom i premazati filom; preko toga popreko drugi red traka, poprskati rumom i premazati ostatkom fila.
   - Tortu premazati umućenim šlag kremom, ohladiti u frižideru i seći na uža parčad.

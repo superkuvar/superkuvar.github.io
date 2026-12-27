@@ -28,10 +28,10 @@ ingredients:
   - 100 grama čokolade za kuvanje
   - po 4 kašike šećera, ulja i mleka
 instructions:
-  - u sud za mešenje staviti jaja i šećer, pa mutiti varjačom. U umućena jaja dodati ulje, mleko, oljuštene i narendane jabuke, vanilin šećer, cimet, griz i brašno pomešano sa praškom za pecivo. Izmešati da se sastojci sjedine, a zatim masu sipati u pleh prekriven papirom za pečenje.
+  - U sud za mešenje staviti jaja i šećer, pa mutiti varjačom. U umućena jaja dodati ulje, mleko, oljuštene i narendane jabuke, vanilin šećer, cimet, griz i brašno pomešano sa praškom za pecivo. Izmešati da se sastojci sjedine, a zatim masu sipati u pleh prekriven papirom za pečenje.
   - Kolač peći na 200 stepeni oko 40 minuta, u prethodno zagrejanoj pećnici.
   - Gotov ohlađen kolač preliti glazurom od čokolade. Kada se glazura stegne, seći na kocke.
-  - "u šerpicu staviti izlomljenu čokoladu, dodati 4 kašike mleka, 4 kašike šećera i komadić margarina ili 4 kašike ulja. Staviti na tihu vatru da provri. Kad se masa ujednači glazura je gotova."
+  - "U šerpicu staviti izlomljenu čokoladu, dodati 4 kašike mleka, 4 kašike šećera i komadić margarina ili 4 kašike ulja. Staviti na tihu vatru da provri. Kad se masa ujednači glazura je gotova."
 image: /wp-content/uploads/2012/01/kolac.na.brzinu.hero.jpg
 og_image: /wp-content/uploads/2012/01/kolac.na.brzinu.og.jpg
 card_image: /wp-content/uploads/2012/01/kolac.na.brzinu.kartica.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sud za mešenje staviti jaja i šećer, pa mutiti varjačom. U umućena jaja dodati ulje, mleko, oljuštene i narendane jabuke, vanilin šećer, cimet, griz i brašno pomešano sa praškom za pecivo. Izmešati da se sastojci sjedine, a zatim masu sipati u pleh prekriven papirom za pečenje.
+<span id="step-1"></span>**Korak 1.** U sud za mešenje staviti jaja i šećer, pa mutiti varjačom. U umućena jaja dodati ulje, mleko, oljuštene i narendane jabuke, vanilin šećer, cimet, griz i brašno pomešano sa praškom za pecivo. Izmešati da se sastojci sjedine, a zatim masu sipati u pleh prekriven papirom za pečenje.
 
 <span id="step-2"></span>**Korak 2.** Kolač peći na 200 stepeni oko 40 minuta, u prethodno zagrejanoj pećnici.
 

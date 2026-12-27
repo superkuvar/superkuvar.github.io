@@ -30,7 +30,7 @@ ingredients:
   - 2 dl kisele pavlake
   - peršunov ili celerov list
 instructions:
-  - u lonac sipati ulje, zagrejati ga pa dodati griz i brašno. Pržiti na slabijoj vatri dok griz i brašno ne porumene. Dodati sitno seckani crni luk i kratko propržiti, pazeći da ne zagori. Sipati litar do litar i po tople vode i dobro promešati. Kada čorba proključa posoliti je, dodati suvi biljni začin i mleveni biber, pa kuvati 10-15 minuta.
+  - U lonac sipati ulje, zagrejati ga pa dodati griz i brašno. Pržiti na slabijoj vatri dok griz i brašno ne porumene. Dodati sitno seckani crni luk i kratko propržiti, pazeći da ne zagori. Sipati litar do litar i po tople vode i dobro promešati. Kada čorba proključa posoliti je, dodati suvi biljni začin i mleveni biber, pa kuvati 10-15 minuta.
   - Gotovu čorbu začiniti jajetom razmućenim sa kiselom pavlakom. Ostaviti je na štednjaku još minut-dva, a zatim skloniti sa vatre i posuti seckanim peršunovim ili celerovim listom.
 image: /wp-content/uploads/2012/08/corba.od.griza.hero.jpg
 og_image: /wp-content/uploads/2012/08/corba.od.griza.og.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u lonac sipati ulje, zagrejati ga pa dodati griz i brašno. Pržiti na slabijoj vatri dok griz i brašno ne porumene. Dodati sitno seckani crni luk i kratko propržiti, pazeći da ne zagori. Sipati litar do litar i po tople vode i dobro promešati. Kada čorba proključa posoliti je, dodati suvi biljni začin i mleveni biber, pa kuvati 10-15 minuta.
+<span id="step-1"></span>**Korak 1.** U lonac sipati ulje, zagrejati ga pa dodati griz i brašno. Pržiti na slabijoj vatri dok griz i brašno ne porumene. Dodati sitno seckani crni luk i kratko propržiti, pazeći da ne zagori. Sipati litar do litar i po tople vode i dobro promešati. Kada čorba proključa posoliti je, dodati suvi biljni začin i mleveni biber, pa kuvati 10-15 minuta.
 
 <span id="step-2"></span>**Korak 2.** Gotovu čorbu začiniti jajetom razmućenim sa kiselom pavlakom. Ostaviti je na štednjaku još minut-dva, a zatim skloniti sa vatre i posuti seckanim peršunovim ili celerovim listom.
 

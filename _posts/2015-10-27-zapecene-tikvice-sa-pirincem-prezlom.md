@@ -26,7 +26,7 @@ ingredients:
   - 2 jajeta
   - ulje
 instructions:
-  - tikvice oprati, pa neoljuštene iseći na kolutove. Pirinač oprati i skuvati u slanoj vodi, ali da se ne prekuva. Kuvan pirinač ocediti.
+  - Tikvice oprati, pa neoljuštene iseći na kolutove. Pirinač oprati i skuvati u slanoj vodi, ali da se ne prekuva. Kuvan pirinač ocediti.
   - Tikvice posoliti, dodati sitno seckan beli luk, bosiljak, isitnjen peršunov list pa pomešati sa kuvanim pirinčem. Tikvice i pirinač sipati u podmazanu posudu za pečenje. Na malo ulja propržiti prezle, pa ih sipati preko tikvica.
   - Umutiti jaja, dodati pavlaku i preliti tikvice. Jelo staviti u pećnicu zagrejanu na 220 stepeni i peći oko 40 minuta.
 image: /wp-content/uploads/2015/10/zapecene.tikvice.sa.pirincem.prezlom.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, pa neoljuštene iseći na kolutove. Pirinač oprati i skuvati u slanoj vodi, ali da se ne prekuva. Kuvan pirinač ocediti.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, pa neoljuštene iseći na kolutove. Pirinač oprati i skuvati u slanoj vodi, ali da se ne prekuva. Kuvan pirinač ocediti.
 
 <span id="step-2"></span>**Korak 2.** Tikvice posoliti, dodati sitno seckan beli luk, bosiljak, isitnjen peršunov list pa pomešati sa kuvanim pirinčem. Tikvice i pirinač sipati u podmazanu posudu za pečenje. Na malo ulja propržiti prezle, pa ih sipati preko tikvica.
 

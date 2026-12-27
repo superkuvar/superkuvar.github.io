@@ -23,7 +23,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - luk ili praziluk očistiti, oprati i sitno iseckati. šargarepu oprati, očistiti i iseći na kolutove ili kockice.
+  - Luk ili praziluk očistiti, oprati i sitno iseckati. šargarepu oprati, očistiti i iseći na kolutove ili kockice.
   - Na ulju propržiti praziluk, dodati šargarepu i uz dolivanje po malo vode dinstati. Posoliti, dodati suvi biljni začin i biber po ukusu.
   - U međuvremenu, obariti pirinač i ocediti ga.
   - U izdinstanu šargarepu dodati pirinač, promešati i nastaviti sa dinstanjem još nekoliko minuta. U gotovo jelo, po želji, dodati malo iseckanog peršunovog lista.
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** luk ili praziluk očistiti, oprati i sitno iseckati. šargarepu oprati, očistiti i iseći na kolutove ili kockice.
+<span id="step-1"></span>**Korak 1.** Luk ili praziluk očistiti, oprati i sitno iseckati. šargarepu oprati, očistiti i iseći na kolutove ili kockice.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti praziluk, dodati šargarepu i uz dolivanje po malo vode dinstati. Posoliti, dodati suvi biljni začin i biber po ukusu.
 

@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: ČORBA OD DžIGERICE
+title: ČORBA OD DŽIGERICE
 date: 2020-01-03
 author: sneki
 layout: post

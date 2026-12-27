@@ -23,7 +23,7 @@ ingredients:
   - šećer u prahu
   - kesica vanilin šećera
 instructions:
-  - jabuke oprati, oljuštiti i izrendati na krupno rende, dodati šećer po ukusu, suvo grožđe, cimet, prezle i mlevene orahe (po želji).
+  - Jabuke oprati, oljuštiti i izrendati na krupno rende, dodati šećer po ukusu, suvo grožđe, cimet, prezle i mlevene orahe (po želji).
   - Četiri kore ređati jednu na drugu, svaku poprskati mešavinom ulja i vode, a na četvrtu staviti nadev od jabuka, pa uviti kao štrudlu. Isto učiniti sa ostatkom kora i fila.
   - Uvijene rolne pite staviti u podmazan pleh i svaku premazati uljem. Peći u pećnici zagrejanoj na 220 stepeni, dok pita ne porumeni.
   - Gotovu pitu prekriti platnenom salvetom i ostaviti da se ohladi. Iseći na šire parčiće i posuti šećerom u prahu pomešanim sa vanilin šećerom.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jabuke oprati, oljuštiti i izrendati na krupno rende, dodati šećer po ukusu, suvo grožđe, cimet, prezle i mlevene orahe (po želji).
+<span id="step-1"></span>**Korak 1.** Jabuke oprati, oljuštiti i izrendati na krupno rende, dodati šećer po ukusu, suvo grožđe, cimet, prezle i mlevene orahe (po želji).
 
 ![Korak 1 — pita sa jabukama](/wp-content/uploads/2012/03/pita.sa.jabukama.korak1.jpg)
 

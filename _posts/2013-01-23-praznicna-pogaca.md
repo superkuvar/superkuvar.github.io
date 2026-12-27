@@ -28,7 +28,7 @@ ingredients:
   - paketić svežeg kvasca
   - žumance (za premazivanje)
 instructions:
-  - u malo mlakog mleka u koje je dodata kašičica šećera i dve kašike brašna razmutiti izmrvljen kvasac. Promešati i ostaviti na toplom dvadesetak minuta, da kvasac nadođe.
+  - U malo mlakog mleka u koje je dodata kašičica šećera i dve kašike brašna razmutiti izmrvljen kvasac. Promešati i ostaviti na toplom dvadesetak minuta, da kvasac nadođe.
   - Brašno prosejati i sipati u posudu za mešenje, a manju količinu ostaviti za posipanje radne površine i kasniju obradu testa. U sredini brašna napraviti udubljenje, dodati so i sipati nadošli kvasac. Uz postepeno dolivanje ulja i mešavine toplog mleka i vode, obrušavajući postepeno brašno sa strana, zamesiti testo.
   - Testo dobro izmešati varjačom, dok se ne ujednači i ne počne da se odvaja od zidova posude. Na pobrašnjenu radnu površinu izručiti testo, dobro ga izraditi rukama, uz postepeno dodavanje preostalog brašna, da bude srednje tvrdo. Umešeno testo vratiti u posudu posutu brašnom, prekriti salvetom i ostaviti na toplom oko jedan sat, da nadođe.
   - Kada testo udvostruči zapreminu, preručiti ga na radnu površinu posutu brašnom i premesiti. Oblikovati pogaču, viljuškom napraviti šare i staviti je u tepsiju podmazanu uljem. Ostaviti još dvadesetak minuta da pogača narasta, a zatim je premazati žumancetom umućenim sa malo ulja i staviti u prethodno zagrejanu pećnicu.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u malo mlakog mleka u koje je dodata kašičica šećera i dve kašike brašna razmutiti izmrvljen kvasac. Promešati i ostaviti na toplom dvadesetak minuta, da kvasac nadođe.
+<span id="step-1"></span>**Korak 1.** U malo mlakog mleka u koje je dodata kašičica šećera i dve kašike brašna razmutiti izmrvljen kvasac. Promešati i ostaviti na toplom dvadesetak minuta, da kvasac nadođe.
 
 <span id="step-2"></span>**Korak 2.** Brašno prosejati i sipati u posudu za mešenje, a manju količinu ostaviti za posipanje radne površine i kasniju obradu testa. U sredini brašna napraviti udubljenje, dodati so i sipati nadošli kvasac. Uz postepeno dolivanje ulja i mešavine toplog mleka i vode, obrušavajući postepeno brašno sa strana, zamesiti testo.
 

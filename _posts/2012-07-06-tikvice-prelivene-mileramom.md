@@ -28,7 +28,7 @@ ingredients:
   - 2 jajeta
   - ulje
 instructions:
-  - tikvice oprati, oljuštiti, iseći na tanje režnjeve, posoliti i ostaviti da odstoje petnaest-dvadeset minuta. Nakon toga tikvice ocediti od vode koju su pustile. Svaki režanj tikvica uvaljati u brašno, pa u razmućena jaja i pržiti na zagrejanom ulju, da porumene sa obe strane.
+  - Tikvice oprati, oljuštiti, iseći na tanje režnjeve, posoliti i ostaviti da odstoje petnaest-dvadeset minuta. Nakon toga tikvice ocediti od vode koju su pustile. Svaki režanj tikvica uvaljati u brašno, pa u razmućena jaja i pržiti na zagrejanom ulju, da porumene sa obe strane.
   - Ispohovane tikvice ređati u činiju, svaki red posuti seckanim belim lukom, mlevenim orasima i iseckanom mirođijom, pa prelivati mešavinom milerama i jogurta. Odozgo posuti ostatkom milerama i jogurta, mlevenim orasima i mirođijom. Do služenja držati u frižideru.
 image: /wp-content/uploads/2012/tikvice.prelivene.mileramom.hero.jpg
 og_image: /wp-content/uploads/2012/tikvice.prelivene.mileramom.og.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, iseći na tanje režnjeve, posoliti i ostaviti da odstoje petnaest-dvadeset minuta. Nakon toga tikvice ocediti od vode koju su pustile. Svaki režanj tikvica uvaljati u brašno, pa u razmućena jaja i pržiti na zagrejanom ulju, da porumene sa obe strane.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, iseći na tanje režnjeve, posoliti i ostaviti da odstoje petnaest-dvadeset minuta. Nakon toga tikvice ocediti od vode koju su pustile. Svaki režanj tikvica uvaljati u brašno, pa u razmućena jaja i pržiti na zagrejanom ulju, da porumene sa obe strane.
 
 <span id="step-2"></span>**Korak 2.** Ispohovane tikvice ređati u činiju, svaki red posuti seckanim belim lukom, mlevenim orasima i iseckanom mirođijom, pa prelivati mešavinom milerama i jogurta. Odozgo posuti ostatkom milerama i jogurta, mlevenim orasima i mirođijom. Do služenja držati u frižideru.
 

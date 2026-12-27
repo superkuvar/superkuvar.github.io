@@ -23,7 +23,7 @@ ingredients:
   - 1 kesica vanilin šećera
   - šećer u prahu
 instructions:
-  - penasto umutiti margarin sa šećerom, a zatim dodati mak, prašak za pecivo i brašna onoliko koliko je potrebno da se dobije srednje čvrsto testo.
+  - Penasto umutiti margarin sa šećerom, a zatim dodati mak, prašak za pecivo i brašna onoliko koliko je potrebno da se dobije srednje čvrsto testo.
   - Na pobrašnjenoj radnoj površini oklagijom razviti testo na debljinu od jednog santimetra i modlom vaditi kiflice. Ređati ih u pleh obložen papirom za pečenje.
   - Kiflice peći oko 20 minuta u pećnici zagrejanoj na 180 stepeni. Voditi računa da ostanu svetlije boje. Tople kiflice uvaljati u šećer u prahu pomešan sa vanilin šećerom.
 image: /wp-content/uploads/2013/12/posne.kiflice.sa.makom.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti margarin sa šećerom, a zatim dodati mak, prašak za pecivo i brašna onoliko koliko je potrebno da se dobije srednje čvrsto testo.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti margarin sa šećerom, a zatim dodati mak, prašak za pecivo i brašna onoliko koliko je potrebno da se dobije srednje čvrsto testo.
 
 <span id="step-2"></span>**Korak 2.** Na pobrašnjenoj radnoj površini oklagijom razviti testo na debljinu od jednog santimetra i modlom vaditi kiflice. Ređati ih u pleh obložen papirom za pečenje.
 

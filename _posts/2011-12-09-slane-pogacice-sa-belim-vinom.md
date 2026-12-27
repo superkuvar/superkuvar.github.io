@@ -25,7 +25,7 @@ ingredients:
   - 1 jaje i 1 žumance (za premazivanje)
   - susam ili kim
 instructions:
-  - u sud za mešenje sipati brašno pomešano sa praškom za pecivo, dodati so, jaje, ulje i vino, pa zamesiti testo. Testo dobro izraditi, ukoliko je potrebno dodati još malo brašna, a zatim rastanjiti na debljinu od pola santimetra.
+  - U sud za mešenje sipati brašno pomešano sa praškom za pecivo, dodati so, jaje, ulje i vino, pa zamesiti testo. Testo dobro izraditi, ukoliko je potrebno dodati još malo brašna, a zatim rastanjiti na debljinu od pola santimetra.
   - Manjom čašom ili modlom vaditi pogačice, premazati ih žumancetom razmućenim sa kašičicom vode ili mleka i odozgo posuti susamom ili kimom.
   - Pogačice ređati u pleh obložen papirom za pečenje i peći desetak minuta na umerenoj temperaturi.
 image: /wp-content/uploads/2011/12/slane.pogacice.sa.belim.vinom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sud za mešenje sipati brašno pomešano sa praškom za pecivo, dodati so, jaje, ulje i vino, pa zamesiti testo. Testo dobro izraditi, ukoliko je potrebno dodati još malo brašna, a zatim rastanjiti na debljinu od pola santimetra.
+<span id="step-1"></span>**Korak 1.** U sud za mešenje sipati brašno pomešano sa praškom za pecivo, dodati so, jaje, ulje i vino, pa zamesiti testo. Testo dobro izraditi, ukoliko je potrebno dodati još malo brašna, a zatim rastanjiti na debljinu od pola santimetra.
 
 <span id="step-2"></span>**Korak 2.** Manjom čašom ili modlom vaditi pogačice, premazati ih žumancetom razmućenim sa kašičicom vode ili mleka i odozgo posuti susamom ili kimom.
 

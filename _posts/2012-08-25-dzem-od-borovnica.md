@@ -1,6 +1,6 @@
 ---
 id: 4111
-title: DžEM OD BOROVNICA
+title: DŽEM OD BOROVNICA
 date: 2012-08-25T16:25:02+00:00
 author: mila
 layout: post
@@ -23,7 +23,7 @@ ingredients:
   - 1,2 kg šećera
   - 2 čaše vode
 instructions:
-  - šećer preliti vodom (1-2 čaše), staviti na štednjak i skuvati sirup. Borovnice dobro oprati, ocediti i dodati u sirup. Borovnice kuvati na umerenoj temperaturi, uz neprekidno mešanje. Kada se dobije jednolična masa, tada je džem kuvan.
+  - Šećer preliti vodom (1-2 čaše), staviti na štednjak i skuvati sirup. Borovnice dobro oprati, ocediti i dodati u sirup. Borovnice kuvati na umerenoj temperaturi, uz neprekidno mešanje. Kada se dobije jednolična masa, tada je džem kuvan.
   - Gotov vruć džem sipati u zagrejane sterilisane tegle, pa ih staviti u mlaku pećnicu da se na površini stvori korica. Sutradan tegle povezati celofanom.
 image: /wp-content/uploads/2012/08/dzem.od.borovnica.hero.jpg
 og_image: /wp-content/uploads/2012/08/dzem.od.borovnica.og.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šećer preliti vodom (1-2 čaše), staviti na štednjak i skuvati sirup. Borovnice dobro oprati, ocediti i dodati u sirup. Borovnice kuvati na umerenoj temperaturi, uz neprekidno mešanje. Kada se dobije jednolična masa, tada je džem kuvan.
+<span id="step-1"></span>**Korak 1.** Šećer preliti vodom (1-2 čaše), staviti na štednjak i skuvati sirup. Borovnice dobro oprati, ocediti i dodati u sirup. Borovnice kuvati na umerenoj temperaturi, uz neprekidno mešanje. Kada se dobije jednolična masa, tada je džem kuvan.
 
 <span id="step-2"></span>**Korak 2.** Gotov vruć džem sipati u zagrejane sterilisane tegle, pa ih staviti u mlaku pećnicu da se na površini stvori korica. Sutradan tegle povezati celofanom.
 

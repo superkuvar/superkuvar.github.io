@@ -20,7 +20,7 @@ ingredients:
   - brašno
   - ulje
 instructions:
-  - oslić treba da odstoji neko vreme da se odmrzne, pa ako je veći, da se iseče na komade. Svaki komad oslića poprskati limunovim sokom, posoliti i uvaljati u brašno pomešano sa suvim biljnim začinom.
+  - Oslić treba da odstoji neko vreme da se odmrzne, pa ako je veći, da se iseče na komade. Svaki komad oslića poprskati limunovim sokom, posoliti i uvaljati u brašno pomešano sa suvim biljnim začinom.
   - Komade ili cele ribu poređati u pleh podmazan uljem. Preko sipati po malo ulja.
   - Staviti u zagrejanu pećnicu i peći na umerenoj temperaturi oko pola sata, da oslić dobije rumenu boju.
   - Pečene komade oslića izvaditi na tanjir i poslužiti sa kuvanim pirinčem, barenim, pečenim ili pire krompirom ili salatom od krompira.
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oslić treba da odstoji neko vreme da se odmrzne, pa ako je veći, da se iseče na komade. Svaki komad oslića poprskati limunovim sokom, posoliti i uvaljati u brašno pomešano sa suvim biljnim začinom.
+<span id="step-1"></span>**Korak 1.** Oslić treba da odstoji neko vreme da se odmrzne, pa ako je veći, da se iseče na komade. Svaki komad oslića poprskati limunovim sokom, posoliti i uvaljati u brašno pomešano sa suvim biljnim začinom.
 
 ![Korak 1 — oslić iz rerne](/wp-content/uploads/2012/04/oslic.iz.rerne.korak1.jpg)
 

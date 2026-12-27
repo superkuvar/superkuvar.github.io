@@ -23,7 +23,7 @@ ingredients:
   - 2 kašike ruma
   - sok od limuna
 instructions:
-  - Kolač pripremiti ovako: u sudu za mešenje mutiti belanca sa šećerom. Kada su brlanca umućena u čvrst sneg lagano umešati brašno, mlevene orahe, suvo grožđe (prethodno natopljeno rumom) i sok od limuna.
+  - "Kolač pripremiti ovako: u sudu za mešenje mutiti belanca sa šećerom. Kada su brlanca umućena u čvrst sneg lagano umešati brašno, mlevene orahe, suvo grožđe (prethodno natopljeno rumom) i sok od limuna."
   - Testo sipati u dobro podmazan i brašnom posut dugačak uski pleh. Kolač peći oko 30 minuta u pećnici zagrejanoj na 180 stepeni.
 categories:
   - kolači

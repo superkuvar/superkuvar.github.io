@@ -23,7 +23,7 @@ ingredients:
   - kašičica praška za pecivo
 instructions:
   - Penasto umutiti margarin sa dva cela jajeta i jednim žumancetom i tri kašike šećera. U umućeni margarin dodati med i brašno pomešano sa praškom za pecivo, pa zamesiti testo.
-  - Testo razviti oklagijom i kalupom vaditi okrugle kolačiće-gurabije. Gurabije se mogu praviti i rukom na sledeći način: na radnoj površini od komada testa napraviti valjak, pa ga nožem seći na jednake komadiće. Svaki valjati između dlanova da se napravi loptica, pritisnuti da se spljošti kao pogačica i prstom malo udubiti u sredini.
+  - "Testo razviti oklagijom i kalupom vaditi okrugle kolačiće-gurabije. Gurabije se mogu praviti i rukom na sledeći način: na radnoj površini od komada testa napraviti valjak, pa ga nožem seći na jednake komadiće. Svaki valjati između dlanova da se napravi loptica, pritisnuti da se spljošti kao pogačica i prstom malo udubiti u sredini."
   - Gurabije ređati u podmazan pleh i peći u umereno zagrejanoj pećnici, dok ne porumene.
 image: /wp-content/uploads/2012/01/gurabije.sa.medom.hero.jpg
 og_image: /wp-content/uploads/2012/01/gurabije.sa.medom.og.jpg

@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: ČORBA OD GLjIVA SA KNEDLAMA
+title: ČORBA OD GLJIVA SA KNEDLAMA
 date: 2020-01-03
 author: sneki
 layout: post

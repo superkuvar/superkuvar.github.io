@@ -31,7 +31,7 @@ ingredients:
   - 5 kašika vode
   - 3 kašike kakao praha
 instructions:
-  - mleko sipati u šerpu i prokuvati sa 200 grama šećera, pa dodati mleveni keks i kokos. Kuvati oko pet minuta na laganoj vatri, uz stalno mešanje, da ne bi zagorelo. Zatim dodati margarin, još malo kuvati, pa masu izručiti u podmazan pleh.
+  - Mleko sipati u šerpu i prokuvati sa 200 grama šećera, pa dodati mleveni keks i kokos. Kuvati oko pet minuta na laganoj vatri, uz stalno mešanje, da ne bi zagorelo. Zatim dodati margarin, još malo kuvati, pa masu izručiti u podmazan pleh.
   - Pleh sa testom staviti u pećnicu zagrejanu na 180 stepeni i peći oko 30 minuta.
   - Od 150 grama šećera i kakao praha razmućenog u 5 kašika vode skuvati glazuru, dok ne počne da se zgušnjava.
   - Vrelom glazurom preliti kolač i kada se ohladi iseći na štanglice ili šnite.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** mleko sipati u šerpu i prokuvati sa 200 grama šećera, pa dodati mleveni keks i kokos. Kuvati oko pet minuta na laganoj vatri, uz stalno mešanje, da ne bi zagorelo. Zatim dodati margarin, još malo kuvati, pa masu izručiti u podmazan pleh.
+<span id="step-1"></span>**Korak 1.** Mleko sipati u šerpu i prokuvati sa 200 grama šećera, pa dodati mleveni keks i kokos. Kuvati oko pet minuta na laganoj vatri, uz stalno mešanje, da ne bi zagorelo. Zatim dodati margarin, još malo kuvati, pa masu izručiti u podmazan pleh.
 
 <span id="step-2"></span>**Korak 2.** Pleh sa testom staviti u pećnicu zagrejanu na 180 stepeni i peći oko 30 minuta.
 

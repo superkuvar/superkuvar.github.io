@@ -30,7 +30,7 @@ ingredients:
   - ulje
   - čaša kisele pavlake (po želji)
 instructions:
-  - sitno iseckati crni luk i propržiti na ulju, a zatim dodati pirinač i sojine ljuspice natopljene šoljicom supe.
+  - Sitno iseckati crni luk i propržiti na ulju, a zatim dodati pirinač i sojine ljuspice natopljene šoljicom supe.
   - U prohlađenu masu umešati jaje, so, suvi biljni začin, biber i origano, pa puniti očišćene paprike i zatvarati ih kolutovima paradajza ili krompira.
   - U šerpi na malo ulja propržiti brašno, umešati šećer, paradajz pire i ostatak supe, pustiti da provri, pa odozgo poređati punjene paprike.
   - Sud sa paprikama poklopiti i krčkati na tihoj vatri, dok supa skoro ne uvri. Po želji, gotove paprike mogu se preliti kiselom pavlakom i zapeći.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sitno iseckati crni luk i propržiti na ulju, a zatim dodati pirinač i sojine ljuspice natopljene šoljicom supe.
+<span id="step-1"></span>**Korak 1.** Sitno iseckati crni luk i propržiti na ulju, a zatim dodati pirinač i sojine ljuspice natopljene šoljicom supe.
 
 ![Korak 1 — paprike punjene sojom](/wp-content/uploads/2011/05/paprike.punjene.sojom.korak1.jpg)
 

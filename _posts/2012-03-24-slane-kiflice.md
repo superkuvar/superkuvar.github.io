@@ -26,7 +26,7 @@ ingredients:
   - kašičica šećera
   - susam
 instructions:
-  - razmutiti izmrvljeni kvasac u mlakom mleku, kome je dodata kašičica šećera i ostaviti na toplom da naraste. U sud za mešenje staviti jedno celo jaje i jedno belance, so, ulje i brašno, sipati nadošli kvasac i varjačom izmešati.
+  - Razmutiti izmrvljeni kvasac u mlakom mleku, kome je dodata kašičica šećera i ostaviti na toplom da naraste. U sud za mešenje staviti jedno celo jaje i jedno belance, so, ulje i brašno, sipati nadošli kvasac i varjačom izmešati.
   - Testo izručiti na radnu površinu posutu brašnom i dobro izraditi rukama, uz povremeno dodavanje brašna. Testo je gotovo kada se ne lepi za radnu površinu ili ruke.
   - Od testa formirati 6 loptica-jufki, prekriti ih salvetom i ostaviti da narastu. Nakon toga, svaku rastanjiti oklagijom u vidu kruga, iseći nožem na osam delova, da se dobije osam trouglova.
   - Na svaki trougao kašičicom staviti po malo sira u koji je umešano jedno jaje i uvijati kiflice. Svaku kiflicu premazati žumancetom i posuti susamom.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** razmutiti izmrvljeni kvasac u mlakom mleku, kome je dodata kašičica šećera i ostaviti na toplom da naraste. U sud za mešenje staviti jedno celo jaje i jedno belance, so, ulje i brašno, sipati nadošli kvasac i varjačom izmešati.
+<span id="step-1"></span>**Korak 1.** Razmutiti izmrvljeni kvasac u mlakom mleku, kome je dodata kašičica šećera i ostaviti na toplom da naraste. U sud za mešenje staviti jedno celo jaje i jedno belance, so, ulje i brašno, sipati nadošli kvasac i varjačom izmešati.
 
 <span id="step-2"></span>**Korak 2.** Testo izručiti na radnu površinu posutu brašnom i dobro izraditi rukama, uz povremeno dodavanje brašna. Testo je gotovo kada se ne lepi za radnu površinu ili ruke.
 

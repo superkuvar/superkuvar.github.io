@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: JAGNjEĆA ČORBA
+title: JAGNJEĆA ČORBA
 date: 2020-01-03
 author: sneki
 layout: post

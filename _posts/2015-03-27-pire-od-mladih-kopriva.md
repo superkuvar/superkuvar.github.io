@@ -22,7 +22,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - koprive očistiti, dobro oprati i preliti ključalom vodom, a zatim ocediti. Kada se koprive ohlade sitno ih iseckati.
+  - Koprive očistiti, dobro oprati i preliti ključalom vodom, a zatim ocediti. Kada se koprive ohlade sitno ih iseckati.
   - Na ulju propržiti brašno i sitno iseckan beli luk, ali paziti da ostane svetlo. U proprženo brašno dodati isečene koprive i naliti ih vodom. Treba voditi računa da se ne sipa mnogo vode, da pire ne bude redak. Posoliti i pobiberiti. Pire kuvati na umerenoj vatri, uz povremeno mešanje, dok se ne zgusne (oko 10-15 minuta).
 image: /wp-content/uploads/2015/03/pire.od.mladih.kopriva.hero.jpg
 og_image: /wp-content/uploads/2015/03/pire.od.mladih.kopriva.og.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** koprive očistiti, dobro oprati i preliti ključalom vodom, a zatim ocediti. Kada se koprive ohlade sitno ih iseckati.
+<span id="step-1"></span>**Korak 1.** Koprive očistiti, dobro oprati i preliti ključalom vodom, a zatim ocediti. Kada se koprive ohlade sitno ih iseckati.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti brašno i sitno iseckan beli luk, ali paziti da ostane svetlo. U proprženo brašno dodati isečene koprive i naliti ih vodom. Treba voditi računa da se ne sipa mnogo vode, da pire ne bude redak. Posoliti i pobiberiti. Pire kuvati na umerenoj vatri, uz povremeno mešanje, dok se ne zgusne (oko 10-15 minuta).
 

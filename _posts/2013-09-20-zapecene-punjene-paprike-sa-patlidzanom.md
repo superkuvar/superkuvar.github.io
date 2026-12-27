@@ -1,6 +1,6 @@
 ---
 id: 6118
-title: ZAPEČENE PUNjENE PAPRIKE SA PATLIDžANOM
+title: ZAPEČENE PUNJENE PAPRIKE SA PATLIDŽANOM
 date: 2013-09-20T06:36:47+00:00
 author: mila
 layout: post
@@ -32,7 +32,7 @@ ingredients:
   - 1 krompir
   - ulje
 instructions:
-  - plavi patlidžan oprati, oljuštiti, isitniti na kockice, posoliti i ostaviti da odstoji 20 minuta. Zatim patlidžan ocediti od vode koju je pustio.
+  - Plavi patlidžan oprati, oljuštiti, isitniti na kockice, posoliti i ostaviti da odstoji 20 minuta. Zatim patlidžan ocediti od vode koju je pustio.
   - Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati oceđen patlidžan i dinstati dok patlidžan ne omekša. Dodati iseckani beli luk, so, biber, bosiljak i prethodno obaren pirinač. Promešati i ovom smesom puniti paprike. Svaku zatvoriti tankim kolutom krompira.
   - Napunjene paprike poređati u podmazanu dublju posudu za pečenje, nasuti dve-tri šoljice vode i preliti ih mešavinom brašna i crvene sitne paprike razmućenim u malo vode. Paprike peći 40 minuta na umerenoj temperaturi.
 image: /wp-content/uploads/2013/09/zapecene.punjene.paprike.sa.patlidzanom.hero.jpg
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, isitniti na kockice, posoliti i ostaviti da odstoji 20 minuta. Zatim patlidžan ocediti od vode koju je pustio.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, isitniti na kockice, posoliti i ostaviti da odstoji 20 minuta. Zatim patlidžan ocediti od vode koju je pustio.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati oceđen patlidžan i dinstati dok patlidžan ne omekša. Dodati iseckani beli luk, so, biber, bosiljak i prethodno obaren pirinač. Promešati i ovom smesom puniti paprike. Svaku zatvoriti tankim kolutom krompira.
 

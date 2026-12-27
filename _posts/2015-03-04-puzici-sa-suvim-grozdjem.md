@@ -14,7 +14,7 @@ description: >-
 prep_time: PT1H30M
 cook_time: PT20M
 total_time: PT1H50M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 470 kalorija po porciji
 ingredients:
   - pšenično brašno (1/2 kg)
@@ -26,7 +26,7 @@ ingredients:
   - na vrh noža soli
   - suvo grožđe (150 g)
 instructions:
-  - u malo toplog mleka u koje je dodata kašičica šećera i malo brašna staviti izmrvljen kvasac i ostaviti dvadesetak minuta da nadođe.
+  - U malo toplog mleka u koje je dodata kašičica šećera i malo brašna staviti izmrvljen kvasac i ostaviti dvadesetak minuta da nadođe.
   - U posudu za mešenje sipati brašno, napraviti udubljenje u sredini i u njega dodati šećer (50 grama), jaje, nadošli kvasac, razmekšali margarin (80 grama) i so. Uz dodavanje mleka zemesiti mekše testo. Prekriti sud salvetom i ostaviti da testo nadođe (oko 40 minuta).
   - Na radnoj površini posutoj brašnom rastanjiti testo u obliku kvadrata, premazati ga ostatkom margarina prethodno rastopljenog, pa odozgo posuti opranim i oceđenim suvim grožđem. Testo uviti kao rolat i iseći nožem na parčiće debljine oko tri santimetra.
   - Pužiće ređati u podmazan pleh ili tepsiju, okrenute sečenom stranom prema dnu pleha. Odozgo ih posuti šećerom (50 grama). Ostaviti da pužići narastu još desetak minuta, dok se greje pećnica.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u malo toplog mleka u koje je dodata kašičica šećera i malo brašna staviti izmrvljen kvasac i ostaviti dvadesetak minuta da nadođe.
+<span id="step-1"></span>**Korak 1.** U malo toplog mleka u koje je dodata kašičica šećera i malo brašna staviti izmrvljen kvasac i ostaviti dvadesetak minuta da nadođe.
 
 <span id="step-2"></span>**Korak 2.** U posudu za mešenje sipati brašno, napraviti udubljenje u sredini i u njega dodati šećer (50 grama), jaje, nadošli kvasac, razmekšali margarin (80 grama) i so. Uz dodavanje mleka zemesiti mekše testo. Prekriti sud salvetom i ostaviti da testo nadođe (oko 40 minuta).
 

@@ -24,7 +24,7 @@ ingredients:
   - kajmak (150 g)
   - 2 dl kisele pavlake ili milerama
 instructions:
-  - krompir oprati i neoljušten skuvati u posoljenoj vodi.
+  - Krompir oprati i neoljušten skuvati u posoljenoj vodi.
   - Kuvani krompir ocediti od vode, a kada se malo ohladi oljuštiti ga i iseći na kolutove.
   - Tvrdo kuvana jaja oljuštiti i iseći na kolutove.
   - Crni luk očistiti, iseći na listiće i propržiti na ulju, da postane staklast.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati i neoljušten skuvati u posoljenoj vodi.
+<span id="step-1"></span>**Korak 1.** Krompir oprati i neoljušten skuvati u posoljenoj vodi.
 
 ![Korak 1 — zapečeni krompir sa jajima](/wp-content/uploads/2011/03/zapeceni.krompir.sa.jajima.korak1.jpg)
 

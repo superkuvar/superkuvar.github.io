@@ -15,7 +15,7 @@ description: >-
 prep_time: PT1H30M
 cook_time: PT40M
 total_time: PT2H10M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 370 kalorija po porciji
 ingredients:
   - oko 900 grama brašna
@@ -33,12 +33,12 @@ ingredients:
   - 1 kesica vanilin šećera
   - 60 g margarina
 instructions:
-  - kvasac izmrviti, rastvoriti u malo mlakog mleka, dodati kašičicu šećera i ostaviti da nadođe. Brašno staviti u sud za mešenje, napraviti udubljenje i u njega sipati rastopljeni margarin, jaja, šećer, so, mleko i nadošli kvasac. Umesiti mekano testo i tući ga varjačom, dok se na njemu ne pojave mehurići. Umešeno testo prekriti salvetom i ostaviti na toplom oko 50 minuta, da nadođe.
+  - Kvasac izmrviti, rastvoriti u malo mlakog mleka, dodati kašičicu šećera i ostaviti da nadođe. Brašno staviti u sud za mešenje, napraviti udubljenje i u njega sipati rastopljeni margarin, jaja, šećer, so, mleko i nadošli kvasac. Umesiti mekano testo i tući ga varjačom, dok se na njemu ne pojave mehurići. Umešeno testo prekriti salvetom i ostaviti na toplom oko 50 minuta, da nadođe.
   - Na pobrašnjenu radnu površinu izručiti testo i podeliti ga na tri dela. Svaki deo razviti oklagijom na debljinu od jednog santimetra. Na razvijenu koru naneti ohlađeni fil po celoj površini, pa urolovati. Na isti način oblikovati još dve štrudle.
   - Rolne štrudle poređati u podmazan pleh, svaku premazati mlekom, istopljenim margarinom ili umućenim žumancetom i ostaviti da narastu još dvadesetak minuta.
-  - trudlu peći oko 40 minuta u pećnici zagrejanoj na 220 stepeni, dok ne dobije rumenu boju.
+  - Štrudlu peći oko 40 minuta u pećnici zagrejanoj na 220 stepeni, dok ne dobije rumenu boju.
   - Pečenu štrudlu prekriti platnenom salvetom, ostaviti da se ohladi a zatim iseći na parčiće. Parčići štrudle se mogu uvaljati u šećer u prahu zamirisan vanilin šećerom.
-  - mleveni mak pomešati sa šećerom i vanilom, preliti vrelim mlekom i prokuvati nekoliko minuta. Skloniti sa vatre, pa dodati kašiku margarina, rendanu koru od limuna, rum i sve dobro izmešati.
+  - Mleveni mak pomešati sa šećerom i vanilom, preliti vrelim mlekom i prokuvati nekoliko minuta. Skloniti sa vatre, pa dodati kašiku margarina, rendanu koru od limuna, rum i sve dobro izmešati.
 image: /wp-content/uploads/2012/04/strudla.sa.makom.hero.jpg
 og_image: /wp-content/uploads/2012/04/strudla.sa.makom.og.jpg
 card_image: /wp-content/uploads/2012/04/strudla.sa.makom.kartica.jpg
@@ -55,16 +55,16 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kvasac izmrviti, rastvoriti u malo mlakog mleka, dodati kašičicu šećera i ostaviti da nadođe. Brašno staviti u sud za mešenje, napraviti udubljenje i u njega sipati rastopljeni margarin, jaja, šećer, so, mleko i nadošli kvasac. Umesiti mekano testo i tući ga varjačom, dok se na njemu ne pojave mehurići. Umešeno testo prekriti salvetom i ostaviti na toplom oko 50 minuta, da nadođe.
+<span id="step-1"></span>**Korak 1.** Kvasac izmrviti, rastvoriti u malo mlakog mleka, dodati kašičicu šećera i ostaviti da nadođe. Brašno staviti u sud za mešenje, napraviti udubljenje i u njega sipati rastopljeni margarin, jaja, šećer, so, mleko i nadošli kvasac. Umesiti mekano testo i tući ga varjačom, dok se na njemu ne pojave mehurići. Umešeno testo prekriti salvetom i ostaviti na toplom oko 50 minuta, da nadođe.
 
 <span id="step-2"></span>**Korak 2.** Na pobrašnjenu radnu površinu izručiti testo i podeliti ga na tri dela. Svaki deo razviti oklagijom na debljinu od jednog santimetra. Na razvijenu koru naneti ohlađeni fil po celoj površini, pa urolovati. Na isti način oblikovati još dve štrudle.
 
 <span id="step-3"></span>**Korak 3.** Rolne štrudle poređati u podmazan pleh, svaku premazati mlekom, istopljenim margarinom ili umućenim žumancetom i ostaviti da narastu još dvadesetak minuta.
 
-<span id="step-4"></span>**Korak 4.** trudlu peći oko 40 minuta u pećnici zagrejanoj na 220 stepeni, dok ne dobije rumenu boju.
+<span id="step-4"></span>**Korak 4.** Štrudlu peći oko 40 minuta u pećnici zagrejanoj na 220 stepeni, dok ne dobije rumenu boju.
 
 <span id="step-5"></span>**Korak 5.** Pečenu štrudlu prekriti platnenom salvetom, ostaviti da se ohladi a zatim iseći na parčiće. Parčići štrudle se mogu uvaljati u šećer u prahu zamirisan vanilin šećerom.
 
-<span id="step-6"></span>**Korak 6.** mleveni mak pomešati sa šećerom i vanilom, preliti vrelim mlekom i prokuvati nekoliko minuta. Skloniti sa vatre, pa dodati kašiku margarina, rendanu koru od limuna, rum i sve dobro izmešati.
+<span id="step-6"></span>**Korak 6.** Mleveni mak pomešati sa šećerom i vanilom, preliti vrelim mlekom i prokuvati nekoliko minuta. Skloniti sa vatre, pa dodati kašiku margarina, rendanu koru od limuna, rum i sve dobro izmešati.
 
 Štrudla sa makom lepo ide uz kafu ili čaj, a tri rolne dovoljne su za porodično posluženje ili goste.

@@ -22,7 +22,7 @@ ingredients:
   - 1 litar zejtina
   - so
 instructions:
-  - u veću šerpu sipati šest litara vode, dodati četiri kašike soli, šolju sirćeta (ili pola šoljice esencije) i staviti na štednjak da provri.
+  - U veću šerpu sipati šest litara vode, dodati četiri kašike soli, šolju sirćeta (ili pola šoljice esencije) i staviti na štednjak da provri.
   - Paprike oprati, očistiti od semena i stavljati u provrelu vodu. Bariti ih nekoliko minuta, a zatim vaditi rešetkastom kašikom i ostaviti da se ocede. Kad se paprike prohlade, samleti ih na mašini za mlevenje mesa.
   - U veću šerpu sipati litar zejtina, dobro ga zagrejati, sipati mlevene paprike i dobro upržiti.
   - Vruć ajvar sipati u zagrejane tegle i staviti u umereno zagrejanu pećnicu, da se na površini uhvati korica.
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u veću šerpu sipati šest litara vode, dodati četiri kašike soli, šolju sirćeta (ili pola šoljice esencije) i staviti na štednjak da provri.
+<span id="step-1"></span>**Korak 1.** U veću šerpu sipati šest litara vode, dodati četiri kašike soli, šolju sirćeta (ili pola šoljice esencije) i staviti na štednjak da provri.
 
 <span id="step-2"></span>**Korak 2.** Paprike oprati, očistiti od semena i stavljati u provrelu vodu. Bariti ih nekoliko minuta, a zatim vaditi rešetkastom kašikom i ostaviti da se ocede. Kad se paprike prohlade, samleti ih na mašini za mlevenje mesa.
 

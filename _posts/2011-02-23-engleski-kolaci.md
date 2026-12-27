@@ -33,7 +33,7 @@ ingredients:
   - 2 žumanca
   - 50 g oštrog brašna
 instructions:
-  - umutiti maslac sa šećerom, dodati jaje, žumance, koru od limuna i brašno pomešano sa praškom za pecivo.
+  - Umutiti maslac sa šećerom, dodati jaje, žumance, koru od limuna i brašno pomešano sa praškom za pecivo.
   - Dobro izmešati varjačom, pa malo izmesiti rukom.
   - Testo staviti u podmazan pleh i rastanjiti ga.
   - "**Fil**: izmešati mlevene orahe, šećer, vanilin šećer, prethodno oprano suvo grožđe i mleko, pa premazati testo."
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti maslac sa šećerom, dodati jaje, žumance, koru od limuna i brašno pomešano sa praškom za pecivo.
+<span id="step-1"></span>**Korak 1.** Umutiti maslac sa šećerom, dodati jaje, žumance, koru od limuna i brašno pomešano sa praškom za pecivo.
 
 <span id="step-2"></span>**Korak 2.** Dobro izmešati varjačom, pa malo izmesiti rukom.
 

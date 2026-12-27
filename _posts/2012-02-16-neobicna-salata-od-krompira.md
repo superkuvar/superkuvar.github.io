@@ -23,7 +23,7 @@ ingredients:
   - biber
   - majonez
 instructions:
-  - krompir oprati i neoljušten skuvati. Ocediti ga od vode i oljuštiti. Kada se krompir prohladi iseći ga na kolutove.
+  - Krompir oprati i neoljušten skuvati. Ocediti ga od vode i oljuštiti. Kada se krompir prohladi iseći ga na kolutove.
   - Jabuke oprati, oljuštiti, iseći na kocke i pomešati sa krompirom. Posoliti prema ukusu, pobiberiti i preliti  obilno majonezom.
 image: /wp-content/uploads/2012/02/neobicna.salata.od.krompira.hero.jpg
 og_image: /wp-content/uploads/2012/02/neobicna.salata.od.krompira.og.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati i neoljušten skuvati. Ocediti ga od vode i oljuštiti. Kada se krompir prohladi iseći ga na kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir oprati i neoljušten skuvati. Ocediti ga od vode i oljuštiti. Kada se krompir prohladi iseći ga na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Jabuke oprati, oljuštiti, iseći na kocke i pomešati sa krompirom. Posoliti prema ukusu, pobiberiti i preliti  obilno majonezom.
 

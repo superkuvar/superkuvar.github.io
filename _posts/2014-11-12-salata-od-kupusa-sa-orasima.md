@@ -26,7 +26,7 @@ ingredients:
   - jabukovo sirće
   - ulje
 instructions:
-  - kupus očistiti, oprati i sitno narendati na trenici. Narendan kupus posoliti, malo izgnječiti rukom i ostaviti da odstoji oko pola sata. Nakon toga dobro ga ocediti od vode koju je pustio.
+  - Kupus očistiti, oprati i sitno narendati na trenici. Narendan kupus posoliti, malo izgnječiti rukom i ostaviti da odstoji oko pola sata. Nakon toga dobro ga ocediti od vode koju je pustio.
   - Oceđen kupus staviti u činiju, dodati malo bibera, sirće u kom je rastvoren šećer i preliti uljem. Izmešati, a zatim dodati seckane orahe i mileram i još jednom dobro izmešati. Pripremljenu salatu staviti u frižider da se ohladi, a zatim služiti.
 image: /wp-content/uploads/2014/11/salata.od.kupusa.sa.orasima.hero.jpg
 og_image: /wp-content/uploads/2014/11/salata.od.kupusa.sa.orasima.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti, oprati i sitno narendati na trenici. Narendan kupus posoliti, malo izgnječiti rukom i ostaviti da odstoji oko pola sata. Nakon toga dobro ga ocediti od vode koju je pustio.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti, oprati i sitno narendati na trenici. Narendan kupus posoliti, malo izgnječiti rukom i ostaviti da odstoji oko pola sata. Nakon toga dobro ga ocediti od vode koju je pustio.
 
 <span id="step-2"></span>**Korak 2.** Oceđen kupus staviti u činiju, dodati malo bibera, sirće u kom je rastvoren šećer i preliti uljem. Izmešati, a zatim dodati seckane orahe i mileram i još jednom dobro izmešati. Pripremljenu salatu staviti u frižider da se ohladi, a zatim služiti.
 

@@ -14,7 +14,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT45M
 total_time: PT1H15M
-servings: 10 porcije
+servings: 10 porcija
 nutrition: oko 70 kalorija po porciji
 ingredients:
   - 5 kilograma dugačkih paprika
@@ -23,7 +23,7 @@ ingredients:
   - jedna kašika šećera
   - koren rena
 instructions:
-  - paprike oprati, posušiti, poređati u pleh i peći u prethodno zagrejanoj pećnici, na roštilju ili ploči štednjaka. U međuvremenu, postepeno zagrevati pripremljene tegle, a vinsko sirće prokuvati sa šećerom i solju.
+  - Paprike oprati, posušiti, poređati u pleh i peći u prethodno zagrejanoj pećnici, na roštilju ili ploči štednjaka. U međuvremenu, postepeno zagrevati pripremljene tegle, a vinsko sirće prokuvati sa šećerom i solju.
   - Pečene i još tople paprike ređati u tople tegle, pritisnuti korenom rena, pa ih preliti vrućim sirćetom, zatvoriti hermetički, prekriti čaršavom ili ćebetom i ostaviti da se ohlade. Tegle odložiti u ostavu, na hladno mesto.
   - Pre služenja paprike treba oljuštiti, preliti uljem i posuti seckanim belim lukom.
 image: /wp-content/uploads/2011/12/pecene.paprike.za.zimu.hero.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, posušiti, poređati u pleh i peći u prethodno zagrejanoj pećnici, na roštilju ili ploči štednjaka. U međuvremenu, postepeno zagrevati pripremljene tegle, a vinsko sirće prokuvati sa šećerom i solju.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, posušiti, poređati u pleh i peći u prethodno zagrejanoj pećnici, na roštilju ili ploči štednjaka. U međuvremenu, postepeno zagrevati pripremljene tegle, a vinsko sirće prokuvati sa šećerom i solju.
 
 <span id="step-2"></span>**Korak 2.** Pečene i još tople paprike ređati u tople tegle, pritisnuti korenom rena, pa ih preliti vrućim sirćetom, zatvoriti hermetički, prekriti čaršavom ili ćebetom i ostaviti da se ohlade. Tegle odložiti u ostavu, na hladno mesto.
 

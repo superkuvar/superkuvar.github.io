@@ -19,7 +19,7 @@ ingredients:
   - 1 pomorandža
   - 50 grama suvog grožđa (po želji)
 instructions:
-  - jabuke oprati, oljuštiti, izrendati, pa ocediti rukama. U sok koji su pustile sipati šećer, staviti na štednjak i ušpinovati, a zatim dodati izrendane jabuke. Kuvati na umerenoj vatri, uz stalno mešanje, da masa ne zagori. Kada jabuke dobiju staklast izgled i zgusnu se, dodati sok od pomorandže. Kuvati još dva-tri minuta, a zatim skloniti sa vatre. Po želji, u jabuke se može dodati malo suvog grožđa.
+  - Jabuke oprati, oljuštiti, izrendati, pa ocediti rukama. U sok koji su pustile sipati šećer, staviti na štednjak i ušpinovati, a zatim dodati izrendane jabuke. Kuvati na umerenoj vatri, uz stalno mešanje, da masa ne zagori. Kada jabuke dobiju staklast izgled i zgusnu se, dodati sok od pomorandže. Kuvati još dva-tri minuta, a zatim skloniti sa vatre. Po želji, u jabuke se može dodati malo suvog grožđa.
   - Od prohlađene mase vlažnim rukama praviti kuglice. Svaku kuglicu uvaljati u kristal šećer i staviti u papirnu korpicu.
 image: /wp-content/uploads/2012/01/kuglice.od.jabuka.hero.jpg
 og_image: /wp-content/uploads/2012/01/kuglice.od.jabuka.og.jpg
@@ -33,7 +33,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jabuke oprati, oljuštiti, izrendati, pa ocediti rukama. U sok koji su pustile sipati šećer, staviti na štednjak i ušpinovati, a zatim dodati izrendane jabuke. Kuvati na umerenoj vatri, uz stalno mešanje, da masa ne zagori. Kada jabuke dobiju staklast izgled i zgusnu se, dodati sok od pomorandže. Kuvati još dva-tri minuta, a zatim skloniti sa vatre. Po želji, u jabuke se može dodati malo suvog grožđa.
+<span id="step-1"></span>**Korak 1.** Jabuke oprati, oljuštiti, izrendati, pa ocediti rukama. U sok koji su pustile sipati šećer, staviti na štednjak i ušpinovati, a zatim dodati izrendane jabuke. Kuvati na umerenoj vatri, uz stalno mešanje, da masa ne zagori. Kada jabuke dobiju staklast izgled i zgusnu se, dodati sok od pomorandže. Kuvati još dva-tri minuta, a zatim skloniti sa vatre. Po želji, u jabuke se može dodati malo suvog grožđa.
 
 <span id="step-2"></span>**Korak 2.** Od prohlađene mase vlažnim rukama praviti kuglice. Svaku kuglicu uvaljati u kristal šećer i staviti u papirnu korpicu.
 

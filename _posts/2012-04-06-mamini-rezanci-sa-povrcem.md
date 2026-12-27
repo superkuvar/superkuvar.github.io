@@ -29,7 +29,7 @@ ingredients:
   - bosiljak
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na malo prethodno zagrejanog ulja. šargarepu oprati, očistiti i izrendati. U propržen luk dodati šargarepu i još malo pržiti.
+  - Crni luk očistiti, sitno iseckati i propržiti na malo prethodno zagrejanog ulja. šargarepu oprati, očistiti i izrendati. U propržen luk dodati šargarepu i još malo pržiti.
   - Pečene paprike iseći na rezance i dodati ih u luk i šargarepu. Nastaviti sa prženjem, na umerenoj temperaturi. U proprženo povrće dodati so, biber, malo suvog bosiljka i kečap.
   - Rezance, ili neku drugu testeninu po izboru, skuvati prema uputstvu na ambalaži, ocediti i pomešati sa prethodno izdinstanim povrćem.
 image: /wp-content/uploads/2012/04/mamini.rezanci.sa.povrcem.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na malo prethodno zagrejanog ulja. šargarepu oprati, očistiti i izrendati. U propržen luk dodati šargarepu i još malo pržiti.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na malo prethodno zagrejanog ulja. šargarepu oprati, očistiti i izrendati. U propržen luk dodati šargarepu i još malo pržiti.
 
 <span id="step-2"></span>**Korak 2.** Pečene paprike iseći na rezance i dodati ih u luk i šargarepu. Nastaviti sa prženjem, na umerenoj temperaturi. U proprženo povrće dodati so, biber, malo suvog bosiljka i kečap.
 

@@ -25,7 +25,7 @@ ingredients:
   - 1 kesica vanilin šećera
   - so
 instructions:
-  - bundevu oljuštiti, oprati i skuvati u malo vode, a zatim ocediti. Kada se bundeva ohladi ispasirati je.
+  - Bundevu oljuštiti, oprati i skuvati u malo vode, a zatim ocediti. Kada se bundeva ohladi ispasirati je.
   - Pirinač oprati i staviti u tri šolje ključale malo posoljene vode. Kuvati na tihoj vatri 15 minuta, a zatim ocediti.
   - U provrelo mleko dodati šećer, vanilin šećer i oceđen pirinač i kuvati još desetak minuta. Na kraju u pirinač dodati cimet, po ukusu.
   - U prohlađen sutlijaš dodati ispasiranu bundevu, izmešati i sipati u činijice. Staviti u frižider da se ohladi. Pred serviranje desert posuti sa malo cimeta.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu oljuštiti, oprati i skuvati u malo vode, a zatim ocediti. Kada se bundeva ohladi ispasirati je.
+<span id="step-1"></span>**Korak 1.** Bundevu oljuštiti, oprati i skuvati u malo vode, a zatim ocediti. Kada se bundeva ohladi ispasirati je.
 
 <span id="step-2"></span>**Korak 2.** Pirinač oprati i staviti u tri šolje ključale malo posoljene vode. Kuvati na tihoj vatri 15 minuta, a zatim ocediti.
 

@@ -32,7 +32,7 @@ ingredients:
   - 3 kašike kisele pavlake
   - 2 dl kisele pavlake (za premazivanje)
 instructions:
-  - brašno propržiti na margarinu ili ulju, ali voditi računa da ne potamni. U proprženo brašno uliti mleko i kuvati na tihoj vatri, uz neprestano mešanje, dok se ne zgusne.
+  - Brašno propržiti na margarinu ili ulju, ali voditi računa da ne potamni. U proprženo brašno uliti mleko i kuvati na tihoj vatri, uz neprestano mešanje, dok se ne zgusne.
   - U prohlađenu masu dodati žumanca, jedno po jedno, a zatim i sneg od belanaca. Lagano izmešati i sipati u pleh obložen aluminijumskom folijom premazanom uljem. Peći na 180 stepeni dvadesetak minuta. Pečeno testo izručiti na vlažnu platnenu salvetu i uviti ga u rolat.
   - Dok se testo hladi, pripremiti nadev. Na ulju propržiti sitno seckan crni luk. Pečurke oprati, isitniti na listiće i dodati u proprženi luk. Dinstati na umerenoj temperaturi, bez dodavanja vode.
   - Kada uvri sav sok koji su pečurke pustile, skloniti sa vatre, posoliti, dodati biber, malo origana i umešati tri kašike kisele pavlake. Ovim filom premazati ohlađenu koru i uviti je u rolat.
@@ -53,7 +53,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** brašno propržiti na margarinu ili ulju, ali voditi računa da ne potamni. U proprženo brašno uliti mleko i kuvati na tihoj vatri, uz neprestano mešanje, dok se ne zgusne.
+<span id="step-1"></span>**Korak 1.** Brašno propržiti na margarinu ili ulju, ali voditi računa da ne potamni. U proprženo brašno uliti mleko i kuvati na tihoj vatri, uz neprestano mešanje, dok se ne zgusne.
 
 <span id="step-2"></span>**Korak 2.** U prohlađenu masu dodati žumanca, jedno po jedno, a zatim i sneg od belanaca. Lagano izmešati i sipati u pleh obložen aluminijumskom folijom premazanom uljem. Peći na 180 stepeni dvadesetak minuta. Pečeno testo izručiti na vlažnu platnenu salvetu i uviti ga u rolat.
 

@@ -1,6 +1,6 @@
 ---
 id: 4285
-title: KNEDLE SA ŠLjIVAMA
+title: KNEDLE SA ŠLJIVAMA
 date: 2012-09-15T14:03:52+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - šećer
   - cimet
 instructions:
-  - krompir, najbolje beli, oprati, skuvati, a kada se malo prohladi oljuštiti i ispasirati.
+  - Krompir, najbolje beli, oprati, skuvati, a kada se malo prohladi oljuštiti i ispasirati.
   - U posudu za mešenje staviti ispasiran krompir, so, jaja, margarin i brašna koliko je potrebno da se zamesi testo. Testo ne sme da bude previše mekano i da se lepi, ali ni previše čvrsto, već da se lako odvaja od posude u kojoj se mesi.
   - Umešeno testo podeliti na tri dela. Svaki deo testa oklagijom razvući na debljinu od pola santimetra, iseći na kvadrate, na svaki staviti šljivu očišćenu od koštice i oblikovati lopticu, tako da šljiva bude umotana u testo. Knedle ređati na brašnom posutu radnu površinu.
   - Kada sve knedle budu pripremljene, spuštati ih u posudu sa ključalom vodom i kuvati. Kada isplivaju na površinu, proveriti da li su kuvane (izvaditi jednu knedlu, preseći je nožem i tako proveriti da li je dobro skuvana).
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir, najbolje beli, oprati, skuvati, a kada se malo prohladi oljuštiti i ispasirati.
+<span id="step-1"></span>**Korak 1.** Krompir, najbolje beli, oprati, skuvati, a kada se malo prohladi oljuštiti i ispasirati.
 
 <span id="step-2"></span>**Korak 2.** U posudu za mešenje staviti ispasiran krompir, so, jaja, margarin i brašna koliko je potrebno da se zamesi testo. Testo ne sme da bude previše mekano i da se lepi, ali ni previše čvrsto, već da se lako odvaja od posude u kojoj se mesi.
 

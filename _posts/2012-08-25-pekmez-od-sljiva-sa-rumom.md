@@ -1,6 +1,6 @@
 ---
 id: 4098
-title: PEKMEZ OD ŠLjIVA SA RUMOM
+title: PEKMEZ OD ŠLJIVA SA RUMOM
 date: 2012-08-25T15:03:52+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - 1 šoljica ruma
   - 1 šoljica sirćeta
 instructions:
-  - zrele šljive, najbolje "stenlejke", oprati, skloniti peteljke i koštice i samleti na mašini za mlevenje mesa ili ih iseckati.
+  - Zrele šljive, najbolje "stenlejke", oprati, skloniti peteljke i koštice i samleti na mašini za mlevenje mesa ili ih iseckati.
   - Isitnjene šljive sipati u širi emajlirani sud i kuvati na srednjoj vatri, uz mešanje, dvadesetak minuta. Nakon toga u šljive dodati šećer, vanilu, sirće i cimet. Nastaviti sa kuvanjem, uz neprekidno mešanje drvenom kašikom, dok pekmez ne postane dovoljno gust. Pri kraju kuvanja sipati rum. Znaćemo da je pekmez dovoljno kuvan kada ostane vidljiv trag posle povlačenja varjačom po dnu šerpe.
   - Ukuvan pekmez sipati u čiste tople tegle, staviti ih u toplu rernu da se uhvati korica, koja je dobar izolator od vazduha. Kada se ohlade povezati ih celofanom ili hermetički zatvoriti.
 image: /wp-content/uploads/2012/08/pekmez.od.sljiva.sa.rumom.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** zrele šljive, najbolje "stenlejke", oprati, skloniti peteljke i koštice i samleti na mašini za mlevenje mesa ili ih iseckati.
+<span id="step-1"></span>**Korak 1.** Zrele šljive, najbolje "stenlejke", oprati, skloniti peteljke i koštice i samleti na mašini za mlevenje mesa ili ih iseckati.
 
 <span id="step-2"></span>**Korak 2.** Isitnjene šljive sipati u širi emajlirani sud i kuvati na srednjoj vatri, uz mešanje, dvadesetak minuta. Nakon toga u šljive dodati šećer, vanilu, sirće i cimet. Nastaviti sa kuvanjem, uz neprekidno mešanje drvenom kašikom, dok pekmez ne postane dovoljno gust. Pri kraju kuvanja sipati rum. Znaćemo da je pekmez dovoljno kuvan kada ostane vidljiv trag posle povlačenja varjačom po dnu šerpe.
 

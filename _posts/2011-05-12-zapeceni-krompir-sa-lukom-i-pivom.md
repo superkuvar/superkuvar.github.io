@@ -27,7 +27,7 @@ ingredients:
   - crvena mlevena paprika
   - ulje ili margarin
 instructions:
-  - krompir oprati, oljuštiti i iseći na kolutove. Crni luk takođe očistiti i iseći na kolutove.
+  - Krompir oprati, oljuštiti i iseći na kolutove. Crni luk takođe očistiti i iseći na kolutove.
   - U podmazanu posudu za pečenje ređati kolutove krompira, pa kolutove luka, krompir, luk i krompir. Svaki red posoliti, posuti alevom paprikom i preliti sa malo ulja.
   - Nasložen krompir preliti mešavinom od piva i kisele pavlake, posuti listićima margarina ili preliti uljem i poprašiti sa malo crvene sitne paprike.
   - Posudu (najbolje pekač) poklopiti i staviti u pećnicu zagrejanu na 250 stepeni. Peći poklopljeno oko 40 minuta, a zatim skloniti poklopac, smanjiti temperaturu na 200 stepeni i ostaviti da se krompir zapeče još 10-15 minuta.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti i iseći na kolutove. Crni luk takođe očistiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti i iseći na kolutove. Crni luk takođe očistiti i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu posudu za pečenje ređati kolutove krompira, pa kolutove luka, krompir, luk i krompir. Svaki red posoliti, posuti alevom paprikom i preliti sa malo ulja.
 

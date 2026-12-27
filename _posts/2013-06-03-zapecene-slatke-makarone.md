@@ -27,7 +27,7 @@ ingredients:
   - 50 g kokosovog brašna
   - 50 g suvog grožđa
 instructions:
-  - skuvati makarone prema uputstvu na ambalaži i ocediti ih.
+  - Skuvati makarone prema uputstvu na ambalaži i ocediti ih.
   - Umutiti margarin sa šećerom, dodati žumanca, rum i vanilin šećer i još malo mutiti. U umućen margarin dodati kokosovo brašno i suvo grožđe, pa pomešati sa oceđenim makaronama.
   - Ulupati sneg od belanaca i pažljivo umešati u makarone. Sipati u podmazan pleh i preliti mlekom.
   - Pleh prekriti aluminijumskom folijom. Foliju izbušiti tankim nožem na nekoliko mesta. Makarone peći na 200 stepeni oko 20 minuta. Pri kraju pečenja skloniti foliju i još kratko zapeći.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** skuvati makarone prema uputstvu na ambalaži i ocediti ih.
+<span id="step-1"></span>**Korak 1.** Skuvati makarone prema uputstvu na ambalaži i ocediti ih.
 
 <span id="step-2"></span>**Korak 2.** Umutiti margarin sa šećerom, dodati žumanca, rum i vanilin šećer i još malo mutiti. U umućen margarin dodati kokosovo brašno i suvo grožđe, pa pomešati sa oceđenim makaronama.
 

@@ -1,6 +1,6 @@
 ---
 id: 4426
-title: MAFINI SA DžEMOM
+title: MAFINI SA DŽEMOM
 date: 2012-10-05T15:14:19+00:00
 author: mila
 layout: post

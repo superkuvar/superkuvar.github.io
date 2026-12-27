@@ -26,7 +26,7 @@ ingredients:
   - so
   - peršunov list
 instructions:
-  - crni luk očistiti, iseckati i propržiti na ulju, dodati grašak i pirjaniti, uz dolivanje po malo tople vode. Pri kraju dinstanja posoliti.
+  - Crni luk očistiti, iseckati i propržiti na ulju, dodati grašak i pirjaniti, uz dolivanje po malo tople vode. Pri kraju dinstanja posoliti.
   - Pirinač naliti supom od kocke i kuvati na tihoj vatri, a pred kraj dodati malo karija. Paziti da se pirinač ne raskuva.
   - Izmešati izdinstani grašak sa pirinčem i pirjaniti još deset minuta. Gotovo jelo skloniti sa vatre i posuti iseckanim peršunovim listom.
 image: /wp-content/uploads/2011/05/rizi.bizi.sa.karijem.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, iseckati i propržiti na ulju, dodati grašak i pirjaniti, uz dolivanje po malo tople vode. Pri kraju dinstanja posoliti.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, iseckati i propržiti na ulju, dodati grašak i pirjaniti, uz dolivanje po malo tople vode. Pri kraju dinstanja posoliti.
 
 <span id="step-2"></span>**Korak 2.** Pirinač naliti supom od kocke i kuvati na tihoj vatri, a pred kraj dodati malo karija. Paziti da se pirinač ne raskuva.
 

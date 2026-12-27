@@ -20,7 +20,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - tikvice dobro oprati i neoljuštene iseći na što tanje kolutove. Pržiti na vrelom ulju dok tikvice ne omekšaju.
+  - Tikvice dobro oprati i neoljuštene iseći na što tanje kolutove. Pržiti na vrelom ulju dok tikvice ne omekšaju.
   - Umutiti jaja, dodati so, biber i iseckan peršunov list. Preliti tikvice umućenim jajima i pržiti dok se jaja ne stegnu.
   - Isprženu kajganu izručiti na tanjir. Kajgana se može odozgo posuti izmrvljenim belim sirom. Poslužiti uz salatu od paradajza.
 image: /wp-content/uploads/2015/10/kajgana.sa.tikvicama.hero.jpg
@@ -34,7 +34,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice dobro oprati i neoljuštene iseći na što tanje kolutove. Pržiti na vrelom ulju dok tikvice ne omekšaju.
+<span id="step-1"></span>**Korak 1.** Tikvice dobro oprati i neoljuštene iseći na što tanje kolutove. Pržiti na vrelom ulju dok tikvice ne omekšaju.
 
 ![Korak 1 — kajgana sa tikvicama](/wp-content/uploads/2015/10/kajgana.sa.tikvicama.korak1.jpg)
 
@@ -44,6 +44,6 @@ tags:
 
 <span id="step-3"></span>**Korak 3.** Isprženu kajganu izručiti na tanjir. Kajgana se može odozgo posuti izmrvljenim belim sirom. Poslužiti uz salatu od paradajza.
 
-Postoje mnogi načini na koje možete pripremiti tikvice (pohovane, pečene, punjene&#8230;). Ova kajgana je jedan od najjednostavnijih recepata za pripremu jela od tikvica.
+Postoje mnogi načini na koje možete pripremiti tikvice (pohovane, pečene, punjene…). Ova kajgana je jedan od najjednostavnijih recepata za pripremu jela od tikvica.
 
 Umesto peršunovog lista može se dodati bosiljak ili origano.

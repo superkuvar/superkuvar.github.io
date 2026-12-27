@@ -27,7 +27,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - karfiol očistiti, oprati, razdvojiti na cvetiće i obariti u slanoj vodi.
+  - Karfiol očistiti, oprati, razdvojiti na cvetiće i obariti u slanoj vodi.
   - "Za sos: pomešati kiselu pavlaku, majonez i kašičicu senfa."
   - Ocediti ga, staviti u posudu za služenje pa preliti susamom proprženim na malo ulja i sosom. Odozgo posuti seckanim peršunom.
 image: /wp-content/uploads/2012/11/karfiol.sa.pavlakom.i.susamom.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati, razdvojiti na cvetiće i obariti u slanoj vodi.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati, razdvojiti na cvetiće i obariti u slanoj vodi.
 
 <span id="step-2"></span>**Korak 2.** Za sos: pomešati kiselu pavlaku, majonez i kašičicu senfa.
 

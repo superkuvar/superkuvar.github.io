@@ -26,7 +26,7 @@ ingredients:
   - 150 grama praške šunke ili pečenice
   - malo soli
 instructions:
-  - u sud sipati vodu i staviti na štednjak. Kada provri, uz mešanje, sipati ulje, brašno i na vrh noža soli. Skloniti sa štednjaka, prohladiti, a zatim dodavati jaja, jedno po jedno, uz neprestano mešanje varjačom. U pripremljeno testo umešati iseckanu prašku šunku ili pečenicu.
+  - U sud sipati vodu i staviti na štednjak. Kada provri, uz mešanje, sipati ulje, brašno i na vrh noža soli. Skloniti sa štednjaka, prohladiti, a zatim dodavati jaja, jedno po jedno, uz neprestano mešanje varjačom. U pripremljeno testo umešati iseckanu prašku šunku ili pečenicu.
   - Kašičicom vaditi princes krofne i ređati ih u podmazan pleh sa razmakom, jer u toku pečenja narastu. Staviti u pećnicu zagrejanu na 230 stepeni i peći dok princes krofne ne porumene. Za vreme pečenja ne otvarati pećnicu.
 image: /wp-content/uploads/2012/03/slane.princes.krofne.sa.sunkom.hero.jpg
 og_image: /wp-content/uploads/2012/03/slane.princes.krofne.sa.sunkom.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sud sipati vodu i staviti na štednjak. Kada provri, uz mešanje, sipati ulje, brašno i na vrh noža soli. Skloniti sa štednjaka, prohladiti, a zatim dodavati jaja, jedno po jedno, uz neprestano mešanje varjačom. U pripremljeno testo umešati iseckanu prašku šunku ili pečenicu.
+<span id="step-1"></span>**Korak 1.** U sud sipati vodu i staviti na štednjak. Kada provri, uz mešanje, sipati ulje, brašno i na vrh noža soli. Skloniti sa štednjaka, prohladiti, a zatim dodavati jaja, jedno po jedno, uz neprestano mešanje varjačom. U pripremljeno testo umešati iseckanu prašku šunku ili pečenicu.
 
 <span id="step-2"></span>**Korak 2.** Kašičicom vaditi princes krofne i ređati ih u podmazan pleh sa razmakom, jer u toku pečenja narastu. Staviti u pećnicu zagrejanu na 230 stepeni i peći dok princes krofne ne porumene. Za vreme pečenja ne otvarati pećnicu.
 

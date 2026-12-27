@@ -1,6 +1,6 @@
 ---
 id: 4254
-title: KOLAČ SA ŠLjIVAMA
+title: KOLAČ SA ŠLJIVAMA
 date: 2012-09-12T12:38:46+00:00
 author: mila
 layout: post
@@ -29,7 +29,7 @@ ingredients:
   - 800 g šljiva
   - malo cimeta
 instructions:
-  - u posudi za mešenje umutiti jaja sa šećerom, dodati razmekšali margarin, so, rum, jogurt, vanilin šećer i brašno pomešano sa praškom za pecivo. Zamesiti glatko testo, da bude malo mekše.
+  - U posudi za mešenje umutiti jaja sa šećerom, dodati razmekšali margarin, so, rum, jogurt, vanilin šećer i brašno pomešano sa praškom za pecivo. Zamesiti glatko testo, da bude malo mekše.
   - Pleh prekriti papirom za pečenje ili podmazati uljem i posuti brašnom, pa staviti pripremljeno testo i rukom ga rastanjiti.
   - Preko testa rasporediti šljive, prethodno oprane, očišćene od koštica i isitnjene na listiće ili četvrtine. Preko šljiva posuti po malo cimeta i šećera.
   - Kolač peći oko 40 minuta u pećnici zagrejanoj na 200 stepeni. Gotov kolač, kada se ohladi, iseći na kocke.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje umutiti jaja sa šećerom, dodati razmekšali margarin, so, rum, jogurt, vanilin šećer i brašno pomešano sa praškom za pecivo. Zamesiti glatko testo, da bude malo mekše.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti jaja sa šećerom, dodati razmekšali margarin, so, rum, jogurt, vanilin šećer i brašno pomešano sa praškom za pecivo. Zamesiti glatko testo, da bude malo mekše.
 
 <span id="step-2"></span>**Korak 2.** Pleh prekriti papirom za pečenje ili podmazati uljem i posuti brašnom, pa staviti pripremljeno testo i rukom ga rastanjiti.
 

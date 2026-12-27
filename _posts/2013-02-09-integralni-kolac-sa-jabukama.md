@@ -32,7 +32,7 @@ ingredients:
   - kašičica cimeta
   - kašičica đumbira u prahu
 instructions:
-  - u posudi za mešenje umutiti jaja sa šećerom, dodati ulje, kiselo mleko i sok od limuna.
+  - U posudi za mešenje umutiti jaja sa šećerom, dodati ulje, kiselo mleko i sok od limuna.
   - Jabuke oprati, oljuštiti i narendati na krupno rende. Suvo grožđe oprati i ocediti od vode.
   - U drugoj posudi izmešati brašno sa praškom za pecivo, sodom bikarbonom, cimetom i đumbirom.
   - Sjediniti mokre i suve sastojke, a zatim dodati suvo grožđe i narendane jabuke. Testo dobro izmešati, pa sipati u podmazan i brašnom posut dugačak kalup ili pleh. Kolač peći oko 45 minuta na 200 stepeni, u prethodno zagrejanoj pećnici.
@@ -55,7 +55,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje umutiti jaja sa šećerom, dodati ulje, kiselo mleko i sok od limuna.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti jaja sa šećerom, dodati ulje, kiselo mleko i sok od limuna.
 
 <span id="step-2"></span>**Korak 2.** Jabuke oprati, oljuštiti i narendati na krupno rende. Suvo grožđe oprati i ocediti od vode.
 

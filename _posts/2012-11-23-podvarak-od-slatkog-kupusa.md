@@ -24,7 +24,7 @@ ingredients:
   - ulje ili mast
   - 300 grama suvog mesa
 instructions:
-  - kupus očistiti, oprati i iseći na rezance ili krupno narendati. Na zagrejanom ulju ili masti propržiti sitno iseckan crni luk, dodati kupus i dinstati, da omekša. Prilikom dinstanja u kupus povremeno dolivati po malo tople vode.
+  - Kupus očistiti, oprati i iseći na rezance ili krupno narendati. Na zagrejanom ulju ili masti propržiti sitno iseckan crni luk, dodati kupus i dinstati, da omekša. Prilikom dinstanja u kupus povremeno dolivati po malo tople vode.
   - Kada kupus omekša, dodati so, biber, lovorov list i paradajz pire. Izmešati i preručiti u podmazanu posudu za pečenje. Odozgo staviti meso, pritisnuti ga da potpuno zađe u kupus, sipati šoljicu vode i preliti sa malo ulja.
   - Podvarak peći oko 50 minuta u pećnici zagrejanoj na 200 stepeni, dok voda ne uvri.
 image: /wp-content/uploads/2012/11/podvarak.od.slatkog.kupusa.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti, oprati i iseći na rezance ili krupno narendati. Na zagrejanom ulju ili masti propržiti sitno iseckan crni luk, dodati kupus i dinstati, da omekša. Prilikom dinstanja u kupus povremeno dolivati po malo tople vode.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti, oprati i iseći na rezance ili krupno narendati. Na zagrejanom ulju ili masti propržiti sitno iseckan crni luk, dodati kupus i dinstati, da omekša. Prilikom dinstanja u kupus povremeno dolivati po malo tople vode.
 
 <span id="step-2"></span>**Korak 2.** Kada kupus omekša, dodati so, biber, lovorov list i paradajz pire. Izmešati i preručiti u podmazanu posudu za pečenje. Odozgo staviti meso, pritisnuti ga da potpuno zađe u kupus, sipati šoljicu vode i preliti sa malo ulja.
 

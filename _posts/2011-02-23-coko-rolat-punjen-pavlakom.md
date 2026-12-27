@@ -1,6 +1,6 @@
 ---
 id: 44
-title: ČOKO-ROLAT PUNjEN PAVLAKOM
+title: ČOKO-ROLAT PUNJEN PAVLAKOM
 date: 2011-02-23T22:15:55+00:00
 author: admin
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - 2 kašike mleka
   - kašičica maslaca ili margarina
 instructions:
-  - penasto umutiti žumanca sa šećerom.
+  - Penasto umutiti žumanca sa šećerom.
   - U umućena žumanca dodati kakao i brašno, još malo mutiti a zatim sjediniti sa čvrsto ulupanim snegom od belanaca.
   - Testo peći oko 20 minuta u pećnici zagrejanoj na 180 stepeni.
   - Pečen rolat izručiti na platnenu salvetu posutu šećerom i uviti ga.
@@ -49,7 +49,7 @@ tags:
 
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti žumanca sa šećerom.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti žumanca sa šećerom.
 
 <span id="step-2"></span>**Korak 2.** U umućena žumanca dodati kakao i brašno, još malo mutiti a zatim sjediniti sa čvrsto ulupanim snegom od belanaca.
 

@@ -30,7 +30,7 @@ ingredients:
   - sok od limuna
   - peršunov list
 instructions:
-  - crni luk očistiti, sitno iseći i propržiti na ulju. U propržen luk dodati boraniju i šargarepu isečenu na kolutove i naliti toplom vodom da ogrezne.
+  - Crni luk očistiti, sitno iseći i propržiti na ulju. U propržen luk dodati boraniju i šargarepu isečenu na kolutove i naliti toplom vodom da ogrezne.
   - Krompir oprati, oljuštiti, iseći na kockice i dodati u boraniju. Posoliti, dodati suvi biljni začin i crvenu mlevenu papriku. Sve zajedno kuvati dok povrće ne omekša i dok se ne dobije gušće varivo. Pri kraju kuvanja dodati mleveni biber i bosiljak, po ukusu. U toku kuvanja, ukoliko je potrebno dolivati po malo tople vode.
   - Umutiti jaje sa pavlakom i sipati u gotovo varivo. Izmešati, dodati kašiku limunovog soka i posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2013/08/varivo.od.boranije.bez.mesa.hero.jpg
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseći i propržiti na ulju. U propržen luk dodati boraniju i šargarepu isečenu na kolutove i naliti toplom vodom da ogrezne.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseći i propržiti na ulju. U propržen luk dodati boraniju i šargarepu isečenu na kolutove i naliti toplom vodom da ogrezne.
 
 <span id="step-2"></span>**Korak 2.** Krompir oprati, oljuštiti, iseći na kockice i dodati u boraniju. Posoliti, dodati suvi biljni začin i crvenu mlevenu papriku. Sve zajedno kuvati dok povrće ne omekša i dok se ne dobije gušće varivo. Pri kraju kuvanja dodati mleveni biber i bosiljak, po ukusu. U toku kuvanja, ukoliko je potrebno dolivati po malo tople vode.
 

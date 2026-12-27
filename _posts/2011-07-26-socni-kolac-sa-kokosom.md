@@ -32,8 +32,8 @@ ingredients:
   - 3 čaše vode (za preliv)
   - kesica vanilin šećera
 instructions:
-  - umutiti jaja sa šećerom, pa dodati ulje, mleko, brašno, prašak za pecivo, kokos, suvo grožđe i seckane orahe. Masu dobro promešati, sipati u podmazan i brašnom posut pleh i peći na 200 stepeni oko pola sata.
-  - Pečen kolač ohladiti, iseći na kocke i preliti vrelim šerbetom.  erbet napraviti na sledeći način: u šerpu sipati šećer, preliti ga vodom, dodati vanilin šećer i kuvati desetak minuta.
+  - Umutiti jaja sa šećerom, pa dodati ulje, mleko, brašno, prašak za pecivo, kokos, suvo grožđe i seckane orahe. Masu dobro promešati, sipati u podmazan i brašnom posut pleh i peći na 200 stepeni oko pola sata.
+  - "Pečen kolač ohladiti, iseći na kocke i preliti vrelim šerbetom. Šerbet napraviti na sledeći način: u šerpu sipati šećer, preliti ga vodom, dodati vanilin šećer i kuvati desetak minuta."
 image: /wp-content/uploads/2011/07/socni.kolac.sa.kokosom.hero.jpg
 og_image: /wp-content/uploads/2011/07/socni.kolac.sa.kokosom.og.jpg
 card_image: /wp-content/uploads/2011/07/socni.kolac.sa.kokosom.kartica.jpg
@@ -48,8 +48,8 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, pa dodati ulje, mleko, brašno, prašak za pecivo, kokos, suvo grožđe i seckane orahe. Masu dobro promešati, sipati u podmazan i brašnom posut pleh i peći na 200 stepeni oko pola sata.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, pa dodati ulje, mleko, brašno, prašak za pecivo, kokos, suvo grožđe i seckane orahe. Masu dobro promešati, sipati u podmazan i brašnom posut pleh i peći na 200 stepeni oko pola sata.
 
-<span id="step-2"></span>**Korak 2.** Pečen kolač ohladiti, iseći na kocke i preliti vrelim šerbetom.  erbet napraviti na sledeći način: u šerpu sipati šećer, preliti ga vodom, dodati vanilin šećer i kuvati desetak minuta.
+<span id="step-2"></span>**Korak 2.** Pečen kolač ohladiti, iseći na kocke i preliti vrelim šerbetom. Šerbet napraviti na sledeći način: u šerpu sipati šećer, preliti ga vodom, dodati vanilin šećer i kuvati desetak minuta.
 
 Po želji, kolač se može ukrasiti kokosovim brašnom i isitnjenim lešnicima ili orasima. Sočan je i bogat kokosom, pa se lepo poslužuje uz kafu ili kao slatki završetak porodičnog ručka.

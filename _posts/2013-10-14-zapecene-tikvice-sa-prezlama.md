@@ -26,7 +26,7 @@ ingredients:
   - ulje
   - 5-6 kašika prezli
 instructions:
-  - tikvice oprati, oljuštiti i iseći na režnjeve. Obariti ih u slanoj vodi, a zatim ocediti.
+  - Tikvice oprati, oljuštiti i iseći na režnjeve. Obariti ih u slanoj vodi, a zatim ocediti.
   - Na ulju propržiti prezle.
   - U podmazan pleh ređati tikvice, preko staviti malo proprženih prezli i preliti sa malo ulja. Ređati tako dok ima materijala. Svaki red posuti sa malo soli i bosiljka ili origana.
   - Razmutiti jaja sa mileramom, dodati pola kašičice suvog biljnog začina i preliti tikvice. Peći 30 minuta u pećnici zagrejanoj na 200 stepeni.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti i iseći na režnjeve. Obariti ih u slanoj vodi, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti i iseći na režnjeve. Obariti ih u slanoj vodi, a zatim ocediti.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti prezle.
 

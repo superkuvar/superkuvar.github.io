@@ -1,6 +1,6 @@
 ---
 id: 449
-title: ĐUVEČ OD PLAVOG PATLIDžANA
+title: ĐUVEČ OD PLAVOG PATLIDŽANA
 date: 2011-05-04T08:17:21+00:00
 author: mila
 layout: post
@@ -31,7 +31,7 @@ ingredients:
   - šolja mleka
   - ulje
 instructions:
-  - plavi patlidžan i krompir oprati, oljuštiti i iseći na kolutove. Paprike oprati, očistiti od semena i iseći na komadiće. Paradajz oljuštiti i iseći na kolutove.
+  - Plavi patlidžan i krompir oprati, oljuštiti i iseći na kolutove. Paprike oprati, očistiti od semena i iseći na komadiće. Paradajz oljuštiti i iseći na kolutove.
   - Beli luk sitno iseckati, a isto tako i peršunov list, dodati prezle, biber, so, majčinu dušicu i malo suvog biljnog začina, pa sve dobro izmešati.
   - Crni luk očistiti, sitno iseći i propržiti na malo ulja.
   - Posudu u kojoj će se đuveč peći podmazati uljem i obložiti krompirom. Na krompir slagati naizmenično plavi patlidžan, paprike i paradajz i svaki red posuti pripremljenom mešavinom začina i proprženim crnim lukom. Tako ređati dok se povrće ne utroši. Odozgo treba da bude krompir. Jelo naliti toplom vodom, da ogrezne i preliti sa malo ulja.
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan i krompir oprati, oljuštiti i iseći na kolutove. Paprike oprati, očistiti od semena i iseći na komadiće. Paradajz oljuštiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan i krompir oprati, oljuštiti i iseći na kolutove. Paprike oprati, očistiti od semena i iseći na komadiće. Paradajz oljuštiti i iseći na kolutove.
 
 ![Korak 1 — đuveč od plavog patlidžana](/wp-content/uploads/2011/05/djuvec.od.plavog.patlidzana.korak1.jpg)
 

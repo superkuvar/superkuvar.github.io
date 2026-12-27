@@ -22,7 +22,7 @@ ingredients:
   - šećer
   - prezle
 instructions:
-  - skuvati rezance prema uputstvu na ambalaži, a zatim ocediti.
+  - Skuvati rezance prema uputstvu na ambalaži, a zatim ocediti.
   - U međuvremenu, u šerpi zagrejati malo ulja, dodati 3-4 kašike prezli i pržiti nekoliko minuta, na umerenoj temperaturi.
   - Propržene prezle skloniti sa vatre, dodati oceđene rezance, izmešati i posuti šećerom, po ukusu. Rezance poslužiti tople.
 image: /wp-content/uploads/2013/03/rezanci.sa.secerom.hero.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** skuvati rezance prema uputstvu na ambalaži, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Skuvati rezance prema uputstvu na ambalaži, a zatim ocediti.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, u šerpi zagrejati malo ulja, dodati 3-4 kašike prezli i pržiti nekoliko minuta, na umerenoj temperaturi.
 

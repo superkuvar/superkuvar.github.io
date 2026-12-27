@@ -1,6 +1,6 @@
 ---
 id: 38
-title: REŽNjIĆI OD ORAHA
+title: REŽNJIĆI OD ORAHA
 date: 2011-02-23T22:02:19+00:00
 author: admin
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - malo ruma
   - cimet (kašičica)
 instructions:
-  - u mlako mleko dodati šećer i izmrvljen kvasac i ostaviti na toplom mestu oko 15 minuta, da kvasac nadođe.
+  - U mlako mleko dodati šećer i izmrvljen kvasac i ostaviti na toplom mestu oko 15 minuta, da kvasac nadođe.
   - U posudu za mešenje sipati brašno, dodati maslac isečen na komadiće i rukom izmesiti da se brašno i maslac povežu, a zatim dodati nadošli kvasac.
   - Izručiti masu na radnu površinu posutu brašnom i umesiti testo umerene tvrdoće, ni suviše tvrdo ni suviše meko. Umešeno testo odmah podeliti na tri jednaka dela.
   - Svaki deo testa oklagijom razvući u oblik kvadrata, pa svaki premazati nadevom. Testo zatim uviti kao rolat.
@@ -36,7 +36,7 @@ instructions:
   - Pleh podmazati maslacem i posuti brašnom pa poređati isečene komade jedan pored drugog, ali da se ne dodiruju.
   - Pleh sa testom staviti u pećnicu i peći na 180 stepeni. Prvih pet minuta vrata na pećnici ne traba sasvim zatvoriti. Posle pet minuta pećnicu sasvim zatvoriti, za to vreme režnjići će narasti. Peći dok režnjići ne dobiju svetlo žutu boju.
   - Još vruće režnjiće uvaljati u šećer u prahu.
-  - Nadev pripremiti na sledeći način: umutiti belanca u čvrst sneg, pa dodati šećer, mlevene orahe, narendanu čokoladu, malo ruma i cimet. Sve lagano izmešati.
+  - "Nadev pripremiti na sledeći način: umutiti belanca u čvrst sneg, pa dodati šećer, mlevene orahe, narendanu čokoladu, malo ruma i cimet. Sve lagano izmešati."
 categories:
   - kolači
 tags:
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u mlako mleko dodati šećer i izmrvljen kvasac i ostaviti na toplom mestu oko 15 minuta, da kvasac nadođe.
+<span id="step-1"></span>**Korak 1.** U mlako mleko dodati šećer i izmrvljen kvasac i ostaviti na toplom mestu oko 15 minuta, da kvasac nadođe.
 
 <span id="step-2"></span>**Korak 2.** U posudu za mešenje sipati brašno, dodati maslac isečen na komadiće i rukom izmesiti da se brašno i maslac povežu, a zatim dodati nadošli kvasac.
 

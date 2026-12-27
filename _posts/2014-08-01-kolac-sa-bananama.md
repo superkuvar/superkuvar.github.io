@@ -29,7 +29,7 @@ ingredients:
   - sok od limuna
   - šećer u prahu
 instructions:
-  - penasto umutiti margarin sa šećerom, pa dodati ulje i žumanca i još malo mutiti. Sipati jogurt, izmešati varjačom pa dodati brašno pomešano sa praškom za pecivo, kokosovo brašno i suvo grožđe. Izmešati, a zatim u testo lagano umešati čvrsto umućen sneg od belanaca.
+  - Penasto umutiti margarin sa šećerom, pa dodati ulje i žumanca i još malo mutiti. Sipati jogurt, izmešati varjačom pa dodati brašno pomešano sa praškom za pecivo, kokosovo brašno i suvo grožđe. Izmešati, a zatim u testo lagano umešati čvrsto umućen sneg od belanaca.
   - Banane oljuštiti, iseći na kolutove pa svaki preseći na pola, poprskati sokom od limuna i dodati u testo. Izmešati.
   - Pripremljeno testo sipati u pleh pokriven papirom za pečenje. Kolač peći oko 45 minuta u pećnici zagrejanoj na 180 stepeni.
   - Ohlađen kolač iseći na kocke i posuti šećerom u prahu.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti margarin sa šećerom, pa dodati ulje i žumanca i još malo mutiti. Sipati jogurt, izmešati varjačom pa dodati brašno pomešano sa praškom za pecivo, kokosovo brašno i suvo grožđe. Izmešati, a zatim u testo lagano umešati čvrsto umućen sneg od belanaca.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti margarin sa šećerom, pa dodati ulje i žumanca i još malo mutiti. Sipati jogurt, izmešati varjačom pa dodati brašno pomešano sa praškom za pecivo, kokosovo brašno i suvo grožđe. Izmešati, a zatim u testo lagano umešati čvrsto umućen sneg od belanaca.
 
 <span id="step-2"></span>**Korak 2.** Banane oljuštiti, iseći na kolutove pa svaki preseći na pola, poprskati sokom od limuna i dodati u testo. Izmešati.
 

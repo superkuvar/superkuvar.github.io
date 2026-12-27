@@ -30,7 +30,7 @@ ingredients:
   - suvi biljni začin
   - ulje
 instructions:
-  - tikvice oprati, očistiti i iseći po dužini. Posoliti ih, uvaljati u brašno i ispržiti. Posebno ispržiti seckan crni luk, da dobije zlatnu boju.
+  - Tikvice oprati, očistiti i iseći po dužini. Posoliti ih, uvaljati u brašno i ispržiti. Posebno ispržiti seckan crni luk, da dobije zlatnu boju.
   - U isprženi luk dodati pirinač i pržiti dok ne postane staklast, a zatim umešati sitno isečen oljušten paradajz, seckani beli luk, iseckanu mirođiju i malo vode. Sve kuvati dok pirinač ne nabubri.
   - U podmazanu vatrostalnu posudu naizmenično ređati pola ove mase i polovinu prženih tikvica. Zatim staviti drugi sloj pirinča i tikvica.
   - Musaku preliti jajima umućenim sa mlekom, u koje su dodate 3 kašike brašna i malo biljnog začina. Staviti u pećnicu zagrejanu na 180 stepeni i peći dok musaka ne porumeni.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, očistiti i iseći po dužini. Posoliti ih, uvaljati u brašno i ispržiti. Posebno ispržiti seckan crni luk, da dobije zlatnu boju.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, očistiti i iseći po dužini. Posoliti ih, uvaljati u brašno i ispržiti. Posebno ispržiti seckan crni luk, da dobije zlatnu boju.
 
 <span id="step-2"></span>**Korak 2.** U isprženi luk dodati pirinač i pržiti dok ne postane staklast, a zatim umešati sitno isečen oljušten paradajz, seckani beli luk, iseckanu mirođiju i malo vode. Sve kuvati dok pirinač ne nabubri.
 

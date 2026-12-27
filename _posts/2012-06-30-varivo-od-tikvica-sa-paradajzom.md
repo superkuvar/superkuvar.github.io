@@ -26,7 +26,7 @@ ingredients:
   - 1 kašika brašna
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na malo zagrejanog ulja, da blago porumeni. Tikvice oprati, oljuštiti, iseći na kolutove i dodati u luk. Dinstati dok tikvice upola ne omekšaju, a zatim ih naliti toplom vodom da ogreznu. Dodati so, suvi biljni začin, paradajz pire i kuvati 30 minuta.
+  - Crni luk očistiti, sitno iseckati i propržiti na malo zagrejanog ulja, da blago porumeni. Tikvice oprati, oljuštiti, iseći na kolutove i dodati u luk. Dinstati dok tikvice upola ne omekšaju, a zatim ih naliti toplom vodom da ogreznu. Dodati so, suvi biljni začin, paradajz pire i kuvati 30 minuta.
   - Pri kraju kuvanja u tikvice dodati kašiku brašna razmućenu u malo hladne vode, promešati i na tihoj vatri kuvati još desetak minuta. U gotovo varivo dodati biber, seckanu mirođiju i peršunov list.
 image: /wp-content/uploads/2012/06/varivo.od.tikvica.sa.paradajzom.hero.jpg
 og_image: /wp-content/uploads/2012/06/varivo.od.tikvica.sa.paradajzom.og.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na malo zagrejanog ulja, da blago porumeni. Tikvice oprati, oljuštiti, iseći na kolutove i dodati u luk. Dinstati dok tikvice upola ne omekšaju, a zatim ih naliti toplom vodom da ogreznu. Dodati so, suvi biljni začin, paradajz pire i kuvati 30 minuta.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na malo zagrejanog ulja, da blago porumeni. Tikvice oprati, oljuštiti, iseći na kolutove i dodati u luk. Dinstati dok tikvice upola ne omekšaju, a zatim ih naliti toplom vodom da ogreznu. Dodati so, suvi biljni začin, paradajz pire i kuvati 30 minuta.
 
 <span id="step-2"></span>**Korak 2.** Pri kraju kuvanja u tikvice dodati kašiku brašna razmućenu u malo hladne vode, promešati i na tihoj vatri kuvati još desetak minuta. U gotovo varivo dodati biber, seckanu mirođiju i peršunov list.
 

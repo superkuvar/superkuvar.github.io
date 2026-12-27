@@ -24,7 +24,7 @@ ingredients:
   - malo paradajz pirea
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na ulju.
+  - Crni luk očistiti, sitno iseckati i propržiti na ulju.
   - Pirinač oprati i dodati u propržen luk.
   - Uz stalno mešanje varjačom i povremeno dolivanje po malo tople vode kuvati oko 35 minuta na tihoj vatri.
   - Pri kraju kuvanja u pirinač dodati malo bibera i soli po ukusu, seckani peršunov list i paradajz pire.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na ulju.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na ulju.
 
 ![Korak 1 — pirinač na italijanski način](/wp-content/uploads/2011/03/pirinac.na.italijanski.nacin.korak1.jpg)
 

@@ -22,7 +22,7 @@ ingredients:
   - 1 limun
   - 100 grama seckanih oraha
 instructions:
-  - jabuke oprati, oljuštiti i izrendati. Izrendane jabuke ocediti rukama, da puste sok. U sok od isceđenih jabuka sipati šećer, vanilin šećer i sok od pola limuna, pa ušpinovati, ređe nego za slatko. Dodati rendane jabuke i kuvati na tihoj vatri dok ne postanu prozirne. Skloniti sud sa ringle i u jabuke dodati iseckane orahe.
+  - Jabuke oprati, oljuštiti i izrendati. Izrendane jabuke ocediti rukama, da puste sok. U sok od isceđenih jabuka sipati šećer, vanilin šećer i sok od pola limuna, pa ušpinovati, ređe nego za slatko. Dodati rendane jabuke i kuvati na tihoj vatri dok ne postanu prozirne. Skloniti sud sa ringle i u jabuke dodati iseckane orahe.
   - Od prohlađene mase praviti kuglice, uvaljati ih u kristal šećer ili mlevene orahe i stavljati u korpice od hartije.
   - Kuglice ostaviti da se prosuše, pa zatim služiti.
 image: /wp-content/uploads/2011/12/kuglice.od.jabuka.i.oraha.hero.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jabuke oprati, oljuštiti i izrendati. Izrendane jabuke ocediti rukama, da puste sok. U sok od isceđenih jabuka sipati šećer, vanilin šećer i sok od pola limuna, pa ušpinovati, ređe nego za slatko. Dodati rendane jabuke i kuvati na tihoj vatri dok ne postanu prozirne. Skloniti sud sa ringle i u jabuke dodati iseckane orahe.
+<span id="step-1"></span>**Korak 1.** Jabuke oprati, oljuštiti i izrendati. Izrendane jabuke ocediti rukama, da puste sok. U sok od isceđenih jabuka sipati šećer, vanilin šećer i sok od pola limuna, pa ušpinovati, ređe nego za slatko. Dodati rendane jabuke i kuvati na tihoj vatri dok ne postanu prozirne. Skloniti sud sa ringle i u jabuke dodati iseckane orahe.
 
 <span id="step-2"></span>**Korak 2.** Od prohlađene mase praviti kuglice, uvaljati ih u kristal šećer ili mlevene orahe i stavljati u korpice od hartije.
 

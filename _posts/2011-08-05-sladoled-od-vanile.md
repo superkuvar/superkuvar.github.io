@@ -24,7 +24,7 @@ ingredients:
   - kašika margarina
   - čokolada ili preliv od čokolade (po želji)
 instructions:
-  - umutiti žumanca sa šećerom, pa ih sipati u mleko. Krem kuvati na pari, uz neprestano mešanje, dok se ne zgusne. U kuvan krem dodati vanilu i kašiku margarina.
+  - Umutiti žumanca sa šećerom, pa ih sipati u mleko. Krem kuvati na pari, uz neprestano mešanje, dok se ne zgusne. U kuvan krem dodati vanilu i kašiku margarina.
   - Ostaviti da se krem ohladi, a zatim ga sipati u plastičnu posudu i staviti u zamrzivač da se stegne.
   - Posle pola sata sladoled promešati, da se ne bi stvorili krupni kristali.
   - Gotov sladoled sipati u čaše i po želji ukrasiti mrvicama čokolade ili gotovim prelivom od čokolade.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti žumanca sa šećerom, pa ih sipati u mleko. Krem kuvati na pari, uz neprestano mešanje, dok se ne zgusne. U kuvan krem dodati vanilu i kašiku margarina.
+<span id="step-1"></span>**Korak 1.** Umutiti žumanca sa šećerom, pa ih sipati u mleko. Krem kuvati na pari, uz neprestano mešanje, dok se ne zgusne. U kuvan krem dodati vanilu i kašiku margarina.
 
 <span id="step-2"></span>**Korak 2.** Ostaviti da se krem ohladi, a zatim ga sipati u plastičnu posudu i staviti u zamrzivač da se stegne.
 

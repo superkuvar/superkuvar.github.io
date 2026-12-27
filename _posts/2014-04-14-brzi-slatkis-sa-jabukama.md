@@ -12,7 +12,7 @@ description: >-
 prep_time: PT25M
 cook_time: PT40M
 total_time: PT1H5M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 330 kalorija po porciji
 ingredients:
   - kisele jabuke (700 g)
@@ -27,7 +27,7 @@ ingredients:
   - kašika ruma
   - šećer u prahu
 instructions:
-  - jabuke oprati, oljuštiti, iseći na četvrtine, ukloniti semenke a zatim iseći na kriščice (listiće). U isečene jabuke dodati šećer i sok od limuna, izmešati lagano i ostaviti poklopljeno, da jabuke malo puste sok.
+  - Jabuke oprati, oljuštiti, iseći na četvrtine, ukloniti semenke a zatim iseći na kriščice (listiće). U isečene jabuke dodati šećer i sok od limuna, izmešati lagano i ostaviti poklopljeno, da jabuke malo puste sok.
   - U međuvremenu, umutiti margarin sa šećerom, pri kraju dodati ulje i još malo mutiti. U umućen margarin dodati žumanca, još malo mutiti, a zatim dodati rum, 3 kašike soka koji su jabuke pustile, jogurt i brašno pomešano sa praškom za pecivo. Izmešati testo, pa zatim dodati čvrsto umućen sneg od belanaca. Testo još jednom izmešati i sipati u pleh prekriven papirom za pečenje. Preko testa poređati kriščice jabuka.
   - Kolač peći oko 40 minuta u pećnici zagrejanoj na 180 stepeni.
   - Pečen kolač ostaviti da se malo ohladi, iseći ga na kocke i posuti šećerom u prahu.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jabuke oprati, oljuštiti, iseći na četvrtine, ukloniti semenke a zatim iseći na kriščice (listiće). U isečene jabuke dodati šećer i sok od limuna, izmešati lagano i ostaviti poklopljeno, da jabuke malo puste sok.
+<span id="step-1"></span>**Korak 1.** Jabuke oprati, oljuštiti, iseći na četvrtine, ukloniti semenke a zatim iseći na kriščice (listiće). U isečene jabuke dodati šećer i sok od limuna, izmešati lagano i ostaviti poklopljeno, da jabuke malo puste sok.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, umutiti margarin sa šećerom, pri kraju dodati ulje i još malo mutiti. U umućen margarin dodati žumanca, još malo mutiti, a zatim dodati rum, 3 kašike soka koji su jabuke pustile, jogurt i brašno pomešano sa praškom za pecivo. Izmešati testo, pa zatim dodati čvrsto umućen sneg od belanaca. Testo još jednom izmešati i sipati u pleh prekriven papirom za pečenje. Preko testa poređati kriščice jabuka.
 

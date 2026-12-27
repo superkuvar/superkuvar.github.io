@@ -29,7 +29,7 @@ ingredients:
   - 4-5 čokoladnih bananica
   - kokosovo brašno
 instructions:
-  - umutiti žumanca sa šećerom, pa kuvati na pari dok se masa ne zgusne. U to dodati penasto umućen margarin, mleveni keks, istopljenu čokoladu i nes kafu. Masu umesiti rukama da se dobro sjedini.
+  - Umutiti žumanca sa šećerom, pa kuvati na pari dok se masa ne zgusne. U to dodati penasto umućen margarin, mleveni keks, istopljenu čokoladu i nes kafu. Masu umesiti rukama da se dobro sjedini.
   - Trouglastu modlu obložiti tankom prozirnom folijom, sipati deo mase, po dužini poređati čokoladne bananice, prekriti ostatkom mase i dobro izravnati. Trokut staviti u frižider da se stegne.
   - Kada se stegne, trokut izvaditi iz kalupa, posuti kokosom (po želji) i seći na uže parčiće. Čuvati u frižideru.
 image: /wp-content/uploads/2012/04/trokut.sa.cokoladnim.bananicama.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti žumanca sa šećerom, pa kuvati na pari dok se masa ne zgusne. U to dodati penasto umućen margarin, mleveni keks, istopljenu čokoladu i nes kafu. Masu umesiti rukama da se dobro sjedini.
+<span id="step-1"></span>**Korak 1.** Umutiti žumanca sa šećerom, pa kuvati na pari dok se masa ne zgusne. U to dodati penasto umućen margarin, mleveni keks, istopljenu čokoladu i nes kafu. Masu umesiti rukama da se dobro sjedini.
 
 <span id="step-2"></span>**Korak 2.** Trouglastu modlu obložiti tankom prozirnom folijom, sipati deo mase, po dužini poređati čokoladne bananice, prekriti ostatkom mase i dobro izravnati. Trokut staviti u frižider da se stegne.
 

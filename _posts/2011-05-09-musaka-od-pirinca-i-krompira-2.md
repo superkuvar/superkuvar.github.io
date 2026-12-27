@@ -24,7 +24,7 @@ ingredients:
   - 2 jajeta
   - veća čaša milerama
 instructions:
-  - na ulju ispržiti iseckani crni luk, dodati pirinač, naliti ga vodom da ogrezne i pirjaniti. Dodati malo origana, posoliti i pobiberiti po ukusu.
+  - Na ulju ispržiti iseckani crni luk, dodati pirinač, naliti ga vodom da ogrezne i pirjaniti. Dodati malo origana, posoliti i pobiberiti po ukusu.
   - Krompir oprati, oljuštiti i iseći na tanje kolutove. U podmazan sud za pečenje ređati krompir, posuti ga suvim biljnim začinom, zatim odozgo staviti pirinač posut iseckanim celerovim listom. Svaki red krompira i pirinča preliti sa malo milerama pomešanog sa umućenim jajima. Ređati tako dok se materijal ne utroši. Odozgo treba da bude krompir. Krompir preliti sa malo ulja i ostatkom milerama.
   - Musaku staviti u pećnicu zagrejanu na 200 stepeni i peći dok krompir ne omekša.
 image: /wp-content/uploads/2011/05/musaka.od.pirinca.i.krompira.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju ispržiti iseckani crni luk, dodati pirinač, naliti ga vodom da ogrezne i pirjaniti. Dodati malo origana, posoliti i pobiberiti po ukusu.
+<span id="step-1"></span>**Korak 1.** Na ulju ispržiti iseckani crni luk, dodati pirinač, naliti ga vodom da ogrezne i pirjaniti. Dodati malo origana, posoliti i pobiberiti po ukusu.
 
 ![Korak 1 — musaka od pirinča i krompira](/wp-content/uploads/2011/05/musaka.od.pirinca.i.krompira.korak1.jpg)
 

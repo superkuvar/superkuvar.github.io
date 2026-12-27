@@ -30,7 +30,7 @@ ingredients:
   - 1 jaje
   - peršunov list
 instructions:
-  - karfiol očistiti, oprati i obariti u slanoj vodi. Obaren karfiol ocediti i ispasirati ili izgnječiti viljuškom.
+  - Karfiol očistiti, oprati i obariti u slanoj vodi. Obaren karfiol ocediti i ispasirati ili izgnječiti viljuškom.
   - Na malo ulja propržiti brašno, ali da ostane svetle boje, pa naliti sa litar do litar i po tople vode. Dobro izmešati da se ne bi stvorile grudvice.
   - Kada voda proključa posoliti, dodati suvi biljni začin, mleveni biber, narendani muskatni oraščić i propasirani karfiol.
   - Čorbu kuvati 10 minuta na umerenoj temperaturi. Nakon toga, skloniti je sa štednjaka i legirati jajetom razmućenim u kiseloj pavlaci. Čorbu posuti seckanim peršunovim listom.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati i obariti u slanoj vodi. Obaren karfiol ocediti i ispasirati ili izgnječiti viljuškom.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati i obariti u slanoj vodi. Obaren karfiol ocediti i ispasirati ili izgnječiti viljuškom.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti brašno, ali da ostane svetle boje, pa naliti sa litar do litar i po tople vode. Dobro izmešati da se ne bi stvorile grudvice.
 

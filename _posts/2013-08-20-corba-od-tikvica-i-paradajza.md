@@ -30,7 +30,7 @@ ingredients:
   - bosiljak
   - ulje
 instructions:
-  - na malo ulja propržiti sitno seckani crni luk, a zatim dodati oljušten i sitno iseckan paradajz, pa pržiti nekoliko minuta. Dodati oljuštene tikvice, isitnjene na manje kocke. Naliti sa litar do litar i po vode i staviti da se kuva.
+  - Na malo ulja propržiti sitno seckani crni luk, a zatim dodati oljušten i sitno iseckan paradajz, pa pržiti nekoliko minuta. Dodati oljuštene tikvice, isitnjene na manje kocke. Naliti sa litar do litar i po vode i staviti da se kuva.
   - Kada čorba provri dodati opran pirinač. Posoliti, pobiberiti, dodati suvi biljni začin, bosiljak i iseckan beli luk. Nastaviti sa kuvanjem još dvadesetak minuta, dok se pirinač ne skuva i tikvice omekšaju.
 image: /wp-content/uploads/2013/08/corba.od.tikvica.i.paradajza.hero.jpg
 og_image: /wp-content/uploads/2013/08/corba.od.tikvica.i.paradajza.og.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na malo ulja propržiti sitno seckani crni luk, a zatim dodati oljušten i sitno iseckan paradajz, pa pržiti nekoliko minuta. Dodati oljuštene tikvice, isitnjene na manje kocke. Naliti sa litar do litar i po vode i staviti da se kuva.
+<span id="step-1"></span>**Korak 1.** Na malo ulja propržiti sitno seckani crni luk, a zatim dodati oljušten i sitno iseckan paradajz, pa pržiti nekoliko minuta. Dodati oljuštene tikvice, isitnjene na manje kocke. Naliti sa litar do litar i po vode i staviti da se kuva.
 
 <span id="step-2"></span>**Korak 2.** Kada čorba provri dodati opran pirinač. Posoliti, pobiberiti, dodati suvi biljni začin, bosiljak i iseckan beli luk. Nastaviti sa kuvanjem još dvadesetak minuta, dok se pirinač ne skuva i tikvice omekšaju.
 

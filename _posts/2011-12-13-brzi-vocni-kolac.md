@@ -24,7 +24,7 @@ ingredients:
   - 400 grama višanja očišćenih od koštica
   - šećer u prahu
 instructions:
-  - u sud za mešenje staviti jaja i šećer i mutiti mikserom. Kad su jaja dobro umućena dodati ulje, jogurt, malo soka i kore od limuna i brašno pomešano sa praškom za pecivo.
+  - U sud za mešenje staviti jaja i šećer i mutiti mikserom. Kad su jaja dobro umućena dodati ulje, jogurt, malo soka i kore od limuna i brašno pomešano sa praškom za pecivo.
   - Pripremljeno testo sipati u pleh prekriven papirom za pečenje (ili podmazan i posut brašnom), a odozgo poređati višnje. Kolač peći oko 40 minuta u pećnici prethodno zagrejenoj na 200 stepeni.
   - Gotov voćni kolač, kad se ohladi, iseći na kocke i posuti šećerom u prahu.
 image: /wp-content/uploads/2011/12/brzi.vocni.kolac.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sud za mešenje staviti jaja i šećer i mutiti mikserom. Kad su jaja dobro umućena dodati ulje, jogurt, malo soka i kore od limuna i brašno pomešano sa praškom za pecivo.
+<span id="step-1"></span>**Korak 1.** U sud za mešenje staviti jaja i šećer i mutiti mikserom. Kad su jaja dobro umućena dodati ulje, jogurt, malo soka i kore od limuna i brašno pomešano sa praškom za pecivo.
 
 <span id="step-2"></span>**Korak 2.** Pripremljeno testo sipati u pleh prekriven papirom za pečenje (ili podmazan i posut brašnom), a odozgo poređati višnje. Kolač peći oko 40 minuta u pećnici prethodno zagrejenoj na 200 stepeni.
 

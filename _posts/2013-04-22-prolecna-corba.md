@@ -33,7 +33,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - korenasto povrće oprati, očistiti i isitniti na kockice, a spanać na rezance.
+  - Korenasto povrće oprati, očistiti i isitniti na kockice, a spanać na rezance.
   - Na ulju propržiti mladi crni luk isečen na kolutove, da omekša, pa dodati usitnjeno povrće i naliti toplom vodom.
   - Kada čorba proključa ubaciti grašak i isitnjen spanać i kuvati na umerenoj temperaturi, dok povrće ne omekša. Kada je čorba skoro gotova posoliti je, dodati suvi biljni začin i biber i kuvati još 5 minuta.
   - Gotovu čorbu začiniti jajetom umućenim sa pavlakom i posuti sitno seckanim peršunovim listom.
@@ -53,7 +53,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** korenasto povrće oprati, očistiti i isitniti na kockice, a spanać na rezance.
+<span id="step-1"></span>**Korak 1.** Korenasto povrće oprati, očistiti i isitniti na kockice, a spanać na rezance.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti mladi crni luk isečen na kolutove, da omekša, pa dodati usitnjeno povrće i naliti toplom vodom.
 

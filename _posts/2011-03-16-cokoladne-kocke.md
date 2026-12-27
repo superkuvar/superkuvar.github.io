@@ -27,7 +27,7 @@ ingredients:
   - 150 g čokolade za kuvanje
   - 2 kašike ulja
 instructions:
-  - skuvati vodu sa šećerom, pa dodati čokoladu za kuvanje i mešati dok se ne otopi.
+  - Skuvati vodu sa šećerom, pa dodati čokoladu za kuvanje i mešati dok se ne otopi.
   - Zatim dodati orahe, promešati i ostaviti da se ohladi.
   - U ohlađenu smesu sa čokoladom i orasima dodati 10 umućenih žumanaca i brašno, pa lagano promešati.
   - Posebno umutiti 10 belanaca, pa ih postepeno dodavati u smasu sa žumancima, a zatim sipati u podmazan i brašnom posut pleh.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** skuvati vodu sa šećerom, pa dodati čokoladu za kuvanje i mešati dok se ne otopi.
+<span id="step-1"></span>**Korak 1.** Skuvati vodu sa šećerom, pa dodati čokoladu za kuvanje i mešati dok se ne otopi.
 
 ![Korak 1 — kolač sa čokoladom i orasima](/wp-content/uploads/2011/03/cokoladne.kocke.korak1.jpg)
 

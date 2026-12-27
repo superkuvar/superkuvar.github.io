@@ -28,7 +28,7 @@ ingredients:
   - kesica cimeta
   - kesica vanilin šećera
 instructions:
-  - u posudi za mešenje umutiti margarin, žumanca, jogurt ili slatko mleko, četiri kašike šećera, brašno i prašak za pecivo. U veći, podmazan i brašnom posut pleh rukama rastanjiti testo u koru (kao za lenju pitu).
+  - U posudi za mešenje umutiti margarin, žumanca, jogurt ili slatko mleko, četiri kašike šećera, brašno i prašak za pecivo. U veći, podmazan i brašnom posut pleh rukama rastanjiti testo u koru (kao za lenju pitu).
   - Jabuke oprati, oljuštiti, izrendati, pomešati sa suvim grožđem, cimetom i pet kašika šećera i rasporediti preko testa. Peći na 220 stepeni, u prethodno zagrejanoj pećnici.
   - Kada je pita skoro gotova, izvaditi je iz pećnice i premazati snegom umućenim od belanaca sa šest kašika šećera i vanilom. Vratiti u pećnicu, smanjiti temperaturu i peći još desetak minuta, da belance dobije zlatno žutu boju.
 image: /wp-content/uploads/2012/03/svedska.pita.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje umutiti margarin, žumanca, jogurt ili slatko mleko, četiri kašike šećera, brašno i prašak za pecivo. U veći, podmazan i brašnom posut pleh rukama rastanjiti testo u koru (kao za lenju pitu).
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti margarin, žumanca, jogurt ili slatko mleko, četiri kašike šećera, brašno i prašak za pecivo. U veći, podmazan i brašnom posut pleh rukama rastanjiti testo u koru (kao za lenju pitu).
 
 <span id="step-2"></span>**Korak 2.** Jabuke oprati, oljuštiti, izrendati, pomešati sa suvim grožđem, cimetom i pet kašika šećera i rasporediti preko testa. Peći na 220 stepeni, u prethodno zagrejanoj pećnici.
 

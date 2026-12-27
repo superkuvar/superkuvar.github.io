@@ -22,7 +22,7 @@ ingredients:
   - šećer u prahu
   - kesica vanilin šećera
 instructions:
-  - šoljicu ulja izmešati sa malo vode. Po četiri kore ređati jednu na drugu, svaku poprskati mešavinom ulja i vode i posuti sa malo šećera. Na četvrtu koru staviti rendanu bundevu pomešanu sa šećerom, cimetom i suvim grožđem, pa uvijati u vidu štrudle.
+  - Šoljicu ulja izmešati sa malo vode. Po četiri kore ređati jednu na drugu, svaku poprskati mešavinom ulja i vode i posuti sa malo šećera. Na četvrtu koru staviti rendanu bundevu pomešanu sa šećerom, cimetom i suvim grožđem, pa uvijati u vidu štrudle.
   - Uvijene rolne pite poređati u pleh prekriven papirom za pečenje i svaku premazati mešavinom ulja i vode. Pitu peći oko 40 minuta u pećnici zagrejanoj na 220 stepeni, da porumeni.
   - Pečenu pitu prekriti platnenom salvetom i ostaviti da se ohladi. Seći na parčiće i posuti šećerom u prahu pomešanim sa vanilom.
 image: /wp-content/uploads/2012/03/pita.od.bundeve.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šoljicu ulja izmešati sa malo vode. Po četiri kore ređati jednu na drugu, svaku poprskati mešavinom ulja i vode i posuti sa malo šećera. Na četvrtu koru staviti rendanu bundevu pomešanu sa šećerom, cimetom i suvim grožđem, pa uvijati u vidu štrudle.
+<span id="step-1"></span>**Korak 1.** Šoljicu ulja izmešati sa malo vode. Po četiri kore ređati jednu na drugu, svaku poprskati mešavinom ulja i vode i posuti sa malo šećera. Na četvrtu koru staviti rendanu bundevu pomešanu sa šećerom, cimetom i suvim grožđem, pa uvijati u vidu štrudle.
 
 ![Korak 1 — pita od bundeve](/wp-content/uploads/2012/03/pita.od.bundeve.korak1.jpg)
 

@@ -1,6 +1,6 @@
 ---
 id: 2122
-title: KAKAO KOLAČ SA DžEMOM
+title: KAKAO KOLAČ SA DŽEMOM
 date: 2011-12-24T15:05:16+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - 4 kašike džema
   - 1 kesica vanilin šećera
 instructions:
-  - u sud za mešenje staviti margarin, dodati 150 grama šećera i umutiti penasto. U umućeni margarin dodati kakao, mleko ili jogurt i brašno pomešano sa praškom za pecivo. Izmešati da se dobije ujednačena masa, sipati u podmazan pleh i peći u umereno zagrejanoj pećnici.
+  - U sud za mešenje staviti margarin, dodati 150 grama šećera i umutiti penasto. U umućeni margarin dodati kakao, mleko ili jogurt i brašno pomešano sa praškom za pecivo. Izmešati da se dobije ujednačena masa, sipati u podmazan pleh i peći u umereno zagrejanoj pećnici.
   - Kada je kolač skoro gotov, izvaditi ga iz rerne i premazati džemom (najbolje od kajsija). Umutiti belanca sa ostatkom šećera i vanilom u čvrst sneg, pa premazati preko džema. Vratiti kolač u pećnicu da se još malo zapeče na tihoj vatri, dok belanca ne dobiju zlatnu boju.
   - Ohlađen kolač seći na kocke.
 image: /wp-content/uploads/2011/kakao.kolac.sa.dzemom.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sud za mešenje staviti margarin, dodati 150 grama šećera i umutiti penasto. U umućeni margarin dodati kakao, mleko ili jogurt i brašno pomešano sa praškom za pecivo. Izmešati da se dobije ujednačena masa, sipati u podmazan pleh i peći u umereno zagrejanoj pećnici.
+<span id="step-1"></span>**Korak 1.** U sud za mešenje staviti margarin, dodati 150 grama šećera i umutiti penasto. U umućeni margarin dodati kakao, mleko ili jogurt i brašno pomešano sa praškom za pecivo. Izmešati da se dobije ujednačena masa, sipati u podmazan pleh i peći u umereno zagrejanoj pećnici.
 
 <span id="step-2"></span>**Korak 2.** Kada je kolač skoro gotov, izvaditi ga iz rerne i premazati džemom (najbolje od kajsija). Umutiti belanca sa ostatkom šećera i vanilom u čvrst sneg, pa premazati preko džema. Vratiti kolač u pećnicu da se još malo zapeče na tihoj vatri, dok belanca ne dobiju zlatnu boju.
 

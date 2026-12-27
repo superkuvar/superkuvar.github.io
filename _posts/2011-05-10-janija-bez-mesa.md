@@ -13,7 +13,7 @@ total_time: PT1H
 servings: 4 porcije
 nutrition: oko 230 kalorija po porciji
 ingredients:
-  - crni luk &#8211; veća glavica
+  - crni luk – veća glavica
   - pola struka praziluka
   - krompir (1 kg)
   - 2 paprike
@@ -26,7 +26,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - na ulju propržiti seckan crni luk i praziluk, a zatim spustiti na kockice isečen krompir. Sve to preliti vodom, da ogrezne, i kuvati na umerenoj temperaturi.
+  - Na ulju propržiti seckan crni luk i praziluk, a zatim spustiti na kockice isečen krompir. Sve to preliti vodom, da ogrezne, i kuvati na umerenoj temperaturi.
   - Kada je krompir upola gotov, dodati isečene paprike, paradajz pire, so, biber i biljni začin, pa nastaviti sa kuvanjem.
   - Pri kraju kuvanja u jelo sipati brašno i crvenu mlevenu papriku, razmućene u malo vode i kuvati još nekoliko minuta. Gotovu janiju posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2011/05/janija.bez.mesa.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju propržiti seckan crni luk i praziluk, a zatim spustiti na kockice isečen krompir. Sve to preliti vodom, da ogrezne, i kuvati na umerenoj temperaturi.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti seckan crni luk i praziluk, a zatim spustiti na kockice isečen krompir. Sve to preliti vodom, da ogrezne, i kuvati na umerenoj temperaturi.
 
 ![Korak 1 — janija bez mesa](/wp-content/uploads/2011/05/janija.bez.mesa.korak1.jpg)
 

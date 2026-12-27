@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: PIHTIJE OD DIMLjENOG MESA
+title: PIHTIJE OD DIMLJENOG MESA
 date: 2020-01-03
 author: sneki
 layout: post

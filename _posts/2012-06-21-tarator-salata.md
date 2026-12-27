@@ -24,7 +24,7 @@ ingredients:
   - so
   - ulje (1 kašika)
 instructions:
-  - krastavce oprati, oljuštiti, narendati na krupno rende ili iseći na što sitnije kockice i posoliti.
+  - Krastavce oprati, oljuštiti, narendati na krupno rende ili iseći na što sitnije kockice i posoliti.
   - Beli luk i mirođiju sitno iseckati, dodati ulje, pa umešati u krastavce. Sve preliti kiselim mlekom i izmešati.
 image: /wp-content/uploads/2012/06/tarator.salata.hero.jpg
 og_image: /wp-content/uploads/2012/06/tarator.salata.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krastavce oprati, oljuštiti, narendati na krupno rende ili iseći na što sitnije kockice i posoliti.
+<span id="step-1"></span>**Korak 1.** Krastavce oprati, oljuštiti, narendati na krupno rende ili iseći na što sitnije kockice i posoliti.
 
 <span id="step-2"></span>**Korak 2.** Beli luk i mirođiju sitno iseckati, dodati ulje, pa umešati u krastavce. Sve preliti kiselim mlekom i izmešati.
 

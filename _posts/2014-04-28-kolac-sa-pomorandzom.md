@@ -1,6 +1,6 @@
 ---
 id: 9126
-title: KOLAČ SA POMORANDžOM
+title: KOLAČ SA POMORANDŽOM
 date: 2014-04-28T06:15:22+00:00
 author: mila
 layout: post

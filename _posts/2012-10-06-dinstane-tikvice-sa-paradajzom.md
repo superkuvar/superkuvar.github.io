@@ -27,7 +27,7 @@ ingredients:
   - 2 kašike brašna
   - ulje
 instructions:
-  - tikvice oprati, oljuštiti, iseći na kockice i staviti u pouljenu šerpu. Preko tikvica poređati oljušten i na komade isečen paradajz.
+  - Tikvice oprati, oljuštiti, iseći na kockice i staviti u pouljenu šerpu. Preko tikvica poređati oljušten i na komade isečen paradajz.
   - Tikvice i paradajz posoliti, pobiberiti i posuti suvim biljnim začinom. Doliti još malo ulja i 1,5 decilitar tople vode. Jelo poklopiti i dinstati na umerenoj temperaturi. Pri kraju dinstanja dodati sitno iseckan beli luk i peršunov list.
   - U malo hladne vode razmutiti brašno. Kada je povrće skoro gotovo, sipati razmućeno brašno, izmešati i kuvati još desetak minuta na tihoj vatri.
 image: /wp-content/uploads/2012/10/dinstane.tikvice.sa.paradajzom.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, iseći na kockice i staviti u pouljenu šerpu. Preko tikvica poređati oljušten i na komade isečen paradajz.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, iseći na kockice i staviti u pouljenu šerpu. Preko tikvica poređati oljušten i na komade isečen paradajz.
 
 <span id="step-2"></span>**Korak 2.** Tikvice i paradajz posoliti, pobiberiti i posuti suvim biljnim začinom. Doliti još malo ulja i 1,5 decilitar tople vode. Jelo poklopiti i dinstati na umerenoj temperaturi. Pri kraju dinstanja dodati sitno iseckan beli luk i peršunov list.
 

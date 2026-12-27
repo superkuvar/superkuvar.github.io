@@ -1,6 +1,6 @@
 ---
 id: 4340
-title: SALATA SA ŠAMPINjONIMA I JAJIMA
+title: SALATA SA ŠAMPINJONIMA I JAJIMA
 date: 2012-09-22T12:37:09+00:00
 author: mila
 layout: post
@@ -28,8 +28,8 @@ ingredients:
   - so
   - peršunov list
 instructions:
-  - šampinjone oprati i obariti u slanoj vodi u koju je dodato malo sirćeta. Ocediti ih i iseći na tanke listiće.
-  - Jaja obariti, iseći na kolutove i pomešati sa pečurkama.  ampinjone i jaja preliti mešavinom sirćeta, ulja, soli, šećera, bibera i seckanog peršunovog lista. Salatu promešati i servirati.
+  - Šampinjone oprati i obariti u slanoj vodi u koju je dodato malo sirćeta. Ocediti ih i iseći na tanke listiće.
+  - Jaja obariti, iseći na kolutove i pomešati sa pečurkama. Šampinjone i jaja preliti mešavinom sirćeta, ulja, soli, šećera, bibera i seckanog peršunovog lista. Salatu promešati i servirati.
 image: /wp-content/uploads/2012/09/salata.sa.sampinjonima.i.jajima.hero.jpg
 og_image: /wp-content/uploads/2012/09/salata.sa.sampinjonima.i.jajima.og.jpg
 card_image: /wp-content/uploads/2012/09/salata.sa.sampinjonima.i.jajima.kartica.jpg
@@ -43,9 +43,9 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šampinjone oprati i obariti u slanoj vodi u koju je dodato malo sirćeta. Ocediti ih i iseći na tanke listiće.
+<span id="step-1"></span>**Korak 1.** Šampinjone oprati i obariti u slanoj vodi u koju je dodato malo sirćeta. Ocediti ih i iseći na tanke listiće.
 
-<span id="step-2"></span>**Korak 2.** Jaja obariti, iseći na kolutove i pomešati sa pečurkama.  ampinjone i jaja preliti mešavinom sirćeta, ulja, soli, šećera, bibera i seckanog peršunovog lista. Salatu promešati i servirati.
+<span id="step-2"></span>**Korak 2.** Jaja obariti, iseći na kolutove i pomešati sa pečurkama. Šampinjone i jaja preliti mešavinom sirćeta, ulja, soli, šećera, bibera i seckanog peršunovog lista. Salatu promešati i servirati.
 
 Ova salata može da bude i kompletan obrok.
 

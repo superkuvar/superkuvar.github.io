@@ -26,7 +26,7 @@ ingredients:
   - bosiljak
   - ulje
 instructions:
-  - tikvice oprati, neoljuštene iseći na kolutove i obariti u posoljenoj vodi. Zatim tikvice staviti u cediljku da se dobro ocede.
+  - Tikvice oprati, neoljuštene iseći na kolutove i obariti u posoljenoj vodi. Zatim tikvice staviti u cediljku da se dobro ocede.
   - Crni luk očistiti, sitno iseći i propržiti na ulju da dobije staklast izgled. Dodati so, biber i izmrvljen suvi bosiljak po ukusu.
   - U podmazanu posudu za pečenje ređati kolutove tikvica kao za musaku. Svaki red preliti sa malo ulja i posuti izmrvljenim suvim bosiljkom. Poslednji red tikvica preliti proprženim lukom.
   - Umutiti jaja, pa dodati mleko i kiselu pavlaku i dobro izmešati. Ovom masom preliti tikvice. Tikvice peći oko 40 minuta u pećnici zagrejanoj na 220 stepeni.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, neoljuštene iseći na kolutove i obariti u posoljenoj vodi. Zatim tikvice staviti u cediljku da se dobro ocede.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, neoljuštene iseći na kolutove i obariti u posoljenoj vodi. Zatim tikvice staviti u cediljku da se dobro ocede.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseći i propržiti na ulju da dobije staklast izgled. Dodati so, biber i izmrvljen suvi bosiljak po ukusu.
 

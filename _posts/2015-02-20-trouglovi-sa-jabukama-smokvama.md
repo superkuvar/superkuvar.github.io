@@ -25,7 +25,7 @@ ingredients:
   - šećer u prahu
   - kesica vanilin šećera
 instructions:
-  - ostaviti testo na sobnoj temperaturi da se odmrzne. Jabuke oprati, oljuštiti i narendati na trenici. Suve smokve sitno iseckati. Pomešati jabuke, suve smokve, šećer i cimet.
+  - Ostaviti testo na sobnoj temperaturi da se odmrzne. Jabuke oprati, oljuštiti i narendati na trenici. Suve smokve sitno iseckati. Pomešati jabuke, suve smokve, šećer i cimet.
   - Odmrznuto testo rastanjiti na radnoj površini posutoj brašnom, pa iseći na kvadrate dimenzija 10h10 santimetara. Na svaki kvadrat staviti deo nadeva, a krajeve testa premazati umućenim žumancetom. Testo zatim preklopiti da se dobije trougao i ivice dobro pritisnuti, da se slepe.
   - Pripremljene trouglove poređati u pleh prekriven papirom za pečenje. Peći oko 15 minuta u pećnici prethodno zagrejanoj na 230 stepeni.
   - Gotove trouglove posuti šećerom u prahu pomešanim sa vanilom.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** ostaviti testo na sobnoj temperaturi da se odmrzne. Jabuke oprati, oljuštiti i narendati na trenici. Suve smokve sitno iseckati. Pomešati jabuke, suve smokve, šećer i cimet.
+<span id="step-1"></span>**Korak 1.** Ostaviti testo na sobnoj temperaturi da se odmrzne. Jabuke oprati, oljuštiti i narendati na trenici. Suve smokve sitno iseckati. Pomešati jabuke, suve smokve, šećer i cimet.
 
 <span id="step-2"></span>**Korak 2.** Odmrznuto testo rastanjiti na radnoj površini posutoj brašnom, pa iseći na kvadrate dimenzija 10h10 santimetara. Na svaki kvadrat staviti deo nadeva, a krajeve testa premazati umućenim žumancetom. Testo zatim preklopiti da se dobije trougao i ivice dobro pritisnuti, da se slepe.
 

@@ -1,6 +1,6 @@
 ---
 id: 1513
-title: KOLAČ SA DžEMOM
+title: KOLAČ SA DŽEMOM
 date: 2011-07-18T11:48:30+00:00
 author: mila
 layout: post
@@ -29,7 +29,7 @@ ingredients:
   - džem (po izboru)
   - 3-4 kašike mlevenih oraha ili mlevenog keksa
 instructions:
-  - u toplo mleko staviti kašiku šećera i komad kvasca, izmešati i ostaviti da kvasac nadođe. Umutiti margarin sa 50 grama šećera, dodati žumanca, brašno i uskisli kvasac i dobro umesiti, da se testo odvoji od suda.
+  - U toplo mleko staviti kašiku šećera i komad kvasca, izmešati i ostaviti da kvasac nadođe. Umutiti margarin sa 50 grama šećera, dodati žumanca, brašno i uskisli kvasac i dobro umesiti, da se testo odvoji od suda.
   - U plehu, prekrivenom papirom za pečenje, rastanjiti testo i ostaviti da stoji pola sata. Zatim ga premazati džemom pomešanim sa orasima ili keksom i staviti u rernu zagrejanu na **200 stepeni** da se peče.
   - Umutiti sneg od belanaca, pa dodati 100 grama šećera i vanilin šećer. Kada je kolač skoro pečen, premazati sneg od belanaca preko džema. Vratiti u rernu da se, na tihoj vatri, belance zapeče.
   - Ohlađen kolač iseći na kocke.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u toplo mleko staviti kašiku šećera i komad kvasca, izmešati i ostaviti da kvasac nadođe. Umutiti margarin sa 50 grama šećera, dodati žumanca, brašno i uskisli kvasac i dobro umesiti, da se testo odvoji od suda.
+<span id="step-1"></span>**Korak 1.** U toplo mleko staviti kašiku šećera i komad kvasca, izmešati i ostaviti da kvasac nadođe. Umutiti margarin sa 50 grama šećera, dodati žumanca, brašno i uskisli kvasac i dobro umesiti, da se testo odvoji od suda.
 
 <span id="step-2"></span>**Korak 2.** U plehu, prekrivenom papirom za pečenje, rastanjiti testo i ostaviti da stoji pola sata. Zatim ga premazati džemom pomešanim sa orasima ili keksom i staviti u rernu zagrejanu na **200 stepeni** da se peče.
 

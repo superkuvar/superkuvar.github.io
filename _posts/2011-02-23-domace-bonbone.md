@@ -22,7 +22,7 @@ ingredients:
   - 6 kašika skuvane jake crne kafe
   - na vrh noža sode bikarbone
 instructions:
-  - u šerpu staviti fruktozu (može se kupiti u makrobiotičkim prodavnicama), naliti mlekom i staviti na štednjak, pa pustiti da se masa rastopi.
+  - U šerpu staviti fruktozu (može se kupiti u makrobiotičkim prodavnicama), naliti mlekom i staviti na štednjak, pa pustiti da se masa rastopi.
   - U rastopljenu masu dodati šećer i crnu kafu, pa vratiti na štednjak i kuvati na tihoj vatri još pola sata, neprestano mešajući.
   - Dodati sodu bikarbonu i nastaviti sa kuvanjem još oko 40 minuta.
 categories:
@@ -33,7 +33,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpu staviti fruktozu (može se kupiti u makrobiotičkim prodavnicama), naliti mlekom i staviti na štednjak, pa pustiti da se masa rastopi.
+<span id="step-1"></span>**Korak 1.** U šerpu staviti fruktozu (može se kupiti u makrobiotičkim prodavnicama), naliti mlekom i staviti na štednjak, pa pustiti da se masa rastopi.
 
 ![Fruktoza u mleku na štednjaku](/wp-content/uploads/2011/02/domace.bonbone.korak1.jpg)
 

@@ -1,6 +1,6 @@
 ---
 id: 6189
-title: JESENjA PRŽENIJA
+title: JESENJA PRŽENIJA
 date: 2013-10-21T06:13:25+00:00
 author: mila
 layout: post
@@ -23,7 +23,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - paprike oprati, očistiti od semena, iseći po dužini na četiri dela, a zatim na krupnije komade.
+  - Paprike oprati, očistiti od semena, iseći po dužini na četiri dela, a zatim na krupnije komade.
   - U šerpu sipati ulje, dodati iseckan crni luk i propržiti da omekša. U propržen luk dodati iseckane paprike, promešati i pržiti na umerenoj vatri. Posoliti i još malo pržiti.
   - U ispržene paprike dodati jaja, razbiti ih direktno bez mućenja, promešati varjačom i još malo pržiti, dok se jaja ne stegnu.
 image: /wp-content/uploads/2013/10/jesenja.przenija.hero.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, očistiti od semena, iseći po dužini na četiri dela, a zatim na krupnije komade.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, očistiti od semena, iseći po dužini na četiri dela, a zatim na krupnije komade.
 
 <span id="step-2"></span>**Korak 2.** U šerpu sipati ulje, dodati iseckan crni luk i propržiti da omekša. U propržen luk dodati iseckane paprike, promešati i pržiti na umerenoj vatri. Posoliti i još malo pržiti.
 

@@ -26,7 +26,7 @@ ingredients:
   - 2 lista lovora
   - ulje
 instructions:
-  - u jedan i po litar ključale slane vode staviti sojine odreske i lovorov list. Kuvati na umerenoj vatri. Posle desetak minuta izvaditi ih iz vode i ocediti rukama, ovlaš pritiskajući.
+  - U jedan i po litar ključale slane vode staviti sojine odreske i lovorov list. Kuvati na umerenoj vatri. Posle desetak minuta izvaditi ih iz vode i ocediti rukama, ovlaš pritiskajući.
   - Na ulju propržiti sitno seckani crni luk, dodati izrendanu šargarepu i sitno seckanu papriku. Dinstati desetak minuta. Posoliti, pobiberiti, dodati malo origana i polovinu količine paradajza.
   - Na dno nauljene posude poređati odreske od soje, preko sipati proprženo povrće i preliti ostatkom kuvanog paradajza ili kečapa. Staviti u pećnicu zagrejanu na 200 stepeni i peći oko 30 minuta.
 image: /wp-content/uploads/2012/03/duvec.od.sojinih.odrezaka.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u jedan i po litar ključale slane vode staviti sojine odreske i lovorov list. Kuvati na umerenoj vatri. Posle desetak minuta izvaditi ih iz vode i ocediti rukama, ovlaš pritiskajući.
+<span id="step-1"></span>**Korak 1.** U jedan i po litar ključale slane vode staviti sojine odreske i lovorov list. Kuvati na umerenoj vatri. Posle desetak minuta izvaditi ih iz vode i ocediti rukama, ovlaš pritiskajući.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti sitno seckani crni luk, dodati izrendanu šargarepu i sitno seckanu papriku. Dinstati desetak minuta. Posoliti, pobiberiti, dodati malo origana i polovinu količine paradajza.
 

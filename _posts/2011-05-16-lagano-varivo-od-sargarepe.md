@@ -24,7 +24,7 @@ ingredients:
   - peršunov list
   - so
 instructions:
-  - šargarepu oprati, očistiti i iseći na kolutove. Napola je obariti u slanoj vodi i ocediti.
+  - Šargarepu oprati, očistiti i iseći na kolutove. Napola je obariti u slanoj vodi i ocediti.
   - U dubljem diganju zagrejati margarin, pa na njemu propržiti šećer, a potom dodati oceđene kolutove šargarepe. Poklopiti i dinstati na umerenoj temperaturi, uz dolivanje po malo tople vode.
   - Pri kraju dinstanja, u varivo dodati seckani peršunov list. Ukoliko je potrebno, još malo posoliti.
 image: /wp-content/uploads/2011/05/lagano.varivo.od.sargarepe.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu oprati, očistiti i iseći na kolutove. Napola je obariti u slanoj vodi i ocediti.
+<span id="step-1"></span>**Korak 1.** Šargarepu oprati, očistiti i iseći na kolutove. Napola je obariti u slanoj vodi i ocediti.
 
 <span id="step-2"></span>**Korak 2.** U dubljem diganju zagrejati margarin, pa na njemu propržiti šećer, a potom dodati oceđene kolutove šargarepe. Poklopiti i dinstati na umerenoj temperaturi, uz dolivanje po malo tople vode.
 

@@ -25,7 +25,7 @@ ingredients:
   - majoran
   - kačkavalj ili stari beli sir
 instructions:
-  - tikvice oprati, oljuštiti, iseći na kocke, staviti u ključalu vodu i kratko obariti. Obarene tikvice ocediti.
+  - Tikvice oprati, oljuštiti, iseći na kocke, staviti u ključalu vodu i kratko obariti. Obarene tikvice ocediti.
   - Na malo ulja propržiti iseckan crni luk, dodati oceđene obarene tikvice, kečap, šoljicu tople vode, so i suvi biljni začin, pa pustiti da provri.
   - Tikvice dinstati desetak minuta. Skloniti sa vatre, dodati malo majorana i umešati kiselu pavlaku ili mileram.
 image: /wp-content/uploads/2012/06/dinstane.tikvice.sa.kecapom.2.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, iseći na kocke, staviti u ključalu vodu i kratko obariti. Obarene tikvice ocediti.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, iseći na kocke, staviti u ključalu vodu i kratko obariti. Obarene tikvice ocediti.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti iseckan crni luk, dodati oceđene obarene tikvice, kečap, šoljicu tople vode, so i suvi biljni začin, pa pustiti da provri.
 

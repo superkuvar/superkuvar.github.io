@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: LESKOVAČKI LjUTENAC
+title: LESKOVAČKI LJUTENAC
 date: 2020-01-03
 author: sneki
 layout: post

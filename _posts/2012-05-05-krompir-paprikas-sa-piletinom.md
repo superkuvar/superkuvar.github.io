@@ -32,7 +32,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - luk očistiti, sitno iseckati i propržiti zajedno sa pilećim mesom na malo ulja.
+  - Luk očistiti, sitno iseckati i propržiti zajedno sa pilećim mesom na malo ulja.
   - U propržen luk dodati šargarepu isečenu na kolutove i oljušten krompir isečen na kocke, pa naliti vodom da ogrezne. Paprikaš kuvati dok meso i krompir ne omekšaju.
   - Pri kraju kuvanja krompir paprikaš posoliti, pobiberiti, dodati suvi biljni začin i malo origana. Brašno i crvenu mlevenu papriku razmutiti u malo vode i sipati u jelo. Kuvati još nekoliko minuta. Paprikaš skloniti sa vatre i dodati sitno seckani peršunov list.
 categories:
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** luk očistiti, sitno iseckati i propržiti zajedno sa pilećim mesom na malo ulja.
+<span id="step-1"></span>**Korak 1.** Luk očistiti, sitno iseckati i propržiti zajedno sa pilećim mesom na malo ulja.
 
 <span id="step-2"></span>**Korak 2.** U propržen luk dodati šargarepu isečenu na kolutove i oljušten krompir isečen na kocke, pa naliti vodom da ogrezne. Paprikaš kuvati dok meso i krompir ne omekšaju.
 

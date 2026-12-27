@@ -1,6 +1,6 @@
 ---
 id: 1234
-title: SUVE PAPRIKE PUNjENE SEMENOM BUNDEVE
+title: SUVE PAPRIKE PUNJENE SEMENOM BUNDEVE
 date: 2011-06-22T12:02:05+00:00
 author: mila
 layout: post
@@ -14,7 +14,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT50M
 total_time: PT1H20M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 450 kalorija po porciji
 ingredients:
   - suve paprike (20 komada)
@@ -28,7 +28,7 @@ ingredients:
   - crvena mlevena paprika
   - ulje
 instructions:
-  - suve paprike oprati i potopiti u mlaku vodu. Ostaviti ih dvadesetak minuta da omekšaju, a zatim ocediti.
+  - Suve paprike oprati i potopiti u mlaku vodu. Ostaviti ih dvadesetak minuta da omekšaju, a zatim ocediti.
   - U međuvremenu, iseckani crni luk propržiti na ulju. Ko voli, može da doda i struk seckanog praziluka (beli deo) i da ga proprži zajedno sa crnim lukom.
   - Kad luk omekša, dodati opran pirinač i još malo propržiti. Začiniti solju, biberom, alevom paprikom, suvim biljnim začinom i dodati seme bundeve, prethodno isitnjeno u ”secku”.
   - Prohlađenom masom puniti oceđene paprike, zatvoriti ih kolutovima krompira i ređati u podmazan sud za pečenje. Paprike preliti sa malo ulja, dve šoljice vode i kuvanim paradajzom, da ogreznu. Peći na 200 stepeni da tečnost skoro uvri.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** suve paprike oprati i potopiti u mlaku vodu. Ostaviti ih dvadesetak minuta da omekšaju, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Suve paprike oprati i potopiti u mlaku vodu. Ostaviti ih dvadesetak minuta da omekšaju, a zatim ocediti.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, iseckani crni luk propržiti na ulju. Ko voli, može da doda i struk seckanog praziluka (beli deo) i da ga proprži zajedno sa crnim lukom.
 

@@ -1,6 +1,6 @@
 ---
 id: 944
-title: ŠARENI LETNjI ĐUVEČ SA KROMPIROM
+title: ŠARENI LETNJI ĐUVEČ SA KROMPIROM
 date: 2011-06-06T10:22:51+00:00
 author: mila
 layout: post
@@ -12,7 +12,7 @@ description: >-
 prep_time: PT25M
 cook_time: PT50M
 total_time: PT1H15M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 380 kalorija po porciji
 ingredients:
   - krompir (500 grama)
@@ -27,7 +27,7 @@ ingredients:
   - biber
   - origano
 instructions:
-  - povrće oprati, očistiti i iseći na kolutove. Luk iseći na rebarca i propržiti na ulju, da postane staklast.
+  - Povrće oprati, očistiti i iseći na kolutove. Luk iseći na rebarca i propržiti na ulju, da postane staklast.
   - Sud za pečenje podmazati uljem, pa u njega ređati red isečenog krompira, red paprika, red proprženog luka, šargarepu, tikvice i odozgo poređati kolutove paradajza.
   - Đuveč naliti toplom vodom u koju je dodata šoljica pirinča, šoljica ulja, suvi biljni začin, origano i biber, da ogrezne.
   - Peći na 220 stepeni dok krompir i pirinač ne omekšaju, jer je onda ostalo povrće gotovo.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** povrće oprati, očistiti i iseći na kolutove. Luk iseći na rebarca i propržiti na ulju, da postane staklast.
+<span id="step-1"></span>**Korak 1.** Povrće oprati, očistiti i iseći na kolutove. Luk iseći na rebarca i propržiti na ulju, da postane staklast.
 
 <span id="step-2"></span>**Korak 2.** Sud za pečenje podmazati uljem, pa u njega ređati red isečenog krompira, red paprika, red proprženog luka, šargarepu, tikvice i odozgo poređati kolutove paradajza.
 

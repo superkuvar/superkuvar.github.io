@@ -22,7 +22,7 @@ ingredients:
   - 4 šoljice ulja
   - 300 ml piva
 instructions:
-  - u posudu za mešenje sipati brašno i kesicu praška za pecivo, pa ravnomerno izmešati. Zatim dodati so i ulje, pa dolivajući pivo, zamesiti glatko testo, ne mnogo tvrdo.
+  - U posudu za mešenje sipati brašno i kesicu praška za pecivo, pa ravnomerno izmešati. Zatim dodati so i ulje, pa dolivajući pivo, zamesiti glatko testo, ne mnogo tvrdo.
   - Od pripremljenog testa otkidati manje komade, praviti kuglice, malo veće od oraha, stavljati ih u aparat za galete i peći.
 image: /wp-content/uploads/2011/07/posne.slane.galete.hero.jpg
 og_image: /wp-content/uploads/2011/07/posne.slane.galete.og.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mešenje sipati brašno i kesicu praška za pecivo, pa ravnomerno izmešati. Zatim dodati so i ulje, pa dolivajući pivo, zamesiti glatko testo, ne mnogo tvrdo.
+<span id="step-1"></span>**Korak 1.** U posudu za mešenje sipati brašno i kesicu praška za pecivo, pa ravnomerno izmešati. Zatim dodati so i ulje, pa dolivajući pivo, zamesiti glatko testo, ne mnogo tvrdo.
 
 <span id="step-2"></span>**Korak 2.** Od pripremljenog testa otkidati manje komade, praviti kuglice, malo veće od oraha, stavljati ih u aparat za galete i peći.
 

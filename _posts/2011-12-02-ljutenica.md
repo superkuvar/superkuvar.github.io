@@ -1,6 +1,6 @@
 ---
 id: 1962
-title: LjUTENICA
+title: LJUTENICA
 date: 2011-12-02T13:27:03+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - 5 decilitara ulja
   - šolja sirćeta
 instructions:
-  - paradajz oprati i samleti na mašini za mlevenje paradajza (ili oljuštiti pa iseckati što sitnije). Staviti ga u veći sud da se kuva (oko jedan sat).
+  - Paradajz oprati i samleti na mašini za mlevenje paradajza (ili oljuštiti pa iseckati što sitnije). Staviti ga u veći sud da se kuva (oko jedan sat).
   - U međuvremenu paprike oprati, ispeći, oljuštiti, očistiti od semena i sitno iseći. Sjediniti iseckane paprike i samleven kuvani paradajz. Dodati šećer, so, ulje i seckane feferone. Ljutenicu kuvati još jedan sat.
   - Gotovu ljutenicu sipati u pripremljene zagrejane manje tegle. Tegle povezati, prekriti ćebetom i ostaviti preko noći da se ohlade. Sutradan ih odložiti u ostavu.
 image: /wp-content/uploads/2011/12/ljutenica.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paradajz oprati i samleti na mašini za mlevenje paradajza (ili oljuštiti pa iseckati što sitnije). Staviti ga u veći sud da se kuva (oko jedan sat).
+<span id="step-1"></span>**Korak 1.** Paradajz oprati i samleti na mašini za mlevenje paradajza (ili oljuštiti pa iseckati što sitnije). Staviti ga u veći sud da se kuva (oko jedan sat).
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu paprike oprati, ispeći, oljuštiti, očistiti od semena i sitno iseći. Sjediniti iseckane paprike i samleven kuvani paradajz. Dodati šećer, so, ulje i seckane feferone. Ljutenicu kuvati još jedan sat.
 

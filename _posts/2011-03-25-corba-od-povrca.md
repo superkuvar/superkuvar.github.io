@@ -31,7 +31,7 @@ ingredients:
   - "rezanci za supu ili neka druga testenina"
   - "ulje"
 instructions:
-  - "na ulju propržiti sitno seckani crni luk, dodati krompir isečen na kockice, šargarepu isečenu na kolutove, grašak i izgnječen beli luk."
+  - "Na ulju propržiti sitno seckani crni luk, dodati krompir isečen na kockice, šargarepu isečenu na kolutove, grašak i izgnječen beli luk."
   - "Povrće dinstati uz dolivanje po malo tople vode, pa kada bude mekano propasirati ga u blenderu."
   - "Ispasirano povrće naliti sa litar i po tople vode, posoliti i dodati suvi biljni začin."
   - "Sud sa čorbom vratiti na štednjak i još malo kuvati na tihoj vatri."
@@ -52,7 +52,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju propržiti sitno seckani crni luk, dodati krompir isečen na kockice, šargarepu isečenu na kolutove, grašak i izgnječen beli luk.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti sitno seckani crni luk, dodati krompir isečen na kockice, šargarepu isečenu na kolutove, grašak i izgnječen beli luk.
 
 <span id="step-2"></span>**Korak 2.** Povrće dinstati uz dolivanje po malo tople vode, pa kada bude mekano propasirati ga u blenderu.
 

@@ -29,7 +29,7 @@ ingredients:
   - nekoliko karanfilića
   - grančica bosiljka
 instructions:
-  - paradajz oprati i samleti na specijalnoj mašini za paradajz koja odvaja seme i koru. Paprike oprati, očistiti od semena, obariti u slanoj vodi, samleti na istoj mašini i dodati u paradajz.
+  - Paradajz oprati i samleti na specijalnoj mašini za paradajz koja odvaja seme i koru. Paprike oprati, očistiti od semena, obariti u slanoj vodi, samleti na istoj mašini i dodati u paradajz.
   - U veću šerpu sipati paradajz, šećer, senf, sirće i ulje i kuvati. U čistu gazu staviti desetak zrna bibera, karanfilić i grančicu bosiljka, pa je potopiti u šerpu (zavezati je za dršku od šerpe). Kada paradajz počne da ključa, povremeno, pri mešanju, varjačom pritisnuti gazu – cediti, da začini ispuste aromu. Pri kraju kuvanja kečap posoliti po ukusu.
   - Gotov vruć kečap sipati u sterilisane vruće flaše ili teglice, povezati, uviti u ćebe i ostaviti do sutradan, a potom smestiti u ostavu.
 image: /wp-content/uploads/2011/09/domaci.kecap.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paradajz oprati i samleti na specijalnoj mašini za paradajz koja odvaja seme i koru. Paprike oprati, očistiti od semena, obariti u slanoj vodi, samleti na istoj mašini i dodati u paradajz.
+<span id="step-1"></span>**Korak 1.** Paradajz oprati i samleti na specijalnoj mašini za paradajz koja odvaja seme i koru. Paprike oprati, očistiti od semena, obariti u slanoj vodi, samleti na istoj mašini i dodati u paradajz.
 
 <span id="step-2"></span>**Korak 2.** U veću šerpu sipati paradajz, šećer, senf, sirće i ulje i kuvati. U čistu gazu staviti desetak zrna bibera, karanfilić i grančicu bosiljka, pa je potopiti u šerpu (zavezati je za dršku od šerpe). Kada paradajz počne da ključa, povremeno, pri mešanju, varjačom pritisnuti gazu – cediti, da začini ispuste aromu. Pri kraju kuvanja kečap posoliti po ukusu.
 

@@ -1,6 +1,6 @@
 ---
 id: 1169
-title: REZANCI SA ŠAMPINjONIMA
+title: REZANCI SA ŠAMPINJONIMA
 date: 2011-06-18T13:37:27+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - rezance skuvati u slanoj vodi i ocediti. U međuvremenu, oprati i očistiti šampinjone, pa ih iseći na listiće.
+  - Rezance skuvati u slanoj vodi i ocediti. U međuvremenu, oprati i očistiti šampinjone, pa ih iseći na listiće.
   - Očistiti crni luk, iseći ga na rebarca i propržiti na ulju. U ispržen luk dodati isečene pečurke i dinstati dok ne uvri sva voda koju su šampinjoni pustili.
   - Posoliti, pobiberiti, dodati malo origana, seckani peršunov list i kiselu pavlaku. Pomešati sa skuvanim i oceđenim rezancima.
 image: /wp-content/uploads/2011/06/rezanci.sa.sampinjonima.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** rezance skuvati u slanoj vodi i ocediti. U međuvremenu, oprati i očistiti šampinjone, pa ih iseći na listiće.
+<span id="step-1"></span>**Korak 1.** Rezance skuvati u slanoj vodi i ocediti. U međuvremenu, oprati i očistiti šampinjone, pa ih iseći na listiće.
 
 <span id="step-2"></span>**Korak 2.** Očistiti crni luk, iseći ga na rebarca i propržiti na ulju. U ispržen luk dodati isečene pečurke i dinstati dok ne uvri sva voda koju su šampinjoni pustili.
 

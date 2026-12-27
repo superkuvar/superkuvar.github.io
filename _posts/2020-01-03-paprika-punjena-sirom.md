@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: PAPRIKA PUNjENA SIROM
+title: PAPRIKA PUNJENA SIROM
 date: 2020-01-03
 author: sneki
 layout: post
@@ -13,7 +13,7 @@ description: >-
 prep_time: PT25M
 cook_time: PT30M
 total_time: PT55M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 330 kalorija po porciji
 ingredients:
   - 600 g punomasnog sira

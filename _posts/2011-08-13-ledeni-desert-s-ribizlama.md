@@ -24,7 +24,7 @@ ingredients:
   - kesica šlaga
   - 1 vanilin šećer
 instructions:
-  - ribizle oprati, očistiti, izgnječiti i propasirati da bi se uklonile sitne koštice.
+  - Ribizle oprati, očistiti, izgnječiti i propasirati da bi se uklonile sitne koštice.
   - U propasirane ribizle dodati šećer, vanilin šećer, izmrvljeni keks i kiselu pavlaku. Masu umutiti mikserom i sipati u pogodnu posudu.
   - Posudu poklopiti i staviti u zamrzivač, tri-četiri sata.
   - Pred služenje desert sipati u čaše i po želji, ukrasiti umućenim šlagom i bobicama ribizli.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** ribizle oprati, očistiti, izgnječiti i propasirati da bi se uklonile sitne koštice.
+<span id="step-1"></span>**Korak 1.** Ribizle oprati, očistiti, izgnječiti i propasirati da bi se uklonile sitne koštice.
 
 <span id="step-2"></span>**Korak 2.** U propasirane ribizle dodati šećer, vanilin šećer, izmrvljeni keks i kiselu pavlaku. Masu umutiti mikserom i sipati u pogodnu posudu.
 

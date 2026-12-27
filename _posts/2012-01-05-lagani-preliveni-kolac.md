@@ -24,7 +24,7 @@ ingredients:
   - 400 grama šećera (za sirup)
   - kesica vanilin šećera
 instructions:
-  - u sudu za mešenje umutiti jaja sa šećerom, a zatim dodati ulje, mleko, mlevene orahe, suvo grožđe i brašno pomešano sa praškom za pecivo. Masu lagano izmešati da se ujednači. U podmazan i brašnom posut pleh sipati testo. Peći na 200 stepeni dok kolač ne porumeni i ne odvoji se od ivica pleha.
+  - U sudu za mešenje umutiti jaja sa šećerom, a zatim dodati ulje, mleko, mlevene orahe, suvo grožđe i brašno pomešano sa praškom za pecivo. Masu lagano izmešati da se ujednači. U podmazan i brašnom posut pleh sipati testo. Peći na 200 stepeni dok kolač ne porumeni i ne odvoji se od ivica pleha.
   - U međuvremenu, od 400 grama šećera, vanilin šećera i pola litra vode skuvati sirup, malo ređi nego za slatko. Gotov, prohlađen kolač iseći na kocke i preliti vrelim sirupom.
 image: /wp-content/uploads/2012/01/lagani.preliveni.kolac.hero.jpg
 og_image: /wp-content/uploads/2012/01/lagani.preliveni.kolac.og.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sudu za mešenje umutiti jaja sa šećerom, a zatim dodati ulje, mleko, mlevene orahe, suvo grožđe i brašno pomešano sa praškom za pecivo. Masu lagano izmešati da se ujednači. U podmazan i brašnom posut pleh sipati testo. Peći na 200 stepeni dok kolač ne porumeni i ne odvoji se od ivica pleha.
+<span id="step-1"></span>**Korak 1.** U sudu za mešenje umutiti jaja sa šećerom, a zatim dodati ulje, mleko, mlevene orahe, suvo grožđe i brašno pomešano sa praškom za pecivo. Masu lagano izmešati da se ujednači. U podmazan i brašnom posut pleh sipati testo. Peći na 200 stepeni dok kolač ne porumeni i ne odvoji se od ivica pleha.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, od 400 grama šećera, vanilin šećera i pola litra vode skuvati sirup, malo ređi nego za slatko. Gotov, prohlađen kolač iseći na kocke i preliti vrelim sirupom.
 

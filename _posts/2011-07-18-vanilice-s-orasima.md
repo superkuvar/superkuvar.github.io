@@ -14,7 +14,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT20M
 total_time: PT50M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 440 kalorija po porciji
 ingredients:
   - 1/2 kg brašna
@@ -25,7 +25,7 @@ ingredients:
   - 2 kesice vanilin šećera
   - pekmez (od kajsija ili šipaka)
 instructions:
-  - umutiti varjačom mast sa šećerom, jajetom i žumacima, pa dodati brašno i mlevene orahe. Testo dobro izmesiti i razvući u koru debljine oko pola santimetra.
+  - Umutiti varjačom mast sa šećerom, jajetom i žumacima, pa dodati brašno i mlevene orahe. Testo dobro izmesiti i razvući u koru debljine oko pola santimetra.
   - Čašicom za rakiju, prethodno umočenom u brašno, vaditi kolačiće i ređati ih u nepodmazan pleh. Ostatak testa premesiti, razvući u koru i ponovo vaditi kolutiće.
   - Kolutiće za vanilice peći desetak minuta u rerni zagrejanoj na 200 stepeni.
   - Ispečene, još tople kolutiće s jedne strane namazati pekmezom i spajati po dva, da se dobiju vanilice. Vanilice uvaljati u prah šećer kojem je dodat vanilin šećer.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti varjačom mast sa šećerom, jajetom i žumacima, pa dodati brašno i mlevene orahe. Testo dobro izmesiti i razvući u koru debljine oko pola santimetra.
+<span id="step-1"></span>**Korak 1.** Umutiti varjačom mast sa šećerom, jajetom i žumacima, pa dodati brašno i mlevene orahe. Testo dobro izmesiti i razvući u koru debljine oko pola santimetra.
 
 <span id="step-2"></span>**Korak 2.** Čašicom za rakiju, prethodno umočenom u brašno, vaditi kolačiće i ređati ih u nepodmazan pleh. Ostatak testa premesiti, razvući u koru i ponovo vaditi kolutiće.
 

@@ -28,7 +28,7 @@ ingredients:
   - komad belog starijeg sira (oko 150 grama)
   - 2 crvene paprike (pečene)
 instructions:
-  - u posudu za mešenje staviti jaja, malo ih umutiti viljuškom, pa dodati ulje i jogurt. Pomešati brašno (kukuruzno, pšenično i kukuruzni griz) sa praškom za pecivo i lagano ga sipati u prethodnu masu. Dodati čašu mineralne vode, da se zamesi malo ređe testo, a zatim dodati izmrvljen sir i sitno iseckanu papriku. Testo dobro izmešati varjačom. Ovo je količina testa za dvanaest projica.
+  - U posudu za mešenje staviti jaja, malo ih umutiti viljuškom, pa dodati ulje i jogurt. Pomešati brašno (kukuruzno, pšenično i kukuruzni griz) sa praškom za pecivo i lagano ga sipati u prethodnu masu. Dodati čašu mineralne vode, da se zamesi malo ređe testo, a zatim dodati izmrvljen sir i sitno iseckanu papriku. Testo dobro izmešati varjačom. Ovo je količina testa za dvanaest projica.
   - U pleh za projice staviti papirne korpice (ili podmazati margarinom), pa sipati pripremljeno testo. Projice sa paprikom peći oko 40 minuta u pećnici prethodno zagrejanoj na 220 stepeni.
   - Pečene projice ostaviti u kalupu da se malo ohlade, a zatim ukloniti papirne korpice.
 image: /wp-content/uploads/2012/05/projice.sa.paprikom.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mešenje staviti jaja, malo ih umutiti viljuškom, pa dodati ulje i jogurt. Pomešati brašno (kukuruzno, pšenično i kukuruzni griz) sa praškom za pecivo i lagano ga sipati u prethodnu masu. Dodati čašu mineralne vode, da se zamesi malo ređe testo, a zatim dodati izmrvljen sir i sitno iseckanu papriku. Testo dobro izmešati varjačom. Ovo je količina testa za dvanaest projica.
+<span id="step-1"></span>**Korak 1.** U posudu za mešenje staviti jaja, malo ih umutiti viljuškom, pa dodati ulje i jogurt. Pomešati brašno (kukuruzno, pšenično i kukuruzni griz) sa praškom za pecivo i lagano ga sipati u prethodnu masu. Dodati čašu mineralne vode, da se zamesi malo ređe testo, a zatim dodati izmrvljen sir i sitno iseckanu papriku. Testo dobro izmešati varjačom. Ovo je količina testa za dvanaest projica.
 
 <span id="step-2"></span>**Korak 2.** U pleh za projice staviti papirne korpice (ili podmazati margarinom), pa sipati pripremljeno testo. Projice sa paprikom peći oko 40 minuta u pećnici prethodno zagrejanoj na 220 stepeni.
 

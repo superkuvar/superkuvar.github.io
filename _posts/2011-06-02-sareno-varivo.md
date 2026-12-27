@@ -27,7 +27,7 @@ ingredients:
   - biber
   - peršunov list
 instructions:
-  - crni luk očistiti, sitno iseći i propržiti na ulju, dok ne omekša. Paprike iseći na komade. Plavi patlidžan oljuštiti i sitno iseći. Isitnjeno povrće dodati luku i nastaviti sa prženjem. Posuti brašnom i alevom paprikom.
+  - Crni luk očistiti, sitno iseći i propržiti na ulju, dok ne omekša. Paprike iseći na komade. Plavi patlidžan oljuštiti i sitno iseći. Isitnjeno povrće dodati luku i nastaviti sa prženjem. Posuti brašnom i alevom paprikom.
   - Paradajz oljuštiti, sitno iseći i dodati masi koja se prži. Pržiti još dva-tri minuta pa naliti vodom, toliko da se dobije gusta masa. Dobro promešati i ostaviti da se jelo krčka na umerenoj temperaturi. Posoliti i pobiberiti po ukusu.
   - Kada se varivo zgusne i povrće potpuno omekša, posuti sitno seckanim peršunom.
 image: /wp-content/uploads/2011/06/sareno.varivo.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseći i propržiti na ulju, dok ne omekša. Paprike iseći na komade. Plavi patlidžan oljuštiti i sitno iseći. Isitnjeno povrće dodati luku i nastaviti sa prženjem. Posuti brašnom i alevom paprikom.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseći i propržiti na ulju, dok ne omekša. Paprike iseći na komade. Plavi patlidžan oljuštiti i sitno iseći. Isitnjeno povrće dodati luku i nastaviti sa prženjem. Posuti brašnom i alevom paprikom.
 
 <span id="step-2"></span>**Korak 2.** Paradajz oljuštiti, sitno iseći i dodati masi koja se prži. Pržiti još dva-tri minuta pa naliti vodom, toliko da se dobije gusta masa. Dobro promešati i ostaviti da se jelo krčka na umerenoj temperaturi. Posoliti i pobiberiti po ukusu.
 

@@ -27,7 +27,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - oprati i očistiti povrće, pa praziluk i šargarepu iseći na kolutove, a čičoku na komadiće.
+  - Oprati i očistiti povrće, pa praziluk i šargarepu iseći na kolutove, a čičoku na komadiće.
   - Na malo ulja propržiti praziluk i šargarepu, pa naliti litrom i po tople vode. Kada čorba provri, dodati opran pirinač i kuvati na umerenoj temperaturi. Dodati so i suvi biljni začin.
   - Desetak minuta pre kraja kuvanja, u čorbu dodati iseckanu čičoku i pola kašičice karija. Nastaviti sa kuvanjem dok čičoka ne omekša. Gotovu čorbu posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2013/06/corba.od.cicoke.sa.pirincem.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprati i očistiti povrće, pa praziluk i šargarepu iseći na kolutove, a čičoku na komadiće.
+<span id="step-1"></span>**Korak 1.** Oprati i očistiti povrće, pa praziluk i šargarepu iseći na kolutove, a čičoku na komadiće.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti praziluk i šargarepu, pa naliti litrom i po tople vode. Kada čorba provri, dodati opran pirinač i kuvati na umerenoj temperaturi. Dodati so i suvi biljni začin.
 

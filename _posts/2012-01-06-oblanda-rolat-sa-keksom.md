@@ -13,7 +13,7 @@ description: >-
 prep_time: PT25M
 cook_time: PT20M
 total_time: PT45M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 580 kalorija po porciji
 ingredients:
   - 2 jajeta
@@ -28,7 +28,7 @@ ingredients:
   - komadić margarina
   - kašika šećera
 instructions:
-  - listove oblande staviti na vlažnu salvetu da omekšaju, da se ne bi lomili prilikom uvijanja rolata.
+  - Listove oblande staviti na vlažnu salvetu da omekšaju, da se ne bi lomili prilikom uvijanja rolata.
   - U metalni sud staviti jaja i šećer i kuvati na pari, uz neprestano mešanje. U ohlađen krem dodati penasto umućen margarin, kakao i rum, pa umešati sitno izlomljen keks.
   - Pripremljenim filom premazati listove oblande i uviti rolate. Rolate preseći na pola, da se dobiju četiri komada.
   - Po želji, dva rolata se mogu preliti glazurom od čokolade (u šerpici, na tihoj vatri istopiti čokoladu sa komadićem margarina, kašikom mleka i kašikom šećera, da se dobije glatka masa).
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** listove oblande staviti na vlažnu salvetu da omekšaju, da se ne bi lomili prilikom uvijanja rolata.
+<span id="step-1"></span>**Korak 1.** Listove oblande staviti na vlažnu salvetu da omekšaju, da se ne bi lomili prilikom uvijanja rolata.
 
 <span id="step-2"></span>**Korak 2.** U metalni sud staviti jaja i šećer i kuvati na pari, uz neprestano mešanje. U ohlađen krem dodati penasto umućen margarin, kakao i rum, pa umešati sitno izlomljen keks.
 

@@ -13,7 +13,7 @@ description: >-
 prep_time: PT10M
 cook_time: PT40M
 total_time: PT50M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 750 kalorija po porciji
 ingredients:
   - kilogram kukuruznog belog brašna (može i integralno)

@@ -28,7 +28,7 @@ ingredients:
   - biber
   - manji limun
 instructions:
-  - skuvati testeninu u slanoj vodi, a zatim je ocediti. Grašak takođe skuvati u posoljenoj vodi, pa i njega ocediti.
+  - Skuvati testeninu u slanoj vodi, a zatim je ocediti. Grašak takođe skuvati u posoljenoj vodi, pa i njega ocediti.
   - Pomešati majonez sa pavlakom, dodati iseckanu mirođiju, malo soli, bibera i sok od limuna. Preliti testeninu i grašak ovom smesom, izmešati, sipati u činiju i poslužiti.
 image: /wp-content/uploads/2013/07/salata.od.graska.i.testenine.hero.jpg
 og_image: /wp-content/uploads/2013/07/salata.od.graska.i.testenine.og.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** skuvati testeninu u slanoj vodi, a zatim je ocediti. Grašak takođe skuvati u posoljenoj vodi, pa i njega ocediti.
+<span id="step-1"></span>**Korak 1.** Skuvati testeninu u slanoj vodi, a zatim je ocediti. Grašak takođe skuvati u posoljenoj vodi, pa i njega ocediti.
 
 <span id="step-2"></span>**Korak 2.** Pomešati majonez sa pavlakom, dodati iseckanu mirođiju, malo soli, bibera i sok od limuna. Preliti testeninu i grašak ovom smesom, izmešati, sipati u činiju i poslužiti.
 

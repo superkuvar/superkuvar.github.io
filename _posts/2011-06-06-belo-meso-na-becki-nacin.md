@@ -25,7 +25,7 @@ ingredients:
   - suvi biljni začin
   - ulje za prženje
 instructions:
-  - svaki komad belog mesa izlupati tučkom da bude svuda iste debljine, pa dobro natrljati suvim biljnim začinom i posuti biberom. Zatim svaki komad mesa uvaljati u brašno, pa u razmućena jaja, pa u prezle pomešane sa slatkom alevom paprikom.
+  - Svaki komad belog mesa izlupati tučkom da bude svuda iste debljine, pa dobro natrljati suvim biljnim začinom i posuti biberom. Zatim svaki komad mesa uvaljati u brašno, pa u razmućena jaja, pa u prezle pomešane sa slatkom alevom paprikom.
   - Pripremljene šnicle spustiti u vrelo ulje i pržiti na umerenoj temperaturi. U toku prženja šnicle povremeno prelivati uljem u kome se prže. Okrenuti da porumene sa obe strane. Nakon prženja šnicle staviti na papirni ubrus da se ocede od viška ulja.
 image: /wp-content/uploads/2011/06/belo.meso.na.becki.nacin.hero.jpg
 og_image: /wp-content/uploads/2011/06/belo.meso.na.becki.nacin.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** svaki komad belog mesa izlupati tučkom da bude svuda iste debljine, pa dobro natrljati suvim biljnim začinom i posuti biberom. Zatim svaki komad mesa uvaljati u brašno, pa u razmućena jaja, pa u prezle pomešane sa slatkom alevom paprikom.
+<span id="step-1"></span>**Korak 1.** Svaki komad belog mesa izlupati tučkom da bude svuda iste debljine, pa dobro natrljati suvim biljnim začinom i posuti biberom. Zatim svaki komad mesa uvaljati u brašno, pa u razmućena jaja, pa u prezle pomešane sa slatkom alevom paprikom.
 
 <span id="step-2"></span>**Korak 2.** Pripremljene šnicle spustiti u vrelo ulje i pržiti na umerenoj temperaturi. U toku prženja šnicle povremeno prelivati uljem u kome se prže. Okrenuti da porumene sa obe strane. Nakon prženja šnicle staviti na papirni ubrus da se ocede od viška ulja.
 

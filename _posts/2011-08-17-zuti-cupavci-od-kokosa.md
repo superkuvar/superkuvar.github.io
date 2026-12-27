@@ -28,7 +28,7 @@ ingredients:
   - kesica vanilin šećera
   - 150 grama kokosovog brašna
 instructions:
-  - umutiti mikserom jaja sa šećerom, kao za tortu, pa dodati ulje i brašno pomešano sa praškom za pecivo. Masu lagano izmešati i sipati u podmazan pleh, da bude debljine dva prsta. Peći na umerenoj temperaturi oko pola sata.
+  - Umutiti mikserom jaja sa šećerom, kao za tortu, pa dodati ulje i brašno pomešano sa praškom za pecivo. Masu lagano izmešati i sipati u podmazan pleh, da bude debljine dva prsta. Peći na umerenoj temperaturi oko pola sata.
   - U međuvremenu, od šolje šećera, šolje vode i vanilin šećera skuvati ređi sirup. Pečen kolač, još topao, iseći na kocke, umakati u sirup i uvaljati sa svih strana u kokosovo brašno.
 image: /wp-content/uploads/2011/08/zuti.cupavci.od.kokosa.hero.jpg
 og_image: /wp-content/uploads/2011/08/zuti.cupavci.od.kokosa.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti mikserom jaja sa šećerom, kao za tortu, pa dodati ulje i brašno pomešano sa praškom za pecivo. Masu lagano izmešati i sipati u podmazan pleh, da bude debljine dva prsta. Peći na umerenoj temperaturi oko pola sata.
+<span id="step-1"></span>**Korak 1.** Umutiti mikserom jaja sa šećerom, kao za tortu, pa dodati ulje i brašno pomešano sa praškom za pecivo. Masu lagano izmešati i sipati u podmazan pleh, da bude debljine dva prsta. Peći na umerenoj temperaturi oko pola sata.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, od šolje šećera, šolje vode i vanilin šećera skuvati ređi sirup. Pečen kolač, još topao, iseći na kocke, umakati u sirup i uvaljati sa svih strana u kokosovo brašno.
 

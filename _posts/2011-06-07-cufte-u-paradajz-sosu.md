@@ -26,7 +26,7 @@ ingredients:
   - 3 kašike brašna
   - ulje
 instructions:
-  - hleb preliti mlakom vodom i ostaviti kratko da upije. Dobro ga ocediti i pomešati sa mlevenim mesom i jajetom. Posoliti i pobiberiti po ukusu i dobro izmesiti. Od ove mase praviti loptice – ćufte i pržiti na zagrejanom ulju.
+  - Hleb preliti mlakom vodom i ostaviti kratko da upije. Dobro ga ocediti i pomešati sa mlevenim mesom i jajetom. Posoliti i pobiberiti po ukusu i dobro izmesiti. Od ove mase praviti loptice – ćufte i pržiti na zagrejanom ulju.
   - U posebnom sudu na malo ulja propržiti brašno, pa kada dobije žućkastu boju, naliti ga čašom hladne vode i sokom od paradajza. Mešati dok se ne zgusne. Sos posoliti, a ukoliko je suviše gust, dodati malo tople vode i još kratko prokuvati.
   - U kuvan sos ubaciti ispržene ćufte i služiti uz pire krompir ili barni pirinač i salatu.
 image: /wp-content/uploads/2011/06/cufte.u.paradajz.sosu.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** hleb preliti mlakom vodom i ostaviti kratko da upije. Dobro ga ocediti i pomešati sa mlevenim mesom i jajetom. Posoliti i pobiberiti po ukusu i dobro izmesiti. Od ove mase praviti loptice – ćufte i pržiti na zagrejanom ulju.
+<span id="step-1"></span>**Korak 1.** Hleb preliti mlakom vodom i ostaviti kratko da upije. Dobro ga ocediti i pomešati sa mlevenim mesom i jajetom. Posoliti i pobiberiti po ukusu i dobro izmesiti. Od ove mase praviti loptice – ćufte i pržiti na zagrejanom ulju.
 
 <span id="step-2"></span>**Korak 2.** U posebnom sudu na malo ulja propržiti brašno, pa kada dobije žućkastu boju, naliti ga čašom hladne vode i sokom od paradajza. Mešati dok se ne zgusne. Sos posoliti, a ukoliko je suviše gust, dodati malo tople vode i još kratko prokuvati.
 

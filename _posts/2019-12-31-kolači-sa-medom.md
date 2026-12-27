@@ -14,7 +14,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT25M
 total_time: PT55M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 240 kalorija po porciji
 ingredients:
   - 150 g šećera

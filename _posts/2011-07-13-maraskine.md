@@ -24,10 +24,10 @@ ingredients:
   - 150 g margarina
   - 100 g šećera u prahu
 instructions:
-  - u šerpu sipati šećer, preliti ga čašom vode i ušpinovati kao za slatko. Kada je sirup gotov, u njega dodati mlevene orahe i dve štangle istopljene čokolade. Izmešati i prohladiti.
+  - U šerpu sipati šećer, preliti ga čašom vode i ušpinovati kao za slatko. Kada je sirup gotov, u njega dodati mlevene orahe i dve štangle istopljene čokolade. Izmešati i prohladiti.
   - Ohlađenu masu izručiti na radnu površinu i rastanjiti je na debljinu od jedan santimetar.
   - Umutiti penasto margarin sa šećerom u prahu, pa u njega dodati tvrdo kuvano žumance, ispasirano kroz cediljku za čaj (da ne bi bilo grudvica). Ovim filom premazati rastanjenu masu od oraha. Preliti istopljenom čokoladom.
-  - Preliv od čokolade napraviti na sledeći način: ušpinovati malo šećera, dodati 2-3 izlomljene štangle čokolade i komad margarina veličine oraha. Kuvati na tihoj vatri, uz mešanje. Kad se masa izjednači i ukuva, preliv je gotov.
+  - "Preliv od čokolade napraviti na sledeći način: ušpinovati malo šećera, dodati 2-3 izlomljene štangle čokolade i komad margarina veličine oraha. Kuvati na tihoj vatri, uz mešanje. Kad se masa izjednači i ukuva, preliv je gotov."
   - Od pripremljene mase čašicom za rakiju vaditi kolačiće – maraskine i ređati ih na poslužavnik.
 image: /wp-content/uploads/2011/07/maraskine.hero.jpg
 og_image: /wp-content/uploads/2011/07/maraskine.og.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpu sipati šećer, preliti ga čašom vode i ušpinovati kao za slatko. Kada je sirup gotov, u njega dodati mlevene orahe i dve štangle istopljene čokolade. Izmešati i prohladiti.
+<span id="step-1"></span>**Korak 1.** U šerpu sipati šećer, preliti ga čašom vode i ušpinovati kao za slatko. Kada je sirup gotov, u njega dodati mlevene orahe i dve štangle istopljene čokolade. Izmešati i prohladiti.
 
 <span id="step-2"></span>**Korak 2.** Ohlađenu masu izručiti na radnu površinu i rastanjiti je na debljinu od jedan santimetar.
 

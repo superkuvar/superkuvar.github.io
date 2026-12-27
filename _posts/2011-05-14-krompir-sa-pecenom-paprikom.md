@@ -22,7 +22,7 @@ ingredients:
   - suvi biljni začin
   - peršunov list
 instructions:
-  - paprike oprati i ispeći na ploči štednjaka. Kada se ohlade oljuštiti ih, očistiti od semena, iseći na rezance i propržiti na ulju. Pri kraju prženja paprike posoliti, dodati suvi biljni začin i seckani peršunov list.
+  - Paprike oprati i ispeći na ploči štednjaka. Kada se ohlade oljuštiti ih, očistiti od semena, iseći na rezance i propržiti na ulju. Pri kraju prženja paprike posoliti, dodati suvi biljni začin i seckani peršunov list.
   - Krompir oprati, oljuštiti, iseći na kriške i takođe ispržiti, na tihoj vatri.
   - Pred kraj prženja u krompir dodati paprike i sve zajedno još malo propržiti.
 image: /wp-content/uploads/2011/05/krompir.sa.pecenom.paprikom.hero.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati i ispeći na ploči štednjaka. Kada se ohlade oljuštiti ih, očistiti od semena, iseći na rezance i propržiti na ulju. Pri kraju prženja paprike posoliti, dodati suvi biljni začin i seckani peršunov list.
+<span id="step-1"></span>**Korak 1.** Paprike oprati i ispeći na ploči štednjaka. Kada se ohlade oljuštiti ih, očistiti od semena, iseći na rezance i propržiti na ulju. Pri kraju prženja paprike posoliti, dodati suvi biljni začin i seckani peršunov list.
 
 <span id="step-2"></span>**Korak 2.** Krompir oprati, oljuštiti, iseći na kriške i takođe ispržiti, na tihoj vatri.
 

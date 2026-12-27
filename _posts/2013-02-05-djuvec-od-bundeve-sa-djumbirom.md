@@ -28,7 +28,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - povrće oprati, očistiti pa isitniti: praziluk i šargarpu na kolutove, a krompir i bundevu na kockice.
+  - "Povrće oprati, očistiti pa isitniti: praziluk i šargarpu na kolutove, a krompir i bundevu na kockice."
   - Posudu za pečenje podmazati uljem, sipati isitnjeno povrće, opran pirinač, so, biber, đumbir i iseckan peršunov list, dobro izmešati, pa preliti toplom vodom u kojoj je rastvorena kašika suvog biljnog začina. Vode treba da bude toliko da povrće ogrezne.
   - Đuveč preliti uljem, posudu poklopiti i staviti u zagrejanu pećnicu. Prvih dvadesetak minuta đuveč peći na temperaturi od 250 stepeni, a sledećih 25 minuta na 220 stepeni.
 image: /wp-content/uploads/2013/02/djuvec.od.bundeve.sa.djumbirom.hero.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** povrće oprati, očistiti pa isitniti: praziluk i šargarpu na kolutove, a krompir i bundevu na kockice.
+<span id="step-1"></span>**Korak 1.** Povrće oprati, očistiti pa isitniti: praziluk i šargarpu na kolutove, a krompir i bundevu na kockice.
 
 <span id="step-2"></span>**Korak 2.** Posudu za pečenje podmazati uljem, sipati isitnjeno povrće, opran pirinač, so, biber, đumbir i iseckan peršunov list, dobro izmešati, pa preliti toplom vodom u kojoj je rastvorena kašika suvog biljnog začina. Vode treba da bude toliko da povrće ogrezne.
 

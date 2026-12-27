@@ -22,7 +22,7 @@ ingredients:
   - vezica celerovog lišća
   - kesica konzervansa
 instructions:
-  - paradajz oprati i samleti na specijalnoj mašini za mlevenje paradajza, koja zadržava ljusku i seme, a ako je nema onda ga iseći na komade i u sopstvenom soku kuvati na laganoj vatri. Kada paradajz omekša i ljuske počnu da se odvajaju od ploda, propasirati ga i ponovo staviti na štednjak da se masa kuva.
+  - Paradajz oprati i samleti na specijalnoj mašini za mlevenje paradajza, koja zadržava ljusku i seme, a ako je nema onda ga iseći na komade i u sopstvenom soku kuvati na laganoj vatri. Kada paradajz omekša i ljuske počnu da se odvajaju od ploda, propasirati ga i ponovo staviti na štednjak da se masa kuva.
   - Kada paradajz provri dodati šećer, soli po ukusu i lišće celera i kuvati još 25 minuta. Skinuti s vatre, umešati konzervans i vruć paradajz sipati u zagrejane boce.
   - Boce sa kuvanim paradajzom pokriti čistim ubrusom, uviti u ćebe i ostaviti do sutradan, da se sasvim ohlade. Ohlađene boce povezati.
 image: /wp-content/uploads/2011/09/kuvani.paradajz.hero.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paradajz oprati i samleti na specijalnoj mašini za mlevenje paradajza, koja zadržava ljusku i seme, a ako je nema onda ga iseći na komade i u sopstvenom soku kuvati na laganoj vatri. Kada paradajz omekša i ljuske počnu da se odvajaju od ploda, propasirati ga i ponovo staviti na štednjak da se masa kuva.
+<span id="step-1"></span>**Korak 1.** Paradajz oprati i samleti na specijalnoj mašini za mlevenje paradajza, koja zadržava ljusku i seme, a ako je nema onda ga iseći na komade i u sopstvenom soku kuvati na laganoj vatri. Kada paradajz omekša i ljuske počnu da se odvajaju od ploda, propasirati ga i ponovo staviti na štednjak da se masa kuva.
 
 <span id="step-2"></span>**Korak 2.** Kada paradajz provri dodati šećer, soli po ukusu i lišće celera i kuvati još 25 minuta. Skinuti s vatre, umešati konzervans i vruć paradajz sipati u zagrejane boce.
 

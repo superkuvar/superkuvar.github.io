@@ -36,7 +36,7 @@ ingredients:
   - kesica vanilin šećera
   - 3 kašike kokosovog brašna
 instructions:
-  - oprane jabuke oljuštiti, narendati, pa dodati šećer, vanilin šećer, margarin i limunov sok. Sve zajedno prodinstati, dok jabuke ne omekšaju i tečnost ispari. Dodati suvo grožđe.
+  - Oprane jabuke oljuštiti, narendati, pa dodati šećer, vanilin šećer, margarin i limunov sok. Sve zajedno prodinstati, dok jabuke ne omekšaju i tečnost ispari. Dodati suvo grožđe.
   - Penasto umutiti margarin sa šećerom, dodati žumanca, jogurt i brašno pomešano sa praškom za pecivo. Umesiti mekše testo.
   - U pleh prekriven papirom za pečenje rukom rasporediti testo, a preko staviti fil od jabuka. Kolač peći 40 minuta na 200 stepeni, u prethodno zagrejanoj pećnici.
   - U međuvremenu, umutiti belanca sa šećerom, pa u čvrst sneg dodati kokosovo brašno.
@@ -58,7 +58,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprane jabuke oljuštiti, narendati, pa dodati šećer, vanilin šećer, margarin i limunov sok. Sve zajedno prodinstati, dok jabuke ne omekšaju i tečnost ispari. Dodati suvo grožđe.
+<span id="step-1"></span>**Korak 1.** Oprane jabuke oljuštiti, narendati, pa dodati šećer, vanilin šećer, margarin i limunov sok. Sve zajedno prodinstati, dok jabuke ne omekšaju i tečnost ispari. Dodati suvo grožđe.
 
 <span id="step-2"></span>**Korak 2.** Penasto umutiti margarin sa šećerom, dodati žumanca, jogurt i brašno pomešano sa praškom za pecivo. Umesiti mekše testo.
 

@@ -1,6 +1,6 @@
 ---
 id: 118
-title: "SVINjSKO MESO NA ARGENTINSKI NAČIN"
+title: "SVINJSKO MESO NA ARGENTINSKI NAČIN"
 date: "2011-03-18T09:31:36+00:00"
 author: admin
 layout: post
@@ -27,7 +27,7 @@ ingredients:
   - so
   - mleveni crni biber
 instructions:
-  - na zagrejanom ulju pržiti sitno seckani crni i beli luk.
+  - Na zagrejanom ulju pržiti sitno seckani crni i beli luk.
   - Kada omekša, dodati iseckane masline i svinjsko meso isečeno na parčiće.
   - Posoliti, pobiberiti, dodati suvi biljni začin i pržiti 15 minuta.
   - U meso dodati suvo grožđe omekšalo u vodi, preostale masline, vino i na kriške isečen krompir.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na zagrejanom ulju pržiti sitno seckani crni i beli luk.
+<span id="step-1"></span>**Korak 1.** Na zagrejanom ulju pržiti sitno seckani crni i beli luk.
 
 <span id="step-2"></span>**Korak 2.** Kada omekša, dodati iseckane masline i svinjsko meso isečeno na parčiće.
 

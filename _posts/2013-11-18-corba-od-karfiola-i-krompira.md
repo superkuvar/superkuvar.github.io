@@ -31,7 +31,7 @@ ingredients:
   - 1 jaje
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati opran karfiol izdeljen na cvetove i krompir isečen na kockice. Povrće naliti vodom (oko 1 litar) i staviti da se kuva na umerenoj temperaturi.
+  - Crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati opran karfiol izdeljen na cvetove i krompir isečen na kockice. Povrće naliti vodom (oko 1 litar) i staviti da se kuva na umerenoj temperaturi.
   - Kad čorba provri, dodati opran pirinač, kim i sitno isečene listove od karfiola. Pri kraju kuvanja začiniti solju i biberom, a zatim sipati brašno razmućeno u malo hladne vode. Čorbu kuvati još 5 minuta na tihoj vatri.
   - Kada je čorba gotova, začiniti je jajetom umućenim sa kiselom pavlakom.
 image: /wp-content/uploads/2013/11/corba.od.karfiola.i.krompira.hero.jpg
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati opran karfiol izdeljen na cvetove i krompir isečen na kockice. Povrće naliti vodom (oko 1 litar) i staviti da se kuva na umerenoj temperaturi.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati opran karfiol izdeljen na cvetove i krompir isečen na kockice. Povrće naliti vodom (oko 1 litar) i staviti da se kuva na umerenoj temperaturi.
 
 <span id="step-2"></span>**Korak 2.** Kad čorba provri, dodati opran pirinač, kim i sitno isečene listove od karfiola. Pri kraju kuvanja začiniti solju i biberom, a zatim sipati brašno razmućeno u malo hladne vode. Čorbu kuvati još 5 minuta na tihoj vatri.
 

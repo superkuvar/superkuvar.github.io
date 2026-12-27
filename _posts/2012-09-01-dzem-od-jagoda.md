@@ -1,6 +1,6 @@
 ---
 id: 4148
-title: DžEM OD JAGODA
+title: DŽEM OD JAGODA
 date: 2012-09-01T16:02:07+00:00
 author: mila
 layout: post
@@ -22,7 +22,7 @@ ingredients:
   - 2 kilograma jagoda
   - 1,5 kg šećera
 instructions:
-  - jagode očistiti od peteljki, oprati i ostaviti da se ocede. Staviti ih u veću šerpu (red jagoda, red šećera) i ostaviti da odstoje preko noći na hladnom mestu (može i u frižideru), da bi pustile sok.
+  - Jagode očistiti od peteljki, oprati i ostaviti da se ocede. Staviti ih u veću šerpu (red jagoda, red šećera) i ostaviti da odstoje preko noći na hladnom mestu (može i u frižideru), da bi pustile sok.
   - Sutradan šerpu sa jagodama staviti na štednjak i kuvati. Kada proključa, smanjiti temperaturu i kuvati na blagoj vatri oko 30-40 minuta. Povremeno jagode promešati varjačom i kašikom ukloniti penu koja se nakupi. Džem pažljivo mešati, vodeći računa da se plodovi ne raspadnu.
   - Džem je dovoljno kuvan kada dobije staklast izgled, odnosno kada kapljica stavljena na tanjirić, pošto se ohladi ostane čvrsta, ne razlije se.
   - Vreo džem sipati u sterilisane zagrejane tegle. Tegle sa džemom staviti u toplu pećnicu desetak minuta. Kada se potpuno ohlade povezati ih celofanom ili zatvoriti poklopcem.
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jagode očistiti od peteljki, oprati i ostaviti da se ocede. Staviti ih u veću šerpu (red jagoda, red šećera) i ostaviti da odstoje preko noći na hladnom mestu (može i u frižideru), da bi pustile sok.
+<span id="step-1"></span>**Korak 1.** Jagode očistiti od peteljki, oprati i ostaviti da se ocede. Staviti ih u veću šerpu (red jagoda, red šećera) i ostaviti da odstoje preko noći na hladnom mestu (može i u frižideru), da bi pustile sok.
 
 <span id="step-2"></span>**Korak 2.** Sutradan šerpu sa jagodama staviti na štednjak i kuvati. Kada proključa, smanjiti temperaturu i kuvati na blagoj vatri oko 30-40 minuta. Povremeno jagode promešati varjačom i kašikom ukloniti penu koja se nakupi. Džem pažljivo mešati, vodeći računa da se plodovi ne raspadnu.
 

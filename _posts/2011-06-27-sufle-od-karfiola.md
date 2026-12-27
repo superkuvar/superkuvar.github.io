@@ -26,7 +26,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - očišćenu glavicu karfiola oprati, iskidati na cvetiće i staviti u posoljenu kipuću vodu da se obari. Upola kuvan karfiol ocediti i ostaviti da se ohladi.
+  - Očišćenu glavicu karfiola oprati, iskidati na cvetiće i staviti u posoljenu kipuću vodu da se obari. Upola kuvan karfiol ocediti i ostaviti da se ohladi.
   - Penasto umutiti margarin i žumanca, dodati mleko, brašno, biber, so i rendani kačkavalj. Izmešati i dodati sneg od belanaca.
   - U ovu masu spustiti cvetiće karfiola, lagano promešati i sipati u vatrostalnu posudu podmazanu uljem i posutu prezlom. Sufle zapeći na umerenoj temperaturi, u prethodno zagrejanoj pećnici.
 image: /wp-content/uploads/2011/sufle.od.karfiola.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćenu glavicu karfiola oprati, iskidati na cvetiće i staviti u posoljenu kipuću vodu da se obari. Upola kuvan karfiol ocediti i ostaviti da se ohladi.
+<span id="step-1"></span>**Korak 1.** Očišćenu glavicu karfiola oprati, iskidati na cvetiće i staviti u posoljenu kipuću vodu da se obari. Upola kuvan karfiol ocediti i ostaviti da se ohladi.
 
 <span id="step-2"></span>**Korak 2.** Penasto umutiti margarin i žumanca, dodati mleko, brašno, biber, so i rendani kačkavalj. Izmešati i dodati sneg od belanaca.
 

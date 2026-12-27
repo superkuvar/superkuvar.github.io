@@ -22,7 +22,7 @@ ingredients:
   - malo prezli
   - ulje
 instructions:
-  - krompir oprati i neoljušten naliti vodom da ogrezne, posoliti i staviti da se kuva.
+  - Krompir oprati i neoljušten naliti vodom da ogrezne, posoliti i staviti da se kuva.
   - Kada je krompir kuvan ocediti ga, ostaviti kratko poklopljen, a zatim oljuštiti i iseći na kolutove.
   - Jaja takođe obariti, da budu tvrdo kuvana, oljuštiti i iseći na kolutove.
   - Vatrostalnu posudu za pečenje namazati uljem ili margarinom, posuti prezlom, pa u nju ređati red krompira, red barenih jaja, krompir, nastrugani kačkavalj, i tako dok se sve ne utroši.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati i neoljušten naliti vodom da ogrezne, posoliti i staviti da se kuva.
+<span id="step-1"></span>**Korak 1.** Krompir oprati i neoljušten naliti vodom da ogrezne, posoliti i staviti da se kuva.
 
 ![Korak 1 — francuski krompir sa jajima](/wp-content/uploads/2011/03/francuski.krompir.sa.jajima.korak1.jpg)
 

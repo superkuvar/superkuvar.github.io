@@ -32,7 +32,7 @@ ingredients:
   - cimet
   - ulje za prženje
 instructions:
-  - oprati i oljuštiti jabuke, pa nožem ili specijalnom spravom izvaditi sredinu sa semenkama. Jabuke zatim iseći na kolutove (od jedne šest kolutova), staviti u činiju, poprskati rumom i ostaviti da odstoje petnaestak minuta.
+  - Oprati i oljuštiti jabuke, pa nožem ili specijalnom spravom izvaditi sredinu sa semenkama. Jabuke zatim iseći na kolutove (od jedne šest kolutova), staviti u činiju, poprskati rumom i ostaviti da odstoje petnaestak minuta.
   - U dublju posudu sipati pola flaše piva, mleko i rastopljeni margarin, pa dodati brašno, malo soli, šećer, vanilu i cela jaja. Masu dobro umutiti. Pred početak prženja u testo dodati sneg od dva belanceta i lagano promešati.
   - Kolutove jabuka, jedan po jedan, umakati u pripremljeno testo i pržiti na zagrejanom ulju.
   - Pržene kolutove jabuka stavljati na papirni ubrus, da upije masnoću, a zatim ih posuti šećerom u prahu i cimetom.
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprati i oljuštiti jabuke, pa nožem ili specijalnom spravom izvaditi sredinu sa semenkama. Jabuke zatim iseći na kolutove (od jedne šest kolutova), staviti u činiju, poprskati rumom i ostaviti da odstoje petnaestak minuta.
+<span id="step-1"></span>**Korak 1.** Oprati i oljuštiti jabuke, pa nožem ili specijalnom spravom izvaditi sredinu sa semenkama. Jabuke zatim iseći na kolutove (od jedne šest kolutova), staviti u činiju, poprskati rumom i ostaviti da odstoje petnaestak minuta.
 
 <span id="step-2"></span>**Korak 2.** U dublju posudu sipati pola flaše piva, mleko i rastopljeni margarin, pa dodati brašno, malo soli, šećer, vanilu i cela jaja. Masu dobro umutiti. Pred početak prženja u testo dodati sneg od dva belanceta i lagano promešati.
 

@@ -32,7 +32,7 @@ ingredients:
   - 200 grama šećera u prahu
   - kesica vanilin šećera
 instructions:
-  - u posudi za mešenje ulupati čvrst sneg od belanaca i šećera, a zatim (uz dalje mešanje mikserom – manja brzina) dodavati jedno po jedno žumance, 9 kašika tople vode (jednu po jednu), 9 kašika ulja (jednu po jednu), brašno, prašak za pecivo, kakao i orahe. U pleh, prekriven papirom za pečenje ili podmazan uljem i posut brašnom, sipati pripremljeno testo. Peći dvadesetak minuta na 200 stepeni.
+  - U posudi za mešenje ulupati čvrst sneg od belanaca i šećera, a zatim (uz dalje mešanje mikserom – manja brzina) dodavati jedno po jedno žumance, 9 kašika tople vode (jednu po jednu), 9 kašika ulja (jednu po jednu), brašno, prašak za pecivo, kakao i orahe. U pleh, prekriven papirom za pečenje ili podmazan uljem i posut brašnom, sipati pripremljeno testo. Peći dvadesetak minuta na 200 stepeni.
   - Pečeno testo izručiti na radnu površinu. Kada se ohladi preseći ga na pola a zatim filovati.
   - "Čokoladni fil pripremiti na sledeći način: oštro brašno razmutiti u malo hladnog mleka, da nema grudvica, sipati ga u provrelo mleko i kuvati minut-dva, mešajući da ne bi zagorelo. Skloniti sa ringle, umešati rendanu čokoladu i ohladiti."
   - Margarin dobro umutiti sa šećerom u prahu i vanilin šećerom, a zatim pomešati sa ohlađenim skuvanim brašnom. Mikserom kratko umutiti fil, da postane penast.
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje ulupati čvrst sneg od belanaca i šećera, a zatim (uz dalje mešanje mikserom – manja brzina) dodavati jedno po jedno žumance, 9 kašika tople vode (jednu po jednu), 9 kašika ulja (jednu po jednu), brašno, prašak za pecivo, kakao i orahe. U pleh, prekriven papirom za pečenje ili podmazan uljem i posut brašnom, sipati pripremljeno testo. Peći dvadesetak minuta na 200 stepeni.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje ulupati čvrst sneg od belanaca i šećera, a zatim (uz dalje mešanje mikserom – manja brzina) dodavati jedno po jedno žumance, 9 kašika tople vode (jednu po jednu), 9 kašika ulja (jednu po jednu), brašno, prašak za pecivo, kakao i orahe. U pleh, prekriven papirom za pečenje ili podmazan uljem i posut brašnom, sipati pripremljeno testo. Peći dvadesetak minuta na 200 stepeni.
 
 <span id="step-2"></span>**Korak 2.** Pečeno testo izručiti na radnu površinu. Kada se ohladi preseći ga na pola a zatim filovati.
 

@@ -22,7 +22,7 @@ ingredients:
   - 2 banane
   - 1 limun
 instructions:
-  - u posudu za mućenje sipati jogurt, kiselu pavlaku, šećer i izgnječene banane, prelivene kašikom soka od limuna. Masu umutiti mikserom.
+  - U posudu za mućenje sipati jogurt, kiselu pavlaku, šećer i izgnječene banane, prelivene kašikom soka od limuna. Masu umutiti mikserom.
   - Pripremljenu masu za desert od banana sipati u pogodnu posudu i staviti u zamrzivač. Nakon dva-tri sata desert izvaditi iz zamrzivača, sipati u činijice, ukrasiti kolutovima banana i poslužiti.
 image: /wp-content/uploads/2012/06/ledeni.banana.desert.hero.jpg
 og_image: /wp-content/uploads/2012/06/ledeni.banana.desert.og.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mućenje sipati jogurt, kiselu pavlaku, šećer i izgnječene banane, prelivene kašikom soka od limuna. Masu umutiti mikserom.
+<span id="step-1"></span>**Korak 1.** U posudu za mućenje sipati jogurt, kiselu pavlaku, šećer i izgnječene banane, prelivene kašikom soka od limuna. Masu umutiti mikserom.
 
 <span id="step-2"></span>**Korak 2.** Pripremljenu masu za desert od banana sipati u pogodnu posudu i staviti u zamrzivač. Nakon dva-tri sata desert izvaditi iz zamrzivača, sipati u činijice, ukrasiti kolutovima banana i poslužiti.
 

@@ -18,7 +18,7 @@ ingredients:
   - 100 grama mlevenih oraha
   - kristal šećer za posipanje ili mleveni orasi
 instructions:
-  - jabuke oprati, oljuštiti i izrendati na krupno rende. Narendane jabuke staviti u šerpu, dodati šećer i pržiti na štednjaku na umerenoj temperaturi. Prilikom prženja jabuke treba stalno mešati varjačom, da ne zagore. Gotove su kada dobiju staklast izgled.
+  - Jabuke oprati, oljuštiti i izrendati na krupno rende. Narendane jabuke staviti u šerpu, dodati šećer i pržiti na štednjaku na umerenoj temperaturi. Prilikom prženja jabuke treba stalno mešati varjačom, da ne zagore. Gotove su kada dobiju staklast izgled.
   - U ispržene jabuke dodati mlevene orahe.
   - Kada se masa prohladi, vlažnim rukama oblikovati loptice-bombice, svaku uvaljati u kristal šećer ili mlevene orahe i stavljati u papirne korpice.
   - Ostaviti da se bombice prosuše, a zatim poslužiti.
@@ -34,7 +34,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jabuke oprati, oljuštiti i izrendati na krupno rende. Narendane jabuke staviti u šerpu, dodati šećer i pržiti na štednjaku na umerenoj temperaturi. Prilikom prženja jabuke treba stalno mešati varjačom, da ne zagore. Gotove su kada dobiju staklast izgled.
+<span id="step-1"></span>**Korak 1.** Jabuke oprati, oljuštiti i izrendati na krupno rende. Narendane jabuke staviti u šerpu, dodati šećer i pržiti na štednjaku na umerenoj temperaturi. Prilikom prženja jabuke treba stalno mešati varjačom, da ne zagore. Gotove su kada dobiju staklast izgled.
 
 ![Korak 1 — bombice sa jabukama i orasima](/wp-content/uploads/2011/07/bombice.sa.jabukama.i.orasima.korak1.jpg)
 

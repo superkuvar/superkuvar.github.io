@@ -1,6 +1,6 @@
 ---
 id: 2027
-title: KOLAČ SA DžEMOM I ORASIMA
+title: KOLAČ SA DŽEMOM I ORASIMA
 date: 2011-12-12T12:12:07+00:00
 author: mila
 layout: post
@@ -14,7 +14,7 @@ description: >-
 prep_time: PT25M
 cook_time: PT40M
 total_time: PT1H5M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 470 kalorija po porciji
 ingredients:
   - 250 grama margarina
@@ -27,7 +27,7 @@ ingredients:
   - 3 kašike džema od kajsija ili šipka
   - 100 g seckanih oraha
 instructions:
-  - penasto umutiti margarin sa 100 grama šećera, pa dodati žumanca, mleko ili jogurt, brašno, prašak za pecivo i malo narendane kore od limuna (prethodno dobro opranog). Zamesiti testo i podeliti ga na dva dela.
+  - Penasto umutiti margarin sa 100 grama šećera, pa dodati žumanca, mleko ili jogurt, brašno, prašak za pecivo i malo narendane kore od limuna (prethodno dobro opranog). Zamesiti testo i podeliti ga na dva dela.
   - Pleh obložiti papirom za pečenje ili ga podmazati i posuti brašnom, pa u njemu rastanjiti prvi deo testa. Belanca penasto umutiti sa 150 grama šećera, dodati džem, dve kašike brašna i seckane orahe i lagano izmešati. Ovaj fil premazati preko rastanjenog testa.
   - Drugu polovinu testa narendati na krupno rende preko fila. Kolač peći na 200 stepeni oko 40 minuta. Pečen kolač, kad se ohladi, iseći na kocke.
 image: /wp-content/uploads/2011/12/kolac.sa.dzemom.i.orasima.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti margarin sa 100 grama šećera, pa dodati žumanca, mleko ili jogurt, brašno, prašak za pecivo i malo narendane kore od limuna (prethodno dobro opranog). Zamesiti testo i podeliti ga na dva dela.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti margarin sa 100 grama šećera, pa dodati žumanca, mleko ili jogurt, brašno, prašak za pecivo i malo narendane kore od limuna (prethodno dobro opranog). Zamesiti testo i podeliti ga na dva dela.
 
 <span id="step-2"></span>**Korak 2.** Pleh obložiti papirom za pečenje ili ga podmazati i posuti brašnom, pa u njemu rastanjiti prvi deo testa. Belanca penasto umutiti sa 150 grama šećera, dodati džem, dve kašike brašna i seckane orahe i lagano izmešati. Ovaj fil premazati preko rastanjenog testa.
 

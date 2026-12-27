@@ -1,6 +1,6 @@
 ---
 id: 5405
-title: PASULj SA PEČURKAMA
+title: PASULJ SA PEČURKAMA
 date: 2013-03-06T16:08:14+00:00
 author: mila
 layout: post
@@ -29,7 +29,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - prebran i opran pasulj potopiti preko noći u hladnu vodu i ostaviti da nabubri. Sutradan ga naliti hladnom vodom i staviti da se kuva. Posle desetak minuta vrenja ocediti vodu i pasulj naliti novom toplom vodom. Dodati lovor i kuvati na slabijoj vatri, dok zrna ne omeknu. Tada pasulj posoliti. Pasulj treba da bude gušći.
+  - Prebran i opran pasulj potopiti preko noći u hladnu vodu i ostaviti da nabubri. Sutradan ga naliti hladnom vodom i staviti da se kuva. Posle desetak minuta vrenja ocediti vodu i pasulj naliti novom toplom vodom. Dodati lovor i kuvati na slabijoj vatri, dok zrna ne omeknu. Tada pasulj posoliti. Pasulj treba da bude gušći.
   - Očistiti praziluk ili crni luk, sitno iseckati i propržiti na malo ulja. Dodati oprane, isitnjene šampinjone i dinstati dok ne uvri tečnost koju su pečurke pustile. Posoliti, pobiberiti, dodati pire od paradajza i papriku isečenu na rezance, pa još malo prodinstati.
   - Sjediniti pasulj i ispržene pečurke i kuvati još desetak minuta. Pasulj se može i zapeći.
 image: /wp-content/uploads/2013/03/pasulj.sa.pecurkama.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** prebran i opran pasulj potopiti preko noći u hladnu vodu i ostaviti da nabubri. Sutradan ga naliti hladnom vodom i staviti da se kuva. Posle desetak minuta vrenja ocediti vodu i pasulj naliti novom toplom vodom. Dodati lovor i kuvati na slabijoj vatri, dok zrna ne omeknu. Tada pasulj posoliti. Pasulj treba da bude gušći.
+<span id="step-1"></span>**Korak 1.** Prebran i opran pasulj potopiti preko noći u hladnu vodu i ostaviti da nabubri. Sutradan ga naliti hladnom vodom i staviti da se kuva. Posle desetak minuta vrenja ocediti vodu i pasulj naliti novom toplom vodom. Dodati lovor i kuvati na slabijoj vatri, dok zrna ne omeknu. Tada pasulj posoliti. Pasulj treba da bude gušći.
 
 <span id="step-2"></span>**Korak 2.** Očistiti praziluk ili crni luk, sitno iseckati i propržiti na malo ulja. Dodati oprane, isitnjene šampinjone i dinstati dok ne uvri tečnost koju su pečurke pustile. Posoliti, pobiberiti, dodati pire od paradajza i papriku isečenu na rezance, pa još malo prodinstati.
 

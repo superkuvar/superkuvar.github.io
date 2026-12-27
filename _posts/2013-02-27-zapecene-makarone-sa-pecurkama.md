@@ -32,9 +32,9 @@ ingredients:
   - biber
   - narendani kačkavalj (nije neophodno)
 instructions:
-  - skuvati makarone prema uputstvu na ambalaži, a zatim ih ocediti.
+  - Skuvati makarone prema uputstvu na ambalaži, a zatim ih ocediti.
   - Isitnjen crni luk propržiti na malo ulja, pa dodati šampinjone isitnjene na listiće. Posoliti i dinstati dok ne uvri tečnost koju su pečurke pustile. Na kraju dodati malo isitnjenog peršunovog lista.
-  - U međuvremenu, napraviti bešamel sos na sledeći način: na tihoj vatri zagrejati maslac ili margarin, dodati brašno i pržiti dok ne počne da se peni. Naliti hladnim mlekom i žicom za mućenje mešati, da se brašno ne zgrudva. Kuvati na tihoj vatri, uz neprestano mešanje, dok sos ne postane gladak i kremast. Bešamel sos posoliti i pobiberiti.
+  - "U međuvremenu, napraviti bešamel sos na sledeći način: na tihoj vatri zagrejati maslac ili margarin, dodati brašno i pržiti dok ne počne da se peni. Naliti hladnim mlekom i žicom za mućenje mešati, da se brašno ne zgrudva. Kuvati na tihoj vatri, uz neprestano mešanje, dok sos ne postane gladak i kremast. Bešamel sos posoliti i pobiberiti."
   - U podmazanu posudu za pečenje (najbolje vatrostalnu) sipati makarone i izdinstane pečurke, naliti bešamelom i odozgo posuti narendanim kačkavaljem.
   - Posudu sa jelom staviti u zagrejanu pećnicu i peći na 180 stepeni oko 20 minuta.
 image: /wp-content/uploads/2013/02/zapecene.makarone.sa.pecurkama.hero.jpg
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** skuvati makarone prema uputstvu na ambalaži, a zatim ih ocediti.
+<span id="step-1"></span>**Korak 1.** Skuvati makarone prema uputstvu na ambalaži, a zatim ih ocediti.
 
 <span id="step-2"></span>**Korak 2.** Isitnjen crni luk propržiti na malo ulja, pa dodati šampinjone isitnjene na listiće. Posoliti i dinstati dok ne uvri tečnost koju su pečurke pustile. Na kraju dodati malo isitnjenog peršunovog lista.
 

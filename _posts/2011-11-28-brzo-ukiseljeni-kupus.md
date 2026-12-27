@@ -1,6 +1,6 @@
 ---
 id: 1932
-title: BRZO UKISELjENI KUPUS
+title: BRZO UKISELJENI KUPUS
 date: 2011-11-28T12:38:48+00:00
 author: mila
 layout: post

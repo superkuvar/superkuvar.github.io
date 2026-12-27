@@ -25,7 +25,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - paprike oprati, očistiti od semena i iseći na rezance.
+  - Paprike oprati, očistiti od semena i iseći na rezance.
   - Crni luk očistiti, sitno iseći i propržiti na ulju. U propržen luk dodati isečene paprike i pržiti na umerenoj temperaturi. Na polovini prženja paprike posoliti i pobiberiti.
   - Kada paprike omekšaju, dodati brašno, izmešati i pržiti još malo. Zatim razbiti jaja direktno u posudu sa prženijom, izmešati i na tihoj vatri pržiti dok se jaja ne stegnu.
 image: /wp-content/uploads/2013/11/mamina.przenija.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, očistiti od semena i iseći na rezance.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, očistiti od semena i iseći na rezance.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseći i propržiti na ulju. U propržen luk dodati isečene paprike i pržiti na umerenoj temperaturi. Na polovini prženja paprike posoliti i pobiberiti.
 

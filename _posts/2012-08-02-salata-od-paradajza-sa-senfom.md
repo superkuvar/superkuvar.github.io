@@ -24,7 +24,7 @@ ingredients:
   - 1 kašičica šećera
   - senf
 instructions:
-  - paradajz oprati i iseći na kolutove. Crni luk očistiti i iseckati na kockice. Izmešati ulje, sirće, šećer i senf, dodati iseckani luk i promešati.
+  - Paradajz oprati i iseći na kolutove. Crni luk očistiti i iseckati na kockice. Izmešati ulje, sirće, šećer i senf, dodati iseckani luk i promešati.
   - Kolutove paradajza složiti na plitki tanjir i preliti pripremljenom marinadom. Salatu odozgo, po želji, ukrasiti seckanim peršunovim listom.
 image: /wp-content/uploads/2012/08/salata.od.paradajza.sa.senfom.hero.jpg
 og_image: /wp-content/uploads/2012/08/salata.od.paradajza.sa.senfom.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paradajz oprati i iseći na kolutove. Crni luk očistiti i iseckati na kockice. Izmešati ulje, sirće, šećer i senf, dodati iseckani luk i promešati.
+<span id="step-1"></span>**Korak 1.** Paradajz oprati i iseći na kolutove. Crni luk očistiti i iseckati na kockice. Izmešati ulje, sirće, šećer i senf, dodati iseckani luk i promešati.
 
 <span id="step-2"></span>**Korak 2.** Kolutove paradajza složiti na plitki tanjir i preliti pripremljenom marinadom. Salatu odozgo, po želji, ukrasiti seckanim peršunovim listom.
 

@@ -29,7 +29,7 @@ ingredients:
   - biber
   - origano
 instructions:
-  - tikvice oprati, oljuštiti, iseći na kockice i staviti u slanu ključalu vodu da se bare. Nakon pet minuta tikvice izaditi iz vode rešetkastom kašikom. U istoj vodi obariti grašak i šargarepu isečenu na kockice.
+  - Tikvice oprati, oljuštiti, iseći na kockice i staviti u slanu ključalu vodu da se bare. Nakon pet minuta tikvice izaditi iz vode rešetkastom kašikom. U istoj vodi obariti grašak i šargarepu isečenu na kockice.
   - U podmazanu posudu za pečenje poređati obarene tikvice. Umutiti jaje sa pavlakom, pa dodati grašak, šargrepu, seckani peršunov list, suvi biljni začin, mleveni biber, malo origana i izmrvljeni sir. Masu izmešati, pa preliti preko tikvica. Tikvice odozgo preliti sa malo ulja.
   - Posudu sa jelom staviti u prethodno zagrejanu pećnicu i peći oko 30 minuta na 220 stepeni.
 image: /wp-content/uploads/2012/10/zapecene.tikvice.sa.graskom.hero.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, iseći na kockice i staviti u slanu ključalu vodu da se bare. Nakon pet minuta tikvice izaditi iz vode rešetkastom kašikom. U istoj vodi obariti grašak i šargarepu isečenu na kockice.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, iseći na kockice i staviti u slanu ključalu vodu da se bare. Nakon pet minuta tikvice izaditi iz vode rešetkastom kašikom. U istoj vodi obariti grašak i šargarepu isečenu na kockice.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu posudu za pečenje poređati obarene tikvice. Umutiti jaje sa pavlakom, pa dodati grašak, šargrepu, seckani peršunov list, suvi biljni začin, mleveni biber, malo origana i izmrvljeni sir. Masu izmešati, pa preliti preko tikvica. Tikvice odozgo preliti sa malo ulja.
 

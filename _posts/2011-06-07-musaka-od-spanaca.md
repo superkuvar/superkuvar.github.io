@@ -27,7 +27,7 @@ ingredients:
   - 2 jajeta
   - ulje
 instructions:
-  - spanać očistiti, oprati i kratko obariti u slanoj vodi. Obaren spanać ocediti i iseći na rezance.
+  - Spanać očistiti, oprati i kratko obariti u slanoj vodi. Obaren spanać ocediti i iseći na rezance.
   - Crni luk očistiti, sitno iseckati i pržiti na ulju, da postane staklast. Dodati mleveno meso i još malo propržiti.
   - Prodinstati odvojeno spanać , posoliti, pobiberiti, dodati brašno i malo struganog muskatnog oraščića.
   - U nauljen vatrostalni sud ređati red spanaća, red proprženog mesa. U poslednjem redu treba da bude spanać.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati i kratko obariti u slanoj vodi. Obaren spanać ocediti i iseći na rezance.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati i kratko obariti u slanoj vodi. Obaren spanać ocediti i iseći na rezance.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseckati i pržiti na ulju, da postane staklast. Dodati mleveno meso i još malo propržiti.
 

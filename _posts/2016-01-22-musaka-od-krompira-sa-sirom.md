@@ -27,7 +27,7 @@ ingredients:
   - ulje
   - prezle
 instructions:
-  - krompir oprati i neoljušten staviti u lonac, preliti vodom da ogrezne, posoliti i staviti da se kuva. Paziti da se ne prekuva. Kuvan krompir ocediti, oljuštiti i topao iseći na kolutove.
+  - Krompir oprati i neoljušten staviti u lonac, preliti vodom da ogrezne, posoliti i staviti da se kuva. Paziti da se ne prekuva. Kuvan krompir ocediti, oljuštiti i topao iseći na kolutove.
   - U međuvremenu, pomešati sitan punomasni sir sa žumancima i mileramom. Dodati so, biber i muskatni oraščić. Umutiti belanca u čvrst sneg pa lagano izmešati sa sirom i žumancima.
   - Posudu za pečenje podmazati uljem, posuti prezlom i ređati kolutove krompira. Preko prvog reda sipati deo mase od sira, jaja i milerama, zatim staviti opet krompir, pa sir i jaja, pa krompir. Odozgo krompir premazati ostatkom fila.
   - Zagrejati rernu na 200 stepeni i staviti krompir da se zapeče oko 40 minuta.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati i neoljušten staviti u lonac, preliti vodom da ogrezne, posoliti i staviti da se kuva. Paziti da se ne prekuva. Kuvan krompir ocediti, oljuštiti i topao iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir oprati i neoljušten staviti u lonac, preliti vodom da ogrezne, posoliti i staviti da se kuva. Paziti da se ne prekuva. Kuvan krompir ocediti, oljuštiti i topao iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, pomešati sitan punomasni sir sa žumancima i mileramom. Dodati so, biber i muskatni oraščić. Umutiti belanca u čvrst sneg pa lagano izmešati sa sirom i žumancima.
 

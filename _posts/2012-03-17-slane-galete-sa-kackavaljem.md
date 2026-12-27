@@ -1,6 +1,6 @@
 ---
 id: 2700
-title: SLANE GALETE SA KAČKAVALjEM
+title: SLANE GALETE SA KAČKAVALJEM
 date: 2012-03-17T15:12:36+00:00
 author: mila
 layout: post
@@ -16,7 +16,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT25M
 total_time: PT45M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 320 kalorija po porciji
 ingredients:
   - 250 grama margarina
@@ -29,7 +29,7 @@ ingredients:
   - kesica praška za pecivo
   - so (po ukusu)
 instructions:
-  - u sudu za mešenje umutiti margarin, pa dodati jaja, ulje, vodu, rendani kačkavalj, susam i brašno u koje su umešani prašak za pecivo i so. Sve sastojke sjediniti mešajući varjačom, da se dobije ređe testo.
+  - U sudu za mešenje umutiti margarin, pa dodati jaja, ulje, vodu, rendani kačkavalj, susam i brašno u koje su umešani prašak za pecivo i so. Sve sastojke sjediniti mešajući varjačom, da se dobije ređe testo.
   - Drvenom ili plastičnom kašičicom uzimati po malo testa, stavljati u kalup za galete i peći.
 image: /wp-content/uploads/2012/03/slane.galete.sa.kackavaljem.hero.jpg
 og_image: /wp-content/uploads/2012/03/slane.galete.sa.kackavaljem.og.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sudu za mešenje umutiti margarin, pa dodati jaja, ulje, vodu, rendani kačkavalj, susam i brašno u koje su umešani prašak za pecivo i so. Sve sastojke sjediniti mešajući varjačom, da se dobije ređe testo.
+<span id="step-1"></span>**Korak 1.** U sudu za mešenje umutiti margarin, pa dodati jaja, ulje, vodu, rendani kačkavalj, susam i brašno u koje su umešani prašak za pecivo i so. Sve sastojke sjediniti mešajući varjačom, da se dobije ređe testo.
 
 <span id="step-2"></span>**Korak 2.** Drvenom ili plastičnom kašičicom uzimati po malo testa, stavljati u kalup za galete i peći.
 

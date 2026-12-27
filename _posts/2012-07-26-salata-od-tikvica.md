@@ -25,7 +25,7 @@ ingredients:
   - 3 čena belog luka
   - peršunov list
 instructions:
-  - tikvice oprati, oljuštiti, preseći uzduž, nožem iseći sredinu sa semenkama, a zatim iseći na kocke i obariti u slanoj vodi. Obarene tikvice staviti u cediljku da se ocede od vode u kojoj su se kuvale.
+  - Tikvice oprati, oljuštiti, preseći uzduž, nožem iseći sredinu sa semenkama, a zatim iseći na kocke i obariti u slanoj vodi. Obarene tikvice staviti u cediljku da se ocede od vode u kojoj su se kuvale.
   - Oceđene tikvice preručiti u činiju, dodati iseckani beli luk, seckani peršunov list i biber. Ukoliko je potebno tikvice još malo posoliti, pa preliti uljem i sirćetom. Izmešati i staviti u frižider da se salata ohladi.
 image: /wp-content/uploads/2012/07/salata.od.tikvica.hero.jpg
 og_image: /wp-content/uploads/2012/07/salata.od.tikvica.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, preseći uzduž, nožem iseći sredinu sa semenkama, a zatim iseći na kocke i obariti u slanoj vodi. Obarene tikvice staviti u cediljku da se ocede od vode u kojoj su se kuvale.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, preseći uzduž, nožem iseći sredinu sa semenkama, a zatim iseći na kocke i obariti u slanoj vodi. Obarene tikvice staviti u cediljku da se ocede od vode u kojoj su se kuvale.
 
 <span id="step-2"></span>**Korak 2.** Oceđene tikvice preručiti u činiju, dodati iseckani beli luk, seckani peršunov list i biber. Ukoliko je potebno tikvice još malo posoliti, pa preliti uljem i sirćetom. Izmešati i staviti u frižider da se salata ohladi.
 

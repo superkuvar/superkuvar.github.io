@@ -1,6 +1,6 @@
 ---
 id: 4906
-title: PIRE OD KELjA I KROMPIRA
+title: PIRE OD KELJA I KROMPIRA
 date: 2012-12-14T09:49:59+00:00
 author: mila
 layout: post
@@ -29,7 +29,7 @@ ingredients:
   - 2 čena belog luka
   - ulje
 instructions:
-  - kelj očistiti, oprati, iseći na četvrtine i obariti u slanoj vodi u koju je dodato malo sirćeta. Obaren kelj ocediti, prohladiti i sitno iseckati.
+  - Kelj očistiti, oprati, iseći na četvrtine i obariti u slanoj vodi u koju je dodato malo sirćeta. Obaren kelj ocediti, prohladiti i sitno iseckati.
   - Na malo zagrejanog ulja propržiti sitno seckan beli luk i dodati kelj. Kelj posoliti i pobiberiti, pa dinstati desetak minuta, uz dolivanje po malo tople vode, ukoliko je potrebno.
   - Krompir oprati, oljuštiti, isitniti na kockice, naliti hladnom vodom, da ogrezne, posoliti i kuvati. Skuvan krompir ocediti od vode, propasirati, dodati margarin i mleko, pa umutiti pire.
   - Krompir pire pomešati sa izdinstanim keljom i dobro izmešati.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelj očistiti, oprati, iseći na četvrtine i obariti u slanoj vodi u koju je dodato malo sirćeta. Obaren kelj ocediti, prohladiti i sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Kelj očistiti, oprati, iseći na četvrtine i obariti u slanoj vodi u koju je dodato malo sirćeta. Obaren kelj ocediti, prohladiti i sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** Na malo zagrejanog ulja propržiti sitno seckan beli luk i dodati kelj. Kelj posoliti i pobiberiti, pa dinstati desetak minuta, uz dolivanje po malo tople vode, ukoliko je potrebno.
 

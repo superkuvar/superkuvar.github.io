@@ -14,7 +14,7 @@ description: >-
 prep_time: PT40M
 cook_time: PT35M
 total_time: PT1H15M
-servings: 10 porcije
+servings: 10 porcija
 nutrition: oko 500 kalorija po porciji
 ingredients:
   - 4 jajeta
@@ -28,7 +28,7 @@ ingredients:
   - 250 grama margarina
   - 100 grama prah šećera
 instructions:
-  - umutiti žumaca sa šećerom i pet kašika tople vode. Ulupati čvrst sneg od belanaca, postepeno dodajući pet kašika tople vode. Zatim sve lagano izmešati, dodajući postepeno brašno pomešano sa praškom za pecivo.
+  - Umutiti žumaca sa šećerom i pet kašika tople vode. Ulupati čvrst sneg od belanaca, postepeno dodajući pet kašika tople vode. Zatim sve lagano izmešati, dodajući postepeno brašno pomešano sa praškom za pecivo.
   - Pripremljeno testo sipati u podmazan i brašnom posut pleh i peći na 180-200 stepeni.
   - Ohlađen biskvit preseći popreko, da se dobiju dve kore.
   - U međuvremenu, izmešati puding sa malo hladnog mleka, a ostatak mleka sa šest kašika šećera staviti na štednjak da proključa. U provrelo mleko sipati razmućeni prašak za puding i na tihoj vatri, uz mešanje, kuvati minut-dva.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti žumaca sa šećerom i pet kašika tople vode. Ulupati čvrst sneg od belanaca, postepeno dodajući pet kašika tople vode. Zatim sve lagano izmešati, dodajući postepeno brašno pomešano sa praškom za pecivo.
+<span id="step-1"></span>**Korak 1.** Umutiti žumaca sa šećerom i pet kašika tople vode. Ulupati čvrst sneg od belanaca, postepeno dodajući pet kašika tople vode. Zatim sve lagano izmešati, dodajući postepeno brašno pomešano sa praškom za pecivo.
 
 <span id="step-2"></span>**Korak 2.** Pripremljeno testo sipati u podmazan i brašnom posut pleh i peći na 180-200 stepeni.
 

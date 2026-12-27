@@ -29,7 +29,7 @@ ingredients:
   - 1 kocka za supu (od povrća)
   - ulje
 instructions:
-  - kupus očistiti i iseći na rezance. Praziluk oprati, očistiti i sitno iseckati.
+  - Kupus očistiti i iseći na rezance. Praziluk oprati, očistiti i sitno iseckati.
   - U šerpu sipati ulje, zagrejati ga, dodati praziluk i malo propržiti. Zatim dodati kupus, oljušten i sitno isečen paradajz, so, biber i lovorov list. Dinstati dok kupus ne omekša, uz povremeno dolivanje po malo tople vode.
   - U podmazanu posudu za pečenje sipati izdinstani kupus, preliti ga razmućenim jajima i šoljom supe od povrća, pa staviti u pećnicu zagrejanu na 180 stepeni i zapeći.
 categories:
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti i iseći na rezance. Praziluk oprati, očistiti i sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti i iseći na rezance. Praziluk oprati, očistiti i sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** U šerpu sipati ulje, zagrejati ga, dodati praziluk i malo propržiti. Zatim dodati kupus, oljušten i sitno isečen paradajz, so, biber i lovorov list. Dinstati dok kupus ne omekša, uz povremeno dolivanje po malo tople vode.
 

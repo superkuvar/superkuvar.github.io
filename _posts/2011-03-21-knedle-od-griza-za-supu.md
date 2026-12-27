@@ -21,7 +21,7 @@ ingredients:
   - 60 grama griza
   - malo suvog biljnog začina ili soli
 instructions:
-  - dobro umutiti margarin sa žumancima.
+  - Dobro umutiti margarin sa žumancima.
   - Posoliti i dodati, uz mućenje, griz i na kraju čvrsto ulupan sneg od belanaca.
   - Ukoliko se prva knedla raspadne, to je znak da u testo treba dodati još malo griza.
   - Knedle kuvati dok ne narastu i isplivaju na površinu supe.
@@ -34,7 +34,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** dobro umutiti margarin sa žumancima.
+<span id="step-1"></span>**Korak 1.** Dobro umutiti margarin sa žumancima.
 
 <span id="step-2"></span>**Korak 2.** Posoliti i dodati, uz mućenje, griz i na kraju čvrsto ulupan sneg od belanaca.
 

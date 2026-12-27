@@ -1,6 +1,6 @@
 ---
 id: 1136
-title: KAJGANA SA ŠAMPINjONIMA
+title: KAJGANA SA ŠAMPINJONIMA
 date: 2011-06-17T11:43:20+00:00
 author: mila
 layout: post
@@ -22,7 +22,7 @@ ingredients:
   - 5 jaja
   - margarin ili ulje
 instructions:
-  - šampinjone očistiti, oprati i iseći na listiće. Crni luk očistiti, iseckati i zajedno sa šampinjonima dinstati na margarinu ili ulju, dok tečnost ne uvri. Posoliti i pobiberiti.
+  - Šampinjone očistiti, oprati i iseći na listiće. Crni luk očistiti, iseckati i zajedno sa šampinjonima dinstati na margarinu ili ulju, dok tečnost ne uvri. Posoliti i pobiberiti.
   - Dobro umutiti jaja viljuškom, sipati preko šampinjona i pržiti kao kajganu na umereno jakoj vatri.
 image: /wp-content/uploads/2011/06/jaja.sa.sampinjonima.hero.jpg
 og_image: /wp-content/uploads/2011/06/jaja.sa.sampinjonima.og.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šampinjone očistiti, oprati i iseći na listiće. Crni luk očistiti, iseckati i zajedno sa šampinjonima dinstati na margarinu ili ulju, dok tečnost ne uvri. Posoliti i pobiberiti.
+<span id="step-1"></span>**Korak 1.** Šampinjone očistiti, oprati i iseći na listiće. Crni luk očistiti, iseckati i zajedno sa šampinjonima dinstati na margarinu ili ulju, dok tečnost ne uvri. Posoliti i pobiberiti.
 
 ![Korak 1 — kajgana sa šampinjonima](/wp-content/uploads/2011/06/jaja.sa.sampinjonima.korak1.jpg)
 

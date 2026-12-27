@@ -25,7 +25,7 @@ ingredients:
   - kesica vanilin šećera
   - rum (kašika)
 instructions:
-  - umutiti žumanca sa šećerom. U mleku rastvoriti instant kafu, zagrejati ga, pa u njega sipati umućena žumanca. Masu kuvati na pari, uz neprestano mešanje, sve dok se ne zgusne. Skloniti sa vatre, dodati vanilin šećer i rum.
+  - Umutiti žumanca sa šećerom. U mleku rastvoriti instant kafu, zagrejati ga, pa u njega sipati umućena žumanca. Masu kuvati na pari, uz neprestano mešanje, sve dok se ne zgusne. Skloniti sa vatre, dodati vanilin šećer i rum.
   - Ohlađenu masu od mleka, kafe i žumanaca sipati u pogodnu posudu i staviti u zamrzivač. Posle sat vremena sladoled promešati, da se ne bi stvorili kristali, pa opet vratiti u zamrzivač.
   - Gotov sladoled sipati u čaše i po želji ukrasiti rendanom čokoladom ili čokoladnim mrvicama.
 image: /wp-content/uploads/2011/08/domaci.moka.sladoled.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti žumanca sa šećerom. U mleku rastvoriti instant kafu, zagrejati ga, pa u njega sipati umućena žumanca. Masu kuvati na pari, uz neprestano mešanje, sve dok se ne zgusne. Skloniti sa vatre, dodati vanilin šećer i rum.
+<span id="step-1"></span>**Korak 1.** Umutiti žumanca sa šećerom. U mleku rastvoriti instant kafu, zagrejati ga, pa u njega sipati umućena žumanca. Masu kuvati na pari, uz neprestano mešanje, sve dok se ne zgusne. Skloniti sa vatre, dodati vanilin šećer i rum.
 
 <span id="step-2"></span>**Korak 2.** Ohlađenu masu od mleka, kafe i žumanaca sipati u pogodnu posudu i staviti u zamrzivač. Posle sat vremena sladoled promešati, da se ne bi stvorili kristali, pa opet vratiti u zamrzivač.
 

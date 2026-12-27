@@ -1,6 +1,6 @@
 ---
 id: 3901
-title: SALATA OD PATLIDžANA SA BELIM LUKOM
+title: SALATA OD PATLIDŽANA SA BELIM LUKOM
 date: 2012-08-07T09:18:37+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - plavi patlidžan oprati, oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji 30 minuta. Nakon toga patlidžan ocediti od vode koju je pustio. Na zagrejanom ulju pržiti svaki kolut sa obe strane.
+  - Plavi patlidžan oprati, oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji 30 minuta. Nakon toga patlidžan ocediti od vode koju je pustio. Na zagrejanom ulju pržiti svaki kolut sa obe strane.
   - U drugoj posudi napraviti mešavinu od ulja, sirćeta, iseckanog belog luka i peršuna. Pržene kolutove patlidžana umakati u marinadu i slagati u činiju za salatu. Na kraju salatu preliti ostatkom marinade, staviti u frižider da se ohladi, a zatim poslužiti.
 image: /wp-content/uploads/2012/08/salata.od.patlidzana.sa.belim.lukom.hero.jpg
 og_image: /wp-content/uploads/2012/08/salata.od.patlidzana.sa.belim.lukom.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji 30 minuta. Nakon toga patlidžan ocediti od vode koju je pustio. Na zagrejanom ulju pržiti svaki kolut sa obe strane.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji 30 minuta. Nakon toga patlidžan ocediti od vode koju je pustio. Na zagrejanom ulju pržiti svaki kolut sa obe strane.
 
 <span id="step-2"></span>**Korak 2.** U drugoj posudi napraviti mešavinu od ulja, sirćeta, iseckanog belog luka i peršuna. Pržene kolutove patlidžana umakati u marinadu i slagati u činiju za salatu. Na kraju salatu preliti ostatkom marinade, staviti u frižider da se ohladi, a zatim poslužiti.
 

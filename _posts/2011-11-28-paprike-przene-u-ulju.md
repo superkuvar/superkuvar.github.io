@@ -1,6 +1,6 @@
 ---
 id: 1934
-title: PAPRIKE PRŽENE U ULjU
+title: PAPRIKE PRŽENE U ULJU
 date: 2011-11-28T12:52:28+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - esencija
   - list celera
 instructions:
-  - paprike oprati, ostaviti da se ocede i iseći im drške. Paprike izbosti viljuškom i pržiti na vrelom ulju, da porumene s obe strane.
+  - Paprike oprati, ostaviti da se ocede i iseći im drške. Paprike izbosti viljuškom i pržiti na vrelom ulju, da porumene s obe strane.
   - Ren oprati, očistiti i sitno nastrugati.
   - Pržene paprike ređati u tegle i svaki red posoliti i posuti struganim renom, seckanim belim lukom i listićima celera. Svaki drugi red paprika poprskati s malo esencije. Odozgo naliti uljem u kome su se paprike pržile.
   - Kada se paprike ohlade, tegle povezati celofanom i smestiti sa ostalom zimnicom.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, ostaviti da se ocede i iseći im drške. Paprike izbosti viljuškom i pržiti na vrelom ulju, da porumene s obe strane.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, ostaviti da se ocede i iseći im drške. Paprike izbosti viljuškom i pržiti na vrelom ulju, da porumene s obe strane.
 
 <span id="step-2"></span>**Korak 2.** Ren oprati, očistiti i sitno nastrugati.
 

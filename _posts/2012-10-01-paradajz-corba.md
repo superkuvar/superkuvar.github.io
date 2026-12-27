@@ -28,7 +28,7 @@ ingredients:
   - bosiljak
   - malo ulja
 instructions:
-  - paradajz oprati, oljuštiti, ukloniti seme i iseckati na komadiće. Crni luk očistiti, sitno iseći i propržiti na malo ulja. Sipati griz, promešati, a zatim dodati paradajz, očišćenu i narendanu šargarepu i malo šećera. Povrće naliti litrom i po tople vode. Čorbu kuvati na umerenoj temperaturi dok povrće ne omekša.
+  - Paradajz oprati, oljuštiti, ukloniti seme i iseckati na komadiće. Crni luk očistiti, sitno iseći i propržiti na malo ulja. Sipati griz, promešati, a zatim dodati paradajz, očišćenu i narendanu šargarepu i malo šećera. Povrće naliti litrom i po tople vode. Čorbu kuvati na umerenoj temperaturi dok povrće ne omekša.
   - Pri kraju kuvanja čorbu posoliti, dodati suvi biljni začin, biber i bosiljak. U gotovu čorbu dodati sitno seckani list celera ili peršuna.
 image: /wp-content/uploads/2012/09/paradajz.corba.hero.jpg
 og_image: /wp-content/uploads/2012/09/paradajz.corba.og.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paradajz oprati, oljuštiti, ukloniti seme i iseckati na komadiće. Crni luk očistiti, sitno iseći i propržiti na malo ulja. Sipati griz, promešati, a zatim dodati paradajz, očišćenu i narendanu šargarepu i malo šećera. Povrće naliti litrom i po tople vode. Čorbu kuvati na umerenoj temperaturi dok povrće ne omekša.
+<span id="step-1"></span>**Korak 1.** Paradajz oprati, oljuštiti, ukloniti seme i iseckati na komadiće. Crni luk očistiti, sitno iseći i propržiti na malo ulja. Sipati griz, promešati, a zatim dodati paradajz, očišćenu i narendanu šargarepu i malo šećera. Povrće naliti litrom i po tople vode. Čorbu kuvati na umerenoj temperaturi dok povrće ne omekša.
 
 <span id="step-2"></span>**Korak 2.** Pri kraju kuvanja čorbu posoliti, dodati suvi biljni začin, biber i bosiljak. U gotovu čorbu dodati sitno seckani list celera ili peršuna.
 

@@ -30,7 +30,7 @@ ingredients:
   - 150 g kokosovog brašna
   - kesica vanilin šećera
 instructions:
-  - penasto umutiti jaja sa šećerom, pa dodati prašak za pecivo, vanilin šećer, ulje i mleko. Dobro izmešati, a zatim sipati 13-15 kašika brašna, da testo bude gusto.
+  - Penasto umutiti jaja sa šećerom, pa dodati prašak za pecivo, vanilin šećer, ulje i mleko. Dobro izmešati, a zatim sipati 13-15 kašika brašna, da testo bude gusto.
   - Pleh obložiti papirom za pečenje ili podmazati uljem i posuti brašnom, pa sipati pripremljenu masu.
   - Testo peći na 180 stepeni (u prethodno zagrejanoj pećnici) oko 30 minuta.
   - Ispečen kolač ohladiti, izvaditi iz pleha i iseći na kocke.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti jaja sa šećerom, pa dodati prašak za pecivo, vanilin šećer, ulje i mleko. Dobro izmešati, a zatim sipati 13-15 kašika brašna, da testo bude gusto.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti jaja sa šećerom, pa dodati prašak za pecivo, vanilin šećer, ulje i mleko. Dobro izmešati, a zatim sipati 13-15 kašika brašna, da testo bude gusto.
 
 <span id="step-2"></span>**Korak 2.** Pleh obložiti papirom za pečenje ili podmazati uljem i posuti brašnom, pa sipati pripremljenu masu.
 

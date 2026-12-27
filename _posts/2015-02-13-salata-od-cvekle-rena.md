@@ -24,7 +24,7 @@ ingredients:
   - jabukovo sirće
   - ulje
 instructions:
-  - cveklu (odabrati sitniju) oprati, skuvati i ocediti od vode. Kada se cvekla ohladi oljuštiti je i iseći na kolutove.
+  - Cveklu (odabrati sitniju) oprati, skuvati i ocediti od vode. Kada se cvekla ohladi oljuštiti je i iseći na kolutove.
   - Ren oprati, oljuštiti i narendati na sitno rende, a zatim posuti preko kolutova cvekle.
   - Pomešati sirće, ulje, so i šećer, pa sipati u cveklu i ren. Izmešati dobro i ostaviti tri-četiri sata da cvekla upije preliv.
 image: /wp-content/uploads/2015/02/salata.od.cvekle.rena.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** cveklu (odabrati sitniju) oprati, skuvati i ocediti od vode. Kada se cvekla ohladi oljuštiti je i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Cveklu (odabrati sitniju) oprati, skuvati i ocediti od vode. Kada se cvekla ohladi oljuštiti je i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Ren oprati, oljuštiti i narendati na sitno rende, a zatim posuti preko kolutova cvekle.
 

@@ -23,7 +23,7 @@ ingredients:
   - so
   - narendani kačkavalj (po želji)
 instructions:
-  - brokoli očistiti i obariti u slanoj vodi, vodeći računa da se ne prekuva.
+  - Brokoli očistiti i obariti u slanoj vodi, vodeći računa da se ne prekuva.
   - Zatim ga ocediti i vruć preliti sitno iseckanim belim lukom, proprženim na malo ulja. Po želji posuti rendanim kačkavaljem.
 image: /wp-content/uploads/2011/06/brokoli.kao.prilog.hero.jpg
 og_image: /wp-content/uploads/2011/06/brokoli.kao.prilog.og.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** brokoli očistiti i obariti u slanoj vodi, vodeći računa da se ne prekuva.
+<span id="step-1"></span>**Korak 1.** Brokoli očistiti i obariti u slanoj vodi, vodeći računa da se ne prekuva.
 
 <span id="step-2"></span>**Korak 2.** Zatim ga ocediti i vruć preliti sitno iseckanim belim lukom, proprženim na malo ulja. Po želji posuti rendanim kačkavaljem.
 

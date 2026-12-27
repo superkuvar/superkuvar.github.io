@@ -26,7 +26,7 @@ ingredients:
   - suvi biljni začin
   - ulje
 instructions:
-  - mladi krompir oprati, oljuštiti, iseći na četvrtine i staviti u ključalu posoljenu vodu. Kada je krompir kuvan ocediti ga.
+  - Mladi krompir oprati, oljuštiti, iseći na četvrtine i staviti u ključalu posoljenu vodu. Kada je krompir kuvan ocediti ga.
   - Posudu za pečenje premazati uljem, pa preručiti krompir.
   - Razmutiti jaja viljuškom i pomešati sa mileramom, brašnom, zgnječenim belim lukom, suvim biljnim začinom i majoranom. Preliti mileram preko krompira i lagano izmešati.
   - Pripremljeni krompir staviti u pećnicu zagrejanu na 200 stepeni i peći oko 30 minuta, dok ne porumeni.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** mladi krompir oprati, oljuštiti, iseći na četvrtine i staviti u ključalu posoljenu vodu. Kada je krompir kuvan ocediti ga.
+<span id="step-1"></span>**Korak 1.** Mladi krompir oprati, oljuštiti, iseći na četvrtine i staviti u ključalu posoljenu vodu. Kada je krompir kuvan ocediti ga.
 
 <span id="step-2"></span>**Korak 2.** Posudu za pečenje premazati uljem, pa preručiti krompir.
 

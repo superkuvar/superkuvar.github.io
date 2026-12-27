@@ -26,7 +26,7 @@ ingredients:
   - ulje
   - jabukovo sirće
 instructions:
-  - spanać očistiti i dobro oprati. Mladi crni luk očistiti, oprati i sitno iseći, zajedno sa perima.
+  - Spanać očistiti i dobro oprati. Mladi crni luk očistiti, oprati i sitno iseći, zajedno sa perima.
   - Na vrelom ulju propržiti isečen mladi crni luk, a zatim dodati opran pirinač i još kratko pržiti. U propržen luk i pirinač dodati oceđen spanać, posoliti, dodati biber i iseckan beli luk, a zatim naliti vodom, ali ne mnogo, samo onoliko koliko je potrebno da se pirinač skuva.
   - Jelo kuvati na tihoj vatri, uz povremeno mešanje, dok se pirinač ne skuva. Pri kraju kuvanja u spanać se, po želji, može dodati jabukovo sirće (2 kašike).
 categories:
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti i dobro oprati. Mladi crni luk očistiti, oprati i sitno iseći, zajedno sa perima.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti i dobro oprati. Mladi crni luk očistiti, oprati i sitno iseći, zajedno sa perima.
 
 <span id="step-2"></span>**Korak 2.** Na vrelom ulju propržiti isečen mladi crni luk, a zatim dodati opran pirinač i još kratko pržiti. U propržen luk i pirinač dodati oceđen spanać, posoliti, dodati biber i iseckan beli luk, a zatim naliti vodom, ali ne mnogo, samo onoliko koliko je potrebno da se pirinač skuva.
 

@@ -1,6 +1,6 @@
 ---
 id: 199
-title: "ČORBA SA ŠAMPINjONIMA I CELEROM"
+title: "ČORBA SA ŠAMPINJONIMA I CELEROM"
 date: "2011-03-22T11:26:55+00:00"
 author: admin
 layout: post

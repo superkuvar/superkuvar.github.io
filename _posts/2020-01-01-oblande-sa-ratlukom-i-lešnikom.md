@@ -15,7 +15,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT20M
 total_time: PT40M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 380 kalorija po porciji
 ingredients:
   - pakovanje oblandi
@@ -24,7 +24,7 @@ ingredients:
   - 200 g lešnika
   - malo vode
 instructions:
-  - ratluk iseckati a lešnik malo propržiti i samleti.
+  - Ratluk iseckati a lešnik malo propržiti i samleti.
   - Šećer preliti sa malo vode pa ušpinovati da bude malo ređi nego za slatko. Dodati iseckan ratluk, mlevene lešnike i masu dobro izmešati. Skloniti sa vatre pa kada bude mlako filovati oblande.
   - Pritisnuti ih nekim težim predmetom i ostaviti do sutradan. Seći na štanglice i služiti.
 image: /wp-content/uploads/2020/01/oblande.sa.ratlukom.i.lesnikom.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** ratluk iseckati a lešnik malo propržiti i samleti.
+<span id="step-1"></span>**Korak 1.** Ratluk iseckati a lešnik malo propržiti i samleti.
 
 <span id="step-2"></span>**Korak 2.** Šećer preliti sa malo vode pa ušpinovati da bude malo ređi nego za slatko. Dodati iseckan ratluk, mlevene lešnike i masu dobro izmešati. Skloniti sa vatre pa kada bude mlako filovati oblande.
 

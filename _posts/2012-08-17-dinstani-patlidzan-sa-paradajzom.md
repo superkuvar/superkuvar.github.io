@@ -1,6 +1,6 @@
 ---
 id: 4008
-title: DINSTANI PATLIDžAN SA PARADAJZOM
+title: DINSTANI PATLIDŽAN SA PARADAJZOM
 date: 2012-08-17T15:57:29+00:00
 author: mila
 layout: post
@@ -29,7 +29,7 @@ ingredients:
   - prezle
   - ulje
 instructions:
-  - plavi patlidžan oprati, oljuštiti i obariti u posoljenoj vodi. Bariti ga desetak minuta, a nakon toga ocediti i iseckati na krupniju parčad.
+  - Plavi patlidžan oprati, oljuštiti i obariti u posoljenoj vodi. Bariti ga desetak minuta, a nakon toga ocediti i iseckati na krupniju parčad.
   - Na ulju propržiti sitno iscekan crni luk. Paradajz oljuštiti, iseći na komade i dodati u luk. Prodinstati desetak minuta, a zatim dodati patlidžan i nastaviti sa dinstanjem dok skoro ne uvri tečnost koju je paradajz pustio.
   - Pri kraju dinstanja jelo posoliti, pobiberiti, dodati majoran ili origano i sitno seckani peršunov list.
   - Na malo ulja ili margarina propržiti prezle i preliti preko gotovog jela.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti i obariti u posoljenoj vodi. Bariti ga desetak minuta, a nakon toga ocediti i iseckati na krupniju parčad.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti i obariti u posoljenoj vodi. Bariti ga desetak minuta, a nakon toga ocediti i iseckati na krupniju parčad.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti sitno iscekan crni luk. Paradajz oljuštiti, iseći na komade i dodati u luk. Prodinstati desetak minuta, a zatim dodati patlidžan i nastaviti sa dinstanjem dok skoro ne uvri tečnost koju je paradajz pustio.
 

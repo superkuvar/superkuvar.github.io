@@ -1,6 +1,6 @@
 ---
 id: 9640
-title: PUNjENE URME PRELIVENE ČOKOLADOM
+title: PUNJENE URME PRELIVENE ČOKOLADOM
 date: 2015-05-19T06:08:06+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - čokolada za kuvanje (100 g)
   - po 1 kašika ulja, mleka i šećera u prahu
 instructions:
-  - urme raseći po dužini i izvaditi koštice. Orahe, keks, kašiku ruma i med izmešati da se dobije malo gušća masa. Od pripremljene smese otkidati manje komade, oblikovati valjčiće slične koštici urme i puniti pripremljene urme. Blago ih pritisnuti, tako da se rez ne zatvori do kraja.
+  - Urme raseći po dužini i izvaditi koštice. Orahe, keks, kašiku ruma i med izmešati da se dobije malo gušća masa. Od pripremljene smese otkidati manje komade, oblikovati valjčiće slične koštici urme i puniti pripremljene urme. Blago ih pritisnuti, tako da se rez ne zatvori do kraja.
   - Na mlakoj ringli rastopiti čokoladu sa prah šećerom, uljem i mlekom. Svaku napunjenu urmu ubaciti u glazuru od čokolade, a zatim ih kašičicom vaditi i ređati na tacnu prekrivenu aluminijumskom folijom.
   - Napunjene urme staviti u frižider da se ohlade i da se glazura stegne. Pred služenje urme staviti u korpice od papira.
 categories:
@@ -42,7 +42,7 @@ card_image: /wp-content/uploads/2015/05/punjene.urme.prelivene.cokoladom.kartica
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** urme raseći po dužini i izvaditi koštice. Orahe, keks, kašiku ruma i med izmešati da se dobije malo gušća masa. Od pripremljene smese otkidati manje komade, oblikovati valjčiće slične koštici urme i puniti pripremljene urme. Blago ih pritisnuti, tako da se rez ne zatvori do kraja.
+<span id="step-1"></span>**Korak 1.** Urme raseći po dužini i izvaditi koštice. Orahe, keks, kašiku ruma i med izmešati da se dobije malo gušća masa. Od pripremljene smese otkidati manje komade, oblikovati valjčiće slične koštici urme i puniti pripremljene urme. Blago ih pritisnuti, tako da se rez ne zatvori do kraja.
 
 <span id="step-2"></span>**Korak 2.** Na mlakoj ringli rastopiti čokoladu sa prah šećerom, uljem i mlekom. Svaku napunjenu urmu ubaciti u glazuru od čokolade, a zatim ih kašičicom vaditi i ređati na tacnu prekrivenu aluminijumskom folijom.
 

@@ -1,6 +1,6 @@
 ---
 id: 2216
-title: KOLAČ SA VIŠNjAMA I ORASIMA
+title: KOLAČ SA VIŠNJAMA I ORASIMA
 date: 2012-01-06T13:24:00+00:00
 author: mila
 layout: post
@@ -35,7 +35,7 @@ instructions:
   - Penasto umutiti jaja sa šećerom, dodati mleko, ulje, mlevene orahe i brašno pomešano sa praškom za pecivo; masu sipati u podmazan pleh.
   - Peći na 200 °C oko pola sata.
   - Ispečen kolač izvaditi iz pećnice i preliti hladnim mlekom.
-  - Za fil: u 5 dl vode sipati 200 g šećera; kada sirup provri, dodati očišćene višnje i puding razmućen u malo hladne vode; kuvati na tihoj vatri dok se ne zgusne.
+  - "Za fil: u 5 dl vode sipati 200 g šećera; kada sirup provri, dodati očišćene višnje i puding razmućen u malo hladne vode; kuvati na tihoj vatri dok se ne zgusne."
   - Prohlađenim filom preliti patišpanj.
   - Kada se kolač dobro ohladi, premazati ga umućenim šlagom.
 categories:

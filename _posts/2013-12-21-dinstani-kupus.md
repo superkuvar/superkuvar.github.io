@@ -28,7 +28,7 @@ ingredients:
   - ulje
   - 2 dl kisele pavlake
 instructions:
-  - kupus očistiti, oprati i iseći na rezance, kao za salatu.
+  - Kupus očistiti, oprati i iseći na rezance, kao za salatu.
   - Crni luk očistiti, sitno iseći i propržiti na ulju. Dodati kupus, šećer i lovor. Dinstati na umerenoj temperaturi. U toku dinstanja dolivati po malo vode.
   - Na polovini dinstanja kupus posoliti, dodati biber, kašičicu crvene sitne paprike i brašno razmućeno u malo hladne vode. Promešati varjačom i nastaviti sa dinstanjem dok kupus ne omekša.
   - Kada je varivo gotovo, sipati ga u tanjire i preliti kiselom pavlakom.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti, oprati i iseći na rezance, kao za salatu.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti, oprati i iseći na rezance, kao za salatu.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseći i propržiti na ulju. Dodati kupus, šećer i lovor. Dinstati na umerenoj temperaturi. U toku dinstanja dolivati po malo vode.
 

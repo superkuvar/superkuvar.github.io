@@ -1,6 +1,6 @@
 ---
 id: 3943
-title: SALATA OD PATLIDžANA SA JOGURTOM
+title: SALATA OD PATLIDŽANA SA JOGURTOM
 date: 2012-08-11T14:14:44+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - 1 manji limun
   - peršunov list
 instructions:
-  - plavi patlidžan oprati, posušiti i ispeći u pećnici, na 250 stepeni. Kada se prohladi, oljuštiti ga i sitno iseckati.
+  - Plavi patlidžan oprati, posušiti i ispeći u pećnici, na 250 stepeni. Kada se prohladi, oljuštiti ga i sitno iseckati.
   - Isitnjen patlidžan staviti u činiju, dodati so, biber, šećer, sitno iseckan beli luk, mlevene orahe, sok od limuna i ulje, pa dobro izmešati. Salatu preliti jogurtom i ponovo izmešati.
   - Činiju sa salatom staviti u frižider da se hladi sat-dva, a zatim poslužiti.
 image: /wp-content/uploads/2012/08/salata.od.patlidzana.sa.jogurtom.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, posušiti i ispeći u pećnici, na 250 stepeni. Kada se prohladi, oljuštiti ga i sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, posušiti i ispeći u pećnici, na 250 stepeni. Kada se prohladi, oljuštiti ga i sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** Isitnjen patlidžan staviti u činiju, dodati so, biber, šećer, sitno iseckan beli luk, mlevene orahe, sok od limuna i ulje, pa dobro izmešati. Salatu preliti jogurtom i ponovo izmešati.
 

@@ -27,7 +27,7 @@ ingredients:
   - mlevena začinska paprika
   - ulje
 instructions:
-  - krompir oprati, oljuštiti i iseći na kockice. Crni luk očistiti i iseći na rebarca.
+  - Krompir oprati, oljuštiti i iseći na kockice. Crni luk očistiti i iseći na rebarca.
   - U pleh u kome će se jelo peći sipati malo ulja, dodati isečen krompir i luk, opran pirinač, so, suvi biljni začin i začinsku papriku. Izmešati, preliti toplom vodom, da ogrezne i staviti u prethodno zagrejanu pećnicu. Jelo peći na 200 stepeni oko jedan sat, odnosno dok krompir ne omekša a voda uvri.
 image: /wp-content/uploads/2012/jelo.iz.rerne.od.krompira.i.pirinca.hero.jpg
 og_image: /wp-content/uploads/2012/jelo.iz.rerne.od.krompira.i.pirinca.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti i iseći na kockice. Crni luk očistiti i iseći na rebarca.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti i iseći na kockice. Crni luk očistiti i iseći na rebarca.
 
 <span id="step-2"></span>**Korak 2.** U pleh u kome će se jelo peći sipati malo ulja, dodati isečen krompir i luk, opran pirinač, so, suvi biljni začin i začinsku papriku. Izmešati, preliti toplom vodom, da ogrezne i staviti u prethodno zagrejanu pećnicu. Jelo peći na 200 stepeni oko jedan sat, odnosno dok krompir ne omekša a voda uvri.
 

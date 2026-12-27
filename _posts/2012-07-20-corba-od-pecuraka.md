@@ -30,7 +30,7 @@ ingredients:
   - limun
   - 1 dl kisele pavlake (po želji)
 instructions:
-  - na malo ulja propržiti sitno iseckan crni luk.  ampinjone oprati i iseći na listiće. šargarepu i krompir oprati i oljuštiti. šargarepu narendati na krupno, a krompir iseći na kockice.
+  - Na malo ulja propržiti sitno iseckan crni luk. Šampinjone oprati i iseći na listiće. šargarepu i krompir oprati i oljuštiti. šargarepu narendati na krupno, a krompir iseći na kockice.
   - U propržen luk dodati šampinjone i dinstati dok ne postanu meki. Dodati šargarepu i još malo propržiti. Naliti litrom tople vode i staviti da se kuva. Kada čorba proključa dodati krompir i list lovora, pa nastaviti sa kuvanjem.
   - Kada je krompir skoro kuvan, u čorbu sipati brašno razmućeno u malo hladne vode, promešati da se ne zgrudva i kuvati još desetak minuta, a zatim posoliti i pobiberiti.
   - Posebno izmutiti kiselu pavlaku i sok od limuna, dodati seckani peršunov list i kada se čorba sipa u tanjire, u svaki dodati kašiku ovog začina. Čorba je ukusna i ako se samo zakiseli limunovim sokom.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na malo ulja propržiti sitno iseckan crni luk.  ampinjone oprati i iseći na listiće. šargarepu i krompir oprati i oljuštiti. šargarepu narendati na krupno, a krompir iseći na kockice.
+<span id="step-1"></span>**Korak 1.** Na malo ulja propržiti sitno iseckan crni luk. Šampinjone oprati i iseći na listiće. šargarepu i krompir oprati i oljuštiti. šargarepu narendati na krupno, a krompir iseći na kockice.
 
 <span id="step-2"></span>**Korak 2.** U propržen luk dodati šampinjone i dinstati dok ne postanu meki. Dodati šargarepu i još malo propržiti. Naliti litrom tople vode i staviti da se kuva. Kada čorba proključa dodati krompir i list lovora, pa nastaviti sa kuvanjem.
 

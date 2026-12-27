@@ -28,7 +28,7 @@ ingredients:
   - pirinač (2 šoljice)
   - ulje
 instructions:
-  - kupus očistiti, oprati, iseći na rezance, dodati lovorov list i dinstati zajedno sa iseckanim crnim lukom. U toku dinstanja u kupus dolivati po malo supe od kocke. Pobiberiti, dodati kašičicu crvene sitne paprike i još malo soli, ukoliko je potrebno.
+  - Kupus očistiti, oprati, iseći na rezance, dodati lovorov list i dinstati zajedno sa iseckanim crnim lukom. U toku dinstanja u kupus dolivati po malo supe od kocke. Pobiberiti, dodati kašičicu crvene sitne paprike i još malo soli, ukoliko je potrebno.
   - Pirinač oprati i obariti, ali voditi računa da se ne prekuva.
   - U izdinstan kupus dodati oceđen pirinač i izmešati.
   - U podmazanu posudu za pečenje sipati izmešan kupus i pirinač, a zatim naliti šoljom supe i preliti umućenim jajima. Musaka treba da se peče oko 45 minuta u pećnici zagrejanoj na 200 stepeni, dok supa ne uvri.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti, oprati, iseći na rezance, dodati lovorov list i dinstati zajedno sa iseckanim crnim lukom. U toku dinstanja u kupus dolivati po malo supe od kocke. Pobiberiti, dodati kašičicu crvene sitne paprike i još malo soli, ukoliko je potrebno.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti, oprati, iseći na rezance, dodati lovorov list i dinstati zajedno sa iseckanim crnim lukom. U toku dinstanja u kupus dolivati po malo supe od kocke. Pobiberiti, dodati kašičicu crvene sitne paprike i još malo soli, ukoliko je potrebno.
 
 <span id="step-2"></span>**Korak 2.** Pirinač oprati i obariti, ali voditi računa da se ne prekuva.
 

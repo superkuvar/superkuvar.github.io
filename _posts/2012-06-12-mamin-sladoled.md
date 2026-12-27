@@ -25,7 +25,7 @@ ingredients:
   - 50 grama margarina
   - 50 grama čokolade (po želji)
 instructions:
-  - u posudu sipati mleko i staviti na štednjak. U drugoj posudi umutiti žumanca sa tri kašike šećera, kesicom vanilin šećera i brašnom. Kada mleko provri skloniti ga sa štednjaka, pa umešati masu od žumanaca. Vratiti na štednjak i uz neprekidno mešanje kuvati još 4-5 minuta na tihoj vatri. U skuvan vreo krem dodati margarin. Ostaviti da se krem ohladi.
+  - U posudu sipati mleko i staviti na štednjak. U drugoj posudi umutiti žumanca sa tri kašike šećera, kesicom vanilin šećera i brašnom. Kada mleko provri skloniti ga sa štednjaka, pa umešati masu od žumanaca. Vratiti na štednjak i uz neprekidno mešanje kuvati još 4-5 minuta na tihoj vatri. U skuvan vreo krem dodati margarin. Ostaviti da se krem ohladi.
   - Mikserom mutiti belanca, pa kada sneg bude srednje čvrst dodavati, kap po kap, vreli sirup od ušpinovanog šećera, kao kada se pravi šampita. Mutiti dok se ne dobije čvrst šam. U gotov sneg od belanaca sipati ohlađen žuti krem i još malo umutiti mikserom.
   - Pripremljenu masu za sladoled sipati u plastičnu posudu i staviti u zamrzivač. Promešati jednom ili dva puta. Gotov sladoled sipati u čaše i poslužiti.
 image: /wp-content/uploads/2012/06/mamin.sladoled.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu sipati mleko i staviti na štednjak. U drugoj posudi umutiti žumanca sa tri kašike šećera, kesicom vanilin šećera i brašnom. Kada mleko provri skloniti ga sa štednjaka, pa umešati masu od žumanaca. Vratiti na štednjak i uz neprekidno mešanje kuvati još 4-5 minuta na tihoj vatri. U skuvan vreo krem dodati margarin. Ostaviti da se krem ohladi.
+<span id="step-1"></span>**Korak 1.** U posudu sipati mleko i staviti na štednjak. U drugoj posudi umutiti žumanca sa tri kašike šećera, kesicom vanilin šećera i brašnom. Kada mleko provri skloniti ga sa štednjaka, pa umešati masu od žumanaca. Vratiti na štednjak i uz neprekidno mešanje kuvati još 4-5 minuta na tihoj vatri. U skuvan vreo krem dodati margarin. Ostaviti da se krem ohladi.
 
 <span id="step-2"></span>**Korak 2.** Mikserom mutiti belanca, pa kada sneg bude srednje čvrst dodavati, kap po kap, vreli sirup od ušpinovanog šećera, kao kada se pravi šampita. Mutiti dok se ne dobije čvrst šam. U gotov sneg od belanaca sipati ohlađen žuti krem i još malo umutiti mikserom.
 

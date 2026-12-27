@@ -26,7 +26,7 @@ ingredients:
   - 2 jajeta
   - 2 dl kisele pavlake
 instructions:
-  - pirinač očistiti, oprati i skuvati u posoljenoj vodi, a zatim ocediti.
+  - Pirinač očistiti, oprati i skuvati u posoljenoj vodi, a zatim ocediti.
   - Glavicu crnog luka sitno iseckati i pržiti na ulju, da postane staklast.
   - U ispržen luk dodati grašak i šargarepu isečenu na kolutove. Pirjaniti, uz povremeno dolivanje po malo tople vode.
   - Kad povrće omekša, posoliti ga i pobiberiti, dodati pirinač, malo origana i iseckan peršunov list, a zatim promešati.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** pirinač očistiti, oprati i skuvati u posoljenoj vodi, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Pirinač očistiti, oprati i skuvati u posoljenoj vodi, a zatim ocediti.
 
 ![Korak 1 — musaka sa pirinčem](/wp-content/uploads/2011/03/musaka.sa.pirincem.korak1.jpg)
 

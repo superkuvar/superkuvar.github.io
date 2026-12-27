@@ -26,7 +26,7 @@ ingredients:
   - 2 kesice pudinga od vanile
   - 2 kesice šlaga
 instructions:
-  - u sud sa vodom staviti jabuke, prethodno oprane, oljuštene i isečene na kocke i dodati šećer. Kada se jabuke skuvaju, procediti ih i propasirati.
+  - U sud sa vodom staviti jabuke, prethodno oprane, oljuštene i isečene na kocke i dodati šećer. Kada se jabuke skuvaju, procediti ih i propasirati.
   - Uzeti keks, pa svaki umakati u kompot u kome su se kuvale jabuke i ređati na poslužavnik. Preko keksa staviti propasirane jabuke, pa opet keks.
   - Skuvati puding od vanile sa preostalim kompotom (treba da se dobije gušća masa) i premazati preko keksa.
   - Umutiti šlag sa mlekom ili vodom i premazati preko pudinga.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sud sa vodom staviti jabuke, prethodno oprane, oljuštene i isečene na kocke i dodati šećer. Kada se jabuke skuvaju, procediti ih i propasirati.
+<span id="step-1"></span>**Korak 1.** U sud sa vodom staviti jabuke, prethodno oprane, oljuštene i isečene na kocke i dodati šećer. Kada se jabuke skuvaju, procediti ih i propasirati.
 
 <span id="step-2"></span>**Korak 2.** Uzeti keks, pa svaki umakati u kompot u kome su se kuvale jabuke i ređati na poslužavnik. Preko keksa staviti propasirane jabuke, pa opet keks.
 

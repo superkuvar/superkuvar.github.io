@@ -1,6 +1,6 @@
 ---
 id: 1074
-title: PAPRIKAŠ SA SVINjSKIM MESOM
+title: PAPRIKAŠ SA SVINJSKIM MESOM
 date: 2011-06-15T08:54:13+00:00
 author: mila
 layout: post

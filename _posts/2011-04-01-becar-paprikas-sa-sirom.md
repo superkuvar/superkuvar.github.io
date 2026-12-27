@@ -23,7 +23,7 @@ ingredients:
   - bosiljak
   - seckani peršunov list
 instructions:
-  - paprike oprati, ispeći, oljuštiti, očistiti od semena i iseći na rezance. Na ulju propržiti sitno seckani crni luk, pa dodati oljušten i iseckan paradajz i uz mešanje pržiti sve dok voda ne ispari.
+  - Paprike oprati, ispeći, oljuštiti, očistiti od semena i iseći na rezance. Na ulju propržiti sitno seckani crni luk, pa dodati oljušten i iseckan paradajz i uz mešanje pržiti sve dok voda ne ispari.
   - U bećar paprikaš razbiti jaja, brzo varjačom promešati da se stegnu, dodati izdrobljen sir i malo bosiljka. Po potrebi posoliti i odmah skloniti sa štednjaka.
   - Bećar paprikaš posuti seckanim peršunom.
 image: /wp-content/uploads/2011/04/becar.paprikas.sa.sirom.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, ispeći, oljuštiti, očistiti od semena i iseći na rezance. Na ulju propržiti sitno seckani crni luk, pa dodati oljušten i iseckan paradajz i uz mešanje pržiti sve dok voda ne ispari.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, ispeći, oljuštiti, očistiti od semena i iseći na rezance. Na ulju propržiti sitno seckani crni luk, pa dodati oljušten i iseckan paradajz i uz mešanje pržiti sve dok voda ne ispari.
 
 ![Korak 1 — bećar paprikaš sa sirom](/wp-content/uploads/2011/04/becar.paprikas.sa.sirom.korak1.jpg)
 

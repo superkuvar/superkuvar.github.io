@@ -26,7 +26,7 @@ ingredients:
   - peršunov list
   - ulje ili mast
 instructions:
-  - oprati krompir i neoljušten skuvati u malo posoljenoj vodi. Ocediti ga i dok je još vruć oljuštiti. Krompir zatim iseći na kockice ili grubo izdrobiti viljuškom.
+  - Oprati krompir i neoljušten skuvati u malo posoljenoj vodi. Ocediti ga i dok je još vruć oljuštiti. Krompir zatim iseći na kockice ili grubo izdrobiti viljuškom.
   - Meso isitniti na kocke. Crni luk oljuštiti, iseći na kockice i propržiti na vrelom ulju ili masti, da porumeni.
   - U propržen luk dodati isitnjeno meso i zajedno pržiti 5-6 minuta, ukoliko se radi o već ranije pripremljenom mesu, a ako je sirovo pržiti dok ne omekša. Posoliti, pobiberiti, dodati pola kašičice crvene sitne paprike i sitno seckani peršunov list.
   - Pomešati isitnjen krompir sa isprženim lukom i mesom, pa na slabijoj vatri još kratko propržiti.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprati krompir i neoljušten skuvati u malo posoljenoj vodi. Ocediti ga i dok je još vruć oljuštiti. Krompir zatim iseći na kockice ili grubo izdrobiti viljuškom.
+<span id="step-1"></span>**Korak 1.** Oprati krompir i neoljušten skuvati u malo posoljenoj vodi. Ocediti ga i dok je još vruć oljuštiti. Krompir zatim iseći na kockice ili grubo izdrobiti viljuškom.
 
 <span id="step-2"></span>**Korak 2.** Meso isitniti na kocke. Crni luk oljuštiti, iseći na kockice i propržiti na vrelom ulju ili masti, da porumeni.
 

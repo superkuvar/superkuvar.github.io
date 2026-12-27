@@ -26,7 +26,7 @@ ingredients:
   - seckani peršunov list
   - kečap
 instructions:
-  - crni luk očistiti i sitno iseckati. U mleveno meso dodati iseckan luk, peršunov list, jaje, so i biber. Masu dobro izmešati i izgnječiti rukom, pa oblikovati pljeskavice.
+  - Crni luk očistiti i sitno iseckati. U mleveno meso dodati iseckan luk, peršunov list, jaje, so i biber. Masu dobro izmešati i izgnječiti rukom, pa oblikovati pljeskavice.
   - Hamburgere pržiti u zagrejanom teflonskom ili običnom tiganju, na malo ulja, a mogu se pripremiti i na roštilju.
   - Ispržene hamburgere staviti na tanjir, premazati ih sa malo kečapa ili nekog pikantnog sosa, a odozgo rasporediti sitno seckani sveži crni luk.
 categories:
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti i sitno iseckati. U mleveno meso dodati iseckan luk, peršunov list, jaje, so i biber. Masu dobro izmešati i izgnječiti rukom, pa oblikovati pljeskavice.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti i sitno iseckati. U mleveno meso dodati iseckan luk, peršunov list, jaje, so i biber. Masu dobro izmešati i izgnječiti rukom, pa oblikovati pljeskavice.
 
 <span id="step-2"></span>**Korak 2.** Hamburgere pržiti u zagrejanom teflonskom ili običnom tiganju, na malo ulja, a mogu se pripremiti i na roštilju.
 

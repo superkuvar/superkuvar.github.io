@@ -31,7 +31,7 @@ ingredients:
   - 2 jajeta
   - ulje
 instructions:
-  - krompir oprati i neoljušten skuvati. Prohlađen krompir oljuštiti i iseći na kolutove. Spanać oprati, kratko obariti, ocediti a zatim iseći na rezance.
+  - Krompir oprati i neoljušten skuvati. Prohlađen krompir oljuštiti i iseći na kolutove. Spanać oprati, kratko obariti, ocediti a zatim iseći na rezance.
   - Crni luk oljuštiti, sitno iseckati i pržiti na malo ulja. U propržen luk dodati spanać i sir isečen na kockice. Posoliti, pobiberiti, dodati prezle i malo muskatnog oraščića. Masu lagano promešati.
   - U podmazan sud ređati kolutove krompira, preko njega rasporediti spanać i odozgo krompir. U posebnoj posudi umutiti jaja sa kiselom pavlakom i mlekom i malo suvog biljnog začina. Ovom masom preliti musaku.
   - Musaku peći na 200 stepeni oko 30 minuta.
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati i neoljušten skuvati. Prohlađen krompir oljuštiti i iseći na kolutove. Spanać oprati, kratko obariti, ocediti a zatim iseći na rezance.
+<span id="step-1"></span>**Korak 1.** Krompir oprati i neoljušten skuvati. Prohlađen krompir oljuštiti i iseći na kolutove. Spanać oprati, kratko obariti, ocediti a zatim iseći na rezance.
 
 <span id="step-2"></span>**Korak 2.** Crni luk oljuštiti, sitno iseckati i pržiti na malo ulja. U propržen luk dodati spanać i sir isečen na kockice. Posoliti, pobiberiti, dodati prezle i malo muskatnog oraščića. Masu lagano promešati.
 

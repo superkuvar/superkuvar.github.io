@@ -22,7 +22,7 @@ ingredients:
   - ulje
   - beli luk
 instructions:
-  - kriškama hleba odstraniti koru, a sredinu iseći na kockice.
+  - Kriškama hleba odstraniti koru, a sredinu iseći na kockice.
   - U posudu sipati malo ulja (može i maslinovog), dodati beli luk, izgnječen ili u prahu i kockice hleba. Izmešati, najbolje rukom, da sve kockice hleba upiju ulje.
   - Izručiti u pleh i peći na 180 stepeni oko 15 minuta, u prethodno zagrejanoj pećnici. Krutoni treba da porumene i da se prosuše, paziti da ne pregore.
 image: /wp-content/uploads/2013/01/prepeceni.hleb.kao.prilog.corbama.hero.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kriškama hleba odstraniti koru, a sredinu iseći na kockice.
+<span id="step-1"></span>**Korak 1.** Kriškama hleba odstraniti koru, a sredinu iseći na kockice.
 
 <span id="step-2"></span>**Korak 2.** U posudu sipati malo ulja (može i maslinovog), dodati beli luk, izgnječen ili u prahu i kockice hleba. Izmešati, najbolje rukom, da sve kockice hleba upiju ulje.
 

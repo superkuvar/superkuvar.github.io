@@ -16,7 +16,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT40M
 total_time: PT1H
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 320 kalorija po porciji
 ingredients:
   - pakovanje smrznutog lisnatog testa
@@ -31,7 +31,7 @@ ingredients:
   - susam
   - ulje
 instructions:
-  - pečurke očistiti, oprati i narezati na listiće. Slaninu ili suvi vrat i crni luk sitno iseckati, pa propržiti zajedno na malo ulja. Dodati pečurke, poklopiti i dinstati desetak minuta, da uvri voda koju su pečurke pustile. Začiniti peršunom, solju i biberom.
+  - Pečurke očistiti, oprati i narezati na listiće. Slaninu ili suvi vrat i crni luk sitno iseckati, pa propržiti zajedno na malo ulja. Dodati pečurke, poklopiti i dinstati desetak minuta, da uvri voda koju su pečurke pustile. Začiniti peršunom, solju i biberom.
   - Odmrznuto lisnato testo rastanjiti pa premazati pavlakom. Rasporediti fil od pečuraka preko pavlake i uviti rolat.
   - Rolat premazati žumancetom, posuti susamom i staviti u pleh prekriven papirom za pečenje. Peći 30 minuta na 230 stepeni, u prethodno zagrejanoj pećnici.
   - Kada se rolat prohladi, iseći ga na parčad širine oko 3 santimetra.
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** pečurke očistiti, oprati i narezati na listiće. Slaninu ili suvi vrat i crni luk sitno iseckati, pa propržiti zajedno na malo ulja. Dodati pečurke, poklopiti i dinstati desetak minuta, da uvri voda koju su pečurke pustile. Začiniti peršunom, solju i biberom.
+<span id="step-1"></span>**Korak 1.** Pečurke očistiti, oprati i narezati na listiće. Slaninu ili suvi vrat i crni luk sitno iseckati, pa propržiti zajedno na malo ulja. Dodati pečurke, poklopiti i dinstati desetak minuta, da uvri voda koju su pečurke pustile. Začiniti peršunom, solju i biberom.
 
 <span id="step-2"></span>**Korak 2.** Odmrznuto lisnato testo rastanjiti pa premazati pavlakom. Rasporediti fil od pečuraka preko pavlake i uviti rolat.
 

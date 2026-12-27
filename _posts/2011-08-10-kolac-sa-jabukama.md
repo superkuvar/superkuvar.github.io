@@ -27,7 +27,7 @@ ingredients:
   - 5 kašika brašna
   - 2 kesice šlaga
 instructions:
-  - u pleh ( šerpu), čije dno i stranice obložiti aluminijumskom folijom ili masnim papirom, staviti 10 kašika šećera, a preko oljuštene i izrendane jabuke. Jabuke posuti sa 5 kašika šećera izmešanog sa kesicom cimeta. Peći na 200 stepeni, dok se šećer ne istopi i požuti, a jabuke omekšaju.
+  - U pleh ( šerpu), čije dno i stranice obložiti aluminijumskom folijom ili masnim papirom, staviti 10 kašika šećera, a preko oljuštene i izrendane jabuke. Jabuke posuti sa 5 kašika šećera izmešanog sa kesicom cimeta. Peći na 200 stepeni, dok se šećer ne istopi i požuti, a jabuke omekšaju.
   - Umutiti jaja sa 5 kašika šećera, dodati brašno i ulje, sve lagano izmešati, sipati preko jabuka i vratiti u pećnicu da se testo ispeče.
   - Ispečen kolač preručiti na veći pleh ili tanjir (ako se peče u šerpi), tako da jabuke budu odozgo.
   - Ohlađen kolač premazati umućenim šlagom i seći na parčad.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u pleh ( šerpu), čije dno i stranice obložiti aluminijumskom folijom ili masnim papirom, staviti 10 kašika šećera, a preko oljuštene i izrendane jabuke. Jabuke posuti sa 5 kašika šećera izmešanog sa kesicom cimeta. Peći na 200 stepeni, dok se šećer ne istopi i požuti, a jabuke omekšaju.
+<span id="step-1"></span>**Korak 1.** U pleh ( šerpu), čije dno i stranice obložiti aluminijumskom folijom ili masnim papirom, staviti 10 kašika šećera, a preko oljuštene i izrendane jabuke. Jabuke posuti sa 5 kašika šećera izmešanog sa kesicom cimeta. Peći na 200 stepeni, dok se šećer ne istopi i požuti, a jabuke omekšaju.
 
 <span id="step-2"></span>**Korak 2.** Umutiti jaja sa 5 kašika šećera, dodati brašno i ulje, sve lagano izmešati, sipati preko jabuka i vratiti u pećnicu da se testo ispeče.
 

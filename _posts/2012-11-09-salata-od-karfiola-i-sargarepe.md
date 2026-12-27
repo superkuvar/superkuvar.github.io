@@ -27,7 +27,7 @@ ingredients:
   - ulje
   - so
 instructions:
-  - karfiol očistiti, oprati, odvojiti na cvetiće, staviti u ključalu malo posoljenu vodu i kratko obariti. Obaren karfiol ocediti od vode, ostaviti da se ohladi a zatim sitno iseckati.
+  - Karfiol očistiti, oprati, odvojiti na cvetiće, staviti u ključalu malo posoljenu vodu i kratko obariti. Obaren karfiol ocediti od vode, ostaviti da se ohladi a zatim sitno iseckati.
   - Šargarepu, ren i jabuku oprati, oljuštiti, sitno izrendati i pomešati sa isitnjenim karfiolom.
   - Isitnjeno povrće i jabuku preliti mešavinom ulja, soli i soka od limuna. Umesto limun amože se upotrebiti i sirće. Salatu izmešati i staviti u frižider da se malo ohladi.
 image: /wp-content/uploads/2012/11/salata.od.karfiola.i.sargarepe.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati, odvojiti na cvetiće, staviti u ključalu malo posoljenu vodu i kratko obariti. Obaren karfiol ocediti od vode, ostaviti da se ohladi a zatim sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati, odvojiti na cvetiće, staviti u ključalu malo posoljenu vodu i kratko obariti. Obaren karfiol ocediti od vode, ostaviti da se ohladi a zatim sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** Šargarepu, ren i jabuku oprati, oljuštiti, sitno izrendati i pomešati sa isitnjenim karfiolom.
 

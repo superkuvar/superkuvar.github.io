@@ -1,6 +1,6 @@
 ---
 id: 9688
-title: KELj I KROMPIR
+title: KELJ I KROMPIR
 date: 2015-07-20T06:55:03+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - kelj oprati i iseći na šire rezance. Krompir oprati, oljuštiti i iseći na kocke. Krompir i kelj obariti u slanoj vodi u koju je dodato nekoliko zrna kima, a zatim ocediti.
+  - Kelj oprati i iseći na šire rezance. Krompir oprati, oljuštiti i iseći na kocke. Krompir i kelj obariti u slanoj vodi u koju je dodato nekoliko zrna kima, a zatim ocediti.
   - Skuvati supu od kocke.
   - Crni luk očistiti, iseći na rebarca i propržiti na ulju. Zatim dodati brašno, promešati i naliti supom, staviti na tihu vatru i mešajući kuvati dok se sos ne zgusne. Pred kraj dodati iseckan ili izgnječen beli luk.
   - U gotov sos dodati obaren kelj i krompir, buter ili margarin, izmešati i poslužiti samostalno ili kao prilog uz meso.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelj oprati i iseći na šire rezance. Krompir oprati, oljuštiti i iseći na kocke. Krompir i kelj obariti u slanoj vodi u koju je dodato nekoliko zrna kima, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Kelj oprati i iseći na šire rezance. Krompir oprati, oljuštiti i iseći na kocke. Krompir i kelj obariti u slanoj vodi u koju je dodato nekoliko zrna kima, a zatim ocediti.
 
 <span id="step-2"></span>**Korak 2.** Skuvati supu od kocke.
 

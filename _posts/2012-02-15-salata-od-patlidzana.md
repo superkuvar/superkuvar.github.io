@@ -1,6 +1,6 @@
 ---
 id: 2470
-title: SALATA OD PATLIDžANA
+title: SALATA OD PATLIDŽANA
 date: 2012-02-15T07:23:12+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - biber
   - pola vezice peršunovog lista
 instructions:
-  - patlidžan i paprike oprati i ispeći u pećnici. Patlidžan, dok je još topao, oljuštiti. Paprike, takođe, oljuštiti i očistiti od semena.
+  - Patlidžan i paprike oprati i ispeći u pećnici. Patlidžan, dok je još topao, oljuštiti. Paprike, takođe, oljuštiti i očistiti od semena.
   - Patlidžan i paprike iseći na rezance, staviti u činiju, dodati sitno iseckan crni i beli luk, oljušten i iseckan paradajz. Dodati ulje, sirće, so, biber i iseckan peršunov list. Salatu lagano izmešati i staviti u frižider. Služiti kad se ohladi.
 image: /wp-content/uploads/2012/02/salata.od.patlidzana.hero.jpg
 og_image: /wp-content/uploads/2012/02/salata.od.patlidzana.og.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** patlidžan i paprike oprati i ispeći u pećnici. Patlidžan, dok je još topao, oljuštiti. Paprike, takođe, oljuštiti i očistiti od semena.
+<span id="step-1"></span>**Korak 1.** Patlidžan i paprike oprati i ispeći u pećnici. Patlidžan, dok je još topao, oljuštiti. Paprike, takođe, oljuštiti i očistiti od semena.
 
 <span id="step-2"></span>**Korak 2.** Patlidžan i paprike iseći na rezance, staviti u činiju, dodati sitno iseckan crni i beli luk, oljušten i iseckan paradajz. Dodati ulje, sirće, so, biber i iseckan peršunov list. Salatu lagano izmešati i staviti u frižider. Služiti kad se ohladi.
 

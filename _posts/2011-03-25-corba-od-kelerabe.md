@@ -26,7 +26,7 @@ ingredients:
   - "suvi biljni začin"
   - "ulje"
 instructions:
-  - "kelerabu oprati, oljuštiti i isitniti na kockice ili kriške."
+  - "Kelerabu oprati, oljuštiti i isitniti na kockice ili kriške."
   - "U lonac sipati malo ulja, zagrejati ga, ubaciti kelerabu i luk i dinstati 5 minuta."
   - "Dodati brašno, promešati i naliti litrom i po tople vode."
   - "Čorbu kuvati 30 minuta na umerenoj temperaturi, dok keleraba ne bude mekana."
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelerabu oprati, oljuštiti i isitniti na kockice ili kriške.
+<span id="step-1"></span>**Korak 1.** Kelerabu oprati, oljuštiti i isitniti na kockice ili kriške.
 
 <span id="step-2"></span>**Korak 2.** U lonac sipati malo ulja, zagrejati ga, ubaciti kelerabu i luk i dinstati 5 minuta.
 

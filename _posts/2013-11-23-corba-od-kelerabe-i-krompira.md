@@ -29,7 +29,7 @@ ingredients:
   - ulje
   - mileram
 instructions:
-  - kelerabu, krompir i šargarepu oprati, očistiti i iseći na kockice. Paradajz oprati, oljuštiti i sitno iseckati.
+  - Kelerabu, krompir i šargarepu oprati, očistiti i iseći na kockice. Paradajz oprati, oljuštiti i sitno iseckati.
   - Na malo ulja karamelizovati šećer, pa dodati isitnjeno povrće, osim paradajza, naliti litrom vode i kuvati.
   - Kada čorba provri, dodati paradajz i isitnjeno lišće kelerabe. Kuvati na umerenoj temperaturi dok povrće ne omekša. Posoliti i pobiberiti.
   - Kada je čorba skoro gotova, dodati brašno razmućeno u malo hladne vode i kuvati još nekoliko minuta.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelerabu, krompir i šargarepu oprati, očistiti i iseći na kockice. Paradajz oprati, oljuštiti i sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Kelerabu, krompir i šargarepu oprati, očistiti i iseći na kockice. Paradajz oprati, oljuštiti i sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja karamelizovati šećer, pa dodati isitnjeno povrće, osim paradajza, naliti litrom vode i kuvati.
 

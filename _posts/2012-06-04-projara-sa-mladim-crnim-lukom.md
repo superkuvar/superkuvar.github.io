@@ -24,7 +24,7 @@ ingredients:
   - 2 šolje gazirane mineralne vode
   - susam
 instructions:
-  - u posudi za mešenje izmešati kukuruzno i pšenično brašno sa praškom za pecivo. Crni luk očistiti, oprati, iseckati i propržiti na malo ulja, koliko da omekša, pa dodati umućena jaja i izdrobljen sir. Ukoliko sir nije mnogo slan, dodati malo soli.
+  - U posudi za mešenje izmešati kukuruzno i pšenično brašno sa praškom za pecivo. Crni luk očistiti, oprati, iseckati i propržiti na malo ulja, koliko da omekša, pa dodati umućena jaja i izdrobljen sir. Ukoliko sir nije mnogo slan, dodati malo soli.
   - U brašno sipati ostatak ulja, dodati pripremljeni crni luk i uz dolivanje mineralne vode zamesiti ređe testo. Izmešati varjačom. U podmazan i brašnom posut pleh izručiti pripremljeno testo i odozgo ga posuti susamom.
   - Projaru peći u prethodno zagrejanoj pećnici, prvih 15 minuta na 220 stepeni, a narednih 30 minuta na 200 stepeni, dok ne porumeni.
   - Pečenu projaru pokriti platnenom salvetom i ostaviti da se malo ohladi, a zatim toplu poslužiti sa kiselim mlekom ili jogurtom.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje izmešati kukuruzno i pšenično brašno sa praškom za pecivo. Crni luk očistiti, oprati, iseckati i propržiti na malo ulja, koliko da omekša, pa dodati umućena jaja i izdrobljen sir. Ukoliko sir nije mnogo slan, dodati malo soli.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje izmešati kukuruzno i pšenično brašno sa praškom za pecivo. Crni luk očistiti, oprati, iseckati i propržiti na malo ulja, koliko da omekša, pa dodati umućena jaja i izdrobljen sir. Ukoliko sir nije mnogo slan, dodati malo soli.
 
 ![Korak 1 — projara sa mladim crnim lukom](/wp-content/uploads/2012/06/projara.sa.mladim.crnim.lukom.korak1.jpg)
 

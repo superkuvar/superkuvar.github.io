@@ -29,7 +29,7 @@ ingredients:
   - "čaša kisele pavlake"
   - "malo seckane mirođije"
 instructions:
-  - "na ulju propržiti crni luk isečen na rebarca, pa dodati brašno, promešati i naliti sa litar i po vode."
+  - "Na ulju propržiti crni luk isečen na rebarca, pa dodati brašno, promešati i naliti sa litar i po vode."
   - "U vodu dodati tikvice isečene na kockice i iseckan beli luk, dodati suvi biljni začin, pa čorbu kuvati dvadesetak minuta."
   - "Kada je čorba gotova, posuti je seckanom mirođijom i začiniti kiselom pavlakom u kojoj je razmućeno jaje."
 categories:
@@ -46,7 +46,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju propržiti crni luk isečen na rebarca, pa dodati brašno, promešati i naliti sa litar i po vode.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti crni luk isečen na rebarca, pa dodati brašno, promešati i naliti sa litar i po vode.
 
 <span id="step-2"></span>**Korak 2.** U vodu dodati tikvice isečene na kockice i iseckan beli luk, dodati suvi biljni začin, pa čorbu kuvati dvadesetak minuta.
 

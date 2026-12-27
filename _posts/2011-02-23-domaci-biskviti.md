@@ -24,7 +24,7 @@ ingredients:
   - malo sode bikarbone
   - 1 kašika mleka
 instructions:
-  - prosejati na radnoj površini brašno, dodati jaja, šećer u prahu, maslac, malo strugane limunove kore, malo sode bikarbone i kašiku mleka.
+  - Prosejati na radnoj površini brašno, dodati jaja, šećer u prahu, maslac, malo strugane limunove kore, malo sode bikarbone i kašiku mleka.
   - Tepsiju malo namazati maslacem pa posuti brašnom, poređati biskvite i peći na 180 stepeni.
   - Kolačići se mogu preliti i glazurom od limuna i šećera u prahu.
 categories:
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** prosejati na radnoj površini brašno, dodati jaja, šećer u prahu, maslac, malo strugane limunove kore, malo sode bikarbone i kašiku mleka.
+<span id="step-1"></span>**Korak 1.** Prosejati na radnoj površini brašno, dodati jaja, šećer u prahu, maslac, malo strugane limunove kore, malo sode bikarbone i kašiku mleka.
 
 <span id="step-2"></span>**Korak 2.** Tepsiju malo namazati maslacem pa posuti brašnom, poređati biskvite i peći na 180 stepeni.
 

@@ -1,6 +1,6 @@
 ---
 id: 5994
-title: PITA SA ŠLjIVAMA
+title: PITA SA ŠLJIVAMA
 date: 2013-08-13T07:01:03+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - šećer u prahu
   - ulje
 instructions:
-  - šljive oprati, očistiti od koštica, iseći na rezance i pomešati sa suvim grožđem.
+  - Šljive oprati, očistiti od koštica, iseći na rezance i pomešati sa suvim grožđem.
   - Slagati po četiri kore i svaku poprskati mešavinom ulja i vode, osim četvrte. Četvrtu koru posuti grizom, preko rasporediti šljive, a zatim posuti mlevenim orasima i šećerom pomešanim sa cimetom. Uviti u vidu rolata i ređati u podmazan pleh. Postupak ponoviti i sa ostalim korama.
   - Pitu odozgo poprskati mešavinom ulja i vode i staviti u zagrejanu pećnicu. Prvih 20 minuta peći na 220 stepeni, a zatim još 25 minuta na 200 stepeni.
   - Kada je pita pečena izvaditi je iz pećnice i prekriti platnenom salvetom. Kada se pita ohladi iseći je na parčad i posuti šećerom u prahu.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šljive oprati, očistiti od koštica, iseći na rezance i pomešati sa suvim grožđem.
+<span id="step-1"></span>**Korak 1.** Šljive oprati, očistiti od koštica, iseći na rezance i pomešati sa suvim grožđem.
 
 ![Korak 1 — pita sa šljivama](/wp-content/uploads/2013/08/pita.sa.sljivama.korak1.jpg)
 

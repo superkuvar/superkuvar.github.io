@@ -1,6 +1,6 @@
 ---
 id: 3710
-title: PAPRIKE PUNjENE PIRINČEM
+title: PAPRIKE PUNJENE PIRINČEM
 date: 2012-07-14T15:14:47+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - seckani peršunov list
   - ulje
 instructions:
-  - očistiti crni luk, sitno ga iseckati i propržiti na ulju. Dodati očišćenu i narendanu šargarepu, pa još malo pržiti. U to dodati opran pirinač i kratko zajedno propržiti. Zatim posoliti, pobiberiti, dodati crvenu mlevenu papriku, suvi biljni začin, paradajz pire i seckani peršunov list, pa sve izmešati. Umesto paradajz pirea može se dodati oljušten i sitno isečen svež paradajz.
+  - Očistiti crni luk, sitno ga iseckati i propržiti na ulju. Dodati očišćenu i narendanu šargarepu, pa još malo pržiti. U to dodati opran pirinač i kratko zajedno propržiti. Zatim posoliti, pobiberiti, dodati crvenu mlevenu papriku, suvi biljni začin, paradajz pire i seckani peršunov list, pa sve izmešati. Umesto paradajz pirea može se dodati oljušten i sitno isečen svež paradajz.
   - Paprike oprati, ukloniti peteljke i seme, pa puniti pripremljenim nadevom. Paprike ne treba prepuniti nadevom, već ih puniti do polovine, jer pirinač u toku kuvanja nabubri. Svaku zatvoriti komadom paradajza ili kolutom krompira.
   - Napunjene paprike složiti uspravno u dublju šerpu i naliti toplom vodom, da ogreznu. Između paprika može se staviti ostatak seckanog paradajza.
   - Punjene paprike kuvati na laganoj vatri, poklopljene, oko 50 minuta. Ukoliko je potrebno, u toku kuvanja dolivati po malo tople vode, da paprike ne bi zagorele. Po želji, paprike se mogu zapeći u pećnici. Preliti ih tankom zzaprškom, pa staviti da se zapeku.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očistiti crni luk, sitno ga iseckati i propržiti na ulju. Dodati očišćenu i narendanu šargarepu, pa još malo pržiti. U to dodati opran pirinač i kratko zajedno propržiti. Zatim posoliti, pobiberiti, dodati crvenu mlevenu papriku, suvi biljni začin, paradajz pire i seckani peršunov list, pa sve izmešati. Umesto paradajz pirea može se dodati oljušten i sitno isečen svež paradajz.
+<span id="step-1"></span>**Korak 1.** Očistiti crni luk, sitno ga iseckati i propržiti na ulju. Dodati očišćenu i narendanu šargarepu, pa još malo pržiti. U to dodati opran pirinač i kratko zajedno propržiti. Zatim posoliti, pobiberiti, dodati crvenu mlevenu papriku, suvi biljni začin, paradajz pire i seckani peršunov list, pa sve izmešati. Umesto paradajz pirea može se dodati oljušten i sitno isečen svež paradajz.
 
 <span id="step-2"></span>**Korak 2.** Paprike oprati, ukloniti peteljke i seme, pa puniti pripremljenim nadevom. Paprike ne treba prepuniti nadevom, već ih puniti do polovine, jer pirinač u toku kuvanja nabubri. Svaku zatvoriti komadom paradajza ili kolutom krompira.
 

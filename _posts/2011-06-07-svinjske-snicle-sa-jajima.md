@@ -1,6 +1,6 @@
 ---
 id: 997
-title: SVINjSKE ŠNICLE SA JAJIMA
+title: SVINJSKE ŠNICLE SA JAJIMA
 date: 2011-06-07T13:54:35+00:00
 author: mila
 layout: post
@@ -31,7 +31,7 @@ ingredients:
   - brašno
   - ulje
 instructions:
-  - šnicle izlupati tučkom za meso, posoliti i pobiberiti, premazati senfom i uvaljati u brašno.  nicle staviti u tiganj sa zagrejanim uljem i pržiti na umerenoj temperaturi sa obe strane, da porumene.
+  - Šnicle izlupati tučkom za meso, posoliti i pobiberiti, premazati senfom i uvaljati u brašno. Šnicle staviti u tiganj sa zagrejanim uljem i pržiti na umerenoj temperaturi sa obe strane, da porumene.
   - U vatrostalni sud poređati ispržene šnicle i preliti ih masnoćom u kojoj su se pržile.
   - Posebno umutiti jaja sa pavlakom i kašičicom suvog biljnog začina, pa ovom masom preliti šnicle. Zapeći ih u rerni zagrejanoj na 220 stepeni.
 categories:
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šnicle izlupati tučkom za meso, posoliti i pobiberiti, premazati senfom i uvaljati u brašno.  nicle staviti u tiganj sa zagrejanim uljem i pržiti na umerenoj temperaturi sa obe strane, da porumene.
+<span id="step-1"></span>**Korak 1.** Šnicle izlupati tučkom za meso, posoliti i pobiberiti, premazati senfom i uvaljati u brašno. Šnicle staviti u tiganj sa zagrejanim uljem i pržiti na umerenoj temperaturi sa obe strane, da porumene.
 
 <span id="step-2"></span>**Korak 2.** U vatrostalni sud poređati ispržene šnicle i preliti ih masnoćom u kojoj su se pržile.
 

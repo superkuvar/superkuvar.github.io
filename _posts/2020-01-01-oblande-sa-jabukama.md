@@ -13,7 +13,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT40M
 total_time: PT1H
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 180 kalorija po porciji
 ingredients:
   - 500 g nakiselih jabuka
@@ -21,7 +21,7 @@ ingredients:
   - paket oblandi
   - šecer po potrebi
 instructions:
-  - ušpinovati kao za slatko pola kilograma opranih, očišćenih i narendanih jabuka.
+  - Ušpinovati kao za slatko pola kilograma opranih, očišćenih i narendanih jabuka.
   - Mešati na vatri dok se ne dobije gusta masa, da sva voda ispari. Na kraju dodati sok i rendanu koricu limuna, pa još malo mešajući kuvati na tihoj vatri.
   - Ohlađenom masom filovati oblande. Nafilovane oblande pritisnuti težim predmetom i ostaviti da prenoće.
 image: /wp-content/uploads/2020/01/oblande.sa.jabukama.hero.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** ušpinovati kao za slatko pola kilograma opranih, očišćenih i narendanih jabuka.
+<span id="step-1"></span>**Korak 1.** Ušpinovati kao za slatko pola kilograma opranih, očišćenih i narendanih jabuka.
 
 <span id="step-2"></span>**Korak 2.** Mešati na vatri dok se ne dobije gusta masa, da sva voda ispari. Na kraju dodati sok i rendanu koricu limuna, pa još malo mešajući kuvati na tihoj vatri.
 

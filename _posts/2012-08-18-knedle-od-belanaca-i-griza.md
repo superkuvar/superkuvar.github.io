@@ -21,7 +21,7 @@ ingredients:
   - 6-7 supenih kašika pšeničnog griza
   - so
 instructions:
-  - umutiti čvrst sneg od belanaca. U umućena belanca dodavati postepeno griz, kašiku po kašiku, uz neprestano mućenje. U griz i belanca dodati malo soli.
+  - Umutiti čvrst sneg od belanaca. U umućena belanca dodavati postepeno griz, kašiku po kašiku, uz neprestano mućenje. U griz i belanca dodati malo soli.
   - Knedle vaditi kašičicom i spuštati u supu koja još nije proključala, odnosno koja struji. Kašičicu posle svake knedle zamočiti u vrelu supu, pa zahvatati sledeću, jer će se na taj način lakše odvajati od kašike. Knedle kuvati na tihoj vatri oko pet minuta, dok ne isplivaju na površinu.
 image: /wp-content/uploads/2012/08/knedle.od.belanaca.i.griza.hero.jpg
 og_image: /wp-content/uploads/2012/08/knedle.od.belanaca.i.griza.og.jpg
@@ -33,7 +33,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti čvrst sneg od belanaca. U umućena belanca dodavati postepeno griz, kašiku po kašiku, uz neprestano mućenje. U griz i belanca dodati malo soli.
+<span id="step-1"></span>**Korak 1.** Umutiti čvrst sneg od belanaca. U umućena belanca dodavati postepeno griz, kašiku po kašiku, uz neprestano mućenje. U griz i belanca dodati malo soli.
 
 <span id="step-2"></span>**Korak 2.** Knedle vaditi kašičicom i spuštati u supu koja još nije proključala, odnosno koja struji. Kašičicu posle svake knedle zamočiti u vrelu supu, pa zahvatati sledeću, jer će se na taj način lakše odvajati od kašike. Knedle kuvati na tihoj vatri oko pet minuta, dok ne isplivaju na površinu.
 

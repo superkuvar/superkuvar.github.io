@@ -26,7 +26,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - papriku oprati, očistiti od peteljki i semena i iseći na rezance.
+  - Papriku oprati, očistiti od peteljki i semena i iseći na rezance.
   - U posebnoj posudi viljuškom izgnječiti sir, dodari malo ulja, bibera i soli ukoliko je potrebno.
   - Izmešati iseckanu papriku sa sirom i uljem i sipati u činiju za salatu, a odozgo posuti iseckanim peršunovim listom.
 image: /wp-content/uploads/2012/06/salata.od.svezih.paprika.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** papriku oprati, očistiti od peteljki i semena i iseći na rezance.
+<span id="step-1"></span>**Korak 1.** Papriku oprati, očistiti od peteljki i semena i iseći na rezance.
 
 <span id="step-2"></span>**Korak 2.** U posebnoj posudi viljuškom izgnječiti sir, dodari malo ulja, bibera i soli ukoliko je potrebno.
 

@@ -32,7 +32,7 @@ ingredients:
   - 2 paradajza
   - ulje
 instructions:
-  - mleveno meso začiniti solju, suvim biljnim začinom i biberom. Dodati jaje i hleb, prethodno na kratko potopljen u toplu vodu i dobro oceđen. Masu dobro izmesiti, praviti ćufte i uvaljati ih u prezlu.
+  - Mleveno meso začiniti solju, suvim biljnim začinom i biberom. Dodati jaje i hleb, prethodno na kratko potopljen u toplu vodu i dobro oceđen. Masu dobro izmesiti, praviti ćufte i uvaljati ih u prezlu.
   - Vatrostalnu posudu namazati uljem, sipati polovinu graška, preko toga poređati ćufte i pokriti ih preostalim graškom. Odozgo narezati oljušten paradajz, naliti vodom da ogrezne i peći na umerenoj temperaturi.
   - Pred kraj pečenja jelo preliti mileramom umućenim sa jajetom i još kratko zapeći.
 categories:
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** mleveno meso začiniti solju, suvim biljnim začinom i biberom. Dodati jaje i hleb, prethodno na kratko potopljen u toplu vodu i dobro oceđen. Masu dobro izmesiti, praviti ćufte i uvaljati ih u prezlu.
+<span id="step-1"></span>**Korak 1.** Mleveno meso začiniti solju, suvim biljnim začinom i biberom. Dodati jaje i hleb, prethodno na kratko potopljen u toplu vodu i dobro oceđen. Masu dobro izmesiti, praviti ćufte i uvaljati ih u prezlu.
 
 <span id="step-2"></span>**Korak 2.** Vatrostalnu posudu namazati uljem, sipati polovinu graška, preko toga poređati ćufte i pokriti ih preostalim graškom. Odozgo narezati oljušten paradajz, naliti vodom da ogrezne i peći na umerenoj temperaturi.
 

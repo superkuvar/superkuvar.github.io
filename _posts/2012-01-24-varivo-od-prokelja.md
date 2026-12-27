@@ -1,6 +1,6 @@
 ---
 id: 2329
-title: VARIVO OD PROKELjA
+title: VARIVO OD PROKELJA
 date: 2012-01-24T12:14:07+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - celerov list
   - ulje
 instructions:
-  - praziluk oprati, isitniti na kolutove i propržiti na malo ulja. Očišćenu i opranu šargarepu takođe isitniti na kolutove, pa je dodati praziluku. Prokelj oprati i krupnije komade iseći na polovine.
+  - Praziluk oprati, isitniti na kolutove i propržiti na malo ulja. Očišćenu i opranu šargarepu takođe isitniti na kolutove, pa je dodati praziluku. Prokelj oprati i krupnije komade iseći na polovine.
   - U propržen praziluk i šargarepu dodati prokelj, naliti litrom tople vode ili supe od kocke. Kada provri, dodati paradajz pire (ili dva sveža, oljuštena i na trenici izrendana paradajza), pirinač, kašičicu kima, malo soli, bibera i suvog biljnog začina. Varivo kuvati na tihoj vatri oko 40 minuta. Pred kraj kuvanja u varivo dodati malo seckanog celerovog lista.
 image: /wp-content/uploads/2012/01/varivo.od.prokelja.hero.jpg
 og_image: /wp-content/uploads/2012/01/varivo.od.prokelja.og.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk oprati, isitniti na kolutove i propržiti na malo ulja. Očišćenu i opranu šargarepu takođe isitniti na kolutove, pa je dodati praziluku. Prokelj oprati i krupnije komade iseći na polovine.
+<span id="step-1"></span>**Korak 1.** Praziluk oprati, isitniti na kolutove i propržiti na malo ulja. Očišćenu i opranu šargarepu takođe isitniti na kolutove, pa je dodati praziluku. Prokelj oprati i krupnije komade iseći na polovine.
 
 <span id="step-2"></span>**Korak 2.** U propržen praziluk i šargarepu dodati prokelj, naliti litrom tople vode ili supe od kocke. Kada provri, dodati paradajz pire (ili dva sveža, oljuštena i na trenici izrendana paradajza), pirinač, kašičicu kima, malo soli, bibera i suvog biljnog začina. Varivo kuvati na tihoj vatri oko 40 minuta. Pred kraj kuvanja u varivo dodati malo seckanog celerovog lista.
 

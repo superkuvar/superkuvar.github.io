@@ -25,7 +25,7 @@ ingredients:
   - 2 čaše šećera
   - kesica vanilin šećera
 instructions:
-  - u posudu za mućenje sipati jogurt, pavlaku, propasirano voće, šećer i vanilin šećer, pa umutiti mikserom.
+  - U posudu za mućenje sipati jogurt, pavlaku, propasirano voće, šećer i vanilin šećer, pa umutiti mikserom.
   - Umućenu masu sipati u plastičnu posudu i staviti u zamrzivač. Posle pola sata sladoled promešati. Ovaj postupak ponoviti još dva-tri puta, da se u sladoledu ne bi napravili kristali, već da bude kremast.
   - Gotov sladoled sipati u čaše i po želji ukrasiti celim jagodama ili malinama.
 image: /wp-content/uploads/2011/08/domaci.vocni.sladoled.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mućenje sipati jogurt, pavlaku, propasirano voće, šećer i vanilin šećer, pa umutiti mikserom.
+<span id="step-1"></span>**Korak 1.** U posudu za mućenje sipati jogurt, pavlaku, propasirano voće, šećer i vanilin šećer, pa umutiti mikserom.
 
 <span id="step-2"></span>**Korak 2.** Umućenu masu sipati u plastičnu posudu i staviti u zamrzivač. Posle pola sata sladoled promešati. Ovaj postupak ponoviti još dva-tri puta, da se u sladoledu ne bi napravili kristali, već da bude kremast.
 

@@ -29,7 +29,7 @@ ingredients:
   - 2 jajeta
   - 500 ml mleka
 instructions:
-  - kupus oprati, ukoliko je mnogo slan, ocediti i dinstati na ulju, uz povremeno dolivanje po malo vode. Kad kupus omekša, dodati šolju opranog pirinča, malo bibera i dva lista lovora. Dinstati i dalje dok pirinač ne omekša, uz povremeno mešanje. Kad je gotovo skloniti sa štednjaka.
+  - Kupus oprati, ukoliko je mnogo slan, ocediti i dinstati na ulju, uz povremeno dolivanje po malo vode. Kad kupus omekša, dodati šolju opranog pirinča, malo bibera i dva lista lovora. Dinstati i dalje dok pirinač ne omekša, uz povremeno mešanje. Kad je gotovo skloniti sa štednjaka.
   - U drugom sudu propržiti sitno seckani luk, pa kad postane staklast, dodati meso i dalje pržiti. Kad je meso gotovo, dodati malo soli. Umutiti jaja sa mlekom i kašičicom suvog biljnog začina.
   - Na dno nauljene vatrostalne posude staviti red kupusa sa pirinčem, red mesa, malo preliva od jaja i mleka, i tako redom. Završiti kupusom i preliti ostatkom jaja i mleka. Musaku peći na umerenoj temperaturi oko 40 minuta.
 image: /wp-content/uploads/2011/06/musaka.od.ribanca.hero.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus oprati, ukoliko je mnogo slan, ocediti i dinstati na ulju, uz povremeno dolivanje po malo vode. Kad kupus omekša, dodati šolju opranog pirinča, malo bibera i dva lista lovora. Dinstati i dalje dok pirinač ne omekša, uz povremeno mešanje. Kad je gotovo skloniti sa štednjaka.
+<span id="step-1"></span>**Korak 1.** Kupus oprati, ukoliko je mnogo slan, ocediti i dinstati na ulju, uz povremeno dolivanje po malo vode. Kad kupus omekša, dodati šolju opranog pirinča, malo bibera i dva lista lovora. Dinstati i dalje dok pirinač ne omekša, uz povremeno mešanje. Kad je gotovo skloniti sa štednjaka.
 
 <span id="step-2"></span>**Korak 2.** U drugom sudu propržiti sitno seckani luk, pa kad postane staklast, dodati meso i dalje pržiti. Kad je meso gotovo, dodati malo soli. Umutiti jaja sa mlekom i kašičicom suvog biljnog začina.
 

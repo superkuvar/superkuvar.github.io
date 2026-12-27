@@ -24,7 +24,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - pirinač oprati i skuvati u slanoj vodi, ali voditi računa da se ne prekuva. Kuvan pirinač ocediti.
+  - Pirinač oprati i skuvati u slanoj vodi, ali voditi računa da se ne prekuva. Kuvan pirinač ocediti.
   - Spanać očistiti, oprati, obariti i ocediti. Obaren spanać, kada se ohladi sitno iseckati, pomešati sa pirinčem i umućenim jajima, a zatim dodati malo ulja. Posoliti i pobiberiti po ukusu i izmešati.
   - Po četiri kore ređati jednu preko druge, svaku poprskati mešavinom ulja i vode, pa preko četvrte premazati pripremljeni nadev. Uviti kao štrudlu i staviti u podmazan pleh. Na isti način postupiti sa ostatkom kora i fila. Pitu odozgo poprskati uljem i staviti u zagrejanu pećnicu. Peći na 220 stepeni oko 35 minuta, dok ne porumeni.
   - Pečenu pitu pokriti salvetom, ostaviti da se malo ohladi, a zatim seći na parčad.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** pirinač oprati i skuvati u slanoj vodi, ali voditi računa da se ne prekuva. Kuvan pirinač ocediti.
+<span id="step-1"></span>**Korak 1.** Pirinač oprati i skuvati u slanoj vodi, ali voditi računa da se ne prekuva. Kuvan pirinač ocediti.
 
 <span id="step-2"></span>**Korak 2.** Spanać očistiti, oprati, obariti i ocediti. Obaren spanać, kada se ohladi sitno iseckati, pomešati sa pirinčem i umućenim jajima, a zatim dodati malo ulja. Posoliti i pobiberiti po ukusu i izmešati.
 

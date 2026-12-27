@@ -1,6 +1,6 @@
 ---
 id: 1051
-title: ŠNICLE OD DžIGERICE
+title: ŠNICLE OD DŽIGERICE
 date: 2011-06-10T11:50:37+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - propržiti na ulju sitno iseckan crni luk, pa kad postane staklast dodati so, biber, seckani peršunov list i belo vino. Džigericu iseći na šnicle, uvaljati u brašno i pržiti u drugom tiganju. Kada je pržena posoliti je po ukusu.
+  - Propržiti na ulju sitno iseckan crni luk, pa kad postane staklast dodati so, biber, seckani peršunov list i belo vino. Džigericu iseći na šnicle, uvaljati u brašno i pržiti u drugom tiganju. Kada je pržena posoliti je po ukusu.
   - Proprženu džigericu poređati preko luka. Posudu poklopiti i staviti u zagrejanu pećnicu da se jelo krčka 15 minuta, na 180 stepeni.
 categories:
   - jela od mesa
@@ -40,11 +40,11 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** propržiti na ulju sitno iseckan crni luk, pa kad postane staklast dodati so, biber, seckani peršunov list i belo vino. Džigericu iseći na šnicle, uvaljati u brašno i pržiti u drugom tiganju. Kada je pržena posoliti je po ukusu.
+<span id="step-1"></span>**Korak 1.** Propržiti na ulju sitno iseckan crni luk, pa kad postane staklast dodati so, biber, seckani peršunov list i belo vino. Džigericu iseći na šnicle, uvaljati u brašno i pržiti u drugom tiganju. Kada je pržena posoliti je po ukusu.
 
 <span id="step-2"></span>**Korak 2.** Proprženu džigericu poređati preko luka. Posudu poklopiti i staviti u zagrejanu pećnicu da se jelo krčka 15 minuta, na 180 stepeni.
 
-nicle od džigerice poslužiti sa barenim pirinčem ili prilogom od povrća. od džigerice, kao i od ostalih iznutrica mogu se pripremati ukusna jela. Međutim, potrebno ih je malo više začiniti. Naročito, belo vino, senf, sirće, pavlaka daju im posebno dobar ukus.
+Šnicle od džigerice poslužiti sa barenim pirinčem ili prilogom od povrća. Od džigerice, kao i od ostalih iznutrica mogu se pripremati ukusna jela. Međutim, potrebno ih je malo više začiniti. Naročito, belo vino, senf, sirće, pavlaka daju im posebno dobar ukus.
 
 Pre prženja džigericu, očišćenu i isečenu na šnicle, treba neko vreme držati potopljenu u mleko, da bi bila mekša i ukusnija.
 

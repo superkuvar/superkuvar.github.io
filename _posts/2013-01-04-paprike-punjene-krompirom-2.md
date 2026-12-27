@@ -1,6 +1,6 @@
 ---
 id: 5025
-title: SUVE PAPRIKE PUNjENE KROMPIROM
+title: SUVE PAPRIKE PUNJENE KROMPIROM
 date: 2013-01-04T16:13:02+00:00
 author: mila
 layout: post
@@ -14,7 +14,7 @@ description: >-
 prep_time: PT40M
 cook_time: PT45M
 total_time: PT1H25M
-servings: 5 porcije
+servings: 5 porcija
 nutrition: oko 280 kalorija po porciji
 ingredients:
   - 10 suvih crvenih paprika
@@ -28,7 +28,7 @@ ingredients:
   - biber
   - čaša ulja
 instructions:
-  - suve paprike oprati, preliti vrelom vodom i ostaviti da malo omekšaju, a zatim ocediti. Izvaditi drške i semene lože, ukoliko ste kupili paprike nanizane u venac.
+  - Suve paprike oprati, preliti vrelom vodom i ostaviti da malo omekšaju, a zatim ocediti. Izvaditi drške i semene lože, ukoliko ste kupili paprike nanizane u venac.
   - Krompir oprati i neoljušten preliti hladnom vodom, da ogrezne, posoliti i kuvati. Napola skuvan krompir ocediti, oljuštiti i prohlađen izrendati.
   - Praziluk oljuštiti, sitno iseckati i propržiti na polovini predviđene količine ulja, dodati izrendan krompir i još kratko pržiti. Dodati sitno seckani beli luk, so, biber, crvenu mlevenu papriku i sitno seckani peršunov list.
   - Oceđene paprike puniti pripremljenim nadevom, zatvoriti kolutovima krompira ili paradajza i ređati u posudu za pečenje (može i zemljanu). Paprike preliti vrelom vodom pomešanom sa paradajz pireom, da ogreznu, a odozgo sipati ostatak ulja.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** suve paprike oprati, preliti vrelom vodom i ostaviti da malo omekšaju, a zatim ocediti. Izvaditi drške i semene lože, ukoliko ste kupili paprike nanizane u venac.
+<span id="step-1"></span>**Korak 1.** Suve paprike oprati, preliti vrelom vodom i ostaviti da malo omekšaju, a zatim ocediti. Izvaditi drške i semene lože, ukoliko ste kupili paprike nanizane u venac.
 
 <span id="step-2"></span>**Korak 2.** Krompir oprati i neoljušten preliti hladnom vodom, da ogrezne, posoliti i kuvati. Napola skuvan krompir ocediti, oljuštiti i prohlađen izrendati.
 

@@ -24,7 +24,7 @@ ingredients:
   - 100 g mlevenih oraha
   - 100 g čokolade za kuvanje
 instructions:
-  - na pari, uz stalno mešanje, skuvati ređi krem od jaja i šećera, pa ubaciti paklicu margarina da se rastopi. Skloniti sa vatre i umešati mleveni keks i orahe. Na radnoj površini, na aluminijumskoj foliji, rastanjiti pripremljenu masu u koru debljine dva santimetra.
+  - Na pari, uz stalno mešanje, skuvati ređi krem od jaja i šećera, pa ubaciti paklicu margarina da se rastopi. Skloniti sa vatre i umešati mleveni keks i orahe. Na radnoj površini, na aluminijumskoj foliji, rastanjiti pripremljenu masu u koru debljine dva santimetra.
   - U šerpicu staviti izlomljenu čokoladu, komad margarina veličine oraha (ili dve kašike ulja) i dve kašike šećera, pa na tihoj vatri kuvati, da se čokolada istopi. Ovom glazurom preliti koru. Ostaviti da se ohladi, pa seći na štanglice ili kocke, po želji.
 image: /wp-content/uploads/2011/07/stanglice.sa.keksom.i.orasima.2.hero.jpg
 og_image: /wp-content/uploads/2011/07/stanglice.sa.keksom.i.orasima.2.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na pari, uz stalno mešanje, skuvati ređi krem od jaja i šećera, pa ubaciti paklicu margarina da se rastopi. Skloniti sa vatre i umešati mleveni keks i orahe. Na radnoj površini, na aluminijumskoj foliji, rastanjiti pripremljenu masu u koru debljine dva santimetra.
+<span id="step-1"></span>**Korak 1.** Na pari, uz stalno mešanje, skuvati ređi krem od jaja i šećera, pa ubaciti paklicu margarina da se rastopi. Skloniti sa vatre i umešati mleveni keks i orahe. Na radnoj površini, na aluminijumskoj foliji, rastanjiti pripremljenu masu u koru debljine dva santimetra.
 
 <span id="step-2"></span>**Korak 2.** U šerpicu staviti izlomljenu čokoladu, komad margarina veličine oraha (ili dve kašike ulja) i dve kašike šećera, pa na tihoj vatri kuvati, da se čokolada istopi. Ovom glazurom preliti koru. Ostaviti da se ohladi, pa seći na štanglice ili kocke, po želji.
 

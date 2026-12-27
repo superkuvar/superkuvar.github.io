@@ -26,7 +26,7 @@ ingredients:
   - origano
   - čaša kiselog mleka
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na malo ulja. šargarepu i krompir oprati, očistiti i narendati. Dodati narendanu šargarepu u luk i dinstati još pet minuta, a zatim dodati narendan krompir i oljuštene tikvice isečene na kockice.
+  - Crni luk očistiti, sitno iseckati i propržiti na malo ulja. šargarepu i krompir oprati, očistiti i narendati. Dodati narendanu šargarepu u luk i dinstati još pet minuta, a zatim dodati narendan krompir i oljuštene tikvice isečene na kockice.
   - U povrće naliti malo tople vode, poklopiti i nastaviti sa dinstanjem na umerenoj temperaturi, dok ne omekša. Povremeno, ako je potrebno, u povrće dolivati po malo tople vode.
   - Pri kraju dinstanja jelo posoliti, dodati suvi biljni začin, biber i origano.
 image: /wp-content/uploads/2013/06/tikvice.sa.kiselim.mlekom.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na malo ulja. šargarepu i krompir oprati, očistiti i narendati. Dodati narendanu šargarepu u luk i dinstati još pet minuta, a zatim dodati narendan krompir i oljuštene tikvice isečene na kockice.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na malo ulja. šargarepu i krompir oprati, očistiti i narendati. Dodati narendanu šargarepu u luk i dinstati još pet minuta, a zatim dodati narendan krompir i oljuštene tikvice isečene na kockice.
 
 <span id="step-2"></span>**Korak 2.** U povrće naliti malo tople vode, poklopiti i nastaviti sa dinstanjem na umerenoj temperaturi, dok ne omekša. Povremeno, ako je potrebno, u povrće dolivati po malo tople vode.
 

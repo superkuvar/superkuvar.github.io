@@ -1,6 +1,6 @@
 ---
 id: 305
-title: "ČORBA OD ŠAMPINjONA I KROMPIRA"
+title: "ČORBA OD ŠAMPINJONA I KROMPIRA"
 date: "2011-03-29T07:53:06+00:00"
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - "so"
   - "biber"
 instructions:
-  - "krompir oprati, oljuštiti i iseći na kocke. ampinjone očistiti, oprati i iseći na listiće."
+  - "Krompir oprati, oljuštiti i iseći na kocke. Šampinjone očistiti, oprati i iseći na listiće."
   - "Isečene šampinjone i krompir staviti u lonac, naliti litrom vode i kuvati 30 minuta."
   - "Na ulju propržiti iseckanu vezu mladog crnog luka, dodati iseckan beli luk i brašno, pa napraviti svetlu zapršku."
   - "Zapršku sipati u čorbu, dodati začine i još malo prokuvati."
@@ -50,7 +50,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti i iseći na kocke. ampinjone očistiti, oprati i iseći na listiće.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti i iseći na kocke. Šampinjone očistiti, oprati i iseći na listiće.
 
 <span id="step-2"></span>**Korak 2.** Isečene šampinjone i krompir staviti u lonac, naliti litrom vode i kuvati 30 minuta.
 

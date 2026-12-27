@@ -28,7 +28,7 @@ ingredients:
   - suvi biljni začin
   - so
 instructions:
-  - očišćenu i opranu blitvu obariti u posoljenoj vodi. Posebno obariti oljušten krompir i iseći ga na kocke.
+  - Očišćenu i opranu blitvu obariti u posoljenoj vodi. Posebno obariti oljušten krompir i iseći ga na kocke.
   - Na zagrejanom ulju propržiti iseckan crni luk, pa upola proprženom luku dodati sitno seckan peršun i beli luk, kao i paradajz pire.
   - Pirjaniti na umerenoj temperaturi oko 10 minuta, a potom dodati isečenu blitvu, krompir, biljni začin i biber, pa naliti toplom vodom, da ogrezne. Nastaviti sa kuvanjem još dvadesetak minuta, ali voditi računa da jelo bude čorbasto, ali ne previše.
 categories:
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćenu i opranu blitvu obariti u posoljenoj vodi. Posebno obariti oljušten krompir i iseći ga na kocke.
+<span id="step-1"></span>**Korak 1.** Očišćenu i opranu blitvu obariti u posoljenoj vodi. Posebno obariti oljušten krompir i iseći ga na kocke.
 
 <span id="step-2"></span>**Korak 2.** Na zagrejanom ulju propržiti iseckan crni luk, pa upola proprženom luku dodati sitno seckan peršun i beli luk, kao i paradajz pire.
 

@@ -27,7 +27,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - tikvice oprati, oljuštiti, iseći na kolutove, uvaljati u brašno i poređati u podmazanu posudu. Preliti ih uljem, posoliti, pobiberiti i staviti u zagrejanu pećnicu. Tikvice peći na umerenoj temperaturi.
+  - Tikvice oprati, oljuštiti, iseći na kolutove, uvaljati u brašno i poređati u podmazanu posudu. Preliti ih uljem, posoliti, pobiberiti i staviti u zagrejanu pećnicu. Tikvice peći na umerenoj temperaturi.
   - Kada su tikvice skoro gotove, izvaditi ih iz pećnice, posuti narendanim sirom ili kačkavaljem.
   - U mleku razmutiti jaja, dodati malo suvog biljnog začina, pa ovom smesom preliti tikvice. Jelo vratiti u pećnicu da se zapeče.
 image: /wp-content/uploads/2012/07/gratinirane.tikvice.sa.sirom.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, iseći na kolutove, uvaljati u brašno i poređati u podmazanu posudu. Preliti ih uljem, posoliti, pobiberiti i staviti u zagrejanu pećnicu. Tikvice peći na umerenoj temperaturi.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, iseći na kolutove, uvaljati u brašno i poređati u podmazanu posudu. Preliti ih uljem, posoliti, pobiberiti i staviti u zagrejanu pećnicu. Tikvice peći na umerenoj temperaturi.
 
 <span id="step-2"></span>**Korak 2.** Kada su tikvice skoro gotove, izvaditi ih iz pećnice, posuti narendanim sirom ili kačkavaljem.
 

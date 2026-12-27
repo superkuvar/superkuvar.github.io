@@ -25,7 +25,7 @@ ingredients:
   - 5 dl ulja
   - ½ kesice konzervansa
 instructions:
-  - na mašini za mlevenje mesa samleti paprike, koje su prethodno oprane i očišćene od peteljki i semena.
+  - Na mašini za mlevenje mesa samleti paprike, koje su prethodno oprane i očišćene od peteljki i semena.
   - Samlevene paprike staviti u širu šerpu i pržiti u sopstvenom soku. Mešati sve dok sok ne uvri, a zatim u paprike dodati so i ulje i pržiti dalje uz neprestano mešanje varjačom.
   - Kada je ajvar dobro upržen dodati esenciju, promešati i skloniti sa vatre, a zatim dodati konzervans.
   - Vreo ajvar sipati u vruće, sterilisane tegle. Pri punjenju voditi računa da se tegle ne prepune, već da ostane prazno oko 1 cm do ivice tegle.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na mašini za mlevenje mesa samleti paprike, koje su prethodno oprane i očišćene od peteljki i semena.
+<span id="step-1"></span>**Korak 1.** Na mašini za mlevenje mesa samleti paprike, koje su prethodno oprane i očišćene od peteljki i semena.
 
 <span id="step-2"></span>**Korak 2.** Samlevene paprike staviti u širu šerpu i pržiti u sopstvenom soku. Mešati sve dok sok ne uvri, a zatim u paprike dodati so i ulje i pržiti dalje uz neprestano mešanje varjačom.
 

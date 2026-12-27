@@ -21,7 +21,7 @@ ingredients:
   - brašno
   - prezle
 instructions:
-  - lepe veće, mesnate crvene paprike oprati, posušiti i ispeći ili na ploči štednjaka, okrećući ih sa svih strana, ili u pećnici. Lakši način pečenja je u pećnici. U pleh prekriven papirom za pečenje ili aluminijumskom folijom poređati paprike i staviti ih u pećnicu zagrejanu na 250 stepeni. Peći ih dok kožica ne potamni.
+  - Lepe veće, mesnate crvene paprike oprati, posušiti i ispeći ili na ploči štednjaka, okrećući ih sa svih strana, ili u pećnici. Lakši način pečenja je u pećnici. U pleh prekriven papirom za pečenje ili aluminijumskom folijom poređati paprike i staviti ih u pećnicu zagrejanu na 250 stepeni. Peći ih dok kožica ne potamni.
   - Pečene paprike izvaditi iz pećnice, staviti u lonac i poklopiti. Ostaviti ih tako da se malo ohlade, a zatim oljuštiti i očistiti od peteljki i semena.
   - Sir izgnječiti viljuškom, po potrebi posoliti i izmešati sa jednim jajetom. Ovom masom puniti pripremljene paprike.
   - Napunjene paprike uvaljati u brašno, umočiti u umućena jaja, a zatim provući kroz prezle i pržiti na vrelom ulju, da dobiju zlatno rumenu boju.
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** lepe veće, mesnate crvene paprike oprati, posušiti i ispeći ili na ploči štednjaka, okrećući ih sa svih strana, ili u pećnici. Lakši način pečenja je u pećnici. U pleh prekriven papirom za pečenje ili aluminijumskom folijom poređati paprike i staviti ih u pećnicu zagrejanu na 250 stepeni. Peći ih dok kožica ne potamni.
+<span id="step-1"></span>**Korak 1.** Lepe veće, mesnate crvene paprike oprati, posušiti i ispeći ili na ploči štednjaka, okrećući ih sa svih strana, ili u pećnici. Lakši način pečenja je u pećnici. U pleh prekriven papirom za pečenje ili aluminijumskom folijom poređati paprike i staviti ih u pećnicu zagrejanu na 250 stepeni. Peći ih dok kožica ne potamni.
 
 ![Korak 1 — pohovane paprike sa sirom](/wp-content/uploads/2011/05/pohovane.paprike.sa.sirom.korak1.jpg)
 

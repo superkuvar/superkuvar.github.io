@@ -24,7 +24,7 @@ ingredients:
   - 5 dl belog vina
   - 4 kašike ulja
   - 1 kašika brašna
-  - 1 kašika sode: bikarbone
+  - 1 kašika sode bikarbone
   - 1 muskatni oraščić
   - 1 kesica vanil šećera
 instructions:

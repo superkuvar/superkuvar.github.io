@@ -30,7 +30,7 @@ ingredients:
   - 2 jajeta
   - 150 g šećera u prahu
 instructions:
-  - u posudu za mešenje sipati orahe, žumanca, brašno, sodu bikarbonu, šećer, med, sok i koru od limuna, cimet i vanilin šećer. Od ovih sastojaka zamesiti testo, pa ga ostaviti da se odmara oko pola sata.
+  - U posudu za mešenje sipati orahe, žumanca, brašno, sodu bikarbonu, šećer, med, sok i koru od limuna, cimet i vanilin šećer. Od ovih sastojaka zamesiti testo, pa ga ostaviti da se odmara oko pola sata.
   - Pripremljeno testo još malo obraditi rukom. Zatim ga na radnoj površini posutoj brašnom razvući u koru oko pola santimetra debljine. Modlicom vaditi srca ili neke druge oblike. Kolačiće ređati u podmazan pleh i peći u umereno zagrejanoj pećnici.
   - U međuvremenu, ulupati sneg od belanaca i prah šećera. Kada su kolačići pečeni, tanko ih premazati glazurom i vratiti u isključenu pećnicu da se malo prosuše.
 image: /wp-content/uploads/2011/08/medeni.kolacici.hero.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mešenje sipati orahe, žumanca, brašno, sodu bikarbonu, šećer, med, sok i koru od limuna, cimet i vanilin šećer. Od ovih sastojaka zamesiti testo, pa ga ostaviti da se odmara oko pola sata.
+<span id="step-1"></span>**Korak 1.** U posudu za mešenje sipati orahe, žumanca, brašno, sodu bikarbonu, šećer, med, sok i koru od limuna, cimet i vanilin šećer. Od ovih sastojaka zamesiti testo, pa ga ostaviti da se odmara oko pola sata.
 
 <span id="step-2"></span>**Korak 2.** Pripremljeno testo još malo obraditi rukom. Zatim ga na radnoj površini posutoj brašnom razvući u koru oko pola santimetra debljine. Modlicom vaditi srca ili neke druge oblike. Kolačiće ređati u podmazan pleh i peći u umereno zagrejanoj pećnici.
 

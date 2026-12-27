@@ -29,7 +29,7 @@ ingredients:
   - kesica praška za pecivo
   - bosiljak ili origano
 instructions:
-  - tikvice oprati, oljuštiti, narendati na krupno rende i malo posoliti. Ostaviti da odstoje desetak minuta, a zatim ocediti rukama.
+  - Tikvice oprati, oljuštiti, narendati na krupno rende i malo posoliti. Ostaviti da odstoje desetak minuta, a zatim ocediti rukama.
   - U drugoj posudi umutiti jaja, pa dodati ulje, mleko, izmrvljen sir, bosiljak, pšenično brašno, kukuruzno brašno, prašak za pecivo i oceđene tikvice. Masu dobro izmešati varjačom. Testo treba da bude malo ređe nego za uštipke.
   - U podmazan pleh sipati pripremljeno testo i staviti u zagrejanu pećnicu. Kolač peći 35 minuta na 220 stepeni, da lepo porumeni.
 image: /wp-content/uploads/2013/07/slana.pita.sa.tikvicama.hero.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, narendati na krupno rende i malo posoliti. Ostaviti da odstoje desetak minuta, a zatim ocediti rukama.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, narendati na krupno rende i malo posoliti. Ostaviti da odstoje desetak minuta, a zatim ocediti rukama.
 
 <span id="step-2"></span>**Korak 2.** U drugoj posudi umutiti jaja, pa dodati ulje, mleko, izmrvljen sir, bosiljak, pšenično brašno, kukuruzno brašno, prašak za pecivo i oceđene tikvice. Masu dobro izmešati varjačom. Testo treba da bude malo ređe nego za uštipke.
 

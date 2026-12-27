@@ -30,7 +30,7 @@ ingredients:
   - 1 jaje
   - kisela pavlaka
 instructions:
-  - kelerabu i šargarepu oprati, oljuštiti i izrendati. Na zagrejanom ulju malo propržiti šargarepu i kelerabu, dodati brašno, pa naliti litrom tople vode.
+  - Kelerabu i šargarepu oprati, oljuštiti i izrendati. Na zagrejanom ulju malo propržiti šargarepu i kelerabu, dodati brašno, pa naliti litrom tople vode.
   - Kada čorba proključa, dodati nekoliko zrna kima i kuvati dok povrće ne omekša. U toku kuvanja posoliti i pobiberiti.
   - U gotovu čorbu umešati jaje razmućeno u kiseloj pavlaci i posuti je seckanim peršunovim listom.
 image: /wp-content/uploads/2012/11/krem.corba.od.kelerabe.hero.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelerabu i šargarepu oprati, oljuštiti i izrendati. Na zagrejanom ulju malo propržiti šargarepu i kelerabu, dodati brašno, pa naliti litrom tople vode.
+<span id="step-1"></span>**Korak 1.** Kelerabu i šargarepu oprati, oljuštiti i izrendati. Na zagrejanom ulju malo propržiti šargarepu i kelerabu, dodati brašno, pa naliti litrom tople vode.
 
 <span id="step-2"></span>**Korak 2.** Kada čorba proključa, dodati nekoliko zrna kima i kuvati dok povrće ne omekša. U toku kuvanja posoliti i pobiberiti.
 

@@ -26,7 +26,7 @@ ingredients:
   - origano
   - ulje
 instructions:
-  - tikvice oprati, oljuštiti i kratko obariti u posoljenoj vodi. Obarene tikvice iseći na kocke. Crni luk i paradajz oljuštiti i sitno iseći.
+  - Tikvice oprati, oljuštiti i kratko obariti u posoljenoj vodi. Obarene tikvice iseći na kocke. Crni luk i paradajz oljuštiti i sitno iseći.
   - Na malo ulja propržiti iseckan crni luk, dodati paradajz i dinstati dok se masa ne zgusne. Dodati so, biber i malo origana. Dinstati još nekoliko minuta.
   - U podmazanu posudu za pečenje staviti nakoliko kašika sosa od paradajza, prekriti ga polovinom količine iseckanih tikvica, pa polovinom količine izmrvljenog sira. Postupak ponoviti još jednom. Tikvice odozgo preliti sa malo ulja.
   - Jelo staviti u prethodno zagrejanu pećnicu i peći na 200 stepeni dvadesetak minuta.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti i kratko obariti u posoljenoj vodi. Obarene tikvice iseći na kocke. Crni luk i paradajz oljuštiti i sitno iseći.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti i kratko obariti u posoljenoj vodi. Obarene tikvice iseći na kocke. Crni luk i paradajz oljuštiti i sitno iseći.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti iseckan crni luk, dodati paradajz i dinstati dok se masa ne zgusne. Dodati so, biber i malo origana. Dinstati još nekoliko minuta.
 

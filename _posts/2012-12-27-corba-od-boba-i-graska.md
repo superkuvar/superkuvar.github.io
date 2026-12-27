@@ -30,7 +30,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - na malo ulja propržiti sitno seckani crni luk. U propržen luk dodati šargarepu isečenu na kolutove, krompir isečen na kockice i oljušten bob pa naliti litrom i po vode. Kada čorba provri dodati grašak.
+  - Na malo ulja propržiti sitno seckani crni luk. U propržen luk dodati šargarepu isečenu na kolutove, krompir isečen na kockice i oljušten bob pa naliti litrom i po vode. Kada čorba provri dodati grašak.
   - Čorbu kuvati na umerenoj temperaturi, dok povrće ne omekša. Povremeno promešati. Posoliti i dodati malo kurkume.
   - U šoljici hladne vode razmutiti brašno, sipati u čorbu, promešati i kuvati desetak minuta. Gotovu čorbu posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2012/12/corba.od.boba.i.graska.hero.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na malo ulja propržiti sitno seckani crni luk. U propržen luk dodati šargarepu isečenu na kolutove, krompir isečen na kockice i oljušten bob pa naliti litrom i po vode. Kada čorba provri dodati grašak.
+<span id="step-1"></span>**Korak 1.** Na malo ulja propržiti sitno seckani crni luk. U propržen luk dodati šargarepu isečenu na kolutove, krompir isečen na kockice i oljušten bob pa naliti litrom i po vode. Kada čorba provri dodati grašak.
 
 <span id="step-2"></span>**Korak 2.** Čorbu kuvati na umerenoj temperaturi, dok povrće ne omekša. Povremeno promešati. Posoliti i dodati malo kurkume.
 

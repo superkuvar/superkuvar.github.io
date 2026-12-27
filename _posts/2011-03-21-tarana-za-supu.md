@@ -20,7 +20,7 @@ ingredients:
   - 1 jaje
   - so
 instructions:
-  - na radnu površinu staviti brašno, napraviti udubljenje, dodati jaje, so i malo vode, tek toliko da se može umesiti tvrdo testo, da bi moglo da se renda.
+  - Na radnu površinu staviti brašno, napraviti udubljenje, dodati jaje, so i malo vode, tek toliko da se može umesiti tvrdo testo, da bi moglo da se renda.
   - Prosušenu taranu zakuvati u supu koja lagano vri i kuvati je 5-8 minuta.
   - Može se dodati i u čorbu od paradajza.
 categories:
@@ -35,7 +35,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na radnu površinu staviti brašno, napraviti udubljenje, dodati jaje, so i malo vode, tek toliko da se može umesiti tvrdo testo, da bi moglo da se renda.
+<span id="step-1"></span>**Korak 1.** Na radnu površinu staviti brašno, napraviti udubljenje, dodati jaje, so i malo vode, tek toliko da se može umesiti tvrdo testo, da bi moglo da se renda.
 
 <span id="step-2"></span>**Korak 2.** Prosušenu taranu zakuvati u supu koja lagano vri i kuvati je 5-8 minuta.
 

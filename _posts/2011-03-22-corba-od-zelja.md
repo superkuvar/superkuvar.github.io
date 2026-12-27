@@ -1,6 +1,6 @@
 ---
 id: 191
-title: ČORBA OD ZELjA
+title: ČORBA OD ZELJA
 date: 2011-03-22T10:41:10+00:00
 author: admin
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - 1/2 čaše kisele pavlake
   - ulje
 instructions:
-  - zelje oprati, odstraniti drške i preliti vrelom vodom.
+  - Zelje oprati, odstraniti drške i preliti vrelom vodom.
   - U lonac u kome će se čorba kuvati sipati malo ulja, zagrejati ga, dodati brašno i napraviti svetlu zapršku.
   - Smanjiti temperaturu i kuvati još 5 minuta, a zatim dodati isitnjeno zelje, pa ostaviti da čorba vri na tihoj vatri još 20 minuta.
   - Čorbu skloniti sa štednjaka i začiniti kiselom pavlakom u kojoj je razmućeno žumance.
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** zelje oprati, odstraniti drške i preliti vrelom vodom.
+<span id="step-1"></span>**Korak 1.** Zelje oprati, odstraniti drške i preliti vrelom vodom.
 
 <span id="step-2"></span>**Korak 2.** U lonac u kome će se čorba kuvati sipati malo ulja, zagrejati ga, dodati brašno i napraviti svetlu zapršku.
 

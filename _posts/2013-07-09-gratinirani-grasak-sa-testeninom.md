@@ -29,7 +29,7 @@ ingredients:
   - 50 grama margarina
   - ulje
 instructions:
-  - skuvati makarone u posoljenoj vodi i ocediti ih. Očišćen i sitno iseckan crni luk propržiti na ulju, dodati grašak i uz dolivanje po malo tople vode dinstati dok ne omekša. Posoliti, dodati suvi biljni začin, biber i mirođiju.
+  - Skuvati makarone u posoljenoj vodi i ocediti ih. Očišćen i sitno iseckan crni luk propržiti na ulju, dodati grašak i uz dolivanje po malo tople vode dinstati dok ne omekša. Posoliti, dodati suvi biljni začin, biber i mirođiju.
   - Izmešati grašak i makarone i sipati u podmazanu posudu za pečenje. Odozgo preliti jajima umućenim sa mlekom i posuti margarinom isečenim na listiće. Grašak i makarone peći 30 minuta u pećnici zagrejanoj na 200 stepeni.
 image: /wp-content/uploads/2013/07/gratinirani.grasak.sa.testeninom.hero.jpg
 og_image: /wp-content/uploads/2013/07/gratinirani.grasak.sa.testeninom.og.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** skuvati makarone u posoljenoj vodi i ocediti ih. Očišćen i sitno iseckan crni luk propržiti na ulju, dodati grašak i uz dolivanje po malo tople vode dinstati dok ne omekša. Posoliti, dodati suvi biljni začin, biber i mirođiju.
+<span id="step-1"></span>**Korak 1.** Skuvati makarone u posoljenoj vodi i ocediti ih. Očišćen i sitno iseckan crni luk propržiti na ulju, dodati grašak i uz dolivanje po malo tople vode dinstati dok ne omekša. Posoliti, dodati suvi biljni začin, biber i mirođiju.
 
 <span id="step-2"></span>**Korak 2.** Izmešati grašak i makarone i sipati u podmazanu posudu za pečenje. Odozgo preliti jajima umućenim sa mlekom i posuti margarinom isečenim na listiće. Grašak i makarone peći 30 minuta u pećnici zagrejanoj na 200 stepeni.
 

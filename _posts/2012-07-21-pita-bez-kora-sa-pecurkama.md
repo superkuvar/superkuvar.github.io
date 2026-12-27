@@ -28,7 +28,7 @@ ingredients:
   - origano
   - ulje
 instructions:
-  - šampinjone oprati, iseći na listiće i propržiti na ulju zajedno sa iseckanim crnim lukom. Pri kraju prženja šampinjone posoliti, pobiberiti i dodati malo origana.
+  - Šampinjone oprati, iseći na listiće i propržiti na ulju zajedno sa iseckanim crnim lukom. Pri kraju prženja šampinjone posoliti, pobiberiti i dodati malo origana.
   - U drugoj posudi umutiti jaja, dodati jogurt i brašno pomešano sa praškom za pecivo, pa sjediniti sa isprženim šampinjonima.
   - U manji pouljen i brašnom posut pleh sipati pripremljeno testo. Pitu peći oko 40 minuta u pećnici zagrejanoj na 200 stepeni.
   - Kada se pita malo ohladi, iseći je i poslužiti.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šampinjone oprati, iseći na listiće i propržiti na ulju zajedno sa iseckanim crnim lukom. Pri kraju prženja šampinjone posoliti, pobiberiti i dodati malo origana.
+<span id="step-1"></span>**Korak 1.** Šampinjone oprati, iseći na listiće i propržiti na ulju zajedno sa iseckanim crnim lukom. Pri kraju prženja šampinjone posoliti, pobiberiti i dodati malo origana.
 
 <span id="step-2"></span>**Korak 2.** U drugoj posudi umutiti jaja, dodati jogurt i brašno pomešano sa praškom za pecivo, pa sjediniti sa isprženim šampinjonima.
 

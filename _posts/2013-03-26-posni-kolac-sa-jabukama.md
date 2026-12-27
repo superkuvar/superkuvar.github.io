@@ -15,7 +15,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT40M
 total_time: PT1H
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 290 kalorija po porciji
 ingredients:
   - 1 šolja brašna
@@ -31,11 +31,11 @@ ingredients:
   - kockica margarina
   - nekoliko kapi ulja
 instructions:
-  - brašno pomešati sa praškom za pecivo, dodati šećer i seckane orahe, pa izmešati.
+  - Brašno pomešati sa praškom za pecivo, dodati šećer i seckane orahe, pa izmešati.
   - Jabuke oprati, oljuštiti i narendati. Narendane jabuke dodati u brašno, sipati ulje i vodu i dobro izmešati. Testo treba da bude žitko.
   - Pripremljeno testo sipati u pleh obložen papirom za pečenje ili podmazan uljem, pa staviti u prethodno zagrejanu pećnicu. Kolač peći oko 40 minuta na 200 stepeni.
   - Pečen kolač preliti glazurom od čokolade. Ohlađen iseći na kocke.
-  - Glazuru napraviti na sledeći način: čokoladu istopiti na slabijoj vatri, dodati šećer, margarin i ulje. Mešati dok se sastojci ne istope i masa postane glatka.
+  - "Glazuru napraviti na sledeći način: čokoladu istopiti na slabijoj vatri, dodati šećer, margarin i ulje. Mešati dok se sastojci ne istope i masa postane glatka."
 image: /wp-content/uploads/2013/03/posni.kolac.sa.jabukama.hero.jpg
 og_image: /wp-content/uploads/2013/03/posni.kolac.sa.jabukama.og.jpg
 card_image: /wp-content/uploads/2013/03/posni.kolac.sa.jabukama.kartica.jpg
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** brašno pomešati sa praškom za pecivo, dodati šećer i seckane orahe, pa izmešati.
+<span id="step-1"></span>**Korak 1.** Brašno pomešati sa praškom za pecivo, dodati šećer i seckane orahe, pa izmešati.
 
 <span id="step-2"></span>**Korak 2.** Jabuke oprati, oljuštiti i narendati. Narendane jabuke dodati u brašno, sipati ulje i vodu i dobro izmešati. Testo treba da bude žitko.
 

@@ -15,7 +15,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT15M
 total_time: PT35M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 380 kalorija po porciji
 ingredients:
   - 200 g čokolade za kuvanje
@@ -24,7 +24,7 @@ ingredients:
   - 180 g šećera u prahu
   - pakovanje oblandi
 instructions:
-  - u šerpicu staviti 200 g čokolade za kuvanje i 200 g posnog margarina. Staviti na plotnu, na laganu vatru da se istopi.
+  - U šerpicu staviti 200 g čokolade za kuvanje i 200 g posnog margarina. Staviti na plotnu, na laganu vatru da se istopi.
   - Kada se istopi i ujednači dodati prah šećer i pržene i samlevene lešnike. Dobro izmešati i skloniti sa vatre. Kada se masa malo prohladi filovati oblande.
   - Pritisnuti nekim težim predmetom i ostaviti da se stegnu i osuše. Pre služenja seći na štanglice.
 image: /wp-content/uploads/2020/01/oblande.sa.cokoladom.i.lesnicima.hero.jpg
@@ -41,7 +41,7 @@ U vreme slava i praznika, naše su trpeze uvek pune. Tu su razna pečenja, prase
 
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpicu staviti 200 g čokolade za kuvanje i 200 g posnog margarina. Staviti na plotnu, na laganu vatru da se istopi.
+<span id="step-1"></span>**Korak 1.** U šerpicu staviti 200 g čokolade za kuvanje i 200 g posnog margarina. Staviti na plotnu, na laganu vatru da se istopi.
 
 <span id="step-2"></span>**Korak 2.** Kada se istopi i ujednači dodati prah šećer i pržene i samlevene lešnike. Dobro izmešati i skloniti sa vatre. Kada se masa malo prohladi filovati oblande.
 

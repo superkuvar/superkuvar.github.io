@@ -1,6 +1,6 @@
 ---
 id: 1013
-title: MUSAKA OD KELjA SA MESOM
+title: MUSAKA OD KELJA SA MESOM
 date: 2011-06-08T11:00:17+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - 300 ml mleka
   - ulje
 instructions:
-  - očistiti i oprati kelj, iseći ga na četvrtine i obariti u slanoj vodi. Oceđen i ohlađen kelj iseći na rezance.
+  - Očistiti i oprati kelj, iseći ga na četvrtine i obariti u slanoj vodi. Oceđen i ohlađen kelj iseći na rezance.
   - Na ulju propržiti sitno seckan crni luk, da postane staklast. Zatim dodati mleveno meso, so i biber i još malo pržiti.
   - U podmazanu posudu za pečenje ređati red kelja, red mlevenog mesa sa lukom, pa odozgo kelj. Umutiti jaja sa mlekom i kašičicom suvog biljnog začina i preliti musaku.
   - Musaku peći oko 40 minuta u pećnici zagrejanoj na 220 stepeni.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očistiti i oprati kelj, iseći ga na četvrtine i obariti u slanoj vodi. Oceđen i ohlađen kelj iseći na rezance.
+<span id="step-1"></span>**Korak 1.** Očistiti i oprati kelj, iseći ga na četvrtine i obariti u slanoj vodi. Oceđen i ohlađen kelj iseći na rezance.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti sitno seckan crni luk, da postane staklast. Zatim dodati mleveno meso, so i biber i još malo pržiti.
 

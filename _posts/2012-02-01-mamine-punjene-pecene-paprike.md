@@ -1,6 +1,6 @@
 ---
 id: 2396
-title: MAMINE PUNjENE PEČENE PAPRIKE
+title: MAMINE PUNJENE PEČENE PAPRIKE
 date: 2012-02-01T13:28:49+00:00
 author: mila
 layout: post
@@ -31,7 +31,7 @@ ingredients:
   - prezle
   - ulje
 instructions:
-  - paprike izvaditi iz zamrzivača i ostaviti da se odmrznu. Pirinač oprati i obariti u posoljenoj vodi. Praziluk i šargarepu oprati i očistiti. Praziluk sitno iseckati, a šargarepu izrendati.
+  - Paprike izvaditi iz zamrzivača i ostaviti da se odmrznu. Pirinač oprati i obariti u posoljenoj vodi. Praziluk i šargarepu oprati i očistiti. Praziluk sitno iseckati, a šargarepu izrendati.
   - U tiganju zagrejati malo ulja, dodati praziluk i šargarepu, pa ih propržiti. Posoliti, pobiberiti i dodati kašičicu suvog biljnog začina. U propržen luk i šargarepu dodati oceđen kuvani pirinač i izmešati.
   - Pripremljenim nadevom puniti paprike. Poređati ih u podmazan vatrostalni sud posut prezlom. Paprike odozgo posuti sa malo seckanog peršunovog lista i malo prezle. Preliti paprike uljem ili rastopljenim margarinom, staviti u zagrejanu pećnicu i kratko zapeći na umerenoj temperaturi.
 categories:
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike izvaditi iz zamrzivača i ostaviti da se odmrznu. Pirinač oprati i obariti u posoljenoj vodi. Praziluk i šargarepu oprati i očistiti. Praziluk sitno iseckati, a šargarepu izrendati.
+<span id="step-1"></span>**Korak 1.** Paprike izvaditi iz zamrzivača i ostaviti da se odmrznu. Pirinač oprati i obariti u posoljenoj vodi. Praziluk i šargarepu oprati i očistiti. Praziluk sitno iseckati, a šargarepu izrendati.
 
 <span id="step-2"></span>**Korak 2.** U tiganju zagrejati malo ulja, dodati praziluk i šargarepu, pa ih propržiti. Posoliti, pobiberiti i dodati kašičicu suvog biljnog začina. U propržen luk i šargarepu dodati oceđen kuvani pirinač i izmešati.
 

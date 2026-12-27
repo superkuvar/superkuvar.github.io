@@ -22,7 +22,7 @@ ingredients:
   - so
   - peršunov list
 instructions:
-  - očišćen i opran krompir iseći na kriške jednake veličine, naliti ga vodom da ogrezne, posoliti i kuvati dok ne omekša.
+  - Očišćen i opran krompir iseći na kriške jednake veličine, naliti ga vodom da ogrezne, posoliti i kuvati dok ne omekša.
   - Kada je krompir kuvan ocediti ga od vode, preliti zagrejanim uljem, posuti sitno seckanim peršunovim listom i lagano izmešati.
 image: /wp-content/uploads/2012/07/slani.krompir.hero.jpg
 og_image: /wp-content/uploads/2012/07/slani.krompir.og.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćen i opran krompir iseći na kriške jednake veličine, naliti ga vodom da ogrezne, posoliti i kuvati dok ne omekša.
+<span id="step-1"></span>**Korak 1.** Očišćen i opran krompir iseći na kriške jednake veličine, naliti ga vodom da ogrezne, posoliti i kuvati dok ne omekša.
 
 <span id="step-2"></span>**Korak 2.** Kada je krompir kuvan ocediti ga od vode, preliti zagrejanim uljem, posuti sitno seckanim peršunovim listom i lagano izmešati.
 

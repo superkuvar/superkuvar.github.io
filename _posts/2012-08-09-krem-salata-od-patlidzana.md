@@ -1,6 +1,6 @@
 ---
 id: 3925
-title: 'KREM SALATA OD  PATLIDžANA'
+title: 'KREM SALATA OD  PATLIDŽANA'
 date: 2012-08-09T10:07:43+00:00
 author: mila
 layout: post
@@ -27,7 +27,7 @@ ingredients:
   - kašičica šećera
   - peršunov list
 instructions:
-  - plavi patlidžan oprati, posušiti salvetom i ispeći u pećnici. Kada se patlidžan ohladi, oljuštiti ga i iseći što sitnije.
+  - Plavi patlidžan oprati, posušiti salvetom i ispeći u pećnici. Kada se patlidžan ohladi, oljuštiti ga i iseći što sitnije.
   - Isitnjen patlidžan staviti u posudu za salatu, dodati so, šećer, mleveni biber, sitno iseckan ili izgnječen beli luk, ulje, sok od limuna, iseckan peršunov list i dobro izmešati. Odozgo, po želji, salata se može ukrasiti iseckanim peršunovim listom.
   - Pripremljenu salatu staviti u frižider da se ohladi, a zatim poslužiti sa prepečenim hlebom.
 image: /wp-content/uploads/2012/08/krem.salata.od.patlidzana.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, posušiti salvetom i ispeći u pećnici. Kada se patlidžan ohladi, oljuštiti ga i iseći što sitnije.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, posušiti salvetom i ispeći u pećnici. Kada se patlidžan ohladi, oljuštiti ga i iseći što sitnije.
 
 <span id="step-2"></span>**Korak 2.** Isitnjen patlidžan staviti u posudu za salatu, dodati so, šećer, mleveni biber, sitno iseckan ili izgnječen beli luk, ulje, sok od limuna, iseckan peršunov list i dobro izmešati. Odozgo, po želji, salata se može ukrasiti iseckanim peršunovim listom.
 

@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: PUNjENA PAPRIKA
+title: PUNJENA PAPRIKA
 date: 2020-01-05
 author: slava b
 layout: post

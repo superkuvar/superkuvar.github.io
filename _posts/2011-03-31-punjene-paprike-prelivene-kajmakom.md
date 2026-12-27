@@ -1,6 +1,6 @@
 ---
 id: 364
-title: PUNjENE PAPRIKE PRELIVENE KAJMAKOM
+title: PUNJENE PAPRIKE PRELIVENE KAJMAKOM
 date: 2011-03-31T07:26:35+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - lovorov list
   - šolja kajmaka
 instructions:
-  - krompir oprati, oljuštiti i izrendati, pa ga propržiti na malo ulja. U propržen krompir dodati opran pirinač, so, suvi biljni začin, crvenu mlevenu papriku i malo bibera.
+  - Krompir oprati, oljuštiti i izrendati, pa ga propržiti na malo ulja. U propržen krompir dodati opran pirinač, so, suvi biljni začin, crvenu mlevenu papriku i malo bibera.
   - Paprike oprati, očistiti od peteljki i semena i puniti pripremljenim nadevom. Napunjene paprike zatvoriti kolutovima krompira ili paradajza i poređati u šerpu. Naliti ih vodom da ogreznu i ubaciti 2 lista lovora. Paprike kuvati oko 40 minuta na umerenoj temperaturi.
   - Pred kraj kuvanja punjene paprike preliti razmućenim kajmakom.
 image: /wp-content/uploads/2011/03/punjene.paprike.prelivene.kajmakom.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti i izrendati, pa ga propržiti na malo ulja. U propržen krompir dodati opran pirinač, so, suvi biljni začin, crvenu mlevenu papriku i malo bibera.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti i izrendati, pa ga propržiti na malo ulja. U propržen krompir dodati opran pirinač, so, suvi biljni začin, crvenu mlevenu papriku i malo bibera.
 
 ![Korak 1 — punjene paprike prelivene kajmakom](/wp-content/uploads/2011/03/punjene.paprike.prelivene.kajmakom.korak1.jpg)
 

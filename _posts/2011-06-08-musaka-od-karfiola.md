@@ -29,7 +29,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - karfiol očistiti, oprati, iskidati na cvetiće i obariti u posoljenoj vodi. Glavicu crnog luka očistiti, sitno iseckati i propržiti na ulju. Kada luk postane staklast dodati meso, so i biber, pa još malo pržiti.
+  - Karfiol očistiti, oprati, iskidati na cvetiće i obariti u posoljenoj vodi. Glavicu crnog luka očistiti, sitno iseckati i propržiti na ulju. Kada luk postane staklast dodati meso, so i biber, pa još malo pržiti.
   - Vatrostalnu posudu namazati uljem, staviti pola količine karfiola, zatim meso i opet karfiol.
   - Umutiti jaja i pomešati sa mlekom, kiselom pavlakom i začinom, pa preliti musaku. Odozgo posuti seckanim peršunom i margarinom isečenim na listiće.
   - Musaku staviti u pećnicu da se zapeče.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati, iskidati na cvetiće i obariti u posoljenoj vodi. Glavicu crnog luka očistiti, sitno iseckati i propržiti na ulju. Kada luk postane staklast dodati meso, so i biber, pa još malo pržiti.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati, iskidati na cvetiće i obariti u posoljenoj vodi. Glavicu crnog luka očistiti, sitno iseckati i propržiti na ulju. Kada luk postane staklast dodati meso, so i biber, pa još malo pržiti.
 
 <span id="step-2"></span>**Korak 2.** Vatrostalnu posudu namazati uljem, staviti pola količine karfiola, zatim meso i opet karfiol.
 

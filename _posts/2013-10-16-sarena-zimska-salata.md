@@ -27,7 +27,7 @@ ingredients:
   - so
   - 1 kesica vinobrana
 instructions:
-  - povrće oprati i očistiti. Kupus iseći na rezance, kao za ribanac, a paprike i paradajz sitno iseckati.
+  - Povrće oprati i očistiti. Kupus iseći na rezance, kao za ribanac, a paprike i paradajz sitno iseckati.
   - Sipati sirće u šerpu i staviti na štednjak. Kada provri, dodati šećer, šaku soli (može i manje – po ukusu) i vinobran. Sirće skloniti sa vatre i ostaviti da se ohladi.
   - Povrće staviti u veću posudu, izmešati ga, preliti ohlađenim sirćetom, prekriti čistom platnenom krpom i ostaviti da odstoji 24 sata, uz povremeno mešanje.
   - Sutradan salatu sipati u čiste, sterilisane tegle i povezati celofanom.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** povrće oprati i očistiti. Kupus iseći na rezance, kao za ribanac, a paprike i paradajz sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Povrće oprati i očistiti. Kupus iseći na rezance, kao za ribanac, a paprike i paradajz sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** Sipati sirće u šerpu i staviti na štednjak. Kada provri, dodati šećer, šaku soli (može i manje – po ukusu) i vinobran. Sirće skloniti sa vatre i ostaviti da se ohladi.
 

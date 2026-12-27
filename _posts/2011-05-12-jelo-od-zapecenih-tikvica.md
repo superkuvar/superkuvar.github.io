@@ -24,7 +24,7 @@ ingredients:
   - 2-3 šoljice brašna
   - ulje
 instructions:
-  - tikvice oprati, oljuštiti, iseći na šnite i ređati u podmazanu posudu, kao za musaku. Preko svakog reda tikvica sipati po malo ulja, soli i majorana. Jelo peći na 200 stepeni.
+  - Tikvice oprati, oljuštiti, iseći na šnite i ređati u podmazanu posudu, kao za musaku. Preko svakog reda tikvica sipati po malo ulja, soli i majorana. Jelo peći na 200 stepeni.
   - U međuvremenu, umutiti jaja, dodati brašno, suvi biljni začin i mleko. Dobro ujednačiti, da nema grudvica. Smesa treba da bude malo gušća nego za palačinke.
   - Pri kraju pečenja izvaditi posudu sa tikvicama iz pećnice i preliti ih pripremljenom smesom. Jelo vratiti u pećnicu i još malo zapeći, da preliv dobije zlatno žutu boju.
 image: /wp-content/uploads/2011/05/jelo.od.zapecenih.tikvica.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, iseći na šnite i ređati u podmazanu posudu, kao za musaku. Preko svakog reda tikvica sipati po malo ulja, soli i majorana. Jelo peći na 200 stepeni.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, iseći na šnite i ređati u podmazanu posudu, kao za musaku. Preko svakog reda tikvica sipati po malo ulja, soli i majorana. Jelo peći na 200 stepeni.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, umutiti jaja, dodati brašno, suvi biljni začin i mleko. Dobro ujednačiti, da nema grudvica. Smesa treba da bude malo gušća nego za palačinke.
 

@@ -23,7 +23,7 @@ ingredients:
   - mleveni biber
   - 1 čaša milerama
 instructions:
-  - u posudi razmutiti jaja, dodati deo mleka i so.
+  - U posudi razmutiti jaja, dodati deo mleka i so.
   - U tiganj sipati malo ulja, pa kada se zagreje sipati testo i peći ga s obe strane.
   - Zatim spanać ocediti, iseckati na rezance i dodati malo mlevenog bibera.
   - Na omlet staviti spanać, preklopiti ga, preliti mileramom i kratko zapeći u pećnici na 180 stepeni.
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi razmutiti jaja, dodati deo mleka i so.
+<span id="step-1"></span>**Korak 1.** U posudi razmutiti jaja, dodati deo mleka i so.
 
 ![Korak 1 — omlet sa spanaćem](/wp-content/uploads/2011/03/omlet.sa.spanacem.korak1.jpg)
 

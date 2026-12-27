@@ -24,7 +24,7 @@ ingredients:
   - sok od jednog limuna
   - pola čaše ulja
 instructions:
-  - napraviti marinadu od ulja, najbolje maslinovog, bibera, suvog biljnog začina, peršuna, bosiljka, ruzmarina i soka od limuna.
+  - Napraviti marinadu od ulja, najbolje maslinovog, bibera, suvog biljnog začina, peršuna, bosiljka, ruzmarina i soka od limuna.
   - Krmenadle ili filete lososa preliti marinadom i ostaviti da u frižideru odstoje sat-dva pre dalje pripreme.
   - U pleh staviti aluminijumsku foliju, pa preko sjajne strane složiti komade lososa i preliti ih ostatkom marinade. Foliju dobro zatvoriti, da ne iscuri sok prilikom pečenja.
   - Foliju sa lososom staviti u rernu zagrejanu na 200 stepeni i peći oko 20 minuta.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** napraviti marinadu od ulja, najbolje maslinovog, bibera, suvog biljnog začina, peršuna, bosiljka, ruzmarina i soka od limuna.
+<span id="step-1"></span>**Korak 1.** Napraviti marinadu od ulja, najbolje maslinovog, bibera, suvog biljnog začina, peršuna, bosiljka, ruzmarina i soka od limuna.
 
 
 <span id="step-2"></span>**Korak 2.** Krmenadle ili filete lososa preliti marinadom i ostaviti da u frižideru odstoje sat-dva pre dalje pripreme.

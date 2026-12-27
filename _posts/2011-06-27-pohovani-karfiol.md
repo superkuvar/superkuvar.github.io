@@ -24,7 +24,7 @@ ingredients:
   - kečap
   - ulje za prženje
 instructions:
-  - karfiol očistiti, oprati, iskidati na cvetiće i obariti u posoljenoj vodi. Ocediti ga i prosušiti na salveti.
+  - Karfiol očistiti, oprati, iskidati na cvetiće i obariti u posoljenoj vodi. Ocediti ga i prosušiti na salveti.
   - "U međuvremenu, napraviti masu za pohovanje na sledeći način: izmešati žumanca sa malo mleka, kašikom ulja i malo soli. U tu masu dodati brašno, promešati da ne bude grudvica (treba da bude gustine kao za palačinke) i dodati sneg od čvrsto umućenih belanaca."
   - Lagano izmešati, pa u tu smesu umakati cvetiće karfiola i pržiti na vrelom ulju, dok ne porumene.
 image: /wp-content/uploads/2011/06/pohovani.karfiol.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati, iskidati na cvetiće i obariti u posoljenoj vodi. Ocediti ga i prosušiti na salveti.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati, iskidati na cvetiće i obariti u posoljenoj vodi. Ocediti ga i prosušiti na salveti.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, napraviti masu za pohovanje na sledeći način: izmešati žumanca sa malo mleka, kašikom ulja i malo soli. U tu masu dodati brašno, promešati da ne bude grudvica (treba da bude gustine kao za palačinke) i dodati sneg od čvrsto umućenih belanaca.
 

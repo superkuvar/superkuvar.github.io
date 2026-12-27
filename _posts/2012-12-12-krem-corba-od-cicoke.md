@@ -26,7 +26,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - čičoku oprati, ostrugati kao mlade krompiriće, pa krupno narendati. U dubljoj posudi, na malo ulja kratko propržiti narendanu čičoku, naliti litrom tople vode ili supe od povrća i kuvati na umerenoj vatri oko dvadeset minuta.
+  - Čičoku oprati, ostrugati kao mlade krompiriće, pa krupno narendati. U dubljoj posudi, na malo ulja kratko propržiti narendanu čičoku, naliti litrom tople vode ili supe od povrća i kuvati na umerenoj vatri oko dvadeset minuta.
   - Na malo ulja propržiti brašno, da se dobije svetla zaprška. Zapržiti čorbu, uz mešanje da se brašno ne bi zgrudvalo. Dodati so ili suvi biljni začin i pola kašičice kari začina, pa ostaviti čorbu da se kuva još desetak minuta. Gotovu čorbu posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2012/12/krem.corba.od.cicoke.hero.jpg
 og_image: /wp-content/uploads/2012/12/krem.corba.od.cicoke.og.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** čičoku oprati, ostrugati kao mlade krompiriće, pa krupno narendati. U dubljoj posudi, na malo ulja kratko propržiti narendanu čičoku, naliti litrom tople vode ili supe od povrća i kuvati na umerenoj vatri oko dvadeset minuta.
+<span id="step-1"></span>**Korak 1.** Čičoku oprati, ostrugati kao mlade krompiriće, pa krupno narendati. U dubljoj posudi, na malo ulja kratko propržiti narendanu čičoku, naliti litrom tople vode ili supe od povrća i kuvati na umerenoj vatri oko dvadeset minuta.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti brašno, da se dobije svetla zaprška. Zapržiti čorbu, uz mešanje da se brašno ne bi zgrudvalo. Dodati so ili suvi biljni začin i pola kašičice kari začina, pa ostaviti čorbu da se kuva još desetak minuta. Gotovu čorbu posuti seckanim peršunovim listom.
 

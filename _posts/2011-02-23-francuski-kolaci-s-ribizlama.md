@@ -24,7 +24,7 @@ ingredients:
   - 150 g šećera u prahu
   - ribizle (1/2 kg)
 instructions:
-  - umutiti žumanca sa šećerom, dodati brašno i čvrst sneg od belanaca.
+  - Umutiti žumanca sa šećerom, dodati brašno i čvrst sneg od belanaca.
   - Rastopiti maslac ili margarin, pa dodati u umućeno testo i izmešati.
   - Pleh dobro podmazati maslacem i posuti brašnom i izručiti pripremljeno testo.
   - Peći oko 20 minuta u pećnici zagrejanoj na 180 stepeni.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti žumanca sa šećerom, dodati brašno i čvrst sneg od belanaca.
+<span id="step-1"></span>**Korak 1.** Umutiti žumanca sa šećerom, dodati brašno i čvrst sneg od belanaca.
 
 <span id="step-2"></span>**Korak 2.** Rastopiti maslac ili margarin, pa dodati u umućeno testo i izmešati.
 

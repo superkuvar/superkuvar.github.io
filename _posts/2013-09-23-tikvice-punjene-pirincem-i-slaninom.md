@@ -1,6 +1,6 @@
 ---
 id: 6123
-title: TIKVICE PUNjENE PIRINČEM I SLANINOM
+title: TIKVICE PUNJENE PIRINČEM I SLANINOM
 date: 2013-09-23T05:46:17+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - kašika brašna
   - ulje
 instructions:
-  - tikvice oprati, oljuštiti a zatim izdubiti sredinu.
+  - Tikvice oprati, oljuštiti a zatim izdubiti sredinu.
   - Crni luk očistiti, oprati, sitno iseckati i propržiti da postane staklast. U ispržen luk dodati kockice slanine i još malo pržiti.
   - U luk i slaninu dodati opran pirinač, posoliti, dodati suvi biljni začin, biber i seckani peršunov list. Pripremljenom smesom puniti tikvice.
   - Napunjene tikvice poređati u dublju posudu i naliti vodom da ogreznu. Paradajz oljuštiti, narendati na trenici i sipati preko tikvica. Može se upotrebiti i kuvani paradajz.
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti a zatim izdubiti sredinu.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti a zatim izdubiti sredinu.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, oprati, sitno iseckati i propržiti da postane staklast. U ispržen luk dodati kockice slanine i još malo pržiti.
 

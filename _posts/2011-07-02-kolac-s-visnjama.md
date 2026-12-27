@@ -1,6 +1,6 @@
 ---
 id: 1337
-title: KOLAČ SA VIŠNjAMA
+title: KOLAČ SA VIŠNJAMA
 date: 2011-07-02T13:44:37+00:00
 author: mila
 layout: post
@@ -29,7 +29,7 @@ ingredients:
   - 400 grama višanja (svežih ili iz zamrzivača)
   - šećer u prahu
 instructions:
-  - mikserom umutiti jaja sa šećerom, kao za patišpanj. Kada su jaja dobro umućena dodati ulje, mleko, narendanu koru od dobro opranog limuna i brašno pomešano sa praškom za pecivo. Lagano promešati varjačom.
+  - Mikserom umutiti jaja sa šećerom, kao za patišpanj. Kada su jaja dobro umućena dodati ulje, mleko, narendanu koru od dobro opranog limuna i brašno pomešano sa praškom za pecivo. Lagano promešati varjačom.
   - Pleh obložiti papirom za pečenje (ili  podmazati uljem i posuti brašnom) i sipati testo, pa preko njega poređati višnje očišćene od koštica i oceđene od soka. Kolač peći 40 minuta u pećnici prethodno zagrejanoj na 200 stepeni.
   - Pečen kolač, kada se ohladi, iseći na kocke i posuti prah šećerom.
 image: /wp-content/uploads/2011/07/kolac.s.visnjama.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** mikserom umutiti jaja sa šećerom, kao za patišpanj. Kada su jaja dobro umućena dodati ulje, mleko, narendanu koru od dobro opranog limuna i brašno pomešano sa praškom za pecivo. Lagano promešati varjačom.
+<span id="step-1"></span>**Korak 1.** Mikserom umutiti jaja sa šećerom, kao za patišpanj. Kada su jaja dobro umućena dodati ulje, mleko, narendanu koru od dobro opranog limuna i brašno pomešano sa praškom za pecivo. Lagano promešati varjačom.
 
 <span id="step-2"></span>**Korak 2.** Pleh obložiti papirom za pečenje (ili  podmazati uljem i posuti brašnom) i sipati testo, pa preko njega poređati višnje očišćene od koštica i oceđene od soka. Kolač peći 40 minuta u pećnici prethodno zagrejanoj na 200 stepeni.
 

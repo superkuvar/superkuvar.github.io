@@ -32,10 +32,10 @@ ingredients:
   - komadić margarina
   - 3 kašike mleka
 instructions:
-  - umutiti žumaca sa šećerom, zatim dodati brašno, prašak za pecivo i mlevene orahe, pa na kraju lagano umešati čvrst sneg od belanaca. Testo sipati u pleh obložen papirom za pečenje. Peći dvadesetak minuta u pećnici prethodno zagrejanoj na 200 stepeni.
+  - Umutiti žumaca sa šećerom, zatim dodati brašno, prašak za pecivo i mlevene orahe, pa na kraju lagano umešati čvrst sneg od belanaca. Testo sipati u pleh obložen papirom za pečenje. Peći dvadesetak minuta u pećnici prethodno zagrejanoj na 200 stepeni.
   - "Pripremiti nadev na sledeći način: keks popariti vrelim mlekom, pa dodati suvo grožđe natopljeno rumom. Penasto umutiti margarin sa prah šećerom i dobro izmešati sa ohlađenim keksom."
   - Ispečeno testo staviti na veći poslužavnik, pa ga premazati pripremljenim filom i preliti glazurom od čokolade. Kolač ostaviti da se glazura stegne i ohladi.
-  - "u šerpicu staviti izlomljenu čokoladu, mleko i margarin, pa na laganoj vatri kuvati nekoliko minuta, da se čokolada istopi i da se dobije glatka masa."
+  - "U šerpicu staviti izlomljenu čokoladu, mleko i margarin, pa na laganoj vatri kuvati nekoliko minuta, da se čokolada istopi i da se dobije glatka masa."
   - Kolač sa keksom iseći na pravougaone parčiće i služiti.
 image: /wp-content/uploads/2011/12/kolac.sa.keksom.i.suvim.grozdem.hero.jpg
 og_image: /wp-content/uploads/2011/12/kolac.sa.keksom.i.suvim.grozdem.og.jpg
@@ -53,7 +53,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti žumaca sa šećerom, zatim dodati brašno, prašak za pecivo i mlevene orahe, pa na kraju lagano umešati čvrst sneg od belanaca. Testo sipati u pleh obložen papirom za pečenje. Peći dvadesetak minuta u pećnici prethodno zagrejanoj na 200 stepeni.
+<span id="step-1"></span>**Korak 1.** Umutiti žumaca sa šećerom, zatim dodati brašno, prašak za pecivo i mlevene orahe, pa na kraju lagano umešati čvrst sneg od belanaca. Testo sipati u pleh obložen papirom za pečenje. Peći dvadesetak minuta u pećnici prethodno zagrejanoj na 200 stepeni.
 
 <span id="step-2"></span>**Korak 2.** Pripremiti nadev na sledeći način: keks popariti vrelim mlekom, pa dodati suvo grožđe natopljeno rumom. Penasto umutiti margarin sa prah šećerom i dobro izmešati sa ohlađenim keksom.
 

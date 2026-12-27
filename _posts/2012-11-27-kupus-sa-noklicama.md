@@ -23,7 +23,7 @@ ingredients:
   - 2 jajeta
   - ulje
 instructions:
-  - kupus očistiti, oprati, iseći na rezance, dodati šećer pa propržiti na ulju. Posoliti, pobiberiti i dinstati, poklopljen, dok ne omekša. U toku dinstanja u kupus dolivati po malo tople vode.
+  - Kupus očistiti, oprati, iseći na rezance, dodati šećer pa propržiti na ulju. Posoliti, pobiberiti i dinstati, poklopljen, dok ne omekša. U toku dinstanja u kupus dolivati po malo tople vode.
   - U međuvremenu, pripremiti noklice. Umutiti jaja viljuškom, pa dodati so, brašno, i uz minimalno dodavanje vode zamesiti meko testo. Varjačom dobro ulupati, da se na testu pojave klobuci. Testo prekriti salvetom i ostaviti dvadeset minuta da odleži.
   - U lonac sipati dva litra vode, posoliti i sačekati da proključa. Ovlaženom kašičicom vaditi po malo testa, oblikovati noklice pomoću druge ovlažene kašičice i spuštati ih u ključalu vodu. Kuvati dvadesetak minuta, posle stavljanja poslednje noklice u vodu. Kuvane noklice ocediti, isprati hladnom vodom i preliti vrelim uljem.
   - Gotovom kupusu dodati noklice, izmešati i poslužiti.
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti, oprati, iseći na rezance, dodati šećer pa propržiti na ulju. Posoliti, pobiberiti i dinstati, poklopljen, dok ne omekša. U toku dinstanja u kupus dolivati po malo tople vode.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti, oprati, iseći na rezance, dodati šećer pa propržiti na ulju. Posoliti, pobiberiti i dinstati, poklopljen, dok ne omekša. U toku dinstanja u kupus dolivati po malo tople vode.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, pripremiti noklice. Umutiti jaja viljuškom, pa dodati so, brašno, i uz minimalno dodavanje vode zamesiti meko testo. Varjačom dobro ulupati, da se na testu pojave klobuci. Testo prekriti salvetom i ostaviti dvadeset minuta da odleži.
 

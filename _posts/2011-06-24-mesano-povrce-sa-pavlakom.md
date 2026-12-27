@@ -25,7 +25,7 @@ ingredients:
   - ulje
   - čaša kisele pavlake
 instructions:
-  - krompir i šargarepu oprati, očistiti i iseći na kocke, a crni luk sitno iseckati. Na ulju ispržiti crni luk, da postane staklast, pa dodati isečeno povrće. Preliti čašom vode i ostaviti da se kuva na umerenoj vatri 30 minuta. Po potrebi dolivati po malo tople vode i povremeno promešati.
+  - Krompir i šargarepu oprati, očistiti i iseći na kocke, a crni luk sitno iseckati. Na ulju ispržiti crni luk, da postane staklast, pa dodati isečeno povrće. Preliti čašom vode i ostaviti da se kuva na umerenoj vatri 30 minuta. Po potrebi dolivati po malo tople vode i povremeno promešati.
   - Paradajz oljuštiti, iseći na kocke i dodati u povrće koje se dinsta. Posoliti, pobiberiti, dodati majoran ili origano, po ukusu i nastaviti sa kuvanjem. Posle desetak minuta sipati čašu kisele pavlake, promešati i kuvati još pet minuta.
 image: /wp-content/uploads/2011/06/mesano.povrce.sa.pavlakom.hero.jpg
 og_image: /wp-content/uploads/2011/06/mesano.povrce.sa.pavlakom.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir i šargarepu oprati, očistiti i iseći na kocke, a crni luk sitno iseckati. Na ulju ispržiti crni luk, da postane staklast, pa dodati isečeno povrće. Preliti čašom vode i ostaviti da se kuva na umerenoj vatri 30 minuta. Po potrebi dolivati po malo tople vode i povremeno promešati.
+<span id="step-1"></span>**Korak 1.** Krompir i šargarepu oprati, očistiti i iseći na kocke, a crni luk sitno iseckati. Na ulju ispržiti crni luk, da postane staklast, pa dodati isečeno povrće. Preliti čašom vode i ostaviti da se kuva na umerenoj vatri 30 minuta. Po potrebi dolivati po malo tople vode i povremeno promešati.
 
 <span id="step-2"></span>**Korak 2.** Paradajz oljuštiti, iseći na kocke i dodati u povrće koje se dinsta. Posoliti, pobiberiti, dodati majoran ili origano, po ukusu i nastaviti sa kuvanjem. Posle desetak minuta sipati čašu kisele pavlake, promešati i kuvati još pet minuta.
 

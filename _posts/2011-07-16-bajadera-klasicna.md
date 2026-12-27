@@ -22,7 +22,7 @@ ingredients:
   - 150 g margarina
   - 100 grama čokolade za kuvanje
 instructions:
-  - u metalnu posudu sipati šećer, dodati 8 kašika vode i staviti na štednjak da provri. Posle četiri-pet minuta skloniti posudu sa ringle, pa u sirup dodati mlevene orahe, mleveni keks i margarin i sve to izmešati. Masu podeliti na dva dela.
+  - U metalnu posudu sipati šećer, dodati 8 kašika vode i staviti na štednjak da provri. Posle četiri-pet minuta skloniti posudu sa ringle, pa u sirup dodati mlevene orahe, mleveni keks i margarin i sve to izmešati. Masu podeliti na dva dela.
   - U jedan deo staviti dve štangle čokolade i rastanjiti na alu foliji ili u podmazanom plehu, da bude debljine oko jedan santimetar. Odozgo premazati drugi, svetliji deo mase.
   - U šerpici, na štednjaku, otopiti ostatak čokolade, kojoj je dodato malo parče margarina i jedna kašika šećera.
   - Vrelom glazurom preliti bajaderu.
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u metalnu posudu sipati šećer, dodati 8 kašika vode i staviti na štednjak da provri. Posle četiri-pet minuta skloniti posudu sa ringle, pa u sirup dodati mlevene orahe, mleveni keks i margarin i sve to izmešati. Masu podeliti na dva dela.
+<span id="step-1"></span>**Korak 1.** U metalnu posudu sipati šećer, dodati 8 kašika vode i staviti na štednjak da provri. Posle četiri-pet minuta skloniti posudu sa ringle, pa u sirup dodati mlevene orahe, mleveni keks i margarin i sve to izmešati. Masu podeliti na dva dela.
 
 <span id="step-2"></span>**Korak 2.** U jedan deo staviti dve štangle čokolade i rastanjiti na alu foliji ili u podmazanom plehu, da bude debljine oko jedan santimetar. Odozgo premazati drugi, svetliji deo mase.
 

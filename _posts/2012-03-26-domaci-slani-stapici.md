@@ -29,9 +29,9 @@ ingredients:
   - crvena mlevena paprika
   - 1 jaje
 instructions:
-  - u malo mlake vode kojoj je dodat šećer staviti izmrvljen kvasac, da nadođe. U sud za mešenje sipati ulje, nadošli kvasac i brašno, pa sa ostatkom vode zamesiti testo srednje tvrdoće (da ne bude ni tvrdo ni mekano). U testo dodati i dve trećine količine susama.
+  - U malo mlake vode kojoj je dodat šećer staviti izmrvljen kvasac, da nadođe. U sud za mešenje sipati ulje, nadošli kvasac i brašno, pa sa ostatkom vode zamesiti testo srednje tvrdoće (da ne bude ni tvrdo ni mekano). U testo dodati i dve trećine količine susama.
   - Od umešenog testa razvući oklagijom koru debljine prsta. Posuti je alevom paprikom, premazati umućenim jajetom i posuti preostalim susamom. Seći duže štapiće (širine prsta), svaki uvrtati kao spiralu i malo razvući u dužinu.
-  - tapiće ređati u podmazan pleh i peći na 200 stepeni, dok ne porumene.
+  - Štapiće ređati u podmazan pleh i peći na 200 stepeni, dok ne porumene.
 image: /wp-content/uploads/2012/03/domaci.slani.stapici.hero.jpg
 og_image: /wp-content/uploads/2012/03/domaci.slani.stapici.og.jpg
 card_image: /wp-content/uploads/2012/03/domaci.slani.stapici.kartica.jpg
@@ -45,10 +45,10 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u malo mlake vode kojoj je dodat šećer staviti izmrvljen kvasac, da nadođe. U sud za mešenje sipati ulje, nadošli kvasac i brašno, pa sa ostatkom vode zamesiti testo srednje tvrdoće (da ne bude ni tvrdo ni mekano). U testo dodati i dve trećine količine susama.
+<span id="step-1"></span>**Korak 1.** U malo mlake vode kojoj je dodat šećer staviti izmrvljen kvasac, da nadođe. U sud za mešenje sipati ulje, nadošli kvasac i brašno, pa sa ostatkom vode zamesiti testo srednje tvrdoće (da ne bude ni tvrdo ni mekano). U testo dodati i dve trećine količine susama.
 
 <span id="step-2"></span>**Korak 2.** Od umešenog testa razvući oklagijom koru debljine prsta. Posuti je alevom paprikom, premazati umućenim jajetom i posuti preostalim susamom. Seći duže štapiće (širine prsta), svaki uvrtati kao spiralu i malo razvući u dužinu.
 
-<span id="step-3"></span>**Korak 3.** tapiće ređati u podmazan pleh i peći na 200 stepeni, dok ne porumene.
+<span id="step-3"></span>**Korak 3.** Štapiće ređati u podmazan pleh i peći na 200 stepeni, dok ne porumene.
 
 Ovi slani štapići se brzo i lako pripremaju, a veoma prijaju uz pivo. Poslužite ih tople ili ohlađene, kao slani zalogaj uz piće ili uz laganu večeru.

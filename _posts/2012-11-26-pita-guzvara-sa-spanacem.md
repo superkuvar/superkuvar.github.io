@@ -29,7 +29,7 @@ ingredients:
   - malo slatkog mleka
   - ulje
 instructions:
-  - spanać očistiti, oprati, iseći na rezance, malo posoliti i ostaviti da odstoji desetak minuta. Nakon toga spanać blago izgnječiti rukama i ocediti od soka koji je pustio.
+  - Spanać očistiti, oprati, iseći na rezance, malo posoliti i ostaviti da odstoji desetak minuta. Nakon toga spanać blago izgnječiti rukama i ocediti od soka koji je pustio.
   - Umutiti jaja viljuškom, dodati izdrobljen sir, kiselu pavlaku, so, pola kašičice suvog biljnog začina, šoljicu ulja, šoljicu mineralne vode, malo mleka, griz i oceđen spanać, pa sve izmešati.
   - Pleh podmazati uljem, obložiti sa dva sloja kora, zatim ostale kore umakati u fil i zgužvane, kao jufke, ređati jednu uz drugu, dok se sve ne potroši. Odozgo pokriti sa dve kore i poprskati mešavinom ulja i vode.
   - Pitu peći oko 35 minuta u prethodno zagrejanoj pećnici, prvih deset minuta na 220 stepeni, a zatim smanjiti temperaturu na 200 stepeni.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati, iseći na rezance, malo posoliti i ostaviti da odstoji desetak minuta. Nakon toga spanać blago izgnječiti rukama i ocediti od soka koji je pustio.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati, iseći na rezance, malo posoliti i ostaviti da odstoji desetak minuta. Nakon toga spanać blago izgnječiti rukama i ocediti od soka koji je pustio.
 
 <span id="step-2"></span>**Korak 2.** Umutiti jaja viljuškom, dodati izdrobljen sir, kiselu pavlaku, so, pola kašičice suvog biljnog začina, šoljicu ulja, šoljicu mineralne vode, malo mleka, griz i oceđen spanać, pa sve izmešati.
 

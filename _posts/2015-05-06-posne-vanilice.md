@@ -26,7 +26,7 @@ ingredients:
   - šećer u prahu
   - kesica vanilin šećera
 instructions:
-  - penasto umutiti margarin sa šećerom, dodati sok od limuna i brašno pomešano sa praškom za pecivo. Umesiti glatko testo.
+  - Penasto umutiti margarin sa šećerom, dodati sok od limuna i brašno pomešano sa praškom za pecivo. Umesiti glatko testo.
   - Na radnoj površini posutoj brašnom rastanjiti testo oklagijom na debljinu od pola santimetra. Kalupom vaditi vanilice i ređati ih u podmazan pleh. Vanilice staviti u pećnicu zagrejanu na 180 stepeni i peći desetak minuta. Treba da ostanu svetle boje.
   - Vanilice, kada se malo ohlade, premazati tanko džemom i spajati po dve. Svaku vanilicu uvaljati u šećer u prahu pomešan sa vanilin šećerom.
 image: /wp-content/uploads/2015/05/posne.vanilice.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti margarin sa šećerom, dodati sok od limuna i brašno pomešano sa praškom za pecivo. Umesiti glatko testo.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti margarin sa šećerom, dodati sok od limuna i brašno pomešano sa praškom za pecivo. Umesiti glatko testo.
 
 <span id="step-2"></span>**Korak 2.** Na radnoj površini posutoj brašnom rastanjiti testo oklagijom na debljinu od pola santimetra. Kalupom vaditi vanilice i ređati ih u podmazan pleh. Vanilice staviti u pećnicu zagrejanu na 180 stepeni i peći desetak minuta. Treba da ostanu svetle boje.
 

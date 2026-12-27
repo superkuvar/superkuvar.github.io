@@ -26,7 +26,7 @@ ingredients:
   - seckani peršunov list
   - 2 dl sosa od paradajza ili kečapa
 instructions:
-  - crni luk očistiti, oprati, sitno iseckati i propržiti na malo ulja, da omekša.
+  - Crni luk očistiti, oprati, sitno iseckati i propržiti na malo ulja, da omekša.
   - Očišćenu i opranu šargarepu iseći na kolutove, pa dodati u luk. Dinastati, uz dolivanje tople vode, dok šargarepa ne omekša.
   - Jelo posoliti, dodati suvi biljni začin, seckani peršunov list i malo bosiljka. Na kraju u šargarepu dodati sos od paradajza ili kečap, promešati i dinstati još nekoliko minuta.
 image: /wp-content/uploads/2012/06/dinstana.sargarepa.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, oprati, sitno iseckati i propržiti na malo ulja, da omekša.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, oprati, sitno iseckati i propržiti na malo ulja, da omekša.
 
 <span id="step-2"></span>**Korak 2.** Očišćenu i opranu šargarepu iseći na kolutove, pa dodati u luk. Dinastati, uz dolivanje tople vode, dok šargarepa ne omekša.
 

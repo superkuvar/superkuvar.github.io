@@ -34,7 +34,7 @@ ingredients:
   - "žumance"
   - "čaša kisele pavlake"
 instructions:
-  - "meso naliti sa 2 litra vode i staviti da se kuva."
+  - "Meso naliti sa 2 litra vode i staviti da se kuva."
   - "Dodati isitnjeno povrće, nekoliko zrna bibera, lovorov list, i na kraju grašak."
   - "Kada povrće omekša, dodati so i biljni začin."
   - "U gotovu zapršku dodati malo tečnosti iz čorbe, lagano prokuvati i pomešati sa ostatkom čorbe."
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** meso naliti sa 2 litra vode i staviti da se kuva.
+<span id="step-1"></span>**Korak 1.** Meso naliti sa 2 litra vode i staviti da se kuva.
 
 <span id="step-2"></span>**Korak 2.** Dodati isitnjeno povrće, nekoliko zrna bibera, lovorov list, i na kraju grašak.
 

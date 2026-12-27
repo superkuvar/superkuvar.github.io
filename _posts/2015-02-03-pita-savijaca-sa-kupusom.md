@@ -26,7 +26,7 @@ ingredients:
   - biber
   - kašičica crvene sitne paprike
 instructions:
-  - kupus očistiti, oprati i sitno iseći (kao za salatu) ili narendati na krupno rende.
+  - Kupus očistiti, oprati i sitno iseći (kao za salatu) ili narendati na krupno rende.
   - Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati kupus, šećer i lovorov list pa pržiti na umerenoj vatri, dok ne omekša i ne dobije zlatno smeđu boju. Povremeno, ukoliko je potrebno, doliti po malo vode. Pri kraju dinstanja dodati so, biber i crvenu mlevenu papriku, izmešati i pržiti još nekoliko minuta.
   - Kore podeliti na četiri dela (za svaku savijaču po četiri kore). Ređati po dve kore jednu preko druge, poprskati ih uljem, premazati filom, pa preko sledeće dve kore, pripremljene na isti način. Ovo uviti u rolnu i staviti u podmazan pleh. Tako uraditi i sa ostatkom kora i fila.
   - Pripremljenu pitu odozgo premazati uljem, staviti u pećnicu zagrejanu na 200 stepeni i peći dok pita dobro ne porumeni.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti, oprati i sitno iseći (kao za salatu) ili narendati na krupno rende.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti, oprati i sitno iseći (kao za salatu) ili narendati na krupno rende.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati kupus, šećer i lovorov list pa pržiti na umerenoj vatri, dok ne omekša i ne dobije zlatno smeđu boju. Povremeno, ukoliko je potrebno, doliti po malo vode. Pri kraju dinstanja dodati so, biber i crvenu mlevenu papriku, izmešati i pržiti još nekoliko minuta.
 

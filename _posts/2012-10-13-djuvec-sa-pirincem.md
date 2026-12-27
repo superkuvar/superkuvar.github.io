@@ -28,7 +28,7 @@ ingredients:
   - 100 grama belog sira
   - ulje
 instructions:
-  - pirinač oprati, obariti u slanoj vodi i ocediti. Crni luk očistiti i sitno iseći. šargarepu oprati, oljuštiti i iseći na kockice. Paprike oprati i sitno iseći.
+  - Pirinač oprati, obariti u slanoj vodi i ocediti. Crni luk očistiti i sitno iseći. šargarepu oprati, oljuštiti i iseći na kockice. Paprike oprati i sitno iseći.
   - Na malo ulja propržiti crni luk, dodati isitnjeno povrće i još malo pržiti. Posoliti, pobiberiti, dodati pola kašičice karija i pirinač, pa sve izmešati.
   - U podmazan sud za pečenje sipati pripremljenu masu. Umutiti jaja i pomešati sa izmrvljenim sirom, pa preliti pirinač. Odozgo sipati malo ulja. Đuveč peći oko 30 minuta u pećnici zagrejanoj na 180 stepeni.
 image: /wp-content/uploads/2012/10/djuvec.sa.pirincem.hero.jpg
@@ -46,10 +46,10 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** pirinač oprati, obariti u slanoj vodi i ocediti. Crni luk očistiti i sitno iseći. šargarepu oprati, oljuštiti i iseći na kockice. Paprike oprati i sitno iseći.
+<span id="step-1"></span>**Korak 1.** Pirinač oprati, obariti u slanoj vodi i ocediti. Crni luk očistiti i sitno iseći. šargarepu oprati, oljuštiti i iseći na kockice. Paprike oprati i sitno iseći.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti crni luk, dodati isitnjeno povrće i još malo pržiti. Posoliti, pobiberiti, dodati pola kašičice karija i pirinač, pa sve izmešati.
 
 <span id="step-3"></span>**Korak 3.** U podmazan sud za pečenje sipati pripremljenu masu. Umutiti jaja i pomešati sa izmrvljenim sirom, pa preliti pirinač. Odozgo sipati malo ulja. Đuveč peći oko 30 minuta u pećnici zagrejanoj na 180 stepeni.
 
-Đuveč sa pirinčem poslužiti uz dinstano meso, pržena jaja &#8221;na oko&#8221; ili kao samostalno jelo. Kari i pečeni sloj jaja sa sirom daju mu pun ukus, pa odlično stoji i kao glavno jelo uz salatu.
+Đuveč sa pirinčem poslužiti uz dinstano meso, pržena jaja „na oko“ ili kao samostalno jelo. Kari i pečeni sloj jaja sa sirom daju mu pun ukus, pa odlično stoji i kao glavno jelo uz salatu.

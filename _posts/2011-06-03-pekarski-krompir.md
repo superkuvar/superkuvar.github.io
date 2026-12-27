@@ -13,7 +13,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT45M
 total_time: PT1H5M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 250 kalorija po porciji
 ingredients:
   - krompir (1,5 kg)
@@ -21,7 +21,7 @@ ingredients:
   - ulje
   - crvena mlevena paprika (po želji)
 instructions:
-  - krompir oprati, oljuštiti, iseći na komade, posoliti, dodati malo crvene sitne paprike, staviti u pleh i preliti uljem.
+  - Krompir oprati, oljuštiti, iseći na komade, posoliti, dodati malo crvene sitne paprike, staviti u pleh i preliti uljem.
   - Sipati malo vode i peći, da krompir omekša i porumeni sa gornje strane. Prilikom pečenja krompir ne treba mešati.
 image: /wp-content/uploads/2011/06/pekarski.krompir.hero.jpg
 og_image: /wp-content/uploads/2011/06/pekarski.krompir.og.jpg
@@ -34,7 +34,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti, iseći na komade, posoliti, dodati malo crvene sitne paprike, staviti u pleh i preliti uljem.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti, iseći na komade, posoliti, dodati malo crvene sitne paprike, staviti u pleh i preliti uljem.
 
 <span id="step-2"></span>**Korak 2.** Sipati malo vode i peći, da krompir omekša i porumeni sa gornje strane. Prilikom pečenja krompir ne treba mešati.
 

@@ -23,7 +23,7 @@ ingredients:
   - 2 jaja
   - čaša kisele pavlake ili milerama
 instructions:
-  - crni luk očistiti, sitno iseckati i pržiti na ulju, da postane staklast.
+  - Crni luk očistiti, sitno iseckati i pržiti na ulju, da postane staklast.
   - Pirinač oprati, skuvati a zatim ocediti. Ne treba da se prekuva.
   - Spanać očititi, oprati, staviti u ključalu vodu i kuvati 3-4 minuta. Obaren spanać ocediti, pa kada se malo ohladi isitniti.
   - Šargarepu oprati, očistiti i obariti, a zatim iseći na kolutove.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i pržiti na ulju, da postane staklast.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i pržiti na ulju, da postane staklast.
 
 <span id="step-2"></span>**Korak 2.** Pirinač oprati, skuvati a zatim ocediti. Ne treba da se prekuva.
 

@@ -28,11 +28,11 @@ ingredients:
   - 100 grama čokolade za kuvanje (za glazuru)
   - 50 grama margarina (za glazuru)
 instructions:
-  - umutiti penasto margarin, postepeno dodajući jaja, šećer, vanilu, koru i sok od limuna. Brašno prosejati zajedno sa praškom za pecivo, pa postepeno dodavati umućenoj masi, uz povremeno dolivanje mleka. Testo podeliti na dva dela, pa u jedan deo umešati kakao.
+  - Umutiti penasto margarin, postepeno dodajući jaja, šećer, vanilu, koru i sok od limuna. Brašno prosejati zajedno sa praškom za pecivo, pa postepeno dodavati umućenoj masi, uz povremeno dolivanje mleka. Testo podeliti na dva dela, pa u jedan deo umešati kakao.
   - Modlu za kuglof namazati uljem, posuti brašnom i u nju sipati pripremljeno testo u naizmeničnim slojevima (belo i braon).
   - Kuglof peći oko 40 minuta u pećnici zagrejanoj na 200 stepeni.
   - Pečen kuglof izvaditi iz modle i ostaviti da se ohladi.
-  - U međuvremenu, pripremiti glazuru ovako: u šerpici, na pari ili slaboj vatri, otopiti čokoladu, dodati 50 grama margarina i dobro ujednačiti. Gotovom glazurom preliti kuglof.
+  - "U međuvremenu, pripremiti glazuru ovako: u šerpici, na pari ili slaboj vatri, otopiti čokoladu, dodati 50 grama margarina i dobro ujednačiti. Gotovom glazurom preliti kuglof."
 image: /wp-content/uploads/2011/08/mramorni.kuglof.hero.jpg
 og_image: /wp-content/uploads/2011/08/mramorni.kuglof.og.jpg
 card_image: /wp-content/uploads/2011/08/mramorni.kuglof.kartica.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti penasto margarin, postepeno dodajući jaja, šećer, vanilu, koru i sok od limuna. Brašno prosejati zajedno sa praškom za pecivo, pa postepeno dodavati umućenoj masi, uz povremeno dolivanje mleka. Testo podeliti na dva dela, pa u jedan deo umešati kakao.
+<span id="step-1"></span>**Korak 1.** Umutiti penasto margarin, postepeno dodajući jaja, šećer, vanilu, koru i sok od limuna. Brašno prosejati zajedno sa praškom za pecivo, pa postepeno dodavati umućenoj masi, uz povremeno dolivanje mleka. Testo podeliti na dva dela, pa u jedan deo umešati kakao.
 
 <span id="step-2"></span>**Korak 2.** Modlu za kuglof namazati uljem, posuti brašnom i u nju sipati pripremljeno testo u naizmeničnim slojevima (belo i braon).
 

@@ -1,6 +1,6 @@
 ---
 id: 10799
-title: ČORBA OD PROKELjA SA MILERAMOM
+title: ČORBA OD PROKELJA SA MILERAMOM
 date: 2015-12-19T11:19:20+00:00
 author: mila
 layout: post
@@ -27,7 +27,7 @@ ingredients:
   - mileram (3 kašike)
   - sirće (2-3 kašike)
 instructions:
-  - prokelj očistiti, dobro oprati i staviti u ključalu posoljenu vodu kojoj je dodato pola kašičice kima. Kuvati oko desetak minuta, dok prokelj omekša, a zatim ocediti. Polovinu prokelja izgnječiti viljuškom a drugu polovinu ostaviti celu.
+  - Prokelj očistiti, dobro oprati i staviti u ključalu posoljenu vodu kojoj je dodato pola kašičice kima. Kuvati oko desetak minuta, dok prokelj omekša, a zatim ocediti. Polovinu prokelja izgnječiti viljuškom a drugu polovinu ostaviti celu.
   - Od ulja i brašna napraviti svetlu zapršku, dodati izgnječen prokelj i naliti toplom vodom ili supom od kocke. Dodati cele glavičice prokelja, posoliti, izmešati i kuvati desetak minuta na umerenoj vatri. Pri kraju kuvanja u čorbu dodati sitno isečen beli luk i sirće.
   - Umutiti jaje viljuškom, dodati mileram, izmešati i lagano sipati u čorbu. Ostaviti da čorba ključa na tihoj vatri još minuta-dva, a zatim je skloniti sa štednjaka.
 image: /wp-content/uploads/2015/12/corba.od.prokelja.sa.mileramom.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** prokelj očistiti, dobro oprati i staviti u ključalu posoljenu vodu kojoj je dodato pola kašičice kima. Kuvati oko desetak minuta, dok prokelj omekša, a zatim ocediti. Polovinu prokelja izgnječiti viljuškom a drugu polovinu ostaviti celu.
+<span id="step-1"></span>**Korak 1.** Prokelj očistiti, dobro oprati i staviti u ključalu posoljenu vodu kojoj je dodato pola kašičice kima. Kuvati oko desetak minuta, dok prokelj omekša, a zatim ocediti. Polovinu prokelja izgnječiti viljuškom a drugu polovinu ostaviti celu.
 
 <span id="step-2"></span>**Korak 2.** Od ulja i brašna napraviti svetlu zapršku, dodati izgnječen prokelj i naliti toplom vodom ili supom od kocke. Dodati cele glavičice prokelja, posoliti, izmešati i kuvati desetak minuta na umerenoj vatri. Pri kraju kuvanja u čorbu dodati sitno isečen beli luk i sirće.
 

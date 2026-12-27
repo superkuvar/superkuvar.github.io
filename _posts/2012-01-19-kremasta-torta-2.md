@@ -37,7 +37,7 @@ ingredients:
   - "Četvrti fil: 3 kesice šlag krema sa ukusom slatke pavlake"
 instructions:
   - U sud za mešenje staviti 7 žumanaca, 3 cela jajeta i 6 kašika šećera, pa mutiti mikserom. Kada su jaja umućena, dodati 6 kašika oraha, 5 kašika brašna i prašak za pecivo. Masu lagano izmešati i sipati u četvrtasti pleh prekriven papirom za pečenje. Peći na 180-200 stepeni oko 15 minuta.
-  - Pečenu koru za tortu staviti na poslužavnik i navlažiti šerbetom.  erbet — sipati u sud 5 kašika šećera i 4 kašike vode, staviti na štednjak, pa kuvati 5 minuta.
+  - Pečenu koru za tortu staviti na poslužavnik i navlažiti šerbetom. Šerbet — sipati u sud 5 kašika šećera i 4 kašike vode, staviti na štednjak, pa kuvati 5 minuta.
   - "Prvi fil: 300 grama mlevenog keksa preliti manjom čašom gaziranog soka od pomorandže. Sok sipati postepeno, vodeći računa da fil ne bude mnogo redak. Penasto umutiti 125 grama maslaca sa 125 grama šećera u prahu. U umućeni maslac dodati keks i istopljenu čokoladu. Masu dobro izmešati."
   - "Drugi fil: 250 grama mlevenih oraha preliti šoljicom vrelog mleka. Penasto umutiti 125 grama maslaca sa 125 grama šećera u prahu, pa tome dodati poparene orahe. Masu izmešati da se sastojci lepo sjedine."
   - "Treći fil: skuvati 4 decilitra mleka sa 3 kašike šećera. Kad mleko provri, skloniti ga sa vatre i umešati prašak za puding prethodno razmućen u malo hladnog mleka. Vratiti na ringlu i kuvati minut-dva, uz stalno mešanje. U međuvremenu, penasto umutiti 250 grama maslaca sa 200 grama šećera u prahu, pa dodati ohlađen puding. Najbolje je masu izmešati mikserom da bi se dobio penast krem."
@@ -60,11 +60,11 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sud za mešenje staviti 7 žumanaca, 3 cela jajeta i 6 kašika šećera, pa mutiti mikserom. Kada su jaja umućena, dodati 6 kašika oraha, 5 kašika brašna i prašak za pecivo. Masu lagano izmešati i sipati u četvrtasti pleh prekriven papirom za pečenje. Peći na 180-200 stepeni oko 15 minuta.
+<span id="step-1"></span>**Korak 1.** U sud za mešenje staviti 7 žumanaca, 3 cela jajeta i 6 kašika šećera, pa mutiti mikserom. Kada su jaja umućena, dodati 6 kašika oraha, 5 kašika brašna i prašak za pecivo. Masu lagano izmešati i sipati u četvrtasti pleh prekriven papirom za pečenje. Peći na 180-200 stepeni oko 15 minuta.
 
 ![Korak 1 — krem torta](/wp-content/uploads/2012/01/kremasta.torta.korak1.jpg)
 
-<span id="step-2"></span>**Korak 2.** Pečenu koru za tortu staviti na poslužavnik i navlažiti šerbetom.  erbet — sipati u sud 5 kašika šećera i 4 kašike vode, staviti na štednjak, pa kuvati 5 minuta.
+<span id="step-2"></span>**Korak 2.** Pečenu koru za tortu staviti na poslužavnik i navlažiti šerbetom. Šerbet — sipati u sud 5 kašika šećera i 4 kašike vode, staviti na štednjak, pa kuvati 5 minuta.
 
 ![Korak 2 — krem torta](/wp-content/uploads/2012/01/kremasta.torta.korak2.jpg)
 

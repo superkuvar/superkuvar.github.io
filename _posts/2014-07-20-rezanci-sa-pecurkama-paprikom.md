@@ -25,7 +25,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseći i propržiti na ulju, da malo omekša. Očišćenu i opranu šargarepu krupno narendati, dodati u luk i pržiti nekoliko minuta. Paprike iseći na rezance, dodati u luk i šargarepu i nastaviti sa prženjem još desetak minuta na umerenoj vatri. Posoliti i pobiberiti po ukusu.
+  - Crni luk očistiti, sitno iseći i propržiti na ulju, da malo omekša. Očišćenu i opranu šargarepu krupno narendati, dodati u luk i pržiti nekoliko minuta. Paprike iseći na rezance, dodati u luk i šargarepu i nastaviti sa prženjem još desetak minuta na umerenoj vatri. Posoliti i pobiberiti po ukusu.
   - Pečurke oprati, iseći na listiće i dinstati na ulju dok ne omekšaju i ne uvri sok koji su pustile. Pri kraju dinstanja posoliti.
   - Ispržene paprike i izdinstane pečurke sjediniti.
   - Rezance skuvati prema uputstvu na ambalaži, a zatim ocediti. Tople rezance izmešati sa paprikama i pečurkama i poslužiti.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseći i propržiti na ulju, da malo omekša. Očišćenu i opranu šargarepu krupno narendati, dodati u luk i pržiti nekoliko minuta. Paprike iseći na rezance, dodati u luk i šargarepu i nastaviti sa prženjem još desetak minuta na umerenoj vatri. Posoliti i pobiberiti po ukusu.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseći i propržiti na ulju, da malo omekša. Očišćenu i opranu šargarepu krupno narendati, dodati u luk i pržiti nekoliko minuta. Paprike iseći na rezance, dodati u luk i šargarepu i nastaviti sa prženjem još desetak minuta na umerenoj vatri. Posoliti i pobiberiti po ukusu.
 
 <span id="step-2"></span>**Korak 2.** Pečurke oprati, iseći na listiće i dinstati na ulju dok ne omekšaju i ne uvri sok koji su pustile. Pri kraju dinstanja posoliti.
 

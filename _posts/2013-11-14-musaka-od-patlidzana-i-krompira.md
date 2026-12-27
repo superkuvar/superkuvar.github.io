@@ -1,6 +1,6 @@
 ---
 id: 6268
-title: MUSAKA OD PATLIDžANA I KROMPIRA
+title: MUSAKA OD PATLIDŽANA I KROMPIRA
 date: 2013-11-14T07:01:48+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - plavi patlidžan oprati, oljuštiti, iseći na tanje kolutove, posoliti i ostaviti da odstoji 30 minuta. Zatim, pritiskom između dlanova, ocediti patlidžan od vode koju je pustio.
+  - Plavi patlidžan oprati, oljuštiti, iseći na tanje kolutove, posoliti i ostaviti da odstoji 30 minuta. Zatim, pritiskom između dlanova, ocediti patlidžan od vode koju je pustio.
   - Crni luk očistiti, sitno iseckati i propržiti na ulju, posoliti, pobiberiti i dodati sitno seckani peršunov list.
   - Krompir oprati i neoljušten skuvati u posoljenoj vodi (paziti da se ne raskuva). Krompir zatim ocediti od vode, oljuštiti i kada se prohladi iseći na kolutove.
   - Na dno podmazanog pleha poređati patlidžan. Preko njega rasporediti propržen luk, zatim malo narendanog kačkavalja, pa kolutove krompira, i tako naizmenično. Odozgo treba da bude krompir.
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, iseći na tanje kolutove, posoliti i ostaviti da odstoji 30 minuta. Zatim, pritiskom između dlanova, ocediti patlidžan od vode koju je pustio.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, iseći na tanje kolutove, posoliti i ostaviti da odstoji 30 minuta. Zatim, pritiskom između dlanova, ocediti patlidžan od vode koju je pustio.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseckati i propržiti na ulju, posoliti, pobiberiti i dodati sitno seckani peršunov list.
 

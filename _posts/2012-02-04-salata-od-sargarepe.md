@@ -25,7 +25,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - šargarepu očistiti, oprati i sitno nastrugati na trenici, po ukusu posoliti, pobiberiti i dodati šećer. Salatu zakiseliti sirćetom ili sokom od limuna (ko više voli), dodati ulje i izmešati.
+  - Šargarepu očistiti, oprati i sitno nastrugati na trenici, po ukusu posoliti, pobiberiti i dodati šećer. Salatu zakiseliti sirćetom ili sokom od limuna (ko više voli), dodati ulje i izmešati.
   - Salatu ostaviti u poklopljenoj posudi, na hladnom mestu, da odstoji najmanje jedan sat, da šargarepa upije začine.
 image: /wp-content/uploads/2012/02/salata.od.sargarepe.hero.jpg
 og_image: /wp-content/uploads/2012/02/salata.od.sargarepe.og.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu očistiti, oprati i sitno nastrugati na trenici, po ukusu posoliti, pobiberiti i dodati šećer. Salatu zakiseliti sirćetom ili sokom od limuna (ko više voli), dodati ulje i izmešati.
+<span id="step-1"></span>**Korak 1.** Šargarepu očistiti, oprati i sitno nastrugati na trenici, po ukusu posoliti, pobiberiti i dodati šećer. Salatu zakiseliti sirćetom ili sokom od limuna (ko više voli), dodati ulje i izmešati.
 
 <span id="step-2"></span>**Korak 2.** Salatu ostaviti u poklopljenoj posudi, na hladnom mestu, da odstoji najmanje jedan sat, da šargarepa upije začine.
 

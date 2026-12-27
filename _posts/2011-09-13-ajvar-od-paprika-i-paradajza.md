@@ -24,7 +24,7 @@ ingredients:
   - soli po ukusu
   - kesica konzervansa
 instructions:
-  - paradajz i paprike oprati, ispeći i staviti preko noći u đevđir da se ocede. Sutradan ih očistiti i sitno iseckati.
+  - Paradajz i paprike oprati, ispeći i staviti preko noći u đevđir da se ocede. Sutradan ih očistiti i sitno iseckati.
   - U većoj šerpi zagrejati ulje, dodati iseckane paprike i paradajz i pržiti dok ne uvri sok koji povrće pusti. Ajvar začiniti solju i seckanim belim lukom i umešati konzervans. Vruć ajvar sipati u zagrejane tegle. Tegle staviti u umereno zagrejanu pećnicu, da bi se na površini ajvara uhvatila korica.
   - Ohlađene tegle sa ajvarom povezati ili zatvoriti poklopcima i smestiti u ostavu.
 image: /wp-content/uploads/2011/09/ajvar.od.paprika.i.paradajza.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paradajz i paprike oprati, ispeći i staviti preko noći u đevđir da se ocede. Sutradan ih očistiti i sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Paradajz i paprike oprati, ispeći i staviti preko noći u đevđir da se ocede. Sutradan ih očistiti i sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** U većoj šerpi zagrejati ulje, dodati iseckane paprike i paradajz i pržiti dok ne uvri sok koji povrće pusti. Ajvar začiniti solju i seckanim belim lukom i umešati konzervans. Vruć ajvar sipati u zagrejane tegle. Tegle staviti u umereno zagrejanu pećnicu, da bi se na površini ajvara uhvatila korica.
 

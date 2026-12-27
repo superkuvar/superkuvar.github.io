@@ -34,9 +34,9 @@ ingredients:
   - 1 žumance
   - 50 grama kačkavalja
 instructions:
-  - krompir i šargarepu oprati, očistiti i iseći, krompir na kockice a šargarepu na kolutove, i obariti u posoljenoj vodi, zajedno sa graškom. Povrće zatim ocediti od vode.
+  - Krompir i šargarepu oprati, očistiti i iseći, krompir na kockice a šargarepu na kolutove, i obariti u posoljenoj vodi, zajedno sa graškom. Povrće zatim ocediti od vode.
   - Opran, očišćen i sitno isečen mladi luk propržiti na malo ulja, a zatim posoliti, dodati suvi biljni začin i malo mlevenog bibera. Povrće dodati u luk, izmešati i sipati u podmazanu posudu za pečenje.
-  - Bešamel sos pripremiti na sledeći način: na margarinu propržiti brašno, ali paziti da ostane svetle boje. Dolivati postepeno mleko, uz stalno mešanje žicom za mućenje. Sos kuvati nekoliko minuta na tihoj vatri, posoliti, pobiberiti, dodati malo narendanog muskatnog oraščića i skloniti sa ringle. Kada se malo prohladi, umešati žumance.
+  - "Bešamel sos pripremiti na sledeći način: na margarinu propržiti brašno, ali paziti da ostane svetle boje. Dolivati postepeno mleko, uz stalno mešanje žicom za mućenje. Sos kuvati nekoliko minuta na tihoj vatri, posoliti, pobiberiti, dodati malo narendanog muskatnog oraščića i skloniti sa ringle. Kada se malo prohladi, umešati žumance."
   - Povrće preliti bešamelom, posuti narendanim kačkavaljem i staviti u zagrejanu pećnicu. Peći na 200 stepeni oko 40 minuta.
 image: /wp-content/uploads/2013/07/grasak.sa.krompirom.u.besamelu.hero.jpg
 og_image: /wp-content/uploads/2013/07/grasak.sa.krompirom.u.besamelu.og.jpg
@@ -54,7 +54,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir i šargarepu oprati, očistiti i iseći, krompir na kockice a šargarepu na kolutove, i obariti u posoljenoj vodi, zajedno sa graškom. Povrće zatim ocediti od vode.
+<span id="step-1"></span>**Korak 1.** Krompir i šargarepu oprati, očistiti i iseći, krompir na kockice a šargarepu na kolutove, i obariti u posoljenoj vodi, zajedno sa graškom. Povrće zatim ocediti od vode.
 
 <span id="step-2"></span>**Korak 2.** Opran, očišćen i sitno isečen mladi luk propržiti na malo ulja, a zatim posoliti, dodati suvi biljni začin i malo mlevenog bibera. Povrće dodati u luk, izmešati i sipati u podmazanu posudu za pečenje.
 

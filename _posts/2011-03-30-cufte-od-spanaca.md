@@ -24,7 +24,7 @@ ingredients:
   - brašno
   - ulje
 instructions:
-  - spanać očistiti, dobro oprati, ocediti, staviti u činiju, posoliti, izmešati i ostaviti da stoji oko pola sata. Posle toga, spanać kuvati oko 10 minuta u sopstvenoj vodi koju je pustio.
+  - Spanać očistiti, dobro oprati, ocediti, staviti u činiju, posoliti, izmešati i ostaviti da stoji oko pola sata. Posle toga, spanać kuvati oko 10 minuta u sopstvenoj vodi koju je pustio.
   - Obaren spanać dobro ocediti i samleti na mašini za meso ili sitno iseckati.
   - U isitnjen spanać dodati obareni pirinač, jaje, malo bibera i iseckanog belog luka (ko voli). Masu dobro izmešati i praviti ćufte.
   - Svaku ćuftu uvaljati u brašno i pržiti na vrelom ulju.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, dobro oprati, ocediti, staviti u činiju, posoliti, izmešati i ostaviti da stoji oko pola sata. Posle toga, spanać kuvati oko 10 minuta u sopstvenoj vodi koju je pustio.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, dobro oprati, ocediti, staviti u činiju, posoliti, izmešati i ostaviti da stoji oko pola sata. Posle toga, spanać kuvati oko 10 minuta u sopstvenoj vodi koju je pustio.
 
 ![Korak 1 — ćufte od spanaća](/wp-content/uploads/2011/03/cufte.od.spanaca.korak1.jpg)
 

@@ -23,7 +23,7 @@ ingredients:
   - suvi biljni začin
   - mirođija
 instructions:
-  - očišćen i opran grašak (može i zamrznuti) staviti u lonac sa posoljenom ključalom vodom i kuvati, dok ne omekša, a zatim ocediti.
+  - Očišćen i opran grašak (može i zamrznuti) staviti u lonac sa posoljenom ključalom vodom i kuvati, dok ne omekša, a zatim ocediti.
   - U vatrostalnu posudu sipati rastopljeni margarin i grašak, dodati suvi biljni začin i sitno seckanu mirođiju i izmešati.
   - Umutiti pavlaku i jaja, preliti grašak i staviti u pećnicu zagrejanu na 200 stepeni. Peći oko 20 minuta.
 image: /wp-content/uploads/2011/03/zapeceni.grasak.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćen i opran grašak (može i zamrznuti) staviti u lonac sa posoljenom ključalom vodom i kuvati, dok ne omekša, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Očišćen i opran grašak (može i zamrznuti) staviti u lonac sa posoljenom ključalom vodom i kuvati, dok ne omekša, a zatim ocediti.
 
 ![Korak 1 — zapečeni grašak](/wp-content/uploads/2011/03/zapeceni.grasak.korak1.jpg)
 

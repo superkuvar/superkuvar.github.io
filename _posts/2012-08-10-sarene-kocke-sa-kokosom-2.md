@@ -32,7 +32,7 @@ ingredients:
   - 7 kašika šećera
   - 1 kesica vanilin šećera
 instructions:
-  - u malo hladnog mleka razmutiti brašno i gustin. Ostatak mleka u koje je dodat šećer, staviti na štednjak. Kada mleko proključa skloniti ga sa vatre, umešati razmućeno brašno i vratiti na štednjak. Kuvati na tihoj vatri dva-tri minuta uz neprestano mešanje, da krem ne zagori. Skloniti sa štednjaka, pa dodati vanilu i kokosovo brašno. Izmešati.
+  - U malo hladnog mleka razmutiti brašno i gustin. Ostatak mleka u koje je dodat šećer, staviti na štednjak. Kada mleko proključa skloniti ga sa vatre, umešati razmućeno brašno i vratiti na štednjak. Kuvati na tihoj vatri dva-tri minuta uz neprestano mešanje, da krem ne zagori. Skloniti sa štednjaka, pa dodati vanilu i kokosovo brašno. Izmešati.
   - U posudi za mešenje umutiti tri jajeta sa šest kašika šećera. U umućena jaja dodati pola decilitra ulja, pola decilitra mleka, pola kesice praška za pecivo, kakao i devet kašika brašna, pa lagano izmešati da se sastojci sjedine.
   - Pripremljeno tamno testo sipati u pleh prekriven pek papirom ili podmazan uljem i staviti u pećnicu. Peći na 200 stepeni oko 5-6 minuta, da se testo samo malo zapeče.
   - U međuvremenu, dok se tamno testo peče, umutiti žuto testo od preostala tri jajeta i šest kašika šećera. U umućena jaja dodati pola decilitra ulja, pola decilitra mleka, pola kesice praška za pecivo i devet kašika brašna. Masu lagano izmešati.
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u malo hladnog mleka razmutiti brašno i gustin. Ostatak mleka u koje je dodat šećer, staviti na štednjak. Kada mleko proključa skloniti ga sa vatre, umešati razmućeno brašno i vratiti na štednjak. Kuvati na tihoj vatri dva-tri minuta uz neprestano mešanje, da krem ne zagori. Skloniti sa štednjaka, pa dodati vanilu i kokosovo brašno. Izmešati.
+<span id="step-1"></span>**Korak 1.** U malo hladnog mleka razmutiti brašno i gustin. Ostatak mleka u koje je dodat šećer, staviti na štednjak. Kada mleko proključa skloniti ga sa vatre, umešati razmućeno brašno i vratiti na štednjak. Kuvati na tihoj vatri dva-tri minuta uz neprestano mešanje, da krem ne zagori. Skloniti sa štednjaka, pa dodati vanilu i kokosovo brašno. Izmešati.
 
 <span id="step-2"></span>**Korak 2.** U posudi za mešenje umutiti tri jajeta sa šest kašika šećera. U umućena jaja dodati pola decilitra ulja, pola decilitra mleka, pola kesice praška za pecivo, kakao i devet kašika brašna, pa lagano izmešati da se sastojci sjedine.
 

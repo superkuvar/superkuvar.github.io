@@ -1,6 +1,6 @@
 ---
 id: 4879
-title: ČORBA OD KELjA
+title: ČORBA OD KELJA
 date: 2012-12-11T11:13:42+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - ulje
   - čaša kisele pavlake
 instructions:
-  - oprati i očistiti šargarepu i kelj. šargarepu narendati sitno, a kelj iseći na rezance.
+  - Oprati i očistiti šargarepu i kelj. šargarepu narendati sitno, a kelj iseći na rezance.
   - U dubljoj posudi, na malo ulja kratko propržiti šargarepu, dodati kelj i naliti sa litar do litar i po vode i staviti da se kuva. Kada čorba proključa, ubaciti opran pirinač, kim i biber i kuvati na umerenoj temperaturi oko 30 minuta.
   - Pri kraju kuvanja čorbu posoliti i dodati suvi biljni začin. Gotovu čorbu skloniti sa vatre i poslužiti sa pavlakom.
 image: /wp-content/uploads/2012/12/corba.od.kelja.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprati i očistiti šargarepu i kelj. šargarepu narendati sitno, a kelj iseći na rezance.
+<span id="step-1"></span>**Korak 1.** Oprati i očistiti šargarepu i kelj. šargarepu narendati sitno, a kelj iseći na rezance.
 
 <span id="step-2"></span>**Korak 2.** U dubljoj posudi, na malo ulja kratko propržiti šargarepu, dodati kelj i naliti sa litar do litar i po vode i staviti da se kuva. Kada čorba proključa, ubaciti opran pirinač, kim i biber i kuvati na umerenoj temperaturi oko 30 minuta.
 

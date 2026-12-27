@@ -30,7 +30,7 @@ ingredients:
   - sok od limuna
   - peršunov list
 instructions:
-  - teleće meso iseći na kocke, staviti u lonac i naliti vodom.
+  - Teleće meso iseći na kocke, staviti u lonac i naliti vodom.
   - Zatim dodati opranu i očišćenu zelen isečenu na kolutove, lovorov list i biber.
   - Čorbu posoliti i kuvati na umerenoj temperaturi dok povrće i meso ne omekšaju.
   - Od ulja i brašna napraviti svetlu zapršku, pa zapržiti čorbu i ostaviti je na tihoj vatri još 10 minuta.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** teleće meso iseći na kocke, staviti u lonac i naliti vodom.
+<span id="step-1"></span>**Korak 1.** Teleće meso iseći na kocke, staviti u lonac i naliti vodom.
 
 <span id="step-2"></span>**Korak 2.** Zatim dodati opranu i očišćenu zelen isečenu na kolutove, lovorov list i biber.
 

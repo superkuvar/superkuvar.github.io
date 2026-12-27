@@ -30,7 +30,7 @@ ingredients:
   - celerov list
   - parmezan (po želji)
 instructions:
-  - celer oljuštiti, oprati, iseći na kockice, staviti u litar i po slane vrele vode i kuvati.
+  - Celer oljuštiti, oprati, iseći na kockice, staviti u litar i po slane vrele vode i kuvati.
   - Kada celer omekša, u čorbu dodati obaren pirinač, suvi biljni začin i biber.
   - Od ulja i brašna napraviti belu zapršku, zapržiti čorbu i na tihoj vatri kuvati još nekoliko minuta.
   - Čorbu skloniti sa štednjaka i začiniti kiselim mlekom u kome je razmućeno jaje, posuti seckanim celerovim listom, a po želji i struganim sirom ili parmezanom.
@@ -48,7 +48,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** celer oljuštiti, oprati, iseći na kockice, staviti u litar i po slane vrele vode i kuvati.
+<span id="step-1"></span>**Korak 1.** Celer oljuštiti, oprati, iseći na kockice, staviti u litar i po slane vrele vode i kuvati.
 
 <span id="step-2"></span>**Korak 2.** Kada celer omekša, u čorbu dodati obaren pirinač, suvi biljni začin i biber.
 

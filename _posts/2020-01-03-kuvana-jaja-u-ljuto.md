@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: KUVANA JAJA U LjUTO
+title: KUVANA JAJA U LJUTO
 date: 2020-01-03
 author: sneki
 layout: post

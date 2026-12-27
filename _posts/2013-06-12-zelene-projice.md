@@ -26,7 +26,7 @@ ingredients:
   - so
   - muskatni oraščić
 instructions:
-  - spanać očistiti, oprati, kratko obariti, ocediti i kada se ohladi isitniti na rezance. Količina spanaća u receptu odnosi se na obaren spanać.
+  - Spanać očistiti, oprati, kratko obariti, ocediti i kada se ohladi isitniti na rezance. Količina spanaća u receptu odnosi se na obaren spanać.
   - U posudi za mešenje umutiti jaja, pa dodati ulje, jogurt, so i narendani muskatni oraščić. Izmešati varjačom da se sastojci sjedine, a zatim sipati brašno pomešano sa praškom za pecivo. Testo dobro izmešati, a zatim dodati izmrvljen sir i iseckan spanać.
   - Kalup za projice obložiti papirnim korpicama, pa u svaku sipati testo do 2/3 kalupa. Projice peći 35 minuta u pećnici zagrejanoj na 200 stepeni.
 image: /wp-content/uploads/2013/06/zelene.projice.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati, kratko obariti, ocediti i kada se ohladi isitniti na rezance. Količina spanaća u receptu odnosi se na obaren spanać.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati, kratko obariti, ocediti i kada se ohladi isitniti na rezance. Količina spanaća u receptu odnosi se na obaren spanać.
 
 <span id="step-2"></span>**Korak 2.** U posudi za mešenje umutiti jaja, pa dodati ulje, jogurt, so i narendani muskatni oraščić. Izmešati varjačom da se sastojci sjedine, a zatim sipati brašno pomešano sa praškom za pecivo. Testo dobro izmešati, a zatim dodati izmrvljen sir i iseckan spanać.
 

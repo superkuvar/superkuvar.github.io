@@ -1,6 +1,6 @@
 ---
 id: 5260
-title: MAMINO JELO OD PATLIDžANA
+title: MAMINO JELO OD PATLIDŽANA
 date: 2013-02-15T07:09:14+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - plavi patlidžan oprati, oljuštiti i obariti u slanoj vodi. Obaren patlidžan ocediti i kada se ohladi sitno iseckati.
+  - Plavi patlidžan oprati, oljuštiti i obariti u slanoj vodi. Obaren patlidžan ocediti i kada se ohladi sitno iseckati.
   - Na ulju ispržiti isitnjen praziluk. Dodati patlidžan, so, suvi biljni začin, biber, bosiljak i sitno seckani peršunov list. Patlidžan dinstati 15 minuta.
   - U izdinstani patlidžan dodati oceđen kuvani pirinač i promešati.
 image: /wp-content/uploads/2013/02/mamino.jelo.od.patlidzana.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti i obariti u slanoj vodi. Obaren patlidžan ocediti i kada se ohladi sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti i obariti u slanoj vodi. Obaren patlidžan ocediti i kada se ohladi sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** Na ulju ispržiti isitnjen praziluk. Dodati patlidžan, so, suvi biljni začin, biber, bosiljak i sitno seckani peršunov list. Patlidžan dinstati 15 minuta.
 

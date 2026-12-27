@@ -26,7 +26,7 @@ ingredients:
   - 2 tvrdo kuvana žumanca
   - kašičica (ili nekoliko kapi ekstrakta) ruma
 instructions:
-  - umutiti sneg od belanaca, ali ne preterano čvrst, postepeno dodajući šećer u prahu, a zatim umešati orahe i narendanu čokoladu. Dobijenu masu rastanjiti na aluminijumskoj foliji ili na radnoj površini posutoj šećerom u prahu.
+  - Umutiti sneg od belanaca, ali ne preterano čvrst, postepeno dodajući šećer u prahu, a zatim umešati orahe i narendanu čokoladu. Dobijenu masu rastanjiti na aluminijumskoj foliji ili na radnoj površini posutoj šećerom u prahu.
   - "Napraviti fil na sledeći način: penasto umutiti margarin sa šećerom u prahu, pa dodati rum (po želji) i ispasirana žumanca. Žumanca je najbolje ispasirati na plastičnoj cediljki za čaj, tada se dobije fina masa bez grudvica."
   - Premazati fil preko braon kore i uviti rolat. Do služenja, rolat držati u frižideru da se stegne.
 image: /wp-content/uploads/2011/12/nepeceni.rolat.od.oraha.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti sneg od belanaca, ali ne preterano čvrst, postepeno dodajući šećer u prahu, a zatim umešati orahe i narendanu čokoladu. Dobijenu masu rastanjiti na aluminijumskoj foliji ili na radnoj površini posutoj šećerom u prahu.
+<span id="step-1"></span>**Korak 1.** Umutiti sneg od belanaca, ali ne preterano čvrst, postepeno dodajući šećer u prahu, a zatim umešati orahe i narendanu čokoladu. Dobijenu masu rastanjiti na aluminijumskoj foliji ili na radnoj površini posutoj šećerom u prahu.
 
 <span id="step-2"></span>**Korak 2.** Napraviti fil na sledeći način: penasto umutiti margarin sa šećerom u prahu, pa dodati rum (po želji) i ispasirana žumanca. Žumanca je najbolje ispasirati na plastičnoj cediljki za čaj, tada se dobije fina masa bez grudvica.
 

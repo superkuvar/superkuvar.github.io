@@ -26,7 +26,7 @@ ingredients:
   - šećer u prahu
   - kesica vanilin šećera
 instructions:
-  - penasto umutiti maslac sa šećerom, pa dodati jaja i mleko, dobro izmešati, a zatim sipati brašno pomešano sa praškom za pecivo.
+  - Penasto umutiti maslac sa šećerom, pa dodati jaja i mleko, dobro izmešati, a zatim sipati brašno pomešano sa praškom za pecivo.
   - Testo podeliti na dva dela. U jedan deo staviti kakao, orahe i pola šoljice mleka.
   - U podmazan i brašnom posut kalup sipati žuto testo, a preko njega tamno. Viljuškom proći kroz testo i izmešati.
   - Kuglof peći oko 40 minuta u pećnici zagrejanoj na 200 stepeni.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti maslac sa šećerom, pa dodati jaja i mleko, dobro izmešati, a zatim sipati brašno pomešano sa praškom za pecivo.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti maslac sa šećerom, pa dodati jaja i mleko, dobro izmešati, a zatim sipati brašno pomešano sa praškom za pecivo.
 
 <span id="step-2"></span>**Korak 2.** Testo podeliti na dva dela. U jedan deo staviti kakao, orahe i pola šoljice mleka.
 

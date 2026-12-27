@@ -26,7 +26,7 @@ ingredients:
   - soli po ukusu
   - kesica konzervansa
 instructions:
-  - paprike oprati, očistiti od semena, a paradajz i crni luk oljuštiti. Povrće sitno iseckati ili samleti na mašini za mlevenje mesa.
+  - Paprike oprati, očistiti od semena, a paradajz i crni luk oljuštiti. Povrće sitno iseckati ili samleti na mašini za mlevenje mesa.
   - U veću šerpu sipati ulje, dodati pripremljeno povrće, a zatim pržiti dok ne uvri sva tečnost koju je pustilo. Posoliti i dodati konzervans.
   - Vruć sataraš sipati u tegle i držati u umereno zagrejanoj pećnici, da se odozgo uhvati korica.
   - Ohlađene tegle sa satarašem povezati i odložiti u ostavu.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, očistiti od semena, a paradajz i crni luk oljuštiti. Povrće sitno iseckati ili samleti na mašini za mlevenje mesa.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, očistiti od semena, a paradajz i crni luk oljuštiti. Povrće sitno iseckati ili samleti na mašini za mlevenje mesa.
 
 <span id="step-2"></span>**Korak 2.** U veću šerpu sipati ulje, dodati pripremljeno povrće, a zatim pržiti dok ne uvri sva tečnost koju je pustilo. Posoliti i dodati konzervans.
 

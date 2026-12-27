@@ -1,6 +1,6 @@
 ---
 id: 4028
-title: PAPRIKE PUNjENE SIROM
+title: PAPRIKE PUNJENE SIROM
 date: 2012-08-20T15:21:54+00:00
 author: mila
 layout: post
@@ -14,7 +14,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT40M
 total_time: PT1H
-servings: 5 porcije
+servings: 5 porcija
 nutrition: oko 320 kalorija po porciji
 ingredients:
   - 10 paprika babura
@@ -26,7 +26,7 @@ ingredients:
   - ulje
   - 1 čaša kiselog mleka ili kisele pavlake
 instructions:
-  - paprike oprati i očistiti od peteljaki i semena. Sir izgnječiti viljuškom, pa izmešati sa jajima, biberom, dve kašike ulja i seckanim peršunovim listom.
+  - Paprike oprati i očistiti od peteljaki i semena. Sir izgnječiti viljuškom, pa izmešati sa jajima, biberom, dve kašike ulja i seckanim peršunovim listom.
   - Paprike iznutra posoliti, sipati po malo ulja, a zatim svaku puniti pripremljenom smesom od sira i jaja. Slagati ih u podmazanu vatrostalnu posudu, preliti uljem i sipati šoljicu vode.
   - Pripremljene paprike staviti u zagrejanu pećnicu i peći na umerenoj temperaturi, da se ukrčkaju.
 image: /wp-content/uploads/2012/08/paprike.punjene.sirom.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati i očistiti od peteljaki i semena. Sir izgnječiti viljuškom, pa izmešati sa jajima, biberom, dve kašike ulja i seckanim peršunovim listom.
+<span id="step-1"></span>**Korak 1.** Paprike oprati i očistiti od peteljaki i semena. Sir izgnječiti viljuškom, pa izmešati sa jajima, biberom, dve kašike ulja i seckanim peršunovim listom.
 
 <span id="step-2"></span>**Korak 2.** Paprike iznutra posoliti, sipati po malo ulja, a zatim svaku puniti pripremljenom smesom od sira i jaja. Slagati ih u podmazanu vatrostalnu posudu, preliti uljem i sipati šoljicu vode.
 

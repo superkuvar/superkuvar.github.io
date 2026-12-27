@@ -1,6 +1,6 @@
 ---
 id: 2905
-title: LEPINjE SA RINGLE
+title: LEPINJE SA RINGLE
 date: 2012-04-09T06:18:46+00:00
 author: mila
 layout: post
@@ -22,7 +22,7 @@ ingredients:
   - pola kesice praška za pecivo
   - voda
 instructions:
-  - u sud za mešenje staviti brašno, malo soli i prašak za pecivo. U brašno sipati onoliko mlake vode koliko je potrebno da se zamesi mekše testo. Testo dobro izraditi rukama.
+  - U sud za mešenje staviti brašno, malo soli i prašak za pecivo. U brašno sipati onoliko mlake vode koliko je potrebno da se zamesi mekše testo. Testo dobro izraditi rukama.
   - Uzimati po malo testa, rastanjiti ga na debljinu od pola santimetra i oblikovati lepinje veličine najveće ringle na štednjaku. Pre pečenja izbosti ih viljškom ili nožem. Lepinje peći na umereno zagrejanoj ringli, sa obe strane.
 image: /wp-content/uploads/2012/04/lepinje.sa.ringle.hero.jpg
 og_image: /wp-content/uploads/2012/04/lepinje.sa.ringle.og.jpg
@@ -34,7 +34,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sud za mešenje staviti brašno, malo soli i prašak za pecivo. U brašno sipati onoliko mlake vode koliko je potrebno da se zamesi mekše testo. Testo dobro izraditi rukama.
+<span id="step-1"></span>**Korak 1.** U sud za mešenje staviti brašno, malo soli i prašak za pecivo. U brašno sipati onoliko mlake vode koliko je potrebno da se zamesi mekše testo. Testo dobro izraditi rukama.
 
 <span id="step-2"></span>**Korak 2.** Uzimati po malo testa, rastanjiti ga na debljinu od pola santimetra i oblikovati lepinje veličine najveće ringle na štednjaku. Pre pečenja izbosti ih viljškom ili nožem. Lepinje peći na umereno zagrejanoj ringli, sa obe strane.
 

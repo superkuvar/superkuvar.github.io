@@ -24,7 +24,7 @@ ingredients:
   - kesica cimeta
   - šećer u prahu
 instructions:
-  - bundevu oprati, očistiti i narendati.
+  - Bundevu oprati, očistiti i narendati.
   - Umutiti penasto jaja i šećer, pa dodati ulje i jogurt.
   - Izmešati varjačom i dodati narendanu bundevu. Pomešati brašno sa solju, praškom za pecivo i cimetom i lagano dodavati, uz mešanje varjačom, u jaja i bundevu. Testo lagano izmešati.
   - Pleh prekriti papirom za pečenje i sipati pripremljeno testo.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu oprati, očistiti i narendati.
+<span id="step-1"></span>**Korak 1.** Bundevu oprati, očistiti i narendati.
 
 ![Korak 1 — jednostavni kolač od bundeve](/wp-content/uploads/2016/01/jednostavni.kolac.od.bundeve.korak1.jpg)
 

@@ -31,7 +31,7 @@ ingredients:
   - kesica vanilin šećera
   - šećer u prahu (za posipanje)
 instructions:
-  - u posudi za mešenje umutiti jaja sa šećerom, dodati ulje, jogurt, sok od limuna i vanilin šećer. Dodati brašno pomešano sa praškom za pecivo. Masu dobro izmešati varjačom i dodati brusnice.
+  - U posudi za mešenje umutiti jaja sa šećerom, dodati ulje, jogurt, sok od limuna i vanilin šećer. Dodati brašno pomešano sa praškom za pecivo. Masu dobro izmešati varjačom i dodati brusnice.
   - Pripremljeno testo sipati u dugačak uzani pleh, prethodno podmazan uljem i posut brašnom. Kolač peći oko 50 minuta na 220 stepeni.
   - Pečen kolač ostaviti nekoliko minuta u plehu, a zatim izvaditi i ostaviti da se ohladi. Ohlađen kolač posuti šećerom u prahu i iseći na uže parčiće.
 image: /wp-content/uploads/2013/04/integralni.kolac.sa.brusnicama.hero.jpg
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje umutiti jaja sa šećerom, dodati ulje, jogurt, sok od limuna i vanilin šećer. Dodati brašno pomešano sa praškom za pecivo. Masu dobro izmešati varjačom i dodati brusnice.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti jaja sa šećerom, dodati ulje, jogurt, sok od limuna i vanilin šećer. Dodati brašno pomešano sa praškom za pecivo. Masu dobro izmešati varjačom i dodati brusnice.
 
 <span id="step-2"></span>**Korak 2.** Pripremljeno testo sipati u dugačak uzani pleh, prethodno podmazan uljem i posut brašnom. Kolač peći oko 50 minuta na 220 stepeni.
 

@@ -12,7 +12,7 @@ description: >-
 prep_time: PT15M
 cook_time: PT10M
 total_time: PT25M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 280 kalorija po porciji
 ingredients:
   - 250 grama piškota (30 komada)
@@ -22,7 +22,7 @@ ingredients:
   - 1 kesica šlaga ili pakovanje slatke pavlake
   - rum
 instructions:
-  - na poslužavnik poređati piškote, a zatim ih poprskati mlekom i rumom. U šerpici razmutiti prašak za puding sa malo mleka. Ostatak mleka sa šećerom staviti na štednjak da se kuva. Kad mleko provri skloniti ga se ringle i zakuvati puding, vratiti na štednjak i kuvati još minut-dva.
+  - Na poslužavnik poređati piškote, a zatim ih poprskati mlekom i rumom. U šerpici razmutiti prašak za puding sa malo mleka. Ostatak mleka sa šećerom staviti na štednjak da se kuva. Kad mleko provri skloniti ga se ringle i zakuvati puding, vratiti na štednjak i kuvati još minut-dva.
   - Vreo puding preliti preko piškota, poređati opet piškote, poprskati ih mlekom i rumom, pa premazati pudingom. Kolač staviti u frižider da se ohladi.
   - Pred služenje preko pudinga premazati umućeni šlag ili slatku pavlaku, a zatim kolač iseći na pravougaone komade.
 image: /wp-content/uploads/2011/12/kolac.od.piskota.i.pudinga.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na poslužavnik poređati piškote, a zatim ih poprskati mlekom i rumom. U šerpici razmutiti prašak za puding sa malo mleka. Ostatak mleka sa šećerom staviti na štednjak da se kuva. Kad mleko provri skloniti ga se ringle i zakuvati puding, vratiti na štednjak i kuvati još minut-dva.
+<span id="step-1"></span>**Korak 1.** Na poslužavnik poređati piškote, a zatim ih poprskati mlekom i rumom. U šerpici razmutiti prašak za puding sa malo mleka. Ostatak mleka sa šećerom staviti na štednjak da se kuva. Kad mleko provri skloniti ga se ringle i zakuvati puding, vratiti na štednjak i kuvati još minut-dva.
 
 <span id="step-2"></span>**Korak 2.** Vreo puding preliti preko piškota, poređati opet piškote, poprskati ih mlekom i rumom, pa premazati pudingom. Kolač staviti u frižider da se ohladi.
 

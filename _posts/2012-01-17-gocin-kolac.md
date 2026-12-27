@@ -27,7 +27,7 @@ ingredients:
   - malo ruma
   - 100 grama čokolade za kuvanje
 instructions:
-  - u posudu za mešenje staviti jaja i šećer, pa varjačom penasto umutiti. U umućena jaja dodati ulje, mleko, izrendane jabuke, mlevene orahe, kašiku ruma ili nekoliko kapi ekstrakta ruma i griz pomešan sa praškom za pecivo. Lagano izmešati da se sastojci sjedine.
+  - U posudu za mešenje staviti jaja i šećer, pa varjačom penasto umutiti. U umućena jaja dodati ulje, mleko, izrendane jabuke, mlevene orahe, kašiku ruma ili nekoliko kapi ekstrakta ruma i griz pomešan sa praškom za pecivo. Lagano izmešati da se sastojci sjedine.
   - Testo izručiti u pleh podmazan uljem i posut brašnom. Kolač peći oko 40 minuta u pećnici zagrejanoj na 180 stepeni.
   - Pečen i ohlađen kolač preliti glazurom od čokolade.
 image: /wp-content/uploads/2012/01/gocin.kolac.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mešenje staviti jaja i šećer, pa varjačom penasto umutiti. U umućena jaja dodati ulje, mleko, izrendane jabuke, mlevene orahe, kašiku ruma ili nekoliko kapi ekstrakta ruma i griz pomešan sa praškom za pecivo. Lagano izmešati da se sastojci sjedine.
+<span id="step-1"></span>**Korak 1.** U posudu za mešenje staviti jaja i šećer, pa varjačom penasto umutiti. U umućena jaja dodati ulje, mleko, izrendane jabuke, mlevene orahe, kašiku ruma ili nekoliko kapi ekstrakta ruma i griz pomešan sa praškom za pecivo. Lagano izmešati da se sastojci sjedine.
 
 <span id="step-2"></span>**Korak 2.** Testo izručiti u pleh podmazan uljem i posut brašnom. Kolač peći oko 40 minuta u pećnici zagrejanoj na 180 stepeni.
 

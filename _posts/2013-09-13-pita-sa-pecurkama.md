@@ -27,7 +27,7 @@ ingredients:
   - bosiljak
   - ulje
 instructions:
-  - praziluk očistiti, oprati, isitniti na kolutove i propržiti na ulju.
+  - Praziluk očistiti, oprati, isitniti na kolutove i propržiti na ulju.
   - Pečurke očistiti, oprati i iseći na listiće. U poseban sud sipati ulje, staviti pečurke i dinstati dok ne uvri sok koji su pustile. Posoliti, pobiberiti i dodati malo bosiljka. Pomešati izdinstani praziluk i pečurke.
   - Odvojiti po četiri kore, svaku poprskati mešavinom ulja i vode, pa na četvrtu rasporediti deo fila i uviti kao štrudlu. Tako uraditi sa ostatkom kora i fila.
   - Uvijene štrudle staviti u pleh prekriven papirom za pečenje, premazati ih uljem i peći 35 minuta u pećnici zagrejanoj na 200 stepeni.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk očistiti, oprati, isitniti na kolutove i propržiti na ulju.
+<span id="step-1"></span>**Korak 1.** Praziluk očistiti, oprati, isitniti na kolutove i propržiti na ulju.
 
 <span id="step-2"></span>**Korak 2.** Pečurke očistiti, oprati i iseći na listiće. U poseban sud sipati ulje, staviti pečurke i dinstati dok ne uvri sok koji su pustile. Posoliti, pobiberiti i dodati malo bosiljka. Pomešati izdinstani praziluk i pečurke.
 

@@ -1,6 +1,6 @@
 ---
 id: 255
-title: "NAJBRŽA ČORBA SA DRONjCIMA OD TESTA"
+title: "NAJBRŽA ČORBA SA DRONJCIMA OD TESTA"
 date: "2011-03-25T10:36:35+00:00"
 author: mila
 layout: post
@@ -29,7 +29,7 @@ ingredients:
   - "1,5 litar vode"
   - "1 limun"
 instructions:
-  - "u loncu zagrejati ulje i dodati kašiku brašna."
+  - "U loncu zagrejati ulje i dodati kašiku brašna."
   - "Propržiti da se dobije bleda zaprška, pa naliti litrom i po vode."
   - "Promešati i ostaviti da voda provri."
   - "Čorbu posoliti, dodati suvi biljni začin i dronjke od testa."
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u loncu zagrejati ulje i dodati kašiku brašna.
+<span id="step-1"></span>**Korak 1.** U loncu zagrejati ulje i dodati kašiku brašna.
 
 <span id="step-2"></span>**Korak 2.** Propržiti da se dobije bleda zaprška, pa naliti litrom i po vode.
 

@@ -14,7 +14,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT20M
 total_time: PT50M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 320 kalorija po porciji
 ingredients:
   - 1 kilogram brašna
@@ -26,7 +26,7 @@ ingredients:
   - prah šećer
   - 2 kesice vanilin šećera
 instructions:
-  - zamesiti testo od brašna, ulja, šećera, belog vina i praška za pecivo. Dobro sjedinjeno testo rastanjiti oklagijom na debljinu prsta, pa čašicom za rakiju ili modlicom vaditi pogačice. Poređati ih u podmazan pleh i peći u pećnici zagrejanoj na 200 stepeni, vodeći računa da ostanu svetle.
+  - Zamesiti testo od brašna, ulja, šećera, belog vina i praška za pecivo. Dobro sjedinjeno testo rastanjiti oklagijom na debljinu prsta, pa čašicom za rakiju ili modlicom vaditi pogačice. Poređati ih u podmazan pleh i peći u pećnici zagrejanoj na 200 stepeni, vodeći računa da ostanu svetle.
   - Pekmezom spajati po dva  kolačića dok su još topli.
   - Grancle uvaljati u prah šećer zamirisan vanilom i ređati na tanjir.
 image: /wp-content/uploads/2011/08/posne.grancle.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** zamesiti testo od brašna, ulja, šećera, belog vina i praška za pecivo. Dobro sjedinjeno testo rastanjiti oklagijom na debljinu prsta, pa čašicom za rakiju ili modlicom vaditi pogačice. Poređati ih u podmazan pleh i peći u pećnici zagrejanoj na 200 stepeni, vodeći računa da ostanu svetle.
+<span id="step-1"></span>**Korak 1.** Zamesiti testo od brašna, ulja, šećera, belog vina i praška za pecivo. Dobro sjedinjeno testo rastanjiti oklagijom na debljinu prsta, pa čašicom za rakiju ili modlicom vaditi pogačice. Poređati ih u podmazan pleh i peći u pećnici zagrejanoj na 200 stepeni, vodeći računa da ostanu svetle.
 
 <span id="step-2"></span>**Korak 2.** Pekmezom spajati po dva  kolačića dok su još topli.
 

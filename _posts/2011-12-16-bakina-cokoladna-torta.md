@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti žumanaca sa šećerom, dodati mlevene orahe i rendanu čokoladu, a na kraju lagano umešati i čvrsto ulupan sneg od belanaca i brašno.
+<span id="step-1"></span>**Korak 1.** Umutiti žumanaca sa šećerom, dodati mlevene orahe i rendanu čokoladu, a na kraju lagano umešati i čvrsto ulupan sneg od belanaca i brašno.
 
 ![Korak 1 — bakina čokoladna torta](/wp-content/uploads/2011/12/bakina.cokoladna.torta.korak1.jpg)
 

@@ -30,7 +30,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - praziluk očistiti, sitno iseckati i propržiti na ulju. U propržen praziluk dodati narendanu šargarepu i još kratko pržiti, a zatim dodati opran pirinač. Pržiti na umerenoj temperaturi dok pirinač ne postane staklast.
+  - Praziluk očistiti, sitno iseckati i propržiti na ulju. U propržen praziluk dodati narendanu šargarepu i još kratko pržiti, a zatim dodati opran pirinač. Pržiti na umerenoj temperaturi dok pirinač ne postane staklast.
   - Pirinač naliti šoljom i po supe od kocke i kuvati na tihoj vatri. Rižoto povremeno promešati i doliti po malo supe.
   - Kada pirinač omekša, začiniti ga biberom, karijem i seckanim peršunovim listom. Dosoliti ukoliko je potrebno, skloniti sa vatre i umešati strugani kačkavalj.
 image: /wp-content/uploads/2013/04/rizoto.na.mamin.nacin.hero.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk očistiti, sitno iseckati i propržiti na ulju. U propržen praziluk dodati narendanu šargarepu i još kratko pržiti, a zatim dodati opran pirinač. Pržiti na umerenoj temperaturi dok pirinač ne postane staklast.
+<span id="step-1"></span>**Korak 1.** Praziluk očistiti, sitno iseckati i propržiti na ulju. U propržen praziluk dodati narendanu šargarepu i još kratko pržiti, a zatim dodati opran pirinač. Pržiti na umerenoj temperaturi dok pirinač ne postane staklast.
 
 <span id="step-2"></span>**Korak 2.** Pirinač naliti šoljom i po supe od kocke i kuvati na tihoj vatri. Rižoto povremeno promešati i doliti po malo supe.
 

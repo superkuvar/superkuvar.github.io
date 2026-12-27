@@ -27,7 +27,7 @@ ingredients:
   - crvena mlevena paprika
   - ovčije kiselo mleko
 instructions:
-  - krupne, mlade vinove listove dobro oprati i popariti u posoljenoj ključaloj vodi. Ocediti i ostaviti da se ohlade.
+  - Krupne, mlade vinove listove dobro oprati i popariti u posoljenoj ključaloj vodi. Ocediti i ostaviti da se ohlade.
   - Na ulju propržiti glavicu sitno seckanog luka, pa kad postane staklast dodati mleveno meso i još kratko propržiti. Dodati šoljicu pirinča, so i biber. U prohlađen fil umešati jaje.
   - Na svaki vinov list stavljati po kašičicu fila, a zatim zavijati sitne, čvrste, duguljaste sarmice i ređati ih u pouljenu posudu, red po red. Preliti ih toplom vodom, da ogreznu.
   - Staviti sarmice da se kuvaju, do vrenja na jačoj vatri, a kad provre, smanjiti temperaturu i kuvati oko jedan sat.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krupne, mlade vinove listove dobro oprati i popariti u posoljenoj ključaloj vodi. Ocediti i ostaviti da se ohlade.
+<span id="step-1"></span>**Korak 1.** Krupne, mlade vinove listove dobro oprati i popariti u posoljenoj ključaloj vodi. Ocediti i ostaviti da se ohlade.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti glavicu sitno seckanog luka, pa kad postane staklast dodati mleveno meso i još kratko propržiti. Dodati šoljicu pirinča, so i biber. U prohlađen fil umešati jaje.
 

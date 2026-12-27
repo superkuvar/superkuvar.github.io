@@ -1,6 +1,6 @@
 ---
 id: 1056
-title: DžIGERICA SA SENFOM
+title: DŽIGERICA SA SENFOM
 date: 2011-06-10T12:11:39+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - na vrelom ulju propržiti iseckani crni luk da postane staklast, dodati džigericu iseckanu na komadiće, prodinstati a zatim umešati brašno, senf, malo bibera, a po potrebi doliti još malo tople vode.
+  - Na vrelom ulju propržiti iseckani crni luk da postane staklast, dodati džigericu iseckanu na komadiće, prodinstati a zatim umešati brašno, senf, malo bibera, a po potrebi doliti još malo tople vode.
   - Džigericu dinstati, uz povremeno mešanje, još desetak minuta. Posoliti je na kraju prženja.
 image: /wp-content/uploads/2011/06/dzigerica.sa.senfom.hero.jpg
 og_image: /wp-content/uploads/2011/06/dzigerica.sa.senfom.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na vrelom ulju propržiti iseckani crni luk da postane staklast, dodati džigericu iseckanu na komadiće, prodinstati a zatim umešati brašno, senf, malo bibera, a po potrebi doliti još malo tople vode.
+<span id="step-1"></span>**Korak 1.** Na vrelom ulju propržiti iseckani crni luk da postane staklast, dodati džigericu iseckanu na komadiće, prodinstati a zatim umešati brašno, senf, malo bibera, a po potrebi doliti još malo tople vode.
 
 <span id="step-2"></span>**Korak 2.** Džigericu dinstati, uz povremeno mešanje, još desetak minuta. Posoliti je na kraju prženja.
 

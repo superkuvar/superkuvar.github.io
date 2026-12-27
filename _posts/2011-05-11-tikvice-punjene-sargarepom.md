@@ -1,6 +1,6 @@
 ---
 id: 537
-title: TIKVICE PUNjENE ŠARGAREPOM
+title: TIKVICE PUNJENE ŠARGAREPOM
 date: 2011-05-11T08:59:04+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - suvi biljni začin
   - čaša kisele pavlake
 instructions:
-  - tikvice oprati, oljuštiti i izdubiti. Ukoliko su mlade, ne treba ih ljuštiti.
+  - Tikvice oprati, oljuštiti i izdubiti. Ukoliko su mlade, ne treba ih ljuštiti.
   - Očišćenu šargarepu izrendati, dodati sitno iseckanu sredinu od tikvica, oljušten i isečen paradajz, malo iseckane mirođije, pa na zagrejanom ulju propržiti da povrće omekne. Dodati šoljicu opranog pirinča, pa još malo propržiti. Posoliti, dodati suvi biljni začin, pa ovim nadevom puniti izdubljene tikvice.
   - Napunjene tikvice poređati u šerpu, preliti zaprškom od ulja i dve kašike brašna, naliti toplom vodom ili supom, da ogreznu, i kuvati na umerenoj temperaturi.
 image: /wp-content/uploads/2011/05/tikvice.punjene.sargarepom.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti i izdubiti. Ukoliko su mlade, ne treba ih ljuštiti.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti i izdubiti. Ukoliko su mlade, ne treba ih ljuštiti.
 
 <span id="step-2"></span>**Korak 2.** Očišćenu šargarepu izrendati, dodati sitno iseckanu sredinu od tikvica, oljušten i isečen paradajz, malo iseckane mirođije, pa na zagrejanom ulju propržiti da povrće omekne. Dodati šoljicu opranog pirinča, pa još malo propržiti. Posoliti, dodati suvi biljni začin, pa ovim nadevom puniti izdubljene tikvice.
 

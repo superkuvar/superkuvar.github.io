@@ -27,7 +27,7 @@ ingredients:
   - 1 kašika gustina
   - ulje
 instructions:
-  - boraniju očistiti, oprati, iseći na polovine i obariti u posoljenoj vodi. Kada je boranija gotova ocediti je.
+  - Boraniju očistiti, oprati, iseći na polovine i obariti u posoljenoj vodi. Kada je boranija gotova ocediti je.
   - Krompir očistiti, oljuštiti, naliti hladnom vodom da ogrezne i skuvati, a zatim ocediti.
   - Na ulju izdinstati sitno seckani crni luk. Posoliti ga, pobiberiti i dodati malo origana ili majčine dušice.
   - Na dno podmazane posude za pečenje poređati krompir isečen na kolutove, preko njega rasporediti izdinstani luk, zatim sir izmrvljen viljuškom, a odozgo oceđenu boraniju. Preliti šoljicom vode i sa malo ulja.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** boraniju očistiti, oprati, iseći na polovine i obariti u posoljenoj vodi. Kada je boranija gotova ocediti je.
+<span id="step-1"></span>**Korak 1.** Boraniju očistiti, oprati, iseći na polovine i obariti u posoljenoj vodi. Kada je boranija gotova ocediti je.
 
 <span id="step-2"></span>**Korak 2.** Krompir očistiti, oljuštiti, naliti hladnom vodom da ogrezne i skuvati, a zatim ocediti.
 

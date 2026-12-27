@@ -29,7 +29,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - na ulju izdinstati krupnije isečene paprike i crni luk isečen na rebarca. Pržiti dok ne uvri sok koji su ispustili.
+  - Na ulju izdinstati krupnije isečene paprike i crni luk isečen na rebarca. Pržiti dok ne uvri sok koji su ispustili.
   - U podmazanu vatrostalnu posudu sipati paprike i luk, prekriti ih opranim pirinčem, a preko njega rasporediti paradajz, prethodno oljušten i isečen na kolutove.
   - Đuveč posoliti, dodati suvi biljni začin, biber i seckani peršunov list. Naliti toplom vodom, da ogrezne. Preko paradajza sipati malo ulja. Jelo staviti u zagrejanu pećnicu.
   - Đuveč peći na umerenoj temperaturi oko 50 minuta, dok skoro ne uvri voda.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju izdinstati krupnije isečene paprike i crni luk isečen na rebarca. Pržiti dok ne uvri sok koji su ispustili.
+<span id="step-1"></span>**Korak 1.** Na ulju izdinstati krupnije isečene paprike i crni luk isečen na rebarca. Pržiti dok ne uvri sok koji su ispustili.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu vatrostalnu posudu sipati paprike i luk, prekriti ih opranim pirinčem, a preko njega rasporediti paradajz, prethodno oljušten i isečen na kolutove.
 

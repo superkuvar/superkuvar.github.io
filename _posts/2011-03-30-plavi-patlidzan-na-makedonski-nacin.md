@@ -1,6 +1,6 @@
 ---
 id: 355
-title: PLAVI PATLIDžAN NA MAKEDONSKI NAČIN
+title: PLAVI PATLIDŽAN NA MAKEDONSKI NAČIN
 date: 2011-03-30T10:28:54+00:00
 author: mila
 layout: post
@@ -24,7 +24,7 @@ ingredients:
   - 3 čena belog luka
   - 1,5 dl ulja
 instructions:
-  - plavi patlidžan oljuštiti, iseći na jednake šnite, posoliti i ostaviti da stoji oko 20 minuta, a potom ocediti od soka koji je pustio.
+  - Plavi patlidžan oljuštiti, iseći na jednake šnite, posoliti i ostaviti da stoji oko 20 minuta, a potom ocediti od soka koji je pustio.
   - Crni luk iseći na rebarca i ispržiti na ulju, da postane staklast.
   - Dodati sitno seckani beli luk, so i biber i kratko propržiti.
   - Paradajz oljuštiti i iseći na komadiće.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oljuštiti, iseći na jednake šnite, posoliti i ostaviti da stoji oko 20 minuta, a potom ocediti od soka koji je pustio.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oljuštiti, iseći na jednake šnite, posoliti i ostaviti da stoji oko 20 minuta, a potom ocediti od soka koji je pustio.
 
 ![Korak 1 — plavi patlidžan na makedonski način](/wp-content/uploads/2011/03/plavi.patlidzan.na.makedonski.nacin.korak1.jpg)
 

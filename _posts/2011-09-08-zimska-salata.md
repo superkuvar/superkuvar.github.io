@@ -29,7 +29,7 @@ ingredients:
   - kesica konzervansa
   - ljute papričice (po želji)
 instructions:
-  - paprike oprati, ispeći u rerni, oljuštiti, očistiti od semena i sitno iseckati. šargarepu očistiti, oprati, oljuštiti i obariti u slanoj vodi, a zatim iseći na kolutove.
+  - Paprike oprati, ispeći u rerni, oljuštiti, očistiti od semena i sitno iseckati. šargarepu očistiti, oprati, oljuštiti i obariti u slanoj vodi, a zatim iseći na kolutove.
   - Pomešati iseckane paprike i šargarepu, pa toj masi dodati ulje, šećer, soli po ukusu, iseckan beli luk, esenciju, konzervans i vezicu iseckanog peršunovog lista. Sve izmešati i salatom napuniti tegle.
 image: /wp-content/uploads/2011/09/zimska.salata.hero.jpg
 og_image: /wp-content/uploads/2011/09/zimska.salata.og.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, ispeći u rerni, oljuštiti, očistiti od semena i sitno iseckati. šargarepu očistiti, oprati, oljuštiti i obariti u slanoj vodi, a zatim iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, ispeći u rerni, oljuštiti, očistiti od semena i sitno iseckati. šargarepu očistiti, oprati, oljuštiti i obariti u slanoj vodi, a zatim iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Pomešati iseckane paprike i šargarepu, pa toj masi dodati ulje, šećer, soli po ukusu, iseckan beli luk, esenciju, konzervans i vezicu iseckanog peršunovog lista. Sve izmešati i salatom napuniti tegle.
 

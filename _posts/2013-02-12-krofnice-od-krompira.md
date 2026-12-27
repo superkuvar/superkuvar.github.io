@@ -25,7 +25,7 @@ ingredients:
   - muskatni oraščić
   - ulje
 instructions:
-  - opran, neoljušten krompir skuvati u posoljenoj vodi. Kada se krompir malo ohladi, oljuštiti ga i propasirati.
+  - Opran, neoljušten krompir skuvati u posoljenoj vodi. Kada se krompir malo ohladi, oljuštiti ga i propasirati.
   - U ispasiran krompir dodati jaje, margarin, brašno, so, biber i malo narendanog muskatnog oraščića. Umesiti čvršće testo.
   - Od pripremljenog testa otkidati komade i praviti kuglice. Svaku pritisnuti prstom na sredini.
   - U tiganj sipati ulje i zagrejati ga, pa u njega spuštati krofnice. Pržiti ih na umerenoj temperaturi, da porumene sa obe strne.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** opran, neoljušten krompir skuvati u posoljenoj vodi. Kada se krompir malo ohladi, oljuštiti ga i propasirati.
+<span id="step-1"></span>**Korak 1.** Opran, neoljušten krompir skuvati u posoljenoj vodi. Kada se krompir malo ohladi, oljuštiti ga i propasirati.
 
 <span id="step-2"></span>**Korak 2.** U ispasiran krompir dodati jaje, margarin, brašno, so, biber i malo narendanog muskatnog oraščića. Umesiti čvršće testo.
 

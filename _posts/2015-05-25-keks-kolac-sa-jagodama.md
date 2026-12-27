@@ -23,7 +23,7 @@ ingredients:
   - jagode (300 grama)
   - kesica šlag krema
 instructions:
-  - odvojiti oko 100 ml mleka za potapanje keksa, a u ostatku skuvati puding prema uputstvu na ambalaži. U vreo puding dodati margarin i izmešati da se istopi.
+  - Odvojiti oko 100 ml mleka za potapanje keksa, a u ostatku skuvati puding prema uputstvu na ambalaži. U vreo puding dodati margarin i izmešati da se istopi.
   - Jagode oprati i iseći na listiće.
   - Keks na kratko potopiti u mleko i ređati na tacnu. Preko keksa premazati tanji sloj pudinga, poređati jagode, pa opet premazati pudingom. Preko staviti drugi sloj keksa, premazati pudingom, poređati jagode, pa opet puding. Odozgo staviti treći sloj keksa. Ostatkom pudinga premazati kolač odozgo i sa strane. Umutiti šlag krem i premazati kolač.
   - Kolač staviti u frižider, a kada se ohladi seći na kocke i služiti.
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** odvojiti oko 100 ml mleka za potapanje keksa, a u ostatku skuvati puding prema uputstvu na ambalaži. U vreo puding dodati margarin i izmešati da se istopi.
+<span id="step-1"></span>**Korak 1.** Odvojiti oko 100 ml mleka za potapanje keksa, a u ostatku skuvati puding prema uputstvu na ambalaži. U vreo puding dodati margarin i izmešati da se istopi.
 
 <span id="step-2"></span>**Korak 2.** Jagode oprati i iseći na listiće.
 

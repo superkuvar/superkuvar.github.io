@@ -30,7 +30,7 @@ ingredients:
   - kačkavalj
   - ulje
 instructions:
-  - plavi patlidžan oprati, oljuštiti, iseći na kockice, posoliti i ostaviti 20 minuta da odstoji. Nakon toga patlidžan ocediti od vode koju je pustio.
+  - Plavi patlidžan oprati, oljuštiti, iseći na kockice, posoliti i ostaviti 20 minuta da odstoji. Nakon toga patlidžan ocediti od vode koju je pustio.
   - Na malo ulja propržiti sitno seckani crni luk, da bude staklast, a zatim dodati oceđen patlidžan, paradajz, oljušten i sitno isečen i izgnječen beli luk. Dinstati na laganoj vatri, dok povrće ne omekša i ne uvri tečnost. Pri kraju dinstanja posoliti i dodati malo bosiljka.
   - Posebno, na malo ulja propržiti slaninu isečenu na kockice, pomešati sa izdinstanim povrćem i dodati iseckani peršunov list.
   - Skuvati školjkice prema uputstvu na ambalaži a zatim ocediti.  koljkice pomešati sa slaninom i izdinstanim povrćem. Odozgo posuti narendanim kačkavaljem. Poslužiti toplo.
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, iseći na kockice, posoliti i ostaviti 20 minuta da odstoji. Nakon toga patlidžan ocediti od vode koju je pustio.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, iseći na kockice, posoliti i ostaviti 20 minuta da odstoji. Nakon toga patlidžan ocediti od vode koju je pustio.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti sitno seckani crni luk, da bude staklast, a zatim dodati oceđen patlidžan, paradajz, oljušten i sitno isečen i izgnječen beli luk. Dinstati na laganoj vatri, dok povrće ne omekša i ne uvri tečnost. Pri kraju dinstanja posoliti i dodati malo bosiljka.
 

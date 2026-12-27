@@ -1,6 +1,6 @@
 ---
 id: 9292
-title: PAPRIKE PUNjENE KROMPIROM I PIRINČEM
+title: PAPRIKE PUNJENE KROMPIROM I PIRINČEM
 date: 2014-10-31T08:07:42+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - kuvani paradajz ili paradajz pire
   - ulje
 instructions:
-  - očistiti i oprati praziluk, sitno ga iseckati i propržiti na ulju. šargarepu i krompir oprati, oljuštiti, narendati na krupno rende, dodati u praziluk i još malo pržiti. Posoliti, dodati suvi biljni začin, biber, malo kuvanog paradajza i opran pirinač.
+  - Očistiti i oprati praziluk, sitno ga iseckati i propržiti na ulju. šargarepu i krompir oprati, oljuštiti, narendati na krupno rende, dodati u praziluk i još malo pržiti. Posoliti, dodati suvi biljni začin, biber, malo kuvanog paradajza i opran pirinač.
   - Pripremljenim nadevom puniti paprike i svaku zatvoriti kolutom krompira. Napunjene paprike poređati u šerpu i naliti mešavinom vode i kuvanog paradajza (šoljica), da ogreznu. Kuvati na umerenoj temperaturi petnaestak minuta.
   - Kašiku brašna i crvenu mlevenu papriku razmutiti u malo vode, preliti paprike i staviti u pećnicu da se zapeku (na 200 stepeni oko 30 minuta).
 image: /wp-content/uploads/2014/10/paprike.punjene.krompirom.pirincem.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očistiti i oprati praziluk, sitno ga iseckati i propržiti na ulju. šargarepu i krompir oprati, oljuštiti, narendati na krupno rende, dodati u praziluk i još malo pržiti. Posoliti, dodati suvi biljni začin, biber, malo kuvanog paradajza i opran pirinač.
+<span id="step-1"></span>**Korak 1.** Očistiti i oprati praziluk, sitno ga iseckati i propržiti na ulju. šargarepu i krompir oprati, oljuštiti, narendati na krupno rende, dodati u praziluk i još malo pržiti. Posoliti, dodati suvi biljni začin, biber, malo kuvanog paradajza i opran pirinač.
 
 <span id="step-2"></span>**Korak 2.** Pripremljenim nadevom puniti paprike i svaku zatvoriti kolutom krompira. Napunjene paprike poređati u šerpu i naliti mešavinom vode i kuvanog paradajza (šoljica), da ogreznu. Kuvati na umerenoj temperaturi petnaestak minuta.
 

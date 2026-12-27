@@ -1,6 +1,6 @@
 ---
 id: 4330
-title: TIKVICE PUNjENE PEČURKAMA
+title: TIKVICE PUNJENE PEČURKAMA
 date: 2012-09-20T06:15:39+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - origano
   - ulje
 instructions:
-  - tikvice oprati i neoljuštene obariti u slanoj vodi, da omekšaju. Obarene tikvice ocediti, pa kada se ohlade preseći na pola po dužini i kašičicom izdubiti sredinu.
+  - Tikvice oprati i neoljuštene obariti u slanoj vodi, da omekšaju. Obarene tikvice ocediti, pa kada se ohlade preseći na pola po dužini i kašičicom izdubiti sredinu.
   - Šampinjone oprati, iseći na listiće i propržiti na malo ulja. Posoliti, pobiberiti, dodati paradajz pire, seckani peršunov list i origano.
   - Pirinač oprati, skuvati, ocediti od vode i pomešati sa šampinjonima.
   - Pripremljenim nadevom puniti polovine tikvica, a odozgo preliti sa malo ulja, može i maslinovog.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati i neoljuštene obariti u slanoj vodi, da omekšaju. Obarene tikvice ocediti, pa kada se ohlade preseći na pola po dužini i kašičicom izdubiti sredinu.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati i neoljuštene obariti u slanoj vodi, da omekšaju. Obarene tikvice ocediti, pa kada se ohlade preseći na pola po dužini i kašičicom izdubiti sredinu.
 
 <span id="step-2"></span>**Korak 2.** Šampinjone oprati, iseći na listiće i propržiti na malo ulja. Posoliti, pobiberiti, dodati paradajz pire, seckani peršunov list i origano.
 

@@ -26,7 +26,7 @@ ingredients:
   - so
   - origano ili mirođija
 instructions:
-  - tikvice i šargarepu oprati, očistiti i iseći na komade odnosno na kolutove. Isitnjeno povrće staviti u lonac, naliti litrom vode, dodati sitno iseckanu glavicu crnog luka, posoliti po ukusu i staviti da se kuva.
+  - Tikvice i šargarepu oprati, očistiti i iseći na komade odnosno na kolutove. Isitnjeno povrće staviti u lonac, naliti litrom vode, dodati sitno iseckanu glavicu crnog luka, posoliti po ukusu i staviti da se kuva.
   - Kada povrće omekša, usitniti ga blenderom. Ukoliko nemate blender, povrće izvaditi iz vode i izgnječiti viljuškom ili propasirati i vratiti nazad u lonac sa tečnošću.
   - Od malo ulja i brašna napraviti svetlu zapršku, sipati je u čorbu, dodati origano i kuvati još nekoliko minuta. Čorbu skloniti sa štednjaka i začiniti jajetom umućenim sa mlekom.
 image: /wp-content/uploads/2013/07/krem.corba.od.tikvica.i.sargarepe.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice i šargarepu oprati, očistiti i iseći na komade odnosno na kolutove. Isitnjeno povrće staviti u lonac, naliti litrom vode, dodati sitno iseckanu glavicu crnog luka, posoliti po ukusu i staviti da se kuva.
+<span id="step-1"></span>**Korak 1.** Tikvice i šargarepu oprati, očistiti i iseći na komade odnosno na kolutove. Isitnjeno povrće staviti u lonac, naliti litrom vode, dodati sitno iseckanu glavicu crnog luka, posoliti po ukusu i staviti da se kuva.
 
 <span id="step-2"></span>**Korak 2.** Kada povrće omekša, usitniti ga blenderom. Ukoliko nemate blender, povrće izvaditi iz vode i izgnječiti viljuškom ili propasirati i vratiti nazad u lonac sa tečnošću.
 

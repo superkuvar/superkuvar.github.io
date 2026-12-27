@@ -31,7 +31,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na ulju, da omekša. Paprike oprati i iseći. Patlidžan oprati, oljuštiti i iseći na kockice.
+  - Crni luk očistiti, sitno iseckati i propržiti na ulju, da omekša. Paprike oprati i iseći. Patlidžan oprati, oljuštiti i iseći na kockice.
   - Isečene paprike i patlidžan dodati luku koji se prži. Posuti brašnom i alevom paprikom, pa dalje pržiti, uz povremeno mešanje.
   - Paradajz oljuštiti i sitno iseckati, pa dodati masi koja se prži. Produžiti prženje još minut-dva, pa doliti vode toliko da dobije gustinu paprikaša. Mešati dok se doliva voda.
   - Paprikaš krčkati na umerenoj temperaturi. Pri kraju kuvanja dodati so, biber i suvi biljni začin. Kada se paprikaš još zgusne, posuti ga seckanim peršunovim listom.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na ulju, da omekša. Paprike oprati i iseći. Patlidžan oprati, oljuštiti i iseći na kockice.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na ulju, da omekša. Paprike oprati i iseći. Patlidžan oprati, oljuštiti i iseći na kockice.
 
 <span id="step-2"></span>**Korak 2.** Isečene paprike i patlidžan dodati luku koji se prži. Posuti brašnom i alevom paprikom, pa dalje pržiti, uz povremeno mešanje.
 

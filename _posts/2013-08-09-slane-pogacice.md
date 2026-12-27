@@ -26,7 +26,7 @@ ingredients:
   - so
   - susam
 instructions:
-  - u posudi za mešenje umutiti margarin sa jajetom, a zatim dodati izmrvljen sir i brašno pomešano sa praškom za pecivo i umesiti testo.
+  - U posudi za mešenje umutiti margarin sa jajetom, a zatim dodati izmrvljen sir i brašno pomešano sa praškom za pecivo i umesiti testo.
   - Umešeno testo oklagijom rastanjiti na debljinu od jednog santimetra. Manjom čašom ili kalupom vaditi pogačice. Svaku premazati umućenim žumancetom i posuti susamom ili kimom.
   - Pogačice poređati u pleh prekriven papirom za pečenje. Pogačice peći 15 minuta na 200 stepeni, u prethodno zagrejanoj pećnici.
 image: /wp-content/uploads/2013/08/slane.pogacice.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje umutiti margarin sa jajetom, a zatim dodati izmrvljen sir i brašno pomešano sa praškom za pecivo i umesiti testo.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti margarin sa jajetom, a zatim dodati izmrvljen sir i brašno pomešano sa praškom za pecivo i umesiti testo.
 
 <span id="step-2"></span>**Korak 2.** Umešeno testo oklagijom rastanjiti na debljinu od jednog santimetra. Manjom čašom ili kalupom vaditi pogačice. Svaku premazati umućenim žumancetom i posuti susamom ili kimom.
 

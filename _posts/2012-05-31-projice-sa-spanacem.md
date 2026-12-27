@@ -14,7 +14,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT30M
 total_time: PT50M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 300 kalorija po porciji
 ingredients:
   - 1 čaša kukuruznog brašna
@@ -28,7 +28,7 @@ ingredients:
   - 2 čaše jogurta
   - 250 grama očišćenog spanaća
 instructions:
-  - spanać očistiti, oprati, pa ga zatim sitno izrezati nožem, posoliti i ostaviti desetak minuta da odstoji. Nakon toga, spanać rukama ovlaš izgnječiti, da se ocedi od suvišne vode.
+  - Spanać očistiti, oprati, pa ga zatim sitno izrezati nožem, posoliti i ostaviti desetak minuta da odstoji. Nakon toga, spanać rukama ovlaš izgnječiti, da se ocedi od suvišne vode.
   - U sud za mešenje staviti kukuruzno brašno, kukuruzni griz, pšenično brašno, prašak za pecivo i malo soli, pa izmešati varjačom. Dodavati, uz mešanje, razmućena jaja, ulje, izdrobljen sir, spanać i na kraju jogurt, da se dobije ređe testo.
   - Pripremljeno testo sipati u kalup za projice, prethodno obložen papirnim korpicama (kalup se može podmazati uljem ili margarinom, ukoliko nemate korpice).
   - Projice peći u dobro zagrejanoj pećnici na 200 stepeni oko 30 minuta, dok ne dobiju zlatno smeđu boju.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati, pa ga zatim sitno izrezati nožem, posoliti i ostaviti desetak minuta da odstoji. Nakon toga, spanać rukama ovlaš izgnječiti, da se ocedi od suvišne vode.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati, pa ga zatim sitno izrezati nožem, posoliti i ostaviti desetak minuta da odstoji. Nakon toga, spanać rukama ovlaš izgnječiti, da se ocedi od suvišne vode.
 
 <span id="step-2"></span>**Korak 2.** U sud za mešenje staviti kukuruzno brašno, kukuruzni griz, pšenično brašno, prašak za pecivo i malo soli, pa izmešati varjačom. Dodavati, uz mešanje, razmućena jaja, ulje, izdrobljen sir, spanać i na kraju jogurt, da se dobije ređe testo.
 

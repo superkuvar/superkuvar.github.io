@@ -1,6 +1,6 @@
 ---
 id: 362
-title: PAPRIKE PUNjENE KROMPIROM
+title: PAPRIKE PUNJENE KROMPIROM
 date: 2011-03-31T07:11:18+00:00
 author: mila
 layout: post
@@ -23,7 +23,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - crni luk očistiti, iseckati na rebarca i ispržiti na ulju, da postane staklast. Krompir i šargarepu oprati, očistiti i istrugati na trenici, pa dodati u luk i još malo propržiti. Posoliti, dodati biber, suvi biljni začin i seckani list peršuna.
+  - Crni luk očistiti, iseckati na rebarca i ispržiti na ulju, da postane staklast. Krompir i šargarepu oprati, očistiti i istrugati na trenici, pa dodati u luk i još malo propržiti. Posoliti, dodati biber, suvi biljni začin i seckani list peršuna.
   - Paprike oprati i očistiti od peteljki i semena. Očišćene paprike puniti pripremljenim nadevom i zatvoriti kolutovima paradajza ili kormpira. Poređati ih u šerpu i naliti toplom vodom da ogreznu.
   - Paprike staviti u rernu zagrejanu na 200 stepeni i peći oko 30 minuta, dok voda skoro ne uvri.
 image: /wp-content/uploads/2011/03/paprike.punjene.krompirom.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, iseckati na rebarca i ispržiti na ulju, da postane staklast. Krompir i šargarepu oprati, očistiti i istrugati na trenici, pa dodati u luk i još malo propržiti. Posoliti, dodati biber, suvi biljni začin i seckani list peršuna.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, iseckati na rebarca i ispržiti na ulju, da postane staklast. Krompir i šargarepu oprati, očistiti i istrugati na trenici, pa dodati u luk i još malo propržiti. Posoliti, dodati biber, suvi biljni začin i seckani list peršuna.
 
 ![Korak 1 — paprike punjene krompirom](/wp-content/uploads/2011/03/paprike.punjene.krompirom.korak1.jpg)
 

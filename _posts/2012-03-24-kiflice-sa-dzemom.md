@@ -1,6 +1,6 @@
 ---
 id: 2769
-title: KIFLICE SA DžEMOM
+title: KIFLICE SA DŽEMOM
 date: 2012-03-24T13:14:37+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - na vrh noža soli
   - susam (za posipanje)
 instructions:
-  - u mlakom mleku, u koje je dodata kašika šećera, razmutiti izdrobljeni kvasac i ostaviti na toplom mestu da nadođe.
+  - U mlakom mleku, u koje je dodata kašika šećera, razmutiti izdrobljeni kvasac i ostaviti na toplom mestu da nadođe.
   - U sud za mešenje sipati brašno (ali ne odjednom svu količinu), so, tri kašike šećera, jedno jaje, jedno belance i ulje, pa sipati nadošli kvasac i zamesiti testo. Izručiti ga na radnu površinu posutu brašnom i dobro izraditi. Po potrebi, prilikom natiranja testa ukoliko je mnogo mekano, dodavati po malo brašna dok se ne dobije testo koje ne treba da bude mnogo tvrdo.
   - Od umešenog testa formirati tri manje lopte-jufke i ostaviti pokriveno da naraste (oko 50 minuta).
   - Svaku jufku naraslog testa rastanjiti oklagijom u obliku kruga i nožem podeliti na osam delova.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u mlakom mleku, u koje je dodata kašika šećera, razmutiti izdrobljeni kvasac i ostaviti na toplom mestu da nadođe.
+<span id="step-1"></span>**Korak 1.** U mlakom mleku, u koje je dodata kašika šećera, razmutiti izdrobljeni kvasac i ostaviti na toplom mestu da nadođe.
 
 <span id="step-2"></span>**Korak 2.** U sud za mešenje sipati brašno (ali ne odjednom svu količinu), so, tri kašike šećera, jedno jaje, jedno belance i ulje, pa sipati nadošli kvasac i zamesiti testo. Izručiti ga na radnu površinu posutu brašnom i dobro izraditi. Po potrebi, prilikom natiranja testa ukoliko je mnogo mekano, dodavati po malo brašna dok se ne dobije testo koje ne treba da bude mnogo tvrdo.
 

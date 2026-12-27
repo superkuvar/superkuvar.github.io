@@ -28,7 +28,7 @@ ingredients:
   - 3 kašike mleka
   - 3 kašike šećera
 instructions:
-  - u šerpi, na laganoj vatri, istopiti margarin, pa dodati šećer, mak, brašno, rum i prašak za pecivo. Sve dobro izmešati varjačom, a zatim dodati čvrst sneg od belanaca, pa opet lagano izmešati.
+  - U šerpi, na laganoj vatri, istopiti margarin, pa dodati šećer, mak, brašno, rum i prašak za pecivo. Sve dobro izmešati varjačom, a zatim dodati čvrst sneg od belanaca, pa opet lagano izmešati.
   - Pleh podmazati, posuti brašnom, sipati testo i peći na 200 stepeni oko 25 minuta.
   - Po želji, može se napraviti glazura od 3 kašike šećera, 3 kašike mleka, 3 štangle čokolade i komada margarina u veličini jajeta. Sve malo prokuvati i preliti kolač. Kad se glazura ohladi i stegne, seći kolač na kocke ili šire štangle.
 categories:
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpi, na laganoj vatri, istopiti margarin, pa dodati šećer, mak, brašno, rum i prašak za pecivo. Sve dobro izmešati varjačom, a zatim dodati čvrst sneg od belanaca, pa opet lagano izmešati.
+<span id="step-1"></span>**Korak 1.** U šerpi, na laganoj vatri, istopiti margarin, pa dodati šećer, mak, brašno, rum i prašak za pecivo. Sve dobro izmešati varjačom, a zatim dodati čvrst sneg od belanaca, pa opet lagano izmešati.
 
 <span id="step-2"></span>**Korak 2.** Pleh podmazati, posuti brašnom, sipati testo i peći na 200 stepeni oko 25 minuta.
 

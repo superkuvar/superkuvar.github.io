@@ -28,7 +28,7 @@ ingredients:
   - biber
   - mirođija
 instructions:
-  - šargarepu očistiti, oprati, iseći na kockice ili štapiće, staviti u sud sa vrelom slanom vodom i kuvati 15 minuta.
+  - Šargarepu očistiti, oprati, iseći na kockice ili štapiće, staviti u sud sa vrelom slanom vodom i kuvati 15 minuta.
   - Od ulja i brašna napraviti zapršku, staviti iseckanu mirođiju, promešati, skloniti sa vatre i razrediti sa malo hladne vode. Dodati malo mleka i vratiti na vatru, da se sos zgusne. Mešati žicom za mućenje jaja, da se ne bi napravile grudvice. Ukoliko je potrebno još tečnosti, dodati mleko. Posoliti i pobiberiti.
   - U gotov sos umešati mileram, dodati šargarepu, promešati i služiti kao prilog uz meso.
 image: /wp-content/uploads/2011/05/sargarepa.sa.prelivom.od.mirodjije.hero.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu očistiti, oprati, iseći na kockice ili štapiće, staviti u sud sa vrelom slanom vodom i kuvati 15 minuta.
+<span id="step-1"></span>**Korak 1.** Šargarepu očistiti, oprati, iseći na kockice ili štapiće, staviti u sud sa vrelom slanom vodom i kuvati 15 minuta.
 
 <span id="step-2"></span>**Korak 2.** Od ulja i brašna napraviti zapršku, staviti iseckanu mirođiju, promešati, skloniti sa vatre i razrediti sa malo hladne vode. Dodati malo mleka i vratiti na vatru, da se sos zgusne. Mešati žicom za mućenje jaja, da se ne bi napravile grudvice. Ukoliko je potrebno još tečnosti, dodati mleko. Posoliti i pobiberiti.
 

@@ -1,6 +1,6 @@
 ---
 id: 6202
-title: GRATINIRANI PLAVI PATLIDžAN
+title: GRATINIRANI PLAVI PATLIDŽAN
 date: 2013-10-26T15:17:58+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - bosiljak
   - ulje
 instructions:
-  - plavi patlidžan oprati, oljuštiti, iseći na uzdužne šnite, posoliti i ostaviti da odstoji 30 minuta. Zatim patlidžan ocediti od vode koju je pustio, pritiskajući parčiće između dlanova.
+  - Plavi patlidžan oprati, oljuštiti, iseći na uzdužne šnite, posoliti i ostaviti da odstoji 30 minuta. Zatim patlidžan ocediti od vode koju je pustio, pritiskajući parčiće između dlanova.
   - Crni luk očistiti, iseckati na rebarca i propržiti na ulju. Dodati paradajz, prethodno oljušten i sitno iseckan i pržiti na umerenoj vatri dok se ne dobije gušći sos. Posoliti, pobiberiti, dodati sitno seckani beli luk i bosiljak.
   - Patlidžan, prethodno uvaljan u brašno, poređati u podmazanu posudu za pečenje, preko sipati trećinu količine sosa od paradajza i posuti narendanim kačkavaljem. Odozgo opet staviti patlidžan, sos, kačkavalj, pa opet patlidžan, sos i kačkavalj. Jelo staviti u pećnicu zagrejanu na 220 stepeni i peći 45 minuta.
 image: /wp-content/uploads/2013/10/gratinirani.plavi.patlidzan.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, iseći na uzdužne šnite, posoliti i ostaviti da odstoji 30 minuta. Zatim patlidžan ocediti od vode koju je pustio, pritiskajući parčiće između dlanova.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, iseći na uzdužne šnite, posoliti i ostaviti da odstoji 30 minuta. Zatim patlidžan ocediti od vode koju je pustio, pritiskajući parčiće između dlanova.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, iseckati na rebarca i propržiti na ulju. Dodati paradajz, prethodno oljušten i sitno iseckan i pržiti na umerenoj vatri dok se ne dobije gušći sos. Posoliti, pobiberiti, dodati sitno seckani beli luk i bosiljak.
 

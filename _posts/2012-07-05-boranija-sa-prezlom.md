@@ -24,7 +24,7 @@ ingredients:
   - suvi biljni začin
   - peršunov list
 instructions:
-  - boraniju očistiti, oprati, iseći na manje komade i obariti u slanoj vodi. Kada boranija omekša, ocediti je.
+  - Boraniju očistiti, oprati, iseći na manje komade i obariti u slanoj vodi. Kada boranija omekša, ocediti je.
   - Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati oceđenu boraniju, suvi biljni začin, seckani beli luk i biber i još kratko propržiti.
   - U drugom sudu na malo ulja propržiti prezle, pa preliti preko boranije. Posuti sitno seckanim peršunovim listom i lagano izmešati.
 image: /wp-content/uploads/2012/boranija.sa.prezlom.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** boraniju očistiti, oprati, iseći na manje komade i obariti u slanoj vodi. Kada boranija omekša, ocediti je.
+<span id="step-1"></span>**Korak 1.** Boraniju očistiti, oprati, iseći na manje komade i obariti u slanoj vodi. Kada boranija omekša, ocediti je.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati oceđenu boraniju, suvi biljni začin, seckani beli luk i biber i još kratko propržiti.
 

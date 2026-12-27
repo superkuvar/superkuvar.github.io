@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: ČORBA OD SUVIH ŠLjIVA
+title: ČORBA OD SUVIH ŠLJIVA
 date: 2020-01-03
 author: sneki
 layout: post

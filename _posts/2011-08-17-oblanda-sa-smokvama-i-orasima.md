@@ -25,7 +25,7 @@ ingredients:
   - 3 belanceta
   - 2 lista veće oblande
 instructions:
-  - suve smokve samleti na mašini za mlevenje mesa i preliti rumom. Ulupati sneg od belanaca, sipati šećer i na pari kuvati, dok se masa ne zgusne. Dodati mlevene smokve i mlevene orahe i sve dobro izmešati.
+  - Suve smokve samleti na mašini za mlevenje mesa i preliti rumom. Ulupati sneg od belanaca, sipati šećer i na pari kuvati, dok se masa ne zgusne. Dodati mlevene smokve i mlevene orahe i sve dobro izmešati.
   - Pripremljenim filom premazati jednu oblandu (strana sa krupnijim reljefom), prekriti je drugom i pritisnuti nekim težim predmetom da se slepe.
   - Oblandu seći na štanglice tek kada se fil dobro ohladi i stegne.
 image: /wp-content/uploads/2011/08/oblanda.sa.smokvama.i.orasima.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** suve smokve samleti na mašini za mlevenje mesa i preliti rumom. Ulupati sneg od belanaca, sipati šećer i na pari kuvati, dok se masa ne zgusne. Dodati mlevene smokve i mlevene orahe i sve dobro izmešati.
+<span id="step-1"></span>**Korak 1.** Suve smokve samleti na mašini za mlevenje mesa i preliti rumom. Ulupati sneg od belanaca, sipati šećer i na pari kuvati, dok se masa ne zgusne. Dodati mlevene smokve i mlevene orahe i sve dobro izmešati.
 
 <span id="step-2"></span>**Korak 2.** Pripremljenim filom premazati jednu oblandu (strana sa krupnijim reljefom), prekriti je drugom i pritisnuti nekim težim predmetom da se slepe.
 

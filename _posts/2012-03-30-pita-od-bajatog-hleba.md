@@ -14,7 +14,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT25M
 total_time: PT45M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 620 kalorija po porciji
 ingredients:
   - 1 vekna hleba

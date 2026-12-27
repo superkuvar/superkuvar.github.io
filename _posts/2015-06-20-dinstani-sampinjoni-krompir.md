@@ -1,6 +1,6 @@
 ---
 id: 9659
-title: DINSTANI ŠAMPINjONI I KROMPIR
+title: DINSTANI ŠAMPINJONI I KROMPIR
 date: 2015-06-20T11:36:33+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - sok od limuna (2 kašike)
   - ulje
 instructions:
-  - mladi crni luk oprati, očistiti i sitno iseći. Opranu i očišćenu šargarepu narendati na trenici.  ampinjone oprati i iseći na malo deblje listiće. Krompir oprati, oljuštiti i iseći na kockice.
+  - Mladi crni luk oprati, očistiti i sitno iseći. Opranu i očišćenu šargarepu narendati na trenici. Šampinjone oprati i iseći na malo deblje listiće. Krompir oprati, oljuštiti i iseći na kockice.
   - Na zagrejanom ulju propržiti mladi luk i šargarepu (oko pet minuta). Dodati šampinjone, promešati, dinstati desetak minuta, a zatim dodati krompir. Naliti malo tople vode, da ogrezne, i dinstati na umerenoj temperaturi. Posoliti, pobiberiti i dodati izmrvljen bosiljak. Kada je krompir omekšao, dodati skrob razmućen u malo hladne vode, promešati i dinstati još 2-3 minuta.
   - Kada su krompir i šampinjoni izdinstani, dodati sok od limuna i lagano izmešati.
 image: /wp-content/uploads/2015/06/dinstani.sampinjoni.krompir.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** mladi crni luk oprati, očistiti i sitno iseći. Opranu i očišćenu šargarepu narendati na trenici.  ampinjone oprati i iseći na malo deblje listiće. Krompir oprati, oljuštiti i iseći na kockice.
+<span id="step-1"></span>**Korak 1.** Mladi crni luk oprati, očistiti i sitno iseći. Opranu i očišćenu šargarepu narendati na trenici. Šampinjone oprati i iseći na malo deblje listiće. Krompir oprati, oljuštiti i iseći na kockice.
 
 <span id="step-2"></span>**Korak 2.** Na zagrejanom ulju propržiti mladi luk i šargarepu (oko pet minuta). Dodati šampinjone, promešati, dinstati desetak minuta, a zatim dodati krompir. Naliti malo tople vode, da ogrezne, i dinstati na umerenoj temperaturi. Posoliti, pobiberiti i dodati izmrvljen bosiljak. Kada je krompir omekšao, dodati skrob razmućen u malo hladne vode, promešati i dinstati još 2-3 minuta.
 

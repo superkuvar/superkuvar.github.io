@@ -32,7 +32,7 @@ ingredients:
   - 1 manji limun
   - pola šolje mlevenih oraha
 instructions:
-  - umutiti jaja sa šećerom, dodati vanilin šećer, mleko, ulje i brašno pomešano sa praškom za pecivo. Masu dobro izmešati. Dobiće se retko testo.
+  - Umutiti jaja sa šećerom, dodati vanilin šećer, mleko, ulje i brašno pomešano sa praškom za pecivo. Masu dobro izmešati. Dobiće se retko testo.
   - U pleh prekriven papirom za pečenje sipati polovinu testa i staviti u zagrejanu pećnicu. Peći oko 15 minuta na 180 stepeni, da se na testu uhvati korica.
   - U međuvremenu, oprati, oljuštiti i narendati jabuke. U šerpu staviti margarin, šećer, sok od pola limuna i narendane jabuke i kratko prodinstati. U izdinstane jabuke dodati mlevene orahe. Jabuke se mogu pripremiti i pre testa.
   - Polupečeno testo izvaditi iz pećnice, preko njega rasporediti izdinstane jabuke, pa preliti drugom polovinom testa i vratiti u pećnicu da se kolač do kraja ispeče.
@@ -54,7 +54,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, dodati vanilin šećer, mleko, ulje i brašno pomešano sa praškom za pecivo. Masu dobro izmešati. Dobiće se retko testo.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, dodati vanilin šećer, mleko, ulje i brašno pomešano sa praškom za pecivo. Masu dobro izmešati. Dobiće se retko testo.
 
 <span id="step-2"></span>**Korak 2.** U pleh prekriven papirom za pečenje sipati polovinu testa i staviti u zagrejanu pećnicu. Peći oko 15 minuta na 180 stepeni, da se na testu uhvati korica.
 

@@ -22,7 +22,7 @@ ingredients:
   - seckani peršunov list
   - ulje
 instructions:
-  - oprati praziluk, iseći sitno i beli i zeleni deo i ispržiti na zagrejanom ulju, da omekša. U pržen praziluk dodati slaninu isečenu na kockice i još malo pržiti.
+  - Oprati praziluk, iseći sitno i beli i zeleni deo i ispržiti na zagrejanom ulju, da omekša. U pržen praziluk dodati slaninu isečenu na kockice i još malo pržiti.
   - Umutiti jaja sa mlekom, kurkumom, solju i seckanim peršunovim listom. Umućena jaja preliti preko luka i slanine i pržiti na umerenoj temperaturi. Posle 2-3 minuta okrenuti omelet da se isprži i druga strana. Voditi računa da omlet ne bude presušen.
   - Omlet služiti topao.
 image: /wp-content/uploads/2013/03/omlet.sa.prazilukom.i.slaninom.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprati praziluk, iseći sitno i beli i zeleni deo i ispržiti na zagrejanom ulju, da omekša. U pržen praziluk dodati slaninu isečenu na kockice i još malo pržiti.
+<span id="step-1"></span>**Korak 1.** Oprati praziluk, iseći sitno i beli i zeleni deo i ispržiti na zagrejanom ulju, da omekša. U pržen praziluk dodati slaninu isečenu na kockice i još malo pržiti.
 
 ![Korak 1 — omlet sa prazilukom i slaninom](/wp-content/uploads/2013/03/omlet.sa.prazilukom.i.slaninom.korak1.jpg)
 

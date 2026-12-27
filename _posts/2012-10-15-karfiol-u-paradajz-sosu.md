@@ -30,7 +30,7 @@ ingredients:
   - mleveni biber
   - mirođija ili peršunov list
 instructions:
-  - karfiol oprati, iskidati na cvetiće i obariti u posoljenoj vodi. Na malo ulja ili margarina propržiti prezle i preliti oceđen karfiol.
+  - Karfiol oprati, iskidati na cvetiće i obariti u posoljenoj vodi. Na malo ulja ili margarina propržiti prezle i preliti oceđen karfiol.
   - U posudi zagrejati ulje, dodati brašno, malo propržiti, pa sipati kuvani paradajz, narendani luk, dobro promešati i kuvati na tihoj vatri dok se sos ne zgusne. Pri kraju kuvanja sos posoliti, dodati malo mirođije i mlevenog bibera.
   - Vrelim paradajz sosom preliti karfiol.
 image: /wp-content/uploads/2012/10/karfiol.u.paradajz.sosu.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol oprati, iskidati na cvetiće i obariti u posoljenoj vodi. Na malo ulja ili margarina propržiti prezle i preliti oceđen karfiol.
+<span id="step-1"></span>**Korak 1.** Karfiol oprati, iskidati na cvetiće i obariti u posoljenoj vodi. Na malo ulja ili margarina propržiti prezle i preliti oceđen karfiol.
 
 <span id="step-2"></span>**Korak 2.** U posudi zagrejati ulje, dodati brašno, malo propržiti, pa sipati kuvani paradajz, narendani luk, dobro promešati i kuvati na tihoj vatri dok se sos ne zgusne. Pri kraju kuvanja sos posoliti, dodati malo mirođije i mlevenog bibera.
 

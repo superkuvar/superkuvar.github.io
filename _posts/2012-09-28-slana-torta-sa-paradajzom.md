@@ -21,7 +21,7 @@ description: >-
 prep_time: PT50M
 cook_time: PT35M
 total_time: PT1H25M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 480 kalorija po porciji
 ingredients:
   - "Za masno testo: 250 grama brašna"
@@ -37,7 +37,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - paradajz oprati, oljuštiti, isitniti i pržiti na malo ulja, dok se ne zgusne. Posoliti, dodati biber, bosiljak i sitno seckani peršunov list.
+  - Paradajz oprati, oljuštiti, isitniti i pržiti na malo ulja, dok se ne zgusne. Posoliti, dodati biber, bosiljak i sitno seckani peršunov list.
   - Prosejano brašno izručiti u posudu za mešenje i prstima u njega ugnječiti komadiće razmekšalog margarina, sve dok se brašno ne sjedini s margarinom. U dobijenom lepljivom i grumuljičavom testu napraviti udubljenje, u njega dodati so i malo vode i polako mesiti, po potrebi dolivajući po kašiku vode sve dok se ne dobije ujednačeno, mekano i glatko testo. Testo oblikovati u loptu, uviti u foliju podmazanu uljem i ostaviti da u frižideru odstoji pola sata.
   - Radnu površinu posuti brašnom, pa odstajalo testo premesiti i razvaljati oklagijom u koru debljine oko pola santimetra. Korom obložiti podmazan pleh. Pre stavljanja fila, testo izbockati viljuškom.
   - Umutiti jaja, dodati pripremljeni paradajz i kiselu pavlaku, izmešati i sipati preko testa. Peći na 200 stepeni oko 35 minuta.
@@ -57,7 +57,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paradajz oprati, oljuštiti, isitniti i pržiti na malo ulja, dok se ne zgusne. Posoliti, dodati biber, bosiljak i sitno seckani peršunov list.
+<span id="step-1"></span>**Korak 1.** Paradajz oprati, oljuštiti, isitniti i pržiti na malo ulja, dok se ne zgusne. Posoliti, dodati biber, bosiljak i sitno seckani peršunov list.
 
 <span id="step-2"></span>**Korak 2.** Prosejano brašno izručiti u posudu za mešenje i prstima u njega ugnječiti komadiće razmekšalog margarina, sve dok se brašno ne sjedini s margarinom. U dobijenom lepljivom i grumuljičavom testu napraviti udubljenje, u njega dodati so i malo vode i polako mesiti, po potrebi dolivajući po kašiku vode sve dok se ne dobije ujednačeno, mekano i glatko testo. Testo oblikovati u loptu, uviti u foliju podmazanu uljem i ostaviti da u frižideru odstoji pola sata.
 

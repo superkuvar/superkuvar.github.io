@@ -1,6 +1,6 @@
 ---
 id: 3814
-title: LETNjI ĐUVEČ
+title: LETNJI ĐUVEČ
 date: 2012-07-25T10:15:38+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na zagrejanom ulju. U propržen luk dodati opran pirinač, kratko pržiti, a zatim skloniti sa vatre.
+  - Crni luk očistiti, sitno iseckati i propržiti na zagrejanom ulju. U propržen luk dodati opran pirinač, kratko pržiti, a zatim skloniti sa vatre.
   - Povrće oprati, očistiti i iseći, papriku na rezance, a ostalo povrće na manje komade, pa ga dodati u luk i pirinač. Začiniti solju, biberom, seckanim peršunovim listom i dobro izmešati.
   - U posudu podmazanu uljem sipati pripremljeno povrće i zaliti supom ili toplom vodom, da ogrezne.
   - Posudu sa đuvečom staviti u zagrejanu pećnicu i peći na 220 stepeni oko 60 minuta, odnosno dok tečnost skoro ne uvri.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na zagrejanom ulju. U propržen luk dodati opran pirinač, kratko pržiti, a zatim skloniti sa vatre.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na zagrejanom ulju. U propržen luk dodati opran pirinač, kratko pržiti, a zatim skloniti sa vatre.
 
 <span id="step-2"></span>**Korak 2.** Povrće oprati, očistiti i iseći, papriku na rezance, a ostalo povrće na manje komade, pa ga dodati u luk i pirinač. Začiniti solju, biberom, seckanim peršunovim listom i dobro izmešati.
 

@@ -24,7 +24,7 @@ ingredients:
   - muskatni oraščić
   - kiselo mleko
 instructions:
-  - crni luk očistiti, sitno iseckati, staviti u zagrejano ulje i propržiti.
+  - Crni luk očistiti, sitno iseckati, staviti u zagrejano ulje i propržiti.
   - Spanać očistiti, oprati i iseći na rezance.
   - U propržen crni luk dodati isečen spanać i još malo pržiti, a zatim dodati prethodno opran pirinač. Naliti supom, da spanać i pirinač ogreznu.
   - Spanać i pirinač kuvati na umerenoj temperaturi oko 30 minuta, uz povremeno dolivanje po malo supe, ukoliko je potrebno. Pri kraju kuvanja jelo posoliti i po želji dodati malo narendanog muskatnog oraščića. Poslužiti sa kiselim mlekom ili pavlakom.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati, staviti u zagrejano ulje i propržiti.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati, staviti u zagrejano ulje i propržiti.
 
 <span id="step-2"></span>**Korak 2.** Spanać očistiti, oprati i iseći na rezance.
 

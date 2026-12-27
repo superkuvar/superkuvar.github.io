@@ -25,7 +25,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - paprike izvaditi iz zamrzivača i ostaviti da se odmrznu. Umutiti pivo sa brašnom i malo soli. Masa treba da bude malo gušća od testa za palačinke.
+  - Paprike izvaditi iz zamrzivača i ostaviti da se odmrznu. Umutiti pivo sa brašnom i malo soli. Masa treba da bude malo gušća od testa za palačinke.
   - Odmrznute i oceđene paprike puniti štapićima posnog kačkavalja (nije obavezno), umakati u mešavinu piva i brašna, uvaljati u prezle, pa pržiti na zagrejanom ulju sa obe strane.
 image: /wp-content/uploads/2011/06/posne.pohovane.paprike.hero.jpg
 og_image: /wp-content/uploads/2011/06/posne.pohovane.paprike.og.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike izvaditi iz zamrzivača i ostaviti da se odmrznu. Umutiti pivo sa brašnom i malo soli. Masa treba da bude malo gušća od testa za palačinke.
+<span id="step-1"></span>**Korak 1.** Paprike izvaditi iz zamrzivača i ostaviti da se odmrznu. Umutiti pivo sa brašnom i malo soli. Masa treba da bude malo gušća od testa za palačinke.
 
 <span id="step-2"></span>**Korak 2.** Odmrznute i oceđene paprike puniti štapićima posnog kačkavalja (nije obavezno), umakati u mešavinu piva i brašna, uvaljati u prezle, pa pržiti na zagrejanom ulju sa obe strane.
 

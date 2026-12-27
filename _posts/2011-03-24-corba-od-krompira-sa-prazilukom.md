@@ -28,7 +28,7 @@ ingredients:
   - čaša kisele pavlake
   - ulje
 instructions:
-  - praziluk očistiti, oprati i iseći na kolutove, pa propržiti na zagrejanom ulju.
+  - Praziluk očistiti, oprati i iseći na kolutove, pa propržiti na zagrejanom ulju.
   - Odmah dodati malo tople vode, da praziluk brže omekša i da ne porumeni.
   - Zatim dodati krompir isečen na kockice i naliti sa oko litar i po vode.
   - Dodati so i suvi biljni začin i kuvati na umerenoj temperaturi dok krompir ne omekša.
@@ -48,7 +48,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk očistiti, oprati i iseći na kolutove, pa propržiti na zagrejanom ulju.
+<span id="step-1"></span>**Korak 1.** Praziluk očistiti, oprati i iseći na kolutove, pa propržiti na zagrejanom ulju.
 
 <span id="step-2"></span>**Korak 2.** Odmah dodati malo tople vode, da praziluk brže omekša i da ne porumeni.
 

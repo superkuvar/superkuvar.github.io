@@ -27,7 +27,7 @@ ingredients:
   - biber
   - prezla
 instructions:
-  - karfiol očistiti, oprati i podeliti na cvetove. Kuvati ga u slanoj vodi dok ne omekša, a zatim ocediti.
+  - Karfiol očistiti, oprati i podeliti na cvetove. Kuvati ga u slanoj vodi dok ne omekša, a zatim ocediti.
   - Na margarinu ispržiti brašno, dodati mleko i skuvati bešamel sos. U gotov sos dodati čašu milerama, polovinu količine rendanog kačkavalja, posoliti, pobiberiti i izmešati.
   - Vatrostalnu posudu dobro podmazati margarinom i posuti prezlom, sipati karfiol, pa ga preliti pripremljenim bešamel sosom. Preko sosa posuti ostatak struganog kačkavalja i margarin isečen na listiće.
   - Karfiol staviti u pećnicu zagrejanu na 200 stepeni i zapeći, da porumeni.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati i podeliti na cvetove. Kuvati ga u slanoj vodi dok ne omekša, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati i podeliti na cvetove. Kuvati ga u slanoj vodi dok ne omekša, a zatim ocediti.
 
 <span id="step-2"></span>**Korak 2.** Na margarinu ispržiti brašno, dodati mleko i skuvati bešamel sos. U gotov sos dodati čašu milerama, polovinu količine rendanog kačkavalja, posoliti, pobiberiti i izmešati.
 

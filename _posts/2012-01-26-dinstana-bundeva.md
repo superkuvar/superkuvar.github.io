@@ -20,7 +20,7 @@ ingredients:
   - šećer
   - cimet
 instructions:
-  - bundevu oljuštiti, oprati, skloniti semenke i iseći na komade ili ujednačene kocke. Staviti je u šerpu sa debljim dnom, da prilikom dinstanja ne bi zagorela. Dodati malo šećera, pa sipati dve čaše vode.
+  - Bundevu oljuštiti, oprati, skloniti semenke i iseći na komade ili ujednačene kocke. Staviti je u šerpu sa debljim dnom, da prilikom dinstanja ne bi zagorela. Dodati malo šećera, pa sipati dve čaše vode.
   - Bundevu dinstati poklopljenu, na slabijoj vatri oko 30-40 minuta. Ukoliko je potrebno, tokom dinstanja dolivati po malo vode.
   - Kada je bundeva kuvana, po želji, može se kratko zapeći u rerni, da bi se prosušila. Ohlađenu bundevu posuti šećerom i cimetom.
 image: /wp-content/uploads/2012/01/dinstana.bundeva.hero.jpg
@@ -34,7 +34,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu oljuštiti, oprati, skloniti semenke i iseći na komade ili ujednačene kocke. Staviti je u šerpu sa debljim dnom, da prilikom dinstanja ne bi zagorela. Dodati malo šećera, pa sipati dve čaše vode.
+<span id="step-1"></span>**Korak 1.** Bundevu oljuštiti, oprati, skloniti semenke i iseći na komade ili ujednačene kocke. Staviti je u šerpu sa debljim dnom, da prilikom dinstanja ne bi zagorela. Dodati malo šećera, pa sipati dve čaše vode.
 
 <span id="step-2"></span>**Korak 2.** Bundevu dinstati poklopljenu, na slabijoj vatri oko 30-40 minuta. Ukoliko je potrebno, tokom dinstanja dolivati po malo vode.
 

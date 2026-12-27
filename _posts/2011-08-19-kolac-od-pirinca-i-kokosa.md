@@ -33,7 +33,7 @@ ingredients:
   - margarin
   - prezle
 instructions:
-  - očišćen i opran pirinač spustiti u mleko, dodati na vrh noža soli i kuvati dok ne omekša, ali da se ne raskuva.
+  - Očišćen i opran pirinač spustiti u mleko, dodati na vrh noža soli i kuvati dok ne omekša, ali da se ne raskuva.
   - U skuvan prohlađen pirinač dodati žumanca umućena sa šećerom i vanilom, kokos, suvo grožđe natopljeno u rumu, sitno seckane smokve, struganu koru od limuna i na kraju čvrsto ulupan sneg od belanaca.
   - Masu lagano izmešati i sipati u šerpu (ili kalup za tortu), prethodno podmazanu margarinom i posutu prezlom. Kolač peći oko 30 minuta u pećnici zagrejanoj na 180 stepeni.
 image: /wp-content/uploads/2011/08/kolac.od.pirinca.i.kokosa.hero.jpg
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćen i opran pirinač spustiti u mleko, dodati na vrh noža soli i kuvati dok ne omekša, ali da se ne raskuva.
+<span id="step-1"></span>**Korak 1.** Očišćen i opran pirinač spustiti u mleko, dodati na vrh noža soli i kuvati dok ne omekša, ali da se ne raskuva.
 
 <span id="step-2"></span>**Korak 2.** U skuvan prohlađen pirinač dodati žumanca umućena sa šećerom i vanilom, kokos, suvo grožđe natopljeno u rumu, sitno seckane smokve, struganu koru od limuna i na kraju čvrsto ulupan sneg od belanaca.
 

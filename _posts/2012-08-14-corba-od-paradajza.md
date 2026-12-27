@@ -29,7 +29,7 @@ ingredients:
   - 1 jaje
   - list peršuna
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na ulju. Paradajz oprati, oljuštiti i iseći na sitne komade. Isitnjen paradajz dodati u posudu sa proprženim lukom, naliti litrom vode, dodati papriku isečenu na sitne komade i staviti da se kuva.
+  - Crni luk očistiti, sitno iseckati i propržiti na ulju. Paradajz oprati, oljuštiti i iseći na sitne komade. Isitnjen paradajz dodati u posudu sa proprženim lukom, naliti litrom vode, dodati papriku isečenu na sitne komade i staviti da se kuva.
   - Pri kraju kuvanja čorbu posoliti, dodati suvi biljni začin i origano. Ostaviti čorbu da se kuva još nekoliko minuta, pa umešati umućeno jaje, promešati i skloniti sa vatre.
   - Čorbu posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2012/08/corba.od.paradajza.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na ulju. Paradajz oprati, oljuštiti i iseći na sitne komade. Isitnjen paradajz dodati u posudu sa proprženim lukom, naliti litrom vode, dodati papriku isečenu na sitne komade i staviti da se kuva.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na ulju. Paradajz oprati, oljuštiti i iseći na sitne komade. Isitnjen paradajz dodati u posudu sa proprženim lukom, naliti litrom vode, dodati papriku isečenu na sitne komade i staviti da se kuva.
 
 <span id="step-2"></span>**Korak 2.** Pri kraju kuvanja čorbu posoliti, dodati suvi biljni začin i origano. Ostaviti čorbu da se kuva još nekoliko minuta, pa umešati umućeno jaje, promešati i skloniti sa vatre.
 

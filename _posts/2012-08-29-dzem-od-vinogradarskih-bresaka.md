@@ -1,6 +1,6 @@
 ---
 id: 4125
-title: DžEM OD VINOGRADARSKIH BRESKVI
+title: DŽEM OD VINOGRADARSKIH BRESKVI
 date: 2012-08-29T15:38:30+00:00
 author: mila
 layout: post
@@ -22,7 +22,7 @@ ingredients:
   - 2 kilograma vinogradarskih breskvi
   - 1 kilogram šećera
 instructions:
-  - odabrati zdrave, zrele breskve, oprati ih, oljuštiti i skloniti koštice. Breskve iseći na komade, poređati u dublju šerpu i posuti šećerom. Ostaviti ih da tako odstoje tri-četiri sata, a zatim kuvati na jakoj vatri uz neprestano mešanje, da džem ne zagori.
+  - Odabrati zdrave, zrele breskve, oprati ih, oljuštiti i skloniti koštice. Breskve iseći na komade, poređati u dublju šerpu i posuti šećerom. Ostaviti ih da tako odstoje tri-četiri sata, a zatim kuvati na jakoj vatri uz neprestano mešanje, da džem ne zagori.
   - Kada se džem zgusne, skloniti ga sa vatre, sipati u prethodno pripremljene zagrejane tegle i staviti u toplu pećnicu da se na površini uhvati korica.
   - Sutradan preko korice džema sipati po malo vinobrana. Umesto vinobrana može se posuti šećerom. Tegle povezati celofanom ili zatvoriti hermetički, poklopcem.
 image: /wp-content/uploads/2012/08/dzem.od.vinogradarskih.bresaka.hero.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** odabrati zdrave, zrele breskve, oprati ih, oljuštiti i skloniti koštice. Breskve iseći na komade, poređati u dublju šerpu i posuti šećerom. Ostaviti ih da tako odstoje tri-četiri sata, a zatim kuvati na jakoj vatri uz neprestano mešanje, da džem ne zagori.
+<span id="step-1"></span>**Korak 1.** Odabrati zdrave, zrele breskve, oprati ih, oljuštiti i skloniti koštice. Breskve iseći na komade, poređati u dublju šerpu i posuti šećerom. Ostaviti ih da tako odstoje tri-četiri sata, a zatim kuvati na jakoj vatri uz neprestano mešanje, da džem ne zagori.
 
 <span id="step-2"></span>**Korak 2.** Kada se džem zgusne, skloniti ga sa vatre, sipati u prethodno pripremljene zagrejane tegle i staviti u toplu pećnicu da se na površini uhvati korica.
 

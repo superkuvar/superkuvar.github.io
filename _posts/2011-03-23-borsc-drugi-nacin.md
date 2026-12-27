@@ -33,7 +33,7 @@ ingredients:
   - peršunov list
   - čaša od 2 dl kisele pavlake
 instructions:
-  - meso iseći na kocke, preliti litrom i po vode, dodati so, biber i izgnječeni beli luk i kuvati tridesetak minuta.
+  - Meso iseći na kocke, preliti litrom i po vode, dodati so, biber i izgnječeni beli luk i kuvati tridesetak minuta.
   - Preostalo povrće usitniti, paradajz prethodno oljuštiti, propržiti na margarinu, pa dodati u supu sa mesom i kuvati na tihoj vatri dok sve ne bude gotovo.
   - Jednu svežu cveklu izrendati, iscediti sok, sipati ga u boršč i još malo prokuvati.
   - U gotov boršč dodati sirće (limunov sok), iseckani peršunov list i preliti kiselom pavlakom.
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** meso iseći na kocke, preliti litrom i po vode, dodati so, biber i izgnječeni beli luk i kuvati tridesetak minuta.
+<span id="step-1"></span>**Korak 1.** Meso iseći na kocke, preliti litrom i po vode, dodati so, biber i izgnječeni beli luk i kuvati tridesetak minuta.
 
 <span id="step-2"></span>**Korak 2.** Preostalo povrće usitniti, paradajz prethodno oljuštiti, propržiti na margarinu, pa dodati u supu sa mesom i kuvati na tihoj vatri dok sve ne bude gotovo.
 

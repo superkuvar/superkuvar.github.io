@@ -26,7 +26,7 @@ ingredients:
   - kisela pavlaka
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na ulju, da bude staklast. U propržen luk dodati oljuštene, na kockice isečene tikvice, paradajz pire, sok od limuna i šoljicu tople vode. Poklopiti i dinstati na umerenoj temperaturi, dok tikvice ne omekšaju.
+  - Crni luk očistiti, sitno iseckati i propržiti na ulju, da bude staklast. U propržen luk dodati oljuštene, na kockice isečene tikvice, paradajz pire, sok od limuna i šoljicu tople vode. Poklopiti i dinstati na umerenoj temperaturi, dok tikvice ne omekšaju.
   - Pri kraju dinstanja tikvice posoliti, dodati suvi biljni začin, origano ili seckanu mirođiju (ko više voli) i biber. Varivo promešati i dinstati još nekoliko minuta.
 image: /wp-content/uploads/2013/08/varivo.od.tikvica.sa.paradajzom.2.hero.jpg
 og_image: /wp-content/uploads/2013/08/varivo.od.tikvica.sa.paradajzom.2.og.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na ulju, da bude staklast. U propržen luk dodati oljuštene, na kockice isečene tikvice, paradajz pire, sok od limuna i šoljicu tople vode. Poklopiti i dinstati na umerenoj temperaturi, dok tikvice ne omekšaju.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na ulju, da bude staklast. U propržen luk dodati oljuštene, na kockice isečene tikvice, paradajz pire, sok od limuna i šoljicu tople vode. Poklopiti i dinstati na umerenoj temperaturi, dok tikvice ne omekšaju.
 
 <span id="step-2"></span>**Korak 2.** Pri kraju dinstanja tikvice posoliti, dodati suvi biljni začin, origano ili seckanu mirođiju (ko više voli) i biber. Varivo promešati i dinstati još nekoliko minuta.
 

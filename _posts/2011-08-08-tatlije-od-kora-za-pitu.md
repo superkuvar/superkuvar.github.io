@@ -23,7 +23,7 @@ ingredients:
   - 700 grama šećera (za sirup)
   - 2 kesice vanilin šećera
 instructions:
-  - svaku koru, posebno, poprskati rastopljenim margarinom i dva puta je presaviti, da dobije oblik trake. Ponovo poprskati margarinom i do polovine premazati kuvanim grizom u koji su umešana jaja. Koru presaviti u obliku trougla. Na isti način postupiti i sa ostalim korama. Dobijene trouglove ređati u podmazan pleh i peći na umerenoj temperaturi, dok ne dobiju zlatno žutu boju.
+  - Svaku koru, posebno, poprskati rastopljenim margarinom i dva puta je presaviti, da dobije oblik trake. Ponovo poprskati margarinom i do polovine premazati kuvanim grizom u koji su umešana jaja. Koru presaviti u obliku trougla. Na isti način postupiti i sa ostalim korama. Dobijene trouglove ređati u podmazan pleh i peći na umerenoj temperaturi, dok ne dobiju zlatno žutu boju.
   - U sud sipati šećer, preliti ga sa sedam decilitara vode, dodati vanilu i kuvati desetak minuta, da se dobije gušći sirup. Vruće tatlije preliti hladnim sirupom.
 image: /wp-content/uploads/2011/tatlije.od.kora.za.pitu.hero.jpg
 og_image: /wp-content/uploads/2011/tatlije.od.kora.za.pitu.og.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** svaku koru, posebno, poprskati rastopljenim margarinom i dva puta je presaviti, da dobije oblik trake. Ponovo poprskati margarinom i do polovine premazati kuvanim grizom u koji su umešana jaja. Koru presaviti u obliku trougla. Na isti način postupiti i sa ostalim korama. Dobijene trouglove ređati u podmazan pleh i peći na umerenoj temperaturi, dok ne dobiju zlatno žutu boju.
+<span id="step-1"></span>**Korak 1.** Svaku koru, posebno, poprskati rastopljenim margarinom i dva puta je presaviti, da dobije oblik trake. Ponovo poprskati margarinom i do polovine premazati kuvanim grizom u koji su umešana jaja. Koru presaviti u obliku trougla. Na isti način postupiti i sa ostalim korama. Dobijene trouglove ređati u podmazan pleh i peći na umerenoj temperaturi, dok ne dobiju zlatno žutu boju.
 
 <span id="step-2"></span>**Korak 2.** U sud sipati šećer, preliti ga sa sedam decilitara vode, dodati vanilu i kuvati desetak minuta, da se dobije gušći sirup. Vruće tatlije preliti hladnim sirupom.
 

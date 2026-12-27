@@ -25,7 +25,7 @@ ingredients:
   - suvi biljni začin
   - biber
 instructions:
-  - krompir i karfiol očistiti i skuvati odvojeno u posoljenoj vodi, ocediti i ispasirati.
+  - Krompir i karfiol očistiti i skuvati odvojeno u posoljenoj vodi, ocediti i ispasirati.
   - Ispasirani krompir i karfiol pomešati, izmešati sa rendanim sirom (ostaviti malo za posipanje) i izručiti u nauljenu vatrostalnu posudu.
   - Umutiti jaja sa mlekom i pavlakom i u to dodati malo suvog biljnog začina i bibera. Ovom masom preliti pire, a odozgo posuti ostatkom rendanog sira.
   - Posudu sa pireom staviti u zagrejanu pećnicu da se zapeče 10-15 minuta.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir i karfiol očistiti i skuvati odvojeno u posoljenoj vodi, ocediti i ispasirati.
+<span id="step-1"></span>**Korak 1.** Krompir i karfiol očistiti i skuvati odvojeno u posoljenoj vodi, ocediti i ispasirati.
 
 <span id="step-2"></span>**Korak 2.** Ispasirani krompir i karfiol pomešati, izmešati sa rendanim sirom (ostaviti malo za posipanje) i izručiti u nauljenu vatrostalnu posudu.
 

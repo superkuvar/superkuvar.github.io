@@ -12,7 +12,7 @@ description: >-
 prep_time: PT40M
 cook_time: PT25M
 total_time: PT1H5M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 320 kalorija po porciji
 ingredients:
   - 3 jajeta
@@ -26,7 +26,7 @@ ingredients:
   - šećer u prahu
   - šećer za šerbet
 instructions:
-  - u posudi za mešenje umutiti jaja sa šećerom, a zatim dodati ulje, mleko, prašak za pecivo i brašno, onoliko koliko je potrebno da se zamesi glatko testo, ali ne mnogo tvrdo. Kada je testo gotovo, kidati komadiće i oblikovati loptice veličine većeg oraha. Peći u podmazanom plehu na 200 stepeni, da dobiju žućkastu boju.
+  - U posudi za mešenje umutiti jaja sa šećerom, a zatim dodati ulje, mleko, prašak za pecivo i brašno, onoliko koliko je potrebno da se zamesi glatko testo, ali ne mnogo tvrdo. Kada je testo gotovo, kidati komadiće i oblikovati loptice veličine većeg oraha. Peći u podmazanom plehu na 200 stepeni, da dobiju žućkastu boju.
   - Svaku pečenu lopticu izdubiti. Polovinu izdubljenih loptica na kratko potopiti u šerbet od prženog šećera, a drugu u šerbet kome je dodat ekstrakt maline. Svaku polovinu puniti filom i spajati po dve, pa uvaljati u prah, a zatim u kristal šećer.
 image: /wp-content/uploads/2012/04/breskvice.hero.jpg
 og_image: /wp-content/uploads/2012/04/breskvice.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje umutiti jaja sa šećerom, a zatim dodati ulje, mleko, prašak za pecivo i brašno, onoliko koliko je potrebno da se zamesi glatko testo, ali ne mnogo tvrdo. Kada je testo gotovo, kidati komadiće i oblikovati loptice veličine većeg oraha. Peći u podmazanom plehu na 200 stepeni, da dobiju žućkastu boju.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti jaja sa šećerom, a zatim dodati ulje, mleko, prašak za pecivo i brašno, onoliko koliko je potrebno da se zamesi glatko testo, ali ne mnogo tvrdo. Kada je testo gotovo, kidati komadiće i oblikovati loptice veličine većeg oraha. Peći u podmazanom plehu na 200 stepeni, da dobiju žućkastu boju.
 
 <span id="step-2"></span>**Korak 2.** Svaku pečenu lopticu izdubiti. Polovinu izdubljenih loptica na kratko potopiti u šerbet od prženog šećera, a drugu u šerbet kome je dodat ekstrakt maline. Svaku polovinu puniti filom i spajati po dve, pa uvaljati u prah, a zatim u kristal šećer.
 

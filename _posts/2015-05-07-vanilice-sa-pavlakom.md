@@ -26,7 +26,7 @@ ingredients:
   - kesica vanilin šećera
   - džem
 instructions:
-  - penasto umutiti mast sa šećerom, pa dodati kiselu pavlaku. U mast postepeno dodavati brašno i umesiti glatko testo.
+  - Penasto umutiti mast sa šećerom, pa dodati kiselu pavlaku. U mast postepeno dodavati brašno i umesiti glatko testo.
   - Umešeno testo prebaciti na radnu površinu posutu brašnom i oklagijom ga rastanjiti na debljinu prsta. Kalupom ili čašicom vaditi vanilice i ređati ih u pleh prekriven papirom za pečenje. Vanilice peći u pećnici zagrejanoj na 180 stepeni, da ostanu svetle.
   - Pečene vanilice, kada se malo ohlade, spajati po dve džemom po izboru (najbolje od kajsija), a zatim uvaljati u šećer u prahu pomešan sa vanilin šećerom.
 image: /wp-content/uploads/2015/05/vanilice.sa.pavlakom.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti mast sa šećerom, pa dodati kiselu pavlaku. U mast postepeno dodavati brašno i umesiti glatko testo.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti mast sa šećerom, pa dodati kiselu pavlaku. U mast postepeno dodavati brašno i umesiti glatko testo.
 
 <span id="step-2"></span>**Korak 2.** Umešeno testo prebaciti na radnu površinu posutu brašnom i oklagijom ga rastanjiti na debljinu prsta. Kalupom ili čašicom vaditi vanilice i ređati ih u pleh prekriven papirom za pečenje. Vanilice peći u pećnici zagrejanoj na 180 stepeni, da ostanu svetle.
 

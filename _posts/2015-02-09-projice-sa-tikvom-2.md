@@ -23,7 +23,7 @@ ingredients:
   - muskatni oraščić
   - semenke bundeve ili suncokreta
 instructions:
-  - tikvu očistiti, oprati i skuvati u malo vode, a zatim ocediti i kada se ohladi ispasirati viljuškom. Po želji dodati vrlo malo rendanog muskatnog oraščića.
+  - Tikvu očistiti, oprati i skuvati u malo vode, a zatim ocediti i kada se ohladi ispasirati viljuškom. Po želji dodati vrlo malo rendanog muskatnog oraščića.
   - U posudu za mešenje staviti brašno, suvi kvasac, soli po ukusu i promešati. Dodati jaje, izgnječenu tikvu i semenke, pa sipati toplo mleko. Masu dobro izmešati varjačom, da se dobije ređe testo, kao za uštipke.
   - U kalup za projice, obložen papirnim korpicama, sipati testo (u svaki otvor po 2 kašičice). Projice peći oko 40 minuta u pećnici zagrejanoj na 200 stepeni. Servirati tople.
 image: /wp-content/uploads/2015/02/projice.sa.tikvom.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvu očistiti, oprati i skuvati u malo vode, a zatim ocediti i kada se ohladi ispasirati viljuškom. Po želji dodati vrlo malo rendanog muskatnog oraščića.
+<span id="step-1"></span>**Korak 1.** Tikvu očistiti, oprati i skuvati u malo vode, a zatim ocediti i kada se ohladi ispasirati viljuškom. Po želji dodati vrlo malo rendanog muskatnog oraščića.
 
 ![Korak 1 — projice sa tikvom](/wp-content/uploads/2015/02/projice.sa.tikvom.korak1.jpg)
 

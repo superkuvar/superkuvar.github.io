@@ -1,6 +1,6 @@
 ---
 id: 3004
-title: LENjA PITA SA JABUKAMA
+title: LENJA PITA SA JABUKAMA
 date: 2012-04-21T14:50:05+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - šećer u prahu
   - kesica vanilin šećera
 instructions:
-  - jabuke oprati, oljuštiti, izrendati na krupno rende, dodati dve šoljice šećera i kratko prodinstati. U izdinstane jabuke dodati kesicu cimeta.
+  - Jabuke oprati, oljuštiti, izrendati na krupno rende, dodati dve šoljice šećera i kratko prodinstati. U izdinstane jabuke dodati kesicu cimeta.
   - Umutiti penasto margarin, dodati jaja, šoljicu šećera, mleko, pavlaku, brašno i prašak za pecivo. Smesu sjediniti, umesiti rukama mekano testo i podeliti ga na dva dela. Polovinu testa staviti na dno podmazanog i brašnom posutog pleha i rastanjiti ga rukom ili kašikom. Preko njega rasporediti fil od jabuka i prekriti drugom polovinom testa, koje takođe rastanjiti.
   - Pećnicu dobro zagrejati, staviti pleh sa lenjom pitom i peći na 200 stepeni oko 40 minuta.
   - Lenju pitu ostaviti da se ohladi, iseći na kocke i posuti šećerom u prahu pomešanim sa vanilin šećerom.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jabuke oprati, oljuštiti, izrendati na krupno rende, dodati dve šoljice šećera i kratko prodinstati. U izdinstane jabuke dodati kesicu cimeta.
+<span id="step-1"></span>**Korak 1.** Jabuke oprati, oljuštiti, izrendati na krupno rende, dodati dve šoljice šećera i kratko prodinstati. U izdinstane jabuke dodati kesicu cimeta.
 
 <span id="step-2"></span>**Korak 2.** Umutiti penasto margarin, dodati jaja, šoljicu šećera, mleko, pavlaku, brašno i prašak za pecivo. Smesu sjediniti, umesiti rukama mekano testo i podeliti ga na dva dela. Polovinu testa staviti na dno podmazanog i brašnom posutog pleha i rastanjiti ga rukom ili kašikom. Preko njega rasporediti fil od jabuka i prekriti drugom polovinom testa, koje takođe rastanjiti.
 

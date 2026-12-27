@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: ČORBA OD PARADAJZA SA BOSILjKOM
+title: ČORBA OD PARADAJZA SA BOSILJKOM
 date: 2020-01-03
 author: sneki
 layout: post

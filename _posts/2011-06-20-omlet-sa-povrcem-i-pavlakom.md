@@ -26,7 +26,7 @@ ingredients:
   - biber
   - so
 instructions:
-  - glavicu crnog luka očistiti, iseckati na rebarca i propržiti na malo ulja. Kad luk postane staklast, dodati papriku isečenu na komadiće i oljušten i na komade isečen paradajz. Dinstati na tihoj vatri da povrće omekša i uvri sok koji je pustilo. Dodati so, biber i malo seckanog peršunovog lista.
+  - Glavicu crnog luka očistiti, iseckati na rebarca i propržiti na malo ulja. Kad luk postane staklast, dodati papriku isečenu na komadiće i oljušten i na komade isečen paradajz. Dinstati na tihoj vatri da povrće omekša i uvri sok koji je pustilo. Dodati so, biber i malo seckanog peršunovog lista.
   - Posebno umutiti jaja sa malo mleka (4-5 kašika), posoliti i ispeći omlet sa obe strane.
   - U toplo povrće umešati kiselu pavlaku, pa preliti preko ispečenog omleta. Posuti seckanim peršunom i odmah služiti.
 image: /wp-content/uploads/2011/06/omlet.sa.povrcem.i.pavlakom.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** glavicu crnog luka očistiti, iseckati na rebarca i propržiti na malo ulja. Kad luk postane staklast, dodati papriku isečenu na komadiće i oljušten i na komade isečen paradajz. Dinstati na tihoj vatri da povrće omekša i uvri sok koji je pustilo. Dodati so, biber i malo seckanog peršunovog lista.
+<span id="step-1"></span>**Korak 1.** Glavicu crnog luka očistiti, iseckati na rebarca i propržiti na malo ulja. Kad luk postane staklast, dodati papriku isečenu na komadiće i oljušten i na komade isečen paradajz. Dinstati na tihoj vatri da povrće omekša i uvri sok koji je pustilo. Dodati so, biber i malo seckanog peršunovog lista.
 
 ![Korak 1 — omlet sa povrćem i pavlakom](/wp-content/uploads/2011/06/omlet.sa.povrcem.i.pavlakom.korak1.jpg)
 

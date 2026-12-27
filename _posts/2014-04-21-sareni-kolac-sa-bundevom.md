@@ -28,7 +28,7 @@ ingredients:
   - 50 g suvog grožđa
   - narendana bundeva (250 g)
 instructions:
-  - umutiti margarin sa šećerom, dodati žumanca i ulje i još malo mutiti. U umućen margarin dodati jogurt, sok od cele pomorandže i iseckano suvo grožđe. Brašno i griz pomešati sa praškom za pecivo i lagano sipati u prethodnu masu. Izmešati, a zatim dodati čvrsto umućen sneg od belanaca i testo opet lagano izmešati.
+  - Umutiti margarin sa šećerom, dodati žumanca i ulje i još malo mutiti. U umućen margarin dodati jogurt, sok od cele pomorandže i iseckano suvo grožđe. Brašno i griz pomešati sa praškom za pecivo i lagano sipati u prethodnu masu. Izmešati, a zatim dodati čvrsto umućen sneg od belanaca i testo opet lagano izmešati.
   - Trećinu testa sipati u podmazan i brašnom posut pleh. U ostatak testa umešati kakao, cimet i narendanu bundevu i dobro izmešati. Tamno testo sipati preko žutog testa.
   - Kolač staviti u pećnicu zagrejanu na 180 stepeni i peći dok ne porumeni (oko 50 minuta).
   - Pečen kolač, kada se ohladi, iseći na kocke i posuti šećerom u prahu pomešanim sa vanilin šećerom.
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti margarin sa šećerom, dodati žumanca i ulje i još malo mutiti. U umućen margarin dodati jogurt, sok od cele pomorandže i iseckano suvo grožđe. Brašno i griz pomešati sa praškom za pecivo i lagano sipati u prethodnu masu. Izmešati, a zatim dodati čvrsto umućen sneg od belanaca i testo opet lagano izmešati.
+<span id="step-1"></span>**Korak 1.** Umutiti margarin sa šećerom, dodati žumanca i ulje i još malo mutiti. U umućen margarin dodati jogurt, sok od cele pomorandže i iseckano suvo grožđe. Brašno i griz pomešati sa praškom za pecivo i lagano sipati u prethodnu masu. Izmešati, a zatim dodati čvrsto umućen sneg od belanaca i testo opet lagano izmešati.
 
 <span id="step-2"></span>**Korak 2.** Trećinu testa sipati u podmazan i brašnom posut pleh. U ostatak testa umešati kakao, cimet i narendanu bundevu i dobro izmešati. Tamno testo sipati preko žutog testa.
 

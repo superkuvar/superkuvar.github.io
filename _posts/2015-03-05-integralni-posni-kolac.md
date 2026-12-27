@@ -14,7 +14,7 @@ description: >-
 prep_time: PT15M
 cook_time: PT30M
 total_time: PT45M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 220 kalorija po porciji
 ingredients:
   - džem od šipka (2 kašike)
@@ -28,7 +28,7 @@ ingredients:
   - ovsene pahuljice (3 kašike)
   - šećer u prahu
 instructions:
-  - u posudu za mešenje staviti džem, šećer i cimet, pa dodati vodu, a zatim ovsene pahuljice i brašno pomešano sa praškom za pecivo. Masu izmešati varjačom. Testo treba da bude ređe.
+  - U posudu za mešenje staviti džem, šećer i cimet, pa dodati vodu, a zatim ovsene pahuljice i brašno pomešano sa praškom za pecivo. Masu izmešati varjačom. Testo treba da bude ređe.
   - Podmazati pleh i posuti ga brašnom, a zatim uliti pripremljeno testo. Kolač peći oko 30 minuta u pećnici zagrejanoj na 180 stepeni.
   - Pečen integralni posni kolač, kada se ohladi, iseći na kocke ili štangle i uvaljati u šećer u prahu.
 image: /wp-content/uploads/2015/03/integralni.posni.kolac.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mešenje staviti džem, šećer i cimet, pa dodati vodu, a zatim ovsene pahuljice i brašno pomešano sa praškom za pecivo. Masu izmešati varjačom. Testo treba da bude ređe.
+<span id="step-1"></span>**Korak 1.** U posudu za mešenje staviti džem, šećer i cimet, pa dodati vodu, a zatim ovsene pahuljice i brašno pomešano sa praškom za pecivo. Masu izmešati varjačom. Testo treba da bude ređe.
 
 <span id="step-2"></span>**Korak 2.** Podmazati pleh i posuti ga brašnom, a zatim uliti pripremljeno testo. Kolač peći oko 30 minuta u pećnici zagrejanoj na 180 stepeni.
 

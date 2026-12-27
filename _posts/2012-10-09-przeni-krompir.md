@@ -22,7 +22,7 @@ ingredients:
   - ulje
   - so
 instructions:
-  - krompir oprati, oljuštiti, iseći na kriške ili štapiće i posušiti kuhinjskim ubrusom.
+  - Krompir oprati, oljuštiti, iseći na kriške ili štapiće i posušiti kuhinjskim ubrusom.
   - U posudu za prženje sipati malo veću količinu ulja, zagrejati ga i spustiti krompir. Pržiti u otvorenoj posudi na umerenoj temperaturi, da krompir porumeni i potpuno omekša. Povremeno promešati. Ispržen krompir posoliti.
 image: /wp-content/uploads/2012/10/przeni.krompir.hero.jpg
 og_image: /wp-content/uploads/2012/10/przeni.krompir.og.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti, iseći na kriške ili štapiće i posušiti kuhinjskim ubrusom.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti, iseći na kriške ili štapiće i posušiti kuhinjskim ubrusom.
 
 <span id="step-2"></span>**Korak 2.** U posudu za prženje sipati malo veću količinu ulja, zagrejati ga i spustiti krompir. Pržiti u otvorenoj posudi na umerenoj temperaturi, da krompir porumeni i potpuno omekša. Povremeno promešati. Ispržen krompir posoliti.
 

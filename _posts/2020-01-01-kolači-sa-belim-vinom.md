@@ -14,7 +14,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT30M
 total_time: PT50M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 300 kalorija po porciji
 ingredients:
   - 250 g mlevenih oraha

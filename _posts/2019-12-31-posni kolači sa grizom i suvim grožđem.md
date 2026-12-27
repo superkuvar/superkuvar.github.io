@@ -15,7 +15,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT40M
 total_time: PT1H
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 350 kalorija po porciji
 ingredients:
   - 3 šolje (za belu kafu) griza

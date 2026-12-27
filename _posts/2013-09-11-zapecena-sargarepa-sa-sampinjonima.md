@@ -1,6 +1,6 @@
 ---
 id: 6097
-title: ZAPEČENA ŠARGAREPA SA ŠAMPINjONIMA
+title: ZAPEČENA ŠARGAREPA SA ŠAMPINJONIMA
 date: 2013-09-11T15:43:57+00:00
 author: mila
 layout: post
@@ -31,8 +31,8 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - luk očistiti, sitno iseći i propržiti na ulju. Pečurke oprati, očistiti, isitniti i dodati u luk. Pržiti dok ne uvri voda koji su pečurke pustile. Posoliti, pobiberiti i dodati malo bosiljka i seckanog peršunovog lista.
-  - šargarepu oprati, očistiti, iseći na kolutove i obariti u posoljenoj vodi. Ocediti je i pomešati sa izdinstanim pečurkama. Dodati sitno seckanu slaninu.
+  - Luk očistiti, sitno iseći i propržiti na ulju. Pečurke oprati, očistiti, isitniti i dodati u luk. Pržiti dok ne uvri voda koji su pečurke pustile. Posoliti, pobiberiti i dodati malo bosiljka i seckanog peršunovog lista.
+  - Šargarepu oprati, očistiti, iseći na kolutove i obariti u posoljenoj vodi. Ocediti je i pomešati sa izdinstanim pečurkama. Dodati sitno seckanu slaninu.
   - Pečurke, šargarepu i slaninu izmešati i sipati u podmazanu posudu za pečenje. Jelo preliti jajima umućenom sa pavlakom i staviti u pećnicu zagrejanu na 220 stepeni. Peći 35 minuta.
 categories:
   - jela od mesa
@@ -47,9 +47,9 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** luk očistiti, sitno iseći i propržiti na ulju. Pečurke oprati, očistiti, isitniti i dodati u luk. Pržiti dok ne uvri voda koji su pečurke pustile. Posoliti, pobiberiti i dodati malo bosiljka i seckanog peršunovog lista.
+<span id="step-1"></span>**Korak 1.** Luk očistiti, sitno iseći i propržiti na ulju. Pečurke oprati, očistiti, isitniti i dodati u luk. Pržiti dok ne uvri voda koji su pečurke pustile. Posoliti, pobiberiti i dodati malo bosiljka i seckanog peršunovog lista.
 
-<span id="step-2"></span>**Korak 2.** šargarepu oprati, očistiti, iseći na kolutove i obariti u posoljenoj vodi. Ocediti je i pomešati sa izdinstanim pečurkama. Dodati sitno seckanu slaninu.
+<span id="step-2"></span>**Korak 2.** Šargarepu oprati, očistiti, iseći na kolutove i obariti u posoljenoj vodi. Ocediti je i pomešati sa izdinstanim pečurkama. Dodati sitno seckanu slaninu.
 
 <span id="step-3"></span>**Korak 3.** Pečurke, šargarepu i slaninu izmešati i sipati u podmazanu posudu za pečenje. Jelo preliti jajima umućenom sa pavlakom i staviti u pećnicu zagrejanu na 220 stepeni. Peći 35 minuta.
 

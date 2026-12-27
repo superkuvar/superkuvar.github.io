@@ -24,7 +24,7 @@ ingredients:
   - voda
   - so
 instructions:
-  - feferone oprati i skratiti im peteljke. Kada se ocede, složiti ih u manje tegle, posuti seckanim peršunovim listom i dodati po nekoliko zrna bibera.
+  - Feferone oprati i skratiti im peteljke. Kada se ocede, složiti ih u manje tegle, posuti seckanim peršunovim listom i dodati po nekoliko zrna bibera.
   - Od vode, sirćeta i soli skuvati presolac. Ohlađenim presolcem preliti feferone, da ogreznu. Tegle povezati celofanom ili zatvoriti poklocem.
 image: /wp-content/uploads/2012/09/feferoni.u.presolcu.hero.jpg
 og_image: /wp-content/uploads/2012/09/feferoni.u.presolcu.og.jpg
@@ -38,11 +38,11 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** feferone oprati i skratiti im peteljke. Kada se ocede, složiti ih u manje tegle, posuti seckanim peršunovim listom i dodati po nekoliko zrna bibera.
+<span id="step-1"></span>**Korak 1.** Feferone oprati i skratiti im peteljke. Kada se ocede, složiti ih u manje tegle, posuti seckanim peršunovim listom i dodati po nekoliko zrna bibera.
 
 <span id="step-2"></span>**Korak 2.** Od vode, sirćeta i soli skuvati presolac. Ohlađenim presolcem preliti feferone, da ogreznu. Tegle povezati celofanom ili zatvoriti poklocem.
 
-Svoj ljuti ukus feferoni duguju alkaloidu kapsaicinu.  to više kapsaicina sadrže, to su papričice ljuće.
+Svoj ljuti ukus feferoni duguju alkaloidu kapsaicinu. Što više kapsaicina sadrže, to su papričice ljuće.
 
 Kapsaicin iz feferona i čili papričica ima i lekovita svojstva: deluje protivupalno, smanjuje bol izazvan artritisom, smanjuje nivo holesterola u krvi, sprečava stvaranje tromba, poboljšava varenje.
 

@@ -30,7 +30,7 @@ ingredients:
   - 1 jaje
   - ulje
 instructions:
-  - tikvice oprati, oljuštiti, uzduž iseći na pola i izdubiti kašičicom. Potopiti ih na minut-dva u ključalu slanu vodu. U istoj vodi obariti šargarepu. Pirinač takođe obariti, a zatim ocediti.
+  - Tikvice oprati, oljuštiti, uzduž iseći na pola i izdubiti kašičicom. Potopiti ih na minut-dva u ključalu slanu vodu. U istoj vodi obariti šargarepu. Pirinač takođe obariti, a zatim ocediti.
   - Na malo ulja propržiti sitno seckani crni luk. Dodati iseckan beli luk, pirinač i narendanu šargarepu. Sve kratko propržiti, skloniti sa vatre, posoliti, pobiberiti, dodati suvi biljni začin, majoran i seckani peršunov list.
   - Pripremljenim nadevom puniti polovine tikvica, poređati ih u podmazanu posudu, odozgo posuti narendanim kačkavaljem ili sirom, preliti sa malo ulja i staviti u pećnicu zagrejanu na 200 stepeni.
   - Nakon dvadesetak minuta izvaditi tikvice iz pećnice i svaku preliti pavlakom u kojoj je razmućeno jaje. Zapeći još desetak minuta, da jelo dobije zlatno žutu boju.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, uzduž iseći na pola i izdubiti kašičicom. Potopiti ih na minut-dva u ključalu slanu vodu. U istoj vodi obariti šargarepu. Pirinač takođe obariti, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, uzduž iseći na pola i izdubiti kašičicom. Potopiti ih na minut-dva u ključalu slanu vodu. U istoj vodi obariti šargarepu. Pirinač takođe obariti, a zatim ocediti.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti sitno seckani crni luk. Dodati iseckan beli luk, pirinač i narendanu šargarepu. Sve kratko propržiti, skloniti sa vatre, posoliti, pobiberiti, dodati suvi biljni začin, majoran i seckani peršunov list.
 

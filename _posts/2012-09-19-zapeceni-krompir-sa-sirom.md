@@ -28,7 +28,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - krompir u ljusci oprati i skuvati u posoljenoj vodi, pazeći da se ne prekuva, treba samo da omekša. Ohlađen krompir oljuštiti i iseći na kolutove.
+  - Krompir u ljusci oprati i skuvati u posoljenoj vodi, pazeći da se ne prekuva, treba samo da omekša. Ohlađen krompir oljuštiti i iseći na kolutove.
   - Sir izmrviti viljuškom, dodati jaje, so i mleveni biber, pa izmešati.
   - U podmazan pleh poređati polovinu količine krompira, preko staviti izdrobljen sir i odozgo krompir. Preko krompira sipati malo ulja. Jelo staviti u zagrejanu pećnicu i peći na 200 stepeni, da se krompir odozgo zapeče.
   - U mleku razmutiti preostala dva jajeta, dodati seckani peršunov list, malo suvog biljnog začina i muskatnog oraščića, pa preliti krompir. Jelo vratiti u pećnicu da se zapeče još desetak minuta.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir u ljusci oprati i skuvati u posoljenoj vodi, pazeći da se ne prekuva, treba samo da omekša. Ohlađen krompir oljuštiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir u ljusci oprati i skuvati u posoljenoj vodi, pazeći da se ne prekuva, treba samo da omekša. Ohlađen krompir oljuštiti i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Sir izmrviti viljuškom, dodati jaje, so i mleveni biber, pa izmešati.
 

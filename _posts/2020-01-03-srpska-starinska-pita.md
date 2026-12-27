@@ -11,7 +11,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT20M
 total_time: PT40M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 420 kalorija po porciji
 ingredients:
   - 500 g tankih kora

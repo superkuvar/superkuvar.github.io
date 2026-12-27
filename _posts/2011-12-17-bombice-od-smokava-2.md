@@ -13,7 +13,7 @@ description: >-
 prep_time: PT40M
 cook_time: PT0M
 total_time: PT40M
-servings: 10 porcije
+servings: 10 porcija
 nutrition: oko 370 kalorija po porciji
 ingredients:
   - 1/2 kg suvih smokava
@@ -23,7 +23,7 @@ ingredients:
   - 150 g šećera u prahu
   - 1 pomorandža
 instructions:
-  - na mašini za mlevenje mesa samleti smokve (dva puta). U sud za mešenje staviti samlevene smokve, orahe, rum, margarin i šećer, pa dodati sok od pomorandže i zamesiti, da se sastojci dobro sjedine.
+  - Na mašini za mlevenje mesa samleti smokve (dva puta). U sud za mešenje staviti samlevene smokve, orahe, rum, margarin i šećer, pa dodati sok od pomorandže i zamesiti, da se sastojci dobro sjedine.
   - Od umešene mase otkidati manje komade i vlažnim rukama oblikovati kuglice-bombice. Bombice uvaljati u mlevene orahe ili kristal šećer i stavljati u papirne korpice.
   - Bombice ostaviti da se malo prosuše, a zatim služiti.
 image: /wp-content/uploads/2011/12/bombice.od.smokava.2.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na mašini za mlevenje mesa samleti smokve (dva puta). U sud za mešenje staviti samlevene smokve, orahe, rum, margarin i šećer, pa dodati sok od pomorandže i zamesiti, da se sastojci dobro sjedine.
+<span id="step-1"></span>**Korak 1.** Na mašini za mlevenje mesa samleti smokve (dva puta). U sud za mešenje staviti samlevene smokve, orahe, rum, margarin i šećer, pa dodati sok od pomorandže i zamesiti, da se sastojci dobro sjedine.
 
 <span id="step-2"></span>**Korak 2.** Od umešene mase otkidati manje komade i vlažnim rukama oblikovati kuglice-bombice. Bombice uvaljati u mlevene orahe ili kristal šećer i stavljati u papirne korpice.
 

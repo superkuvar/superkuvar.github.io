@@ -1,6 +1,6 @@
 ---
 id: 10131
-title: ZAPEČENI PLAVI PATLIDžAN SA PEČURKAMA
+title: ZAPEČENI PLAVI PATLIDŽAN SA PEČURKAMA
 date: 2015-11-07T12:29:25+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - plavi patlidžan oprati, oljuštiti, isitniti na kocke i obariti u slanoj vodi. Obaren plavi patlidžan ocediti. Crni luk isitniti na rebarca i propržiti na ulju.
+  - Plavi patlidžan oprati, oljuštiti, isitniti na kocke i obariti u slanoj vodi. Obaren plavi patlidžan ocediti. Crni luk isitniti na rebarca i propržiti na ulju.
   - Pečurke oprati, isitniti na listiće i dodati u propržen luk. Dinstati dok ne uvri sok koji su pečurke pustile. Oljuštiti paradajz, isitniti i pržiti na ulju, dok ne uvri tečnost koju je pustio. Paradajz posoliti, pobiberiti, pa dodati bosiljak i isitnjen peršunov list. Opran pirinač obariti u slanoj vodi i ocediti.
   - U podmazanu posudu za pečenje sipati pečurke, plavi patlidžan i obaren pirinač, a zatim izmešati. Odozgo raporediti ukuvan paradajz. Patlidžan staviti u pećnicu zagrejanu na 220 stepeni da se zapeče. Po želji, patlidžan se može odozgo posuti narendanim kačkavaljem.
 image: /wp-content/uploads/2015/11/zapeceni.plavi.patlidzan.sa.pecurkama.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, isitniti na kocke i obariti u slanoj vodi. Obaren plavi patlidžan ocediti. Crni luk isitniti na rebarca i propržiti na ulju.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, isitniti na kocke i obariti u slanoj vodi. Obaren plavi patlidžan ocediti. Crni luk isitniti na rebarca i propržiti na ulju.
 
 <span id="step-2"></span>**Korak 2.** Pečurke oprati, isitniti na listiće i dodati u propržen luk. Dinstati dok ne uvri sok koji su pečurke pustile. Oljuštiti paradajz, isitniti i pržiti na ulju, dok ne uvri tečnost koju je pustio. Paradajz posoliti, pobiberiti, pa dodati bosiljak i isitnjen peršunov list. Opran pirinač obariti u slanoj vodi i ocediti.
 

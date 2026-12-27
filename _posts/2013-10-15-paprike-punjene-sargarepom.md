@@ -1,6 +1,6 @@
 ---
 id: 6179
-title: PAPRIKE PUNjENE ŠARGAREPOM
+title: PAPRIKE PUNJENE ŠARGAREPOM
 date: 2013-10-15T14:40:12+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - 2 šoljice esencije
   - 2 šoljice soli
 instructions:
-  - paprike oprati, posušiti, očistiti od peteljki i semena i izbušiti viljuškom.
+  - Paprike oprati, posušiti, očistiti od peteljki i semena i izbušiti viljuškom.
   - "Pripremiti nadev: šargarepu oprati, oljuštiti i sitno narendati na trenici. U narendanu šargarepu dodati iseckan beli luk, iseckan peršunov list, šećer, so, ulje i esenciju i sve dobro izmešati."
   - Svaku papriku puniti kašičicom pripremljenog nadeva i ređati vodoravno u veći plastični ili emajlirani sud, prekriti krpom i ostaviti da odstoje preko noći. Nekoliko puta paprike preređati i blago pritisnuti.
   - Sutradan paprike ređati u prethodno sterilisane tegle i zaliti sokom koji su pustile dok su bile u posudi. Tegle povezati celofanom.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, posušiti, očistiti od peteljki i semena i izbušiti viljuškom.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, posušiti, očistiti od peteljki i semena i izbušiti viljuškom.
 
 <span id="step-2"></span>**Korak 2.** Pripremiti nadev: šargarepu oprati, oljuštiti i sitno narendati na trenici. U narendanu šargarepu dodati iseckan beli luk, iseckan peršunov list, šećer, so, ulje i esenciju i sve dobro izmešati.
 

@@ -24,7 +24,7 @@ ingredients:
   - gazirana mineralna voda
   - so
 instructions:
-  - u posudu za mešenje sipati brašno pomešano sa solju i praškom za pecivo. Dodati ulje, pa uz dolivanje mineralne vode zamesiti testo da ne bude mnogo tvrdo.
+  - U posudu za mešenje sipati brašno pomešano sa solju i praškom za pecivo. Dodati ulje, pa uz dolivanje mineralne vode zamesiti testo da ne bude mnogo tvrdo.
   - Testo dobro izraditi rukama, staviti u pleh podmazan uljem i oblikovati pogaču. Površinu pogače izbockati viljuškom. Peći na 200 stepeni oko 30 minuta.
   - Pečenu pogaču uviti u platnenu salvetu i ostaviti da malo odstoji. Poslužiti sa kajmakom ili sirom.
 image: /wp-content/uploads/2012/09/pogaca.sa.mineralnom.vodom.hero.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mešenje sipati brašno pomešano sa solju i praškom za pecivo. Dodati ulje, pa uz dolivanje mineralne vode zamesiti testo da ne bude mnogo tvrdo.
+<span id="step-1"></span>**Korak 1.** U posudu za mešenje sipati brašno pomešano sa solju i praškom za pecivo. Dodati ulje, pa uz dolivanje mineralne vode zamesiti testo da ne bude mnogo tvrdo.
 
 <span id="step-2"></span>**Korak 2.** Testo dobro izraditi rukama, staviti u pleh podmazan uljem i oblikovati pogaču. Površinu pogače izbockati viljuškom. Peći na 200 stepeni oko 30 minuta.
 

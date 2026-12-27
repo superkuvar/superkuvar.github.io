@@ -25,7 +25,7 @@ ingredients:
   - muskatni oraščić
   - ulje
 instructions:
-  - spanać očistiti, oprati i obariti u ključaloj vodi. Zatim ga ocediti i iseći na rezance. Isečen spanać staviti u posudu sa zagrejanim uljem i propržiti nekoliko minuta.
+  - Spanać očistiti, oprati i obariti u ključaloj vodi. Zatim ga ocediti i iseći na rezance. Isečen spanać staviti u posudu sa zagrejanim uljem i propržiti nekoliko minuta.
   - Umutiti jaja, dodati izmrvljen sir, so, biber i narendani muskatni oraščić po ukusu. Ovom masom preliti spanać, izmešati i pržiti na slabijoj vatri dok se jaja ne stegnu.
 image: /wp-content/uploads/2014/01/spanac.sa.jajima.sirom.hero.jpg
 og_image: /wp-content/uploads/2014/01/spanac.sa.jajima.sirom.og.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati i obariti u ključaloj vodi. Zatim ga ocediti i iseći na rezance. Isečen spanać staviti u posudu sa zagrejanim uljem i propržiti nekoliko minuta.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati i obariti u ključaloj vodi. Zatim ga ocediti i iseći na rezance. Isečen spanać staviti u posudu sa zagrejanim uljem i propržiti nekoliko minuta.
 
 <span id="step-2"></span>**Korak 2.** Umutiti jaja, dodati izmrvljen sir, so, biber i narendani muskatni oraščić po ukusu. Ovom masom preliti spanać, izmešati i pržiti na slabijoj vatri dok se jaja ne stegnu.
 

@@ -13,14 +13,14 @@ total_time: PT1H15M
 servings: "4 porcije"
 nutrition: "oko 280 kalorija po porciji"
 ingredients:
-  - brašno (60 grama &#8211; 3 pune kašike)
+  - brašno (60 grama – 3 pune kašike)
   - ulje
   - 1 jaje
   - so
   - suvi začin od povrća
   - kim
 instructions:
-  - u lonac sipati malo ulja, zagrejati ga, dodati brašno i propržiti kao za zapršku.
+  - U lonac sipati malo ulja, zagrejati ga, dodati brašno i propržiti kao za zapršku.
   - Kada brašno porumeni, naliti ga litrom vode i dobro izmešati da se ne bi stvorile grudvice.
   - Posoliti i dodati suvi začin od povrća.
   - Supu kuvati na laganoj vatri 15 minuta.
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u lonac sipati malo ulja, zagrejati ga, dodati brašno i propržiti kao za zapršku.
+<span id="step-1"></span>**Korak 1.** U lonac sipati malo ulja, zagrejati ga, dodati brašno i propržiti kao za zapršku.
 
 <span id="step-2"></span>**Korak 2.** Kada brašno porumeni, naliti ga litrom vode i dobro izmešati da se ne bi stvorile grudvice.
 

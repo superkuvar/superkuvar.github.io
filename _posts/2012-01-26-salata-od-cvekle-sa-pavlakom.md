@@ -24,7 +24,7 @@ ingredients:
   - so
   - biber
 instructions:
-  - cveklu oprati i skuvati ili ispeći u rerni. Kada se ohladi, oljuštiti je i izrendati na krupno rende ili isitniti na kockice.
+  - Cveklu oprati i skuvati ili ispeći u rerni. Kada se ohladi, oljuštiti je i izrendati na krupno rende ili isitniti na kockice.
   - Cveklu preliti sokom od pola limuna, dodati so, biber, senf i kiselu pavlaku. Promešati.
 image: /wp-content/uploads/2012/01/salata.od.cvekle.sa.pavlakom.hero.jpg
 og_image: /wp-content/uploads/2012/01/salata.od.cvekle.sa.pavlakom.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** cveklu oprati i skuvati ili ispeći u rerni. Kada se ohladi, oljuštiti je i izrendati na krupno rende ili isitniti na kockice.
+<span id="step-1"></span>**Korak 1.** Cveklu oprati i skuvati ili ispeći u rerni. Kada se ohladi, oljuštiti je i izrendati na krupno rende ili isitniti na kockice.
 
 <span id="step-2"></span>**Korak 2.** Cveklu preliti sokom od pola limuna, dodati so, biber, senf i kiselu pavlaku. Promešati.
 

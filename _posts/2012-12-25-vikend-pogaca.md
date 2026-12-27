@@ -27,7 +27,7 @@ ingredients:
   - so
   - kesica praška za pecivo
 instructions:
-  - u posudi za mešenje razbiti jaja, umutiti ih viljuškom, pa dodati kiselo mleko, ulje, izmrvljen sir i brašno pomešano sa solju i praškom za pecivo. Varjačom dobro izmešati sastojke. Testo malo izraditi rukom. Ukoliko je potrebno dodati još kašiku-dve brašna.
+  - U posudi za mešenje razbiti jaja, umutiti ih viljuškom, pa dodati kiselo mleko, ulje, izmrvljen sir i brašno pomešano sa solju i praškom za pecivo. Varjačom dobro izmešati sastojke. Testo malo izraditi rukom. Ukoliko je potrebno dodati još kašiku-dve brašna.
   - U pleh podmazan uljem staviti testo oblikovano u pogaču i izbockati ga viljuškom. Pogaču peći oko 25 minuta u pećnici prethodno zagrejanoj na 180 stepeni.
   - Kada je pogača pečena, uviti je u platnenu salvetu i ostaviti da se malo prohladi, a zatim služiti uz sir ili kajmak.
 image: /wp-content/uploads/2012/12/vikend.pogaca.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje razbiti jaja, umutiti ih viljuškom, pa dodati kiselo mleko, ulje, izmrvljen sir i brašno pomešano sa solju i praškom za pecivo. Varjačom dobro izmešati sastojke. Testo malo izraditi rukom. Ukoliko je potrebno dodati još kašiku-dve brašna.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje razbiti jaja, umutiti ih viljuškom, pa dodati kiselo mleko, ulje, izmrvljen sir i brašno pomešano sa solju i praškom za pecivo. Varjačom dobro izmešati sastojke. Testo malo izraditi rukom. Ukoliko je potrebno dodati još kašiku-dve brašna.
 
 <span id="step-2"></span>**Korak 2.** U pleh podmazan uljem staviti testo oblikovano u pogaču i izbockati ga viljuškom. Pogaču peći oko 25 minuta u pećnici prethodno zagrejanoj na 180 stepeni.
 

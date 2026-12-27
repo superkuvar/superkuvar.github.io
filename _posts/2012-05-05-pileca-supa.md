@@ -29,7 +29,7 @@ ingredients:
   - domaći rezanci ili fida
   - seckani peršunov list
 instructions:
-  - staviti pile u sud sa hladnom vodom i kuvati na tihoj vatri. Glavicu crnog luka preseći na pola, kratko zapeći na plotni i staviti u supu kada počne da vri.
+  - Staviti pile u sud sa hladnom vodom i kuvati na tihoj vatri. Glavicu crnog luka preseći na pola, kratko zapeći na plotni i staviti u supu kada počne da vri.
   - Kada je pile upola kuvano u supu dodati šargarepu, celer, peršun, paškanat, nekoliko zrna bibera i so. Nastaviti sa kuvanjem dok meso ne omekša.
   - Skuvano pile izvaditi iz supe i procediti je. U proceđenu supu dodati fidu ili domaće rezance i kuvati još 10 minuta.
   - Povrće izgnječiti viljuškom, vratiti ga u supu i posuti je seckanim peršunovim listom.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** staviti pile u sud sa hladnom vodom i kuvati na tihoj vatri. Glavicu crnog luka preseći na pola, kratko zapeći na plotni i staviti u supu kada počne da vri.
+<span id="step-1"></span>**Korak 1.** Staviti pile u sud sa hladnom vodom i kuvati na tihoj vatri. Glavicu crnog luka preseći na pola, kratko zapeći na plotni i staviti u supu kada počne da vri.
 
 <span id="step-2"></span>**Korak 2.** Kada je pile upola kuvano u supu dodati šargarepu, celer, peršun, paškanat, nekoliko zrna bibera i so. Nastaviti sa kuvanjem dok meso ne omekša.
 

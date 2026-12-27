@@ -23,7 +23,7 @@ ingredients:
   - soli po ukusu
   - pola kesice konzervansa
 instructions:
-  - paradajz i paprike oprati, očistiti i samleti na mašini za mlevenje mesa, a zatim kuvati dok ne uvri do dve trećine prvobitne količine.
+  - Paradajz i paprike oprati, očistiti i samleti na mašini za mlevenje mesa, a zatim kuvati dok ne uvri do dve trećine prvobitne količine.
   - Dodati isitnjeno celerovo lišće, so i konzervans, pa kuvati još 15 minuta.
   - Skuvan, vruć paradajz sipati u zagrejane flaše, uviti u ćebe i ostaviti do sutradan, a zatim povezati i smestiti u ostavu.
 image: /wp-content/uploads/2011/09/kuvani.paradajz.s.paprikama.3.hero.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paradajz i paprike oprati, očistiti i samleti na mašini za mlevenje mesa, a zatim kuvati dok ne uvri do dve trećine prvobitne količine.
+<span id="step-1"></span>**Korak 1.** Paradajz i paprike oprati, očistiti i samleti na mašini za mlevenje mesa, a zatim kuvati dok ne uvri do dve trećine prvobitne količine.
 
 <span id="step-2"></span>**Korak 2.** Dodati isitnjeno celerovo lišće, so i konzervans, pa kuvati još 15 minuta.
 

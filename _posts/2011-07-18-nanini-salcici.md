@@ -16,7 +16,7 @@ description: >-
 prep_time: PT2H40M
 cook_time: PT20M
 total_time: PT3H
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 300 kalorija po porciji
 ingredients:
   - svinjsko salo (500 grama)
@@ -30,7 +30,7 @@ ingredients:
   - prah šećer
   - 2 kesice vanilin šećera
 instructions:
-  - salo isprati u hladnoj vodi, očistiti od žilica i dva puta samleti na mašini za mlevenje mesa.
+  - Salo isprati u hladnoj vodi, očistiti od žilica i dva puta samleti na mašini za mlevenje mesa.
   - U toplo mleko staviti izmrvljen kvasac, dodati malo brašna i dve kašičice šećera, promešati i ostaviti na toplo mesto da kvasac nadođe.
   - U posudu za mešenje sipati kilogram oštrog brašna, tri žumanca, vino, jedno celo jaje, dve kašike šećera i nadošli kvasac. Zamesiti testo, da ne bude tvrdo, dobro ga uraditi i ostaviti da stoji 15 minuta. Zatim ga razvući u koru debljine prsta.
   - "Koru premazati trećinom količine sala i preklopiti na sledeći način: krajeve presaviti do polovine razvučenog testa, onda odozgo još malo premazati salom, pa suprotne krajeve ponovo presaviti do polovine. Posuti sa malo brašna i ostaviti da se testo odmara 20 minuta. Postupak ponoviti još dva puta."
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** salo isprati u hladnoj vodi, očistiti od žilica i dva puta samleti na mašini za mlevenje mesa.
+<span id="step-1"></span>**Korak 1.** Salo isprati u hladnoj vodi, očistiti od žilica i dva puta samleti na mašini za mlevenje mesa.
 
 <span id="step-2"></span>**Korak 2.** U toplo mleko staviti izmrvljen kvasac, dodati malo brašna i dve kašičice šećera, promešati i ostaviti na toplo mesto da kvasac nadođe.
 

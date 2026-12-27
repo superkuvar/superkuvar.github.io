@@ -26,7 +26,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - blitvu oprati, odstraniti drške, preliti vrelom vodom i ocediti. Kada se blitva ohladi iseći je na krupnije rezance.
+  - Blitvu oprati, odstraniti drške, preliti vrelom vodom i ocediti. Kada se blitva ohladi iseći je na krupnije rezance.
   - Crni luk očistiti, sitno iseći i propržiti na ulju. Kada luk dobije staklast izgled dodati mleveno meso, so i biber, pa još neko vreme pržiti. Zatim dodati poluskuvan oceđen pirinač.
   - U podmazanu vatrostalnu posudu staviti polovinu količine blitve, odozgo pripremljen fil, pa ostatak blitve.
   - Umutiti jaja sa mlekom i kašičicom suvog biljnog začina, pa preliti musaku.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** blitvu oprati, odstraniti drške, preliti vrelom vodom i ocediti. Kada se blitva ohladi iseći je na krupnije rezance.
+<span id="step-1"></span>**Korak 1.** Blitvu oprati, odstraniti drške, preliti vrelom vodom i ocediti. Kada se blitva ohladi iseći je na krupnije rezance.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseći i propržiti na ulju. Kada luk dobije staklast izgled dodati mleveno meso, so i biber, pa još neko vreme pržiti. Zatim dodati poluskuvan oceđen pirinač.
 

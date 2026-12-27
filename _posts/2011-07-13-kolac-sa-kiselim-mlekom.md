@@ -30,7 +30,7 @@ ingredients:
   - kašika kakao praha
   - šećer u prahu
 instructions:
-  - umutiti jaja sa šećerom, pa dodati kiselo mleko, mleko, ulje, vanilu, prašak za pecivo i brašno. Testo ostaviti da odstoji u frižideru oko pola sata.
+  - Umutiti jaja sa šećerom, pa dodati kiselo mleko, mleko, ulje, vanilu, prašak za pecivo i brašno. Testo ostaviti da odstoji u frižideru oko pola sata.
   - Pleh prekriti papirom za pečenje, pa sipati polovinu mase. U drugu polovinu dodati kašiku kakao praha, izmešati i sipati preko žutog testa.
   - Peći na 200 stepeni oko 40 minuta. Kad se kolač ispeče, iseći ga na kocke i posuti prah šećerom.
 image: /wp-content/uploads/2011/07/kolac.sa.kiselim.mlekom.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, pa dodati kiselo mleko, mleko, ulje, vanilu, prašak za pecivo i brašno. Testo ostaviti da odstoji u frižideru oko pola sata.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, pa dodati kiselo mleko, mleko, ulje, vanilu, prašak za pecivo i brašno. Testo ostaviti da odstoji u frižideru oko pola sata.
 
 <span id="step-2"></span>**Korak 2.** Pleh prekriti papirom za pečenje, pa sipati polovinu mase. U drugu polovinu dodati kašiku kakao praha, izmešati i sipati preko žutog testa.
 

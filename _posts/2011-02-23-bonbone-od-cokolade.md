@@ -23,7 +23,7 @@ ingredients:
   - 2 kašike ruma
   - višnje iz slatka
 instructions:
-  - belance penasto umutiti, ali ne previše čvrsto.
+  - Belance penasto umutiti, ali ne previše čvrsto.
   - U umućeno belance dodati narendanu čokoladu, mlevene orahe, rum i šećer.
   - Masu lagano izmešati, da se sastojci sjedine.
   - U sredinu svake kuglice-bombice staviti po jednu višnju iz slatka.
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** belance penasto umutiti, ali ne previše čvrsto.
+<span id="step-1"></span>**Korak 1.** Belance penasto umutiti, ali ne previše čvrsto.
 
 <span id="step-2"></span>**Korak 2.** U umućeno belance dodati narendanu čokoladu, mlevene orahe, rum i šećer.
 

@@ -28,7 +28,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - pileće meso iseći na komadiće i propržiti na zagrejanom ulju dva-tri minuta, da pobeli, pa ga prebaciti u drugu posudu. Na istom ulju propržiti sitno iseckani crni i beli luk, pa dodati kari rastvoren u malo vode.
+  - Pileće meso iseći na komadiće i propržiti na zagrejanom ulju dva-tri minuta, da pobeli, pa ga prebaciti u drugu posudu. Na istom ulju propržiti sitno iseckani crni i beli luk, pa dodati kari rastvoren u malo vode.
   - Tikvice i krompir oprati, oljuštiti, iseći na kockice i pomešati sa proprženim lukom. U isitnjene tikvice i krompir dodati komadiće piletine i naliti mlekom. Kuvati oko pola sata, na umerenoj temperaturi, dok povrće i meso ne omekšaju. Ukoliko je potrebno, u toku dinstanja doliti još malo mleka.
   - Kada su tikvice i krompir skoro gotovi dodati so, biber i gustin rastvoren u malo hladnog mleka, izmešati i dinstati još nekoliko minuta. Na kraju, u jelo dodati isitnjen peršunov list.
 image: /wp-content/uploads/2012/08/tikvice.sa.piletinom.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** pileće meso iseći na komadiće i propržiti na zagrejanom ulju dva-tri minuta, da pobeli, pa ga prebaciti u drugu posudu. Na istom ulju propržiti sitno iseckani crni i beli luk, pa dodati kari rastvoren u malo vode.
+<span id="step-1"></span>**Korak 1.** Pileće meso iseći na komadiće i propržiti na zagrejanom ulju dva-tri minuta, da pobeli, pa ga prebaciti u drugu posudu. Na istom ulju propržiti sitno iseckani crni i beli luk, pa dodati kari rastvoren u malo vode.
 
 <span id="step-2"></span>**Korak 2.** Tikvice i krompir oprati, oljuštiti, iseći na kockice i pomešati sa proprženim lukom. U isitnjene tikvice i krompir dodati komadiće piletine i naliti mlekom. Kuvati oko pola sata, na umerenoj temperaturi, dok povrće i meso ne omekšaju. Ukoliko je potrebno, u toku dinstanja doliti još malo mleka.
 

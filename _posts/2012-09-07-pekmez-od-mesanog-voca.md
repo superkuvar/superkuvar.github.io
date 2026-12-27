@@ -23,7 +23,7 @@ ingredients:
   - 2 kg šljiva
   - 2 kg šećera
 instructions:
-  - zrele i zdrave kruške, breskve i šljive oprati, očistiti od koštica i sitno iseckati ili samleti na mašini za mlevenje mesa.
+  - Zrele i zdrave kruške, breskve i šljive oprati, očistiti od koštica i sitno iseckati ili samleti na mašini za mlevenje mesa.
   - Isitnjeno voće staviti u odgovarajuću emajliranu šerpu, dodati šećer i uz neprekidno mešanje kuvati na jačoj vatri. Pekmez je gotov kada se pri mešanju varjačom počne odvajati od zidova šerpe.
   - Pekmez, dok je još vruć sipati u čiste zagrejane tegle koje treba staviti u malo zarejanu pećnicu, da bi se na površini uhvatila korica. Ohlađene tegle zatvoriti poklopcima ili povezati celofanom.
 image: /wp-content/uploads/2012/09/pekmez.od.mesanog.voca.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** zrele i zdrave kruške, breskve i šljive oprati, očistiti od koštica i sitno iseckati ili samleti na mašini za mlevenje mesa.
+<span id="step-1"></span>**Korak 1.** Zrele i zdrave kruške, breskve i šljive oprati, očistiti od koštica i sitno iseckati ili samleti na mašini za mlevenje mesa.
 
 <span id="step-2"></span>**Korak 2.** Isitnjeno voće staviti u odgovarajuću emajliranu šerpu, dodati šećer i uz neprekidno mešanje kuvati na jačoj vatri. Pekmez je gotov kada se pri mešanju varjačom počne odvajati od zidova šerpe.
 

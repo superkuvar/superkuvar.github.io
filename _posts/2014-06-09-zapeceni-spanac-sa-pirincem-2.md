@@ -26,7 +26,7 @@ ingredients:
   - muskatni oraščić
   - ulje ili margarin
 instructions:
-  - luk očistiti, sitno iseckati i propržiti na malo ulja ili margarina. Spanać očistiti, oprati, staviti u sud sa ključalom vodom i bariti 3-4 minuta. Zatim spanać ocediti i kada se prohladi iseći sitnije.
+  - Luk očistiti, sitno iseckati i propržiti na malo ulja ili margarina. Spanać očistiti, oprati, staviti u sud sa ključalom vodom i bariti 3-4 minuta. Zatim spanać ocediti i kada se prohladi iseći sitnije.
   - Isečen spanać dodati u propržen luk i pržiti još 2-3 minuta. Posoliti, pobiberiti, dodati crvenu mlevenu papriku i narendani musaktni oraščić po ukusu.
   - Pirinač oprati i obariti u posoljenoj vodi, a zatim ocediti.
   - Žumanca umutiti sa kašikom ulja.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** luk očistiti, sitno iseckati i propržiti na malo ulja ili margarina. Spanać očistiti, oprati, staviti u sud sa ključalom vodom i bariti 3-4 minuta. Zatim spanać ocediti i kada se prohladi iseći sitnije.
+<span id="step-1"></span>**Korak 1.** Luk očistiti, sitno iseckati i propržiti na malo ulja ili margarina. Spanać očistiti, oprati, staviti u sud sa ključalom vodom i bariti 3-4 minuta. Zatim spanać ocediti i kada se prohladi iseći sitnije.
 
 <span id="step-2"></span>**Korak 2.** Isečen spanać dodati u propržen luk i pržiti još 2-3 minuta. Posoliti, pobiberiti, dodati crvenu mlevenu papriku i narendani musaktni oraščić po ukusu.
 

@@ -27,7 +27,7 @@ ingredients:
   - ulje
   - so
 instructions:
-  - tikvice oljuštiti, oprati i iseći na kolutove. Posoliti, ostaviti da odstoje desetak minuta, pa ocediti vodu.
+  - Tikvice oljuštiti, oprati i iseći na kolutove. Posoliti, ostaviti da odstoje desetak minuta, pa ocediti vodu.
   - Umutiti jaja viljuškom i posoliti. Svaki kolut tikvica uvaljati u brašno, umočiti u razmućena jaja pa u mešavinu prezli i kokosovog brašna. Pržiti na zagrejanom ulju, da porumene sa obe strane. Pohovane kolutove tikvica staviti na papirni ubrus da upije masnoću.
 image: /wp-content/uploads/2012/neobicne.pohovane.tikvice.hero.jpg
 og_image: /wp-content/uploads/2012/neobicne.pohovane.tikvice.og.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oljuštiti, oprati i iseći na kolutove. Posoliti, ostaviti da odstoje desetak minuta, pa ocediti vodu.
+<span id="step-1"></span>**Korak 1.** Tikvice oljuštiti, oprati i iseći na kolutove. Posoliti, ostaviti da odstoje desetak minuta, pa ocediti vodu.
 
 <span id="step-2"></span>**Korak 2.** Umutiti jaja viljuškom i posoliti. Svaki kolut tikvica uvaljati u brašno, umočiti u razmućena jaja pa u mešavinu prezli i kokosovog brašna. Pržiti na zagrejanom ulju, da porumene sa obe strane. Pohovane kolutove tikvica staviti na papirni ubrus da upije masnoću.
 

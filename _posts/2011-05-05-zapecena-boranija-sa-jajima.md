@@ -24,7 +24,7 @@ ingredients:
   - 2 jajeta
   - malo ulja
 instructions:
-  - boraniju dinstati na malo ulja sa glavicom sitno iseckanog crnog luka, uz dolivanje po malo tople vode.
+  - Boraniju dinstati na malo ulja sa glavicom sitno iseckanog crnog luka, uz dolivanje po malo tople vode.
   - Posebno propržiti drugu glavicu sitno iseckanog crnog luka i iseckan beli luk, dodati prezle i pržiti da porumene.
   - U podmazan vatrostalni sud sipati boraniju, preko nje staviti prženi luk sa prezlama i posuti izrendanim tvrdim belim sirom.
   - Umutiti jaja sa kiselom pavlakom i kašičicom suvog biljnog začina, pa ovom masom preliti boraniju.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** boraniju dinstati na malo ulja sa glavicom sitno iseckanog crnog luka, uz dolivanje po malo tople vode.
+<span id="step-1"></span>**Korak 1.** Boraniju dinstati na malo ulja sa glavicom sitno iseckanog crnog luka, uz dolivanje po malo tople vode.
 
 ![Korak 1 — zapečena boranija sa jajima](/wp-content/uploads/2011/05/zapecena.boranija.sa.jajima.korak1.jpg)
 

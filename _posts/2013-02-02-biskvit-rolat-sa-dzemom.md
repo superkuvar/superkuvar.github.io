@@ -1,6 +1,6 @@
 ---
 id: 5211
-title: BISKVIT ROLAT SA DžEMOM
+title: BISKVIT ROLAT SA DŽEMOM
 date: 2013-02-02T16:33:26+00:00
 author: mila
 layout: post
@@ -23,7 +23,7 @@ ingredients:
   - 1 kašika ulja
   - džem po izboru
 instructions:
-  - razbiti jaja i odvojiti belanca od žumanaca. Mikserom umutiti sneg od belanaca, dodati šećer i nastaviti sa mućenjem dok se ne dobije sasvim čvrst sneg. Smanjiti brzinu miksera, pa dodavati jedno po jedno žumance i mutiti još malo (oko jedan minut).
+  - Razbiti jaja i odvojiti belanca od žumanaca. Mikserom umutiti sneg od belanaca, dodati šećer i nastaviti sa mućenjem dok se ne dobije sasvim čvrst sneg. Smanjiti brzinu miksera, pa dodavati jedno po jedno žumance i mutiti još malo (oko jedan minut).
   - U umućena jaja dodati ulje i kašikom umešati brašno. Brašno ne sipati odjednom, već postepeno. Lagano promešati da se svi sastojci sjedine, a zatim testo izručiti u pleh prekriven papirom za pečenje (ili premazan uljem i posut brašnom). Koru za rolat peći 15-20 minuta na 200 stepeni, u prethodno zagrejanoj pećnici.
   - Nakvasiti kuhinjsku krpu hladnom vodom i dobro je ocediti. Ispečeno testo, zajedno sa papirom za pečenje, staviti na krpu i odlepiti papir od testa. Testo urolati po dužini u papir, pa u krpu.
   - U međuvremenu, od šećera i malo vode skuvati preliv. Kada proključa, skloniti sa vatre i sačekati da se ohladi. Po želji, u preliv se može dodati malo soka od limuna ili rum.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** razbiti jaja i odvojiti belanca od žumanaca. Mikserom umutiti sneg od belanaca, dodati šećer i nastaviti sa mućenjem dok se ne dobije sasvim čvrst sneg. Smanjiti brzinu miksera, pa dodavati jedno po jedno žumance i mutiti još malo (oko jedan minut).
+<span id="step-1"></span>**Korak 1.** Razbiti jaja i odvojiti belanca od žumanaca. Mikserom umutiti sneg od belanaca, dodati šećer i nastaviti sa mućenjem dok se ne dobije sasvim čvrst sneg. Smanjiti brzinu miksera, pa dodavati jedno po jedno žumance i mutiti još malo (oko jedan minut).
 
 <span id="step-2"></span>**Korak 2.** U umućena jaja dodati ulje i kašikom umešati brašno. Brašno ne sipati odjednom, već postepeno. Lagano promešati da se svi sastojci sjedine, a zatim testo izručiti u pleh prekriven papirom za pečenje (ili premazan uljem i posut brašnom). Koru za rolat peći 15-20 minuta na 200 stepeni, u prethodno zagrejanoj pećnici.
 

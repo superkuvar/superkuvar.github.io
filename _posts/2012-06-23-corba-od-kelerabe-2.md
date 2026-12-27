@@ -25,7 +25,7 @@ ingredients:
   - biber
   - peršunov list
 instructions:
-  - kelerabu oprati, oljuštiti i narendati na krupno rende. Staviti je u sud sa malo zagrejanog ulja, dodati brašno, promešati i dinstati, vodeći računa da brašno ne potamni.
+  - Kelerabu oprati, oljuštiti i narendati na krupno rende. Staviti je u sud sa malo zagrejanog ulja, dodati brašno, promešati i dinstati, vodeći računa da brašno ne potamni.
   - Kelerabu naliti litrom tople vode, posoliti i pobiberiti. Čorbu kuvati na umerenoj temperaturi, dok keleraba potpuno ne omekša.
   - U gotovu čorbu dodati obaren pirinač i seckani peršunov list. Čorba se može začiniti kiselom pavlakom.
 image: /wp-content/uploads/2012/06/corba.od.kelerabe.2.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelerabu oprati, oljuštiti i narendati na krupno rende. Staviti je u sud sa malo zagrejanog ulja, dodati brašno, promešati i dinstati, vodeći računa da brašno ne potamni.
+<span id="step-1"></span>**Korak 1.** Kelerabu oprati, oljuštiti i narendati na krupno rende. Staviti je u sud sa malo zagrejanog ulja, dodati brašno, promešati i dinstati, vodeći računa da brašno ne potamni.
 
 <span id="step-2"></span>**Korak 2.** Kelerabu naliti litrom tople vode, posoliti i pobiberiti. Čorbu kuvati na umerenoj temperaturi, dok keleraba potpuno ne omekša.
 

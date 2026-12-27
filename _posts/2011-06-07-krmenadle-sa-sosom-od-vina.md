@@ -27,7 +27,7 @@ ingredients:
   - 1,5 čaša belog vina
   - 1 kašičica senfa
 instructions:
-  - krmenadle malo izlupati tučkom za meso, posoliti i pobiberiti. Crni luk sitno iseckati i propržiti na malo ulja. Kada luk postane staklast dodati brašno, promešati i pržiti dok ne počne da žuti. Naliti belo vino i kuvati na tihoj vatri, neprestano mešajući. Zatim doliti čašu tople vode, pa i dalje kuvati dok sos ne uvri do jedne trećine od prvobitne količine. Posoliti i pobiberiti.
+  - Krmenadle malo izlupati tučkom za meso, posoliti i pobiberiti. Crni luk sitno iseckati i propržiti na malo ulja. Kada luk postane staklast dodati brašno, promešati i pržiti dok ne počne da žuti. Naliti belo vino i kuvati na tihoj vatri, neprestano mešajući. Zatim doliti čašu tople vode, pa i dalje kuvati dok sos ne uvri do jedne trećine od prvobitne količine. Posoliti i pobiberiti.
   - Krmenadle ispržiti na vrelom ulju, sa obe strane. Poređati ih na dublji tanjir. Masnoću preostalu od prženja dodati u sos, kao i senf i iseckane krastavce.
 categories:
   - jela od mesa
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krmenadle malo izlupati tučkom za meso, posoliti i pobiberiti. Crni luk sitno iseckati i propržiti na malo ulja. Kada luk postane staklast dodati brašno, promešati i pržiti dok ne počne da žuti. Naliti belo vino i kuvati na tihoj vatri, neprestano mešajući. Zatim doliti čašu tople vode, pa i dalje kuvati dok sos ne uvri do jedne trećine od prvobitne količine. Posoliti i pobiberiti.
+<span id="step-1"></span>**Korak 1.** Krmenadle malo izlupati tučkom za meso, posoliti i pobiberiti. Crni luk sitno iseckati i propržiti na malo ulja. Kada luk postane staklast dodati brašno, promešati i pržiti dok ne počne da žuti. Naliti belo vino i kuvati na tihoj vatri, neprestano mešajući. Zatim doliti čašu tople vode, pa i dalje kuvati dok sos ne uvri do jedne trećine od prvobitne količine. Posoliti i pobiberiti.
 
 <span id="step-2"></span>**Korak 2.** Krmenadle ispržiti na vrelom ulju, sa obe strane. Poređati ih na dublji tanjir. Masnoću preostalu od prženja dodati u sos, kao i senf i iseckane krastavce.
 

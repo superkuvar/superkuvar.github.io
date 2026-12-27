@@ -26,7 +26,7 @@ ingredients:
   - biber
   - beli luk
 instructions:
-  - u vatrostalnoj posudi zagrejati margarin i propržiti iseckan beli luk, da porumeni. Dodati očišćen i opran pirinač, promešati i ostaviti na isključenoj ringli da povuče aromu.
+  - U vatrostalnoj posudi zagrejati margarin i propržiti iseckan beli luk, da porumeni. Dodati očišćen i opran pirinač, promešati i ostaviti na isključenoj ringli da povuče aromu.
   - U lonac sipati vodu i kada proključa, spustiti kocku za supu, pa supom naliti pirinač, promešati, dodati biber i po potrebi još malo posoliti. Kada počne da vri, posudu poklopiti i staviti je u rernu.
   - Peći na umerenoj temperaturi oko 15 minuta. Pirinač izručiti u činiju i umešati preostali margarin.
 image: /wp-content/uploads/2011/pirinac.sa.belim.lukom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u vatrostalnoj posudi zagrejati margarin i propržiti iseckan beli luk, da porumeni. Dodati očišćen i opran pirinač, promešati i ostaviti na isključenoj ringli da povuče aromu.
+<span id="step-1"></span>**Korak 1.** U vatrostalnoj posudi zagrejati margarin i propržiti iseckan beli luk, da porumeni. Dodati očišćen i opran pirinač, promešati i ostaviti na isključenoj ringli da povuče aromu.
 
 <span id="step-2"></span>**Korak 2.** U lonac sipati vodu i kada proključa, spustiti kocku za supu, pa supom naliti pirinač, promešati, dodati biber i po potrebi još malo posoliti. Kada počne da vri, posudu poklopiti i staviti je u rernu.
 

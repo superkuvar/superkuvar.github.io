@@ -23,7 +23,7 @@ ingredients:
   - kesica cimeta ili vanilin šećera
   - šećer u prahu
 instructions:
-  - u sud sipati mleko, dodati šećer i staviti na štednjak. U provrelo mleko zakuvati griz. Kada se griz malo prohladi, dodati razmućena jaja i umutiti žicom ili mikserom. U umućen griz dodati suvo grožđe, prethodno oprano, i kesicu cimeta ili vanilin šećera.
+  - U sud sipati mleko, dodati šećer i staviti na štednjak. U provrelo mleko zakuvati griz. Kada se griz malo prohladi, dodati razmućena jaja i umutiti žicom ili mikserom. U umućen griz dodati suvo grožđe, prethodno oprano, i kesicu cimeta ili vanilin šećera.
   - Fil podeliti na četiri dela. Za svaki deo fila odvojiti po četiri kore. Prvu koru poprskati uljem, preko nje staviti drugu i treću koru (i njih takođe poprskati uljem), pa četvrtu i preko nje premazati fil. Uviti kao savijaču. Na isti način postupiti sa ostatkom kora i fila.
   - Gotovu pitu poprskati uljem i prekriti jednom korom, da prilikom pečenja ne bi pregorela.
   - Pitu peći oko 40 minuta u pećnici zagrejanoj na 200 stepeni.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sud sipati mleko, dodati šećer i staviti na štednjak. U provrelo mleko zakuvati griz. Kada se griz malo prohladi, dodati razmućena jaja i umutiti žicom ili mikserom. U umućen griz dodati suvo grožđe, prethodno oprano, i kesicu cimeta ili vanilin šećera.
+<span id="step-1"></span>**Korak 1.** U sud sipati mleko, dodati šećer i staviti na štednjak. U provrelo mleko zakuvati griz. Kada se griz malo prohladi, dodati razmućena jaja i umutiti žicom ili mikserom. U umućen griz dodati suvo grožđe, prethodno oprano, i kesicu cimeta ili vanilin šećera.
 
 ![Korak 1 — pita sa grizom](/wp-content/uploads/2012/05/pita.sa.grizom.korak1.jpg)
 

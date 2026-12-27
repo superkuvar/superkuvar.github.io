@@ -30,7 +30,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - "očistiti crni luk, celer, šargarepu i kupus. Očišćeno povrće oprati pa isitniti: luk na rebarca, kupus na rezance a šargarepu i celer na kockice. Paradajz oljuštiti i sitno iseckati."
+  - "Očistiti crni luk, celer, šargarepu i kupus. Očišćeno povrće oprati pa isitniti: luk na rebarca, kupus na rezance a šargarepu i celer na kockice. Paradajz oljuštiti i sitno iseckati."
   - "Na ulju propržiti luk, a zatim dodati celer, šargarepu i paradajz i poklopljeno dinstati desetak minuta. Izdinstano povrće naliti toplom vodom (otprilike litar) i kada proključa dodati kupus. Potaž kuvati na umerenoj temperaturi oko 25 minuta. Zatim dodati oljušten i na kocke isečen krompir, pa nastaviti sa kuvanjem dok krompir ne omekša."
   - "Pri kraju kuvanja potaž-čorbu posoliti, dodati biber i brašno razmućeno u malo hladne vode. Kuvati još nekoliko minuta."
   - "Gotov potaž posuti iseckanim peršunovim listom i dodati kašiku-dve sirćeta."
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očistiti crni luk, celer, šargarepu i kupus. Očišćeno povrće oprati pa isitniti: luk na rebarca, kupus na rezance a šargarepu i celer na kockice. Paradajz oljuštiti i sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Očistiti crni luk, celer, šargarepu i kupus. Očišćeno povrće oprati pa isitniti: luk na rebarca, kupus na rezance a šargarepu i celer na kockice. Paradajz oljuštiti i sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti luk, a zatim dodati celer, šargarepu i paradajz i poklopljeno dinstati desetak minuta. Izdinstano povrće naliti toplom vodom (otprilike litar) i kada proključa dodati kupus. Potaž kuvati na umerenoj temperaturi oko 25 minuta. Zatim dodati oljušten i na kocke isečen krompir, pa nastaviti sa kuvanjem dok krompir ne omekša.
 

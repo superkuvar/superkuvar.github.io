@@ -29,7 +29,7 @@ ingredients:
   - kašika gustina (skroba)
   - ulje
 instructions:
-  - na ulju propržiti sitno seckani crni luk. Pečurke oprati, iseći na listiće, dodati u luk i dinstati na umerenoj temperaturi, uz dolivanje po malo tople vode ili supe od kocke.
+  - Na ulju propržiti sitno seckani crni luk. Pečurke oprati, iseći na listiće, dodati u luk i dinstati na umerenoj temperaturi, uz dolivanje po malo tople vode ili supe od kocke.
   - Kada su pečurke skoro gotove, dodati pire od paradajza, sitno seckani beli luk, so, suvi biljni začin i belo vino. Nastaviti sa dinstanjem još desetak minuta.
   - U malo hladne vode razmutiti kašiku gustina, sipati u pečurke, izmešati i ostaviti na vatri još 2-3 minuta. Gotovo jelo posuti sitno seckanim peršunovim listom.
 image: /wp-content/uploads/2014/08/gulas.od.pecuraka.sa.belim.vinom.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju propržiti sitno seckani crni luk. Pečurke oprati, iseći na listiće, dodati u luk i dinstati na umerenoj temperaturi, uz dolivanje po malo tople vode ili supe od kocke.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti sitno seckani crni luk. Pečurke oprati, iseći na listiće, dodati u luk i dinstati na umerenoj temperaturi, uz dolivanje po malo tople vode ili supe od kocke.
 
 <span id="step-2"></span>**Korak 2.** Kada su pečurke skoro gotove, dodati pire od paradajza, sitno seckani beli luk, so, suvi biljni začin i belo vino. Nastaviti sa dinstanjem još desetak minuta.
 

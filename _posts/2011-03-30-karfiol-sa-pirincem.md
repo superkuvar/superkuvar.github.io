@@ -21,7 +21,7 @@ ingredients:
   - suvi biljni začin
   - peršunov list
 instructions:
-  - karfiol očistiti, oprati, iskidati na cvetiće i obariti u posoljenoj vodi.
+  - Karfiol očistiti, oprati, iskidati na cvetiće i obariti u posoljenoj vodi.
   - Kada je kuvan, karfiol ocediti i u istoj vodi skuvati pirinač.
   - Prohlađen karfiol ispasirati viljuškom, pomešati sa oceđenim pirinčem, dodati suvi biljni začin, so i iseckan peršunov list.
   - U ovu masu umešati žumanca i čvrsto umućen sneg od belanaca, a zatim lagano izmešati.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati, iskidati na cvetiće i obariti u posoljenoj vodi.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati, iskidati na cvetiće i obariti u posoljenoj vodi.
 
 ![Korak 1 — karfiol sa pirinčem](/wp-content/uploads/2011/03/karfiol.sa.pirincem.korak1.jpg)
 

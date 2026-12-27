@@ -1,6 +1,6 @@
 ---
 id: 4620
-title: DžEM OD DUNjA
+title: DŽEM OD DUNJA
 date: 2012-11-03T17:08:42+00:00
 author: mila
 layout: post
@@ -23,7 +23,7 @@ ingredients:
   - 1,8 kg šećera
   - 1 limun
 instructions:
-  - dunje dobro oprati i očistiti od semenki i semenih loža, ali ne ljuštiti. Iseći ih na sitnije komade, naliti vodom da ogreznu i poklopljene kuvati. Kada dunje omekšaju, izvaditi ih iz vode i propasirati.
+  - Dunje dobro oprati i očistiti od semenki i semenih loža, ali ne ljuštiti. Iseći ih na sitnije komade, naliti vodom da ogreznu i poklopljene kuvati. Kada dunje omekšaju, izvaditi ih iz vode i propasirati.
   - U međuvremenu, od šećera i vode u kojoj su se dunje kuvale skuvati sirup, pa dodati ispasirane dunje i sok od limuna. Kuvati dok se džem ne zgusne.
   - Vreo džem sipati u vruće, prethodno sterilisane tegle. Tegle sa džemom staviti u malo zagrejanu pećnicu, da bi se na površini stvorila korica.
   - Kada se džem prohladi, po korici posuti malo šećera. Tegle povezeti celofanom ili hermetički zatvoriti i staviti u ostavu sa ostalom zimnicom.
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** dunje dobro oprati i očistiti od semenki i semenih loža, ali ne ljuštiti. Iseći ih na sitnije komade, naliti vodom da ogreznu i poklopljene kuvati. Kada dunje omekšaju, izvaditi ih iz vode i propasirati.
+<span id="step-1"></span>**Korak 1.** Dunje dobro oprati i očistiti od semenki i semenih loža, ali ne ljuštiti. Iseći ih na sitnije komade, naliti vodom da ogreznu i poklopljene kuvati. Kada dunje omekšaju, izvaditi ih iz vode i propasirati.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, od šećera i vode u kojoj su se dunje kuvale skuvati sirup, pa dodati ispasirane dunje i sok od limuna. Kuvati dok se džem ne zgusne.
 

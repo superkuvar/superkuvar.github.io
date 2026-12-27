@@ -26,7 +26,7 @@ ingredients:
   - čaša kisele pavlake
   - ulje
 instructions:
-  - kelj očistiti, oprati, iseći na komade i obariti u kipućoj vodi u koju je dodato sirće. Zatim ga staviti u cediljku da se ocedi.
+  - Kelj očistiti, oprati, iseći na komade i obariti u kipućoj vodi u koju je dodato sirće. Zatim ga staviti u cediljku da se ocedi.
   - U šerpu sipati malo ulja, pa kada se zagreje dodati iseckan crni luk i izrendanu šargarepu i pržiti dok ne omekšaju. U propržen luk i šargarepu dodati oceđen kelj i naliti supom ili toplom vodom da ogrezne. Posoliti, pobiberiti i dodati izgnječen beli luk. Jelo kuvati na umerenoj temperaturi dok kelj ne omekša.
   - U malo hladne vode razmutiti brašno i kašičicu crvene sitne paprike, pa pred kraj kuvanja sipati u kelj. Ostaviti da se kuva još desetak minuta na tihoj vatri.
 image: /wp-content/uploads/2011/05/jednostavno.jelo.od.kelja.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelj očistiti, oprati, iseći na komade i obariti u kipućoj vodi u koju je dodato sirće. Zatim ga staviti u cediljku da se ocedi.
+<span id="step-1"></span>**Korak 1.** Kelj očistiti, oprati, iseći na komade i obariti u kipućoj vodi u koju je dodato sirće. Zatim ga staviti u cediljku da se ocedi.
 
 ![Korak 1 — jednostavno jelo od kelja](/wp-content/uploads/2011/05/jednostavno.jelo.od.kelja.korak1.jpg)
 

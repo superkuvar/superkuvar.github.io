@@ -28,7 +28,7 @@ ingredients:
   - so
   - kašičica crvene sitne paprike
 instructions:
-  - spanać očistiti, dobro oprati, preliti ključalom vodom i ocediti.
+  - Spanać očistiti, dobro oprati, preliti ključalom vodom i ocediti.
   - Oceđen spanać iseći na rezance, pa ga sa opranim pirinčem spustiti u lonac i preliti litrom i po vrele vode.
   - Čorbu kuvati 15 minuta na umerenoj vatri.
   - Na ulju propržiti sitno isečenu glavicu crnog luka, dodati brašno, dobro promešati, skloniti sa štednjaka, dodati crvenu mlavenu papriku i zapržiti čorbu.
@@ -48,7 +48,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, dobro oprati, preliti ključalom vodom i ocediti.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, dobro oprati, preliti ključalom vodom i ocediti.
 
 <span id="step-2"></span>**Korak 2.** Oceđen spanać iseći na rezance, pa ga sa opranim pirinčem spustiti u lonac i preliti litrom i po vrele vode.
 

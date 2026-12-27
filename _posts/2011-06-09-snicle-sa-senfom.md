@@ -28,7 +28,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - šnicle izlupati, posoliti, pobiberiti i uvaljati u brašno. Ispržiti ih na ulju, da porumene s obe strane. Ispržene šnicle izvaditi iz tiganja u kom su se pržile i staviti na tanjir.
+  - Šnicle izlupati, posoliti, pobiberiti i uvaljati u brašno. Ispržiti ih na ulju, da porumene s obe strane. Ispržene šnicle izvaditi iz tiganja u kom su se pržile i staviti na tanjir.
   - Tri kašike senfa razmutiti u 2 dl vode, dodati izgnječen beli luk i seckani peršunov list. Ovu mešavinu sipati u ulje u kom su se pržile šnicle, vratiti šnicle u tiganj i dinstati ih dok sasvim ne omekšaju. Ukoliko je potrebno, dolivati po malo vode.
 categories:
   - jela od mesa
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šnicle izlupati, posoliti, pobiberiti i uvaljati u brašno. Ispržiti ih na ulju, da porumene s obe strane. Ispržene šnicle izvaditi iz tiganja u kom su se pržile i staviti na tanjir.
+<span id="step-1"></span>**Korak 1.** Šnicle izlupati, posoliti, pobiberiti i uvaljati u brašno. Ispržiti ih na ulju, da porumene s obe strane. Ispržene šnicle izvaditi iz tiganja u kom su se pržile i staviti na tanjir.
 
 <span id="step-2"></span>**Korak 2.** Tri kašike senfa razmutiti u 2 dl vode, dodati izgnječen beli luk i seckani peršunov list. Ovu mešavinu sipati u ulje u kom su se pržile šnicle, vratiti šnicle u tiganj i dinstati ih dok sasvim ne omekšaju. Ukoliko je potrebno, dolivati po malo vode.
 

@@ -14,7 +14,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT35M
 total_time: PT1H5M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 320 kalorija po porciji
 ingredients:
   - 500 grama tanjih kora za pitu
@@ -26,7 +26,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - koprivu očistiti, oprati i preliti ključalom vodom. Kada se kopriva ohladi iseckati je na rezance. Mladi crni luk očistiti, oprati, zajedno sa perima sitno iseći i propržiti na malo ulja. U luk dodati iseckanu koprivu, crvenu mlevenu papriku, so, biber i brašno. Nadev dobro izmešati.
+  - Koprivu očistiti, oprati i preliti ključalom vodom. Kada se kopriva ohladi iseckati je na rezance. Mladi crni luk očistiti, oprati, zajedno sa perima sitno iseći i propržiti na malo ulja. U luk dodati iseckanu koprivu, crvenu mlevenu papriku, so, biber i brašno. Nadev dobro izmešati.
   - Odvojiti po četiri kore, svaku poprskati mešavinom ulja i vode, pa preko četvrte rasporediti deo fila i uviti kao štrudlu. Tako uraditi sa ostatkom kora i fila. Uvijene štrudle staviti u pleh prekriven papirom za pečenje, premazati ih uljem i peći oko 35 minuta u pećnici zagrejanoj na 200 stepeni.
 categories:
   - slane pite
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** koprivu očistiti, oprati i preliti ključalom vodom. Kada se kopriva ohladi iseckati je na rezance. Mladi crni luk očistiti, oprati, zajedno sa perima sitno iseći i propržiti na malo ulja. U luk dodati iseckanu koprivu, crvenu mlevenu papriku, so, biber i brašno. Nadev dobro izmešati.
+<span id="step-1"></span>**Korak 1.** Koprivu očistiti, oprati i preliti ključalom vodom. Kada se kopriva ohladi iseckati je na rezance. Mladi crni luk očistiti, oprati, zajedno sa perima sitno iseći i propržiti na malo ulja. U luk dodati iseckanu koprivu, crvenu mlevenu papriku, so, biber i brašno. Nadev dobro izmešati.
 
 <span id="step-2"></span>**Korak 2.** Odvojiti po četiri kore, svaku poprskati mešavinom ulja i vode, pa preko četvrte rasporediti deo fila i uviti kao štrudlu. Tako uraditi sa ostatkom kora i fila. Uvijene štrudle staviti u pleh prekriven papirom za pečenje, premazati ih uljem i peći oko 35 minuta u pećnici zagrejanoj na 200 stepeni.
 

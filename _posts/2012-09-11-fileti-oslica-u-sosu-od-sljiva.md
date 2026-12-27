@@ -1,6 +1,6 @@
 ---
 id: 4241
-title: FILETI OSLIĆA U SOSU OD ŠLjIVA
+title: FILETI OSLIĆA U SOSU OD ŠLJIVA
 date: 2012-09-11T12:06:26+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - brašno
   - ulje
 instructions:
-  - filete oslića odmrznuti, posuti suvim biljnim začinom, uvaljati u brašno i ispržiti na ulju.  ljive oprati i isitniti na listiće.
+  - Filete oslića odmrznuti, posuti suvim biljnim začinom, uvaljati u brašno i ispržiti na ulju. Šljive oprati i isitniti na listiće.
   - U tiganj sipati malo ulja, dodati šljive, skrob razmućen u malo vode, paradajz pire, so, mleveni biber i sok od limuna ili kašiku jabukovog sirćeta. Kuvati desetak minuta, dok šljive ne omekšaju a sos se zgusne. Po potrebi dolivati po malo tople vode.
   - Gotov sos poslužiti sa prethodno pripremljenim filetima oslića.
 image: /wp-content/uploads/2012/09/fileti.oslica.u.sosu.od.sljiva.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** filete oslića odmrznuti, posuti suvim biljnim začinom, uvaljati u brašno i ispržiti na ulju.  ljive oprati i isitniti na listiće.
+<span id="step-1"></span>**Korak 1.** Filete oslića odmrznuti, posuti suvim biljnim začinom, uvaljati u brašno i ispržiti na ulju. Šljive oprati i isitniti na listiće.
 
 
 <span id="step-2"></span>**Korak 2.** U tiganj sipati malo ulja, dodati šljive, skrob razmućen u malo vode, paradajz pire, so, mleveni biber i sok od limuna ili kašiku jabukovog sirćeta. Kuvati desetak minuta, dok šljive ne omekšaju a sos se zgusne. Po potrebi dolivati po malo tople vode.

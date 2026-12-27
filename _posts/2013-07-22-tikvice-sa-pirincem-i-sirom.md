@@ -28,7 +28,7 @@ ingredients:
   - biber
   - origano ili muskatni oraščić
 instructions:
-  - tikvice oprati, oljuštiti, iseći na deblje kolutove i obariti u slanoj vodi. Nakon toga staviti ih u cediljku da se dobro ocede.
+  - Tikvice oprati, oljuštiti, iseći na deblje kolutove i obariti u slanoj vodi. Nakon toga staviti ih u cediljku da se dobro ocede.
   - Oceđene tikvice pomešati sa obarenim pirinčem.
   - Umutiti jaja viljuškom pa dodati mleko, sir, ulje, biber, suvi biljni začin i origano ili muskatni oraščić. Pripremljenom masom preliti tikvice, lagano izmešati i izručiti u podmazanu posudu za pečenje. Odozgo preliti sa malo ulja ili poređati listiće margarina. Jelo peći oko 40 minuta u pećnici zagrejanoj na 200 stepeni.
 image: /wp-content/uploads/2013/07/tikvice.sa.pirincem.i.sirom.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, iseći na deblje kolutove i obariti u slanoj vodi. Nakon toga staviti ih u cediljku da se dobro ocede.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, iseći na deblje kolutove i obariti u slanoj vodi. Nakon toga staviti ih u cediljku da se dobro ocede.
 
 <span id="step-2"></span>**Korak 2.** Oceđene tikvice pomešati sa obarenim pirinčem.
 

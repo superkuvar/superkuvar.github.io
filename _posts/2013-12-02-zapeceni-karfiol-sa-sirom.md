@@ -27,7 +27,7 @@ ingredients:
   - prezle
   - ulje ili margarin
 instructions:
-  - karfiol očistiti, oprati, izdeliti na krupnije cvetove i skuvati u posoljenoj vodi u koju je dodat i šećer. Obaren karfiol ocediti od vode i izgnječiti viljuškom.
+  - Karfiol očistiti, oprati, izdeliti na krupnije cvetove i skuvati u posoljenoj vodi u koju je dodat i šećer. Obaren karfiol ocediti od vode i izgnječiti viljuškom.
   - Karfiol, ukoliko je potrebno, još malo posoliti, dodati narendani muskatni oraščić, umućena žumanca, brašno i naribani kačkavalj. Dobro izmešati varjačom, a zatim lagano umešati sneg od belanaca.
   - Masu sipati u podmazanu vatrostalnu posudu posutu prezlama. Odozgo rasporediti nekoliko listića margarina ili preliti sa malo ulja. Jelo staviti u pećnicu zagrejanu na 200 stepeni i peći 45 minuta.
 image: /wp-content/uploads/2013/11/zapeceni.karfiol.sa.sirom.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati, izdeliti na krupnije cvetove i skuvati u posoljenoj vodi u koju je dodat i šećer. Obaren karfiol ocediti od vode i izgnječiti viljuškom.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati, izdeliti na krupnije cvetove i skuvati u posoljenoj vodi u koju je dodat i šećer. Obaren karfiol ocediti od vode i izgnječiti viljuškom.
 
 <span id="step-2"></span>**Korak 2.** Karfiol, ukoliko je potrebno, još malo posoliti, dodati narendani muskatni oraščić, umućena žumanca, brašno i naribani kačkavalj. Dobro izmešati varjačom, a zatim lagano umešati sneg od belanaca.
 

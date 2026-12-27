@@ -22,7 +22,7 @@ ingredients:
   - 30 kašika kristal šećera
   - 5 kašika soka od limuna
 instructions:
-  - u vanglici mikserom mutiti belanca, pa kad počne da se stvara pena, dodati šećer i sok od limuna. Mutiti sve dok masa ne postane čvrsta.
+  - U vanglici mikserom mutiti belanca, pa kad počne da se stvara pena, dodati šećer i sok od limuna. Mutiti sve dok masa ne postane čvrsta.
   - Kašičicom ili kuvarskim špricem formirati puslice, pa ih ređati u pleh obložen namašćenim papirom.
   - Zagrejati pećnicu na 150 stepeni i staviti puslice da se peku, odnosno treba da se suše. Voditi računa da puslice ostanu bele boje.
 image: /wp-content/uploads/2011/07/puslice.klasicne.hero.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u vanglici mikserom mutiti belanca, pa kad počne da se stvara pena, dodati šećer i sok od limuna. Mutiti sve dok masa ne postane čvrsta.
+<span id="step-1"></span>**Korak 1.** U vanglici mikserom mutiti belanca, pa kad počne da se stvara pena, dodati šećer i sok od limuna. Mutiti sve dok masa ne postane čvrsta.
 
 <span id="step-2"></span>**Korak 2.** Kašičicom ili kuvarskim špricem formirati puslice, pa ih ređati u pleh obložen namašćenim papirom.
 

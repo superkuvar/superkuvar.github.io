@@ -1,6 +1,6 @@
 ---
 id: 6272
-title: PLAVI PATLIDžAN PUNjEN SIROM
+title: PLAVI PATLIDŽAN PUNJEN SIROM
 date: 2013-11-15T15:50:04+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - margarin
   - peršunov list
 instructions:
-  - plavi patlidžan oprati, oljuštiti i obariti u osoljenoj vodi. Kada patlidžan bude dovoljno mekan preručiti ga u cediljku da se ocedi i ohladi. Svaki raseći po dužini na pola i kašičicom izdubiti sredinu.
+  - Plavi patlidžan oprati, oljuštiti i obariti u osoljenoj vodi. Kada patlidžan bude dovoljno mekan preručiti ga u cediljku da se ocedi i ohladi. Svaki raseći po dužini na pola i kašičicom izdubiti sredinu.
   - Crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati sitno iseckanu sredinu patlidžana, izmrvljen sir, so, biber, origano, sitno iseckan peršunov list i jaje. Dobro izmešati i puniti polovine patlidžana.
   - Napunjeni patlidžan poređati u podmazanu posudu za pečenje i na svaku polovinu staviti po komadić margarina. Peći 20 minuta u pećnici zagrejanoj na 180 stepeni.
 image: /wp-content/uploads/2013/11/plavi.patlidzan.punjen.sirom.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti i obariti u osoljenoj vodi. Kada patlidžan bude dovoljno mekan preručiti ga u cediljku da se ocedi i ohladi. Svaki raseći po dužini na pola i kašičicom izdubiti sredinu.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti i obariti u osoljenoj vodi. Kada patlidžan bude dovoljno mekan preručiti ga u cediljku da se ocedi i ohladi. Svaki raseći po dužini na pola i kašičicom izdubiti sredinu.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati sitno iseckanu sredinu patlidžana, izmrvljen sir, so, biber, origano, sitno iseckan peršunov list i jaje. Dobro izmešati i puniti polovine patlidžana.
 

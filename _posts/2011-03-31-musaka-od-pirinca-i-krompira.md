@@ -25,7 +25,7 @@ ingredients:
   - suvi biljni začin
   - ulje
 instructions:
-  - očistiti i sitno iseckati crni luk ili praziluk, pa ga staviti na zagrejano ulje i propržiti. U gotov luk dodati očišćen i opran pirinač, naliti sa pola litra vode i ostaviti da se pirinač upola obari. Posoliti, pobiberiti i dodati sitno seckani peršun i malo bosiljka.
+  - Očistiti i sitno iseckati crni luk ili praziluk, pa ga staviti na zagrejano ulje i propržiti. U gotov luk dodati očišćen i opran pirinač, naliti sa pola litra vode i ostaviti da se pirinač upola obari. Posoliti, pobiberiti i dodati sitno seckani peršun i malo bosiljka.
   - Krompir oprati i neoljušten skuvati. Kada se ohladi, oljuštiti ga i iseći na kolutove.
   - U podmazanu posudu ređati naizmenično krompir i pirinač, odozgo treba da bude krompir. Musaku staviti u zagrejanu rernu da se peče na 200 stepeni oko 30 minuta.
   - Razmutiti jaja u mleku, dodati malo suvog biljnog začina. Pred kraj pečenja, musaku preliti ovom masom, pa vratiti u rernu da se zapeče.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očistiti i sitno iseckati crni luk ili praziluk, pa ga staviti na zagrejano ulje i propržiti. U gotov luk dodati očišćen i opran pirinač, naliti sa pola litra vode i ostaviti da se pirinač upola obari. Posoliti, pobiberiti i dodati sitno seckani peršun i malo bosiljka.
+<span id="step-1"></span>**Korak 1.** Očistiti i sitno iseckati crni luk ili praziluk, pa ga staviti na zagrejano ulje i propržiti. U gotov luk dodati očišćen i opran pirinač, naliti sa pola litra vode i ostaviti da se pirinač upola obari. Posoliti, pobiberiti i dodati sitno seckani peršun i malo bosiljka.
 
 ![Korak 1 — musaka od krompira i pirinča](/wp-content/uploads/2011/03/musaka.od.krompira.i.pirinca.korak1.jpg)
 

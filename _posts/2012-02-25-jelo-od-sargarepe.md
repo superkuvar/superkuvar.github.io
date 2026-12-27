@@ -27,7 +27,7 @@ ingredients:
   - origano
   - ulje
 instructions:
-  - šargarepu oprati, očistiti i iseći na štapiće. Crni luk oljuštiti, sitno iseći i propržiti na ulju, da malo omekša. U propržen luk dodati šargarepu i kašičicu šećera.
+  - Šargarepu oprati, očistiti i iseći na štapiće. Crni luk oljuštiti, sitno iseći i propržiti na ulju, da malo omekša. U propržen luk dodati šargarepu i kašičicu šećera.
   - Šargarepu i luk dinstati na umerenoj temperaturi, dok šargarepa ne omekša. Dodati brašno, promešati i naliti toliko tople vode da šargarepa ogrezne. Jelo dinstati još dvadesetak minuta na tihoj vatri. Pri kraju dinstanja, u šargarepu dodati so, suvi biljni začin, malo origana i seckanog peršunovog lista.
 image: /wp-content/uploads/2012/02/jelo.od.sargarepe.hero.jpg
 og_image: /wp-content/uploads/2012/02/jelo.od.sargarepe.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu oprati, očistiti i iseći na štapiće. Crni luk oljuštiti, sitno iseći i propržiti na ulju, da malo omekša. U propržen luk dodati šargarepu i kašičicu šećera.
+<span id="step-1"></span>**Korak 1.** Šargarepu oprati, očistiti i iseći na štapiće. Crni luk oljuštiti, sitno iseći i propržiti na ulju, da malo omekša. U propržen luk dodati šargarepu i kašičicu šećera.
 
 <span id="step-2"></span>**Korak 2.** Šargarepu i luk dinstati na umerenoj temperaturi, dok šargarepa ne omekša. Dodati brašno, promešati i naliti toliko tople vode da šargarepa ogrezne. Jelo dinstati još dvadesetak minuta na tihoj vatri. Pri kraju dinstanja, u šargarepu dodati so, suvi biljni začin, malo origana i seckanog peršunovog lista.
 

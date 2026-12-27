@@ -28,7 +28,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - hleb iseći na tanje kriške. Pleh podmazati uljem, poređati kriške hleba i poprskati ih mlekom. Na svaku krišku staviti list kačkavalja, a preko njega režanj šunke ili suvog vrata.
+  - Hleb iseći na tanje kriške. Pleh podmazati uljem, poređati kriške hleba i poprskati ih mlekom. Na svaku krišku staviti list kačkavalja, a preko njega režanj šunke ili suvog vrata.
   - Umutiti jaja sa mlekom, malo posoliti, dodati biber i kašiku narendanog kačkavalja pa ovim preliti pripremljeni hleb. Staviti u zagrejanu pećnicu i zapeći 5-10 minuta na temperaturi od 180 stepeni.
 image: /wp-content/uploads/2013/01/zapeceni.hleb.sa.sunkom.hero.jpg
 og_image: /wp-content/uploads/2013/01/zapeceni.hleb.sa.sunkom.og.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** hleb iseći na tanje kriške. Pleh podmazati uljem, poređati kriške hleba i poprskati ih mlekom. Na svaku krišku staviti list kačkavalja, a preko njega režanj šunke ili suvog vrata.
+<span id="step-1"></span>**Korak 1.** Hleb iseći na tanje kriške. Pleh podmazati uljem, poređati kriške hleba i poprskati ih mlekom. Na svaku krišku staviti list kačkavalja, a preko njega režanj šunke ili suvog vrata.
 
 <span id="step-2"></span>**Korak 2.** Umutiti jaja sa mlekom, malo posoliti, dodati biber i kašiku narendanog kačkavalja pa ovim preliti pripremljeni hleb. Staviti u zagrejanu pećnicu i zapeći 5-10 minuta na temperaturi od 180 stepeni.
 

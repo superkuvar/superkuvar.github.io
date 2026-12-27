@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: PAPRIKE PUNjENE KROMPIROM
+title: PAPRIKE PUNJENE KROMPIROM
 date: 2020-01-03
 author: sneki
 layout: post

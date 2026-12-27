@@ -28,7 +28,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - bundevu oljuštiti, oprati i iseći na kockice. Pirinač oprati, skuvati u posoljenoj vodi i ocediti.
+  - Bundevu oljuštiti, oprati i iseći na kockice. Pirinač oprati, skuvati u posoljenoj vodi i ocediti.
   - Na malo ulja propržiti sitno seckani crni luk, dodati kockice bundeve i uz dolivanje po malo tople vode dinstati, da bundeva omekša.
   - U izdinstanu bundevu dodati skuvan pirinač, so, kari i biber. Nastaviti sa dinstanjem još nekoliko minuta, uz povremeno mešanje.
   - Jelo skloniti sa vatre i posuti narendanim kačkavaljem ili parmezanom (nije obavezno).
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu oljuštiti, oprati i iseći na kockice. Pirinač oprati, skuvati u posoljenoj vodi i ocediti.
+<span id="step-1"></span>**Korak 1.** Bundevu oljuštiti, oprati i iseći na kockice. Pirinač oprati, skuvati u posoljenoj vodi i ocediti.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti sitno seckani crni luk, dodati kockice bundeve i uz dolivanje po malo tople vode dinstati, da bundeva omekša.
 

@@ -1,6 +1,6 @@
 ---
 id: 4106
-title: PEČEN PEKMEZ OD ŠLjIVA
+title: PEČEN PEKMEZ OD ŠLJIVA
 date: 2012-08-25T16:12:34+00:00
 author: mila
 layout: post
@@ -24,7 +24,7 @@ ingredients:
   - 10 grama limuntusa (limunska kiselina) – kesica
   - šipka vanile ili vanilin šećer (po želji)
 instructions:
-  - zrele, čvrste šljive oprati, očistiti od koštica i prepoloviti. Staviti u dublju šerpu red šljiva, red šećera sa limuntusom, pa šljive.
+  - Zrele, čvrste šljive oprati, očistiti od koštica i prepoloviti. Staviti u dublju šerpu red šljiva, red šećera sa limuntusom, pa šljive.
   - Pećnicu ukuljučiti na 250 stepeni, staviti šerpu sa šljivama i kuvati (peći), uz povremeno mešanje, oko dva sata. Pri kraju pečenja u šljive dodati, po želji, šipku vanile ili 3 kesice vanilin šećera. Prilikom pečenja držati vrata pećnice malo otvorena.
   - Gotov vreo pekmez sipati u sterilisane tople tegle i vratiti u toplu pećnicu da se uhvati korica. Sutradan tegle povezati celofanom ili hermetički zatvoriti.
 image: /wp-content/uploads/2012/08/pecen.pekmez.od.sljiva.hero.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** zrele, čvrste šljive oprati, očistiti od koštica i prepoloviti. Staviti u dublju šerpu red šljiva, red šećera sa limuntusom, pa šljive.
+<span id="step-1"></span>**Korak 1.** Zrele, čvrste šljive oprati, očistiti od koštica i prepoloviti. Staviti u dublju šerpu red šljiva, red šećera sa limuntusom, pa šljive.
 
 <span id="step-2"></span>**Korak 2.** Pećnicu ukuljučiti na 250 stepeni, staviti šerpu sa šljivama i kuvati (peći), uz povremeno mešanje, oko dva sata. Pri kraju pečenja u šljive dodati, po želji, šipku vanile ili 3 kesice vanilin šećera. Prilikom pečenja držati vrata pećnice malo otvorena.
 

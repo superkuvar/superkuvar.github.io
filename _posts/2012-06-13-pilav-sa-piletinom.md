@@ -24,7 +24,7 @@ ingredients:
   - kari začin
   - peršunov list
 instructions:
-  - skuvati pileće meso u litru i po posoljene vode. U drugoj posudi, na malo ulja, propržiti sitno iseckan crni luk, pa dodati izrendanu šargarepu i opran pirinač, promešati i propržiti. Pobiberiti, dodati suvi biljni začin, iseckan peršunov list i malo kari začina. Naliti supom u kojoj se kuvalo meso, da pirinač ogrezne.
+  - Skuvati pileće meso u litru i po posoljene vode. U drugoj posudi, na malo ulja, propržiti sitno iseckan crni luk, pa dodati izrendanu šargarepu i opran pirinač, promešati i propržiti. Pobiberiti, dodati suvi biljni začin, iseckan peršunov list i malo kari začina. Naliti supom u kojoj se kuvalo meso, da pirinač ogrezne.
   - Meso odvojiti od kostiju, malo isitniti i pomešati sa pirinčem. Posudu sa pilavom pokriti aluminijumskom folijom i staviti u pećnicu zagrejanu na 200 stepeni i peći oko 40 minuta. Pri kraju pečenja skloniti foliju i pilav još malo zapeći, da bude rastresit.
 image: /wp-content/uploads/2012/06/pilav.sa.piletinom.hero.jpg
 og_image: /wp-content/uploads/2012/06/pilav.sa.piletinom.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** skuvati pileće meso u litru i po posoljene vode. U drugoj posudi, na malo ulja, propržiti sitno iseckan crni luk, pa dodati izrendanu šargarepu i opran pirinač, promešati i propržiti. Pobiberiti, dodati suvi biljni začin, iseckan peršunov list i malo kari začina. Naliti supom u kojoj se kuvalo meso, da pirinač ogrezne.
+<span id="step-1"></span>**Korak 1.** Skuvati pileće meso u litru i po posoljene vode. U drugoj posudi, na malo ulja, propržiti sitno iseckan crni luk, pa dodati izrendanu šargarepu i opran pirinač, promešati i propržiti. Pobiberiti, dodati suvi biljni začin, iseckan peršunov list i malo kari začina. Naliti supom u kojoj se kuvalo meso, da pirinač ogrezne.
 
 <span id="step-2"></span>**Korak 2.** Meso odvojiti od kostiju, malo isitniti i pomešati sa pirinčem. Posudu sa pilavom pokriti aluminijumskom folijom i staviti u pećnicu zagrejanu na 200 stepeni i peći oko 40 minuta. Pri kraju pečenja skloniti foliju i pilav još malo zapeći, da bude rastresit.
 

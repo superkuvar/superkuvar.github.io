@@ -29,7 +29,7 @@ ingredients:
   - ulje
   - kisela pavlaka
 instructions:
-  - praziluk očistiti, oprati, sitno iseckati i propržiti na malo ulja. U propržen luk dodati oljuštenu i narendanu bundevu, naliti sa litar i po vode i staviti na štednjak.
+  - Praziluk očistiti, oprati, sitno iseckati i propržiti na malo ulja. U propržen luk dodati oljuštenu i narendanu bundevu, naliti sa litar i po vode i staviti na štednjak.
   - Kada čorba provri kuvati je deset minuta, pa dodati opran proso, so, suvi biljni začin i malo bosiljka. Nastaviti sa kuvanjem na tihoj vatri još dvadesetak minuta.
   - Gotovu čorbu posuti seckanim peršunovim ili celerovim listom.
 image: /wp-content/uploads/2012/05/corba.od.bundeve.i.prosa.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk očistiti, oprati, sitno iseckati i propržiti na malo ulja. U propržen luk dodati oljuštenu i narendanu bundevu, naliti sa litar i po vode i staviti na štednjak.
+<span id="step-1"></span>**Korak 1.** Praziluk očistiti, oprati, sitno iseckati i propržiti na malo ulja. U propržen luk dodati oljuštenu i narendanu bundevu, naliti sa litar i po vode i staviti na štednjak.
 
 <span id="step-2"></span>**Korak 2.** Kada čorba provri kuvati je deset minuta, pa dodati opran proso, so, suvi biljni začin i malo bosiljka. Nastaviti sa kuvanjem na tihoj vatri još dvadesetak minuta.
 

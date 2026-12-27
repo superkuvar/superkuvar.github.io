@@ -23,7 +23,7 @@ ingredients:
   - susam
   - so
 instructions:
-  - u posudi za mešenje umutiti viljuškom jaja, dodati ulje, kiselo mleko, so, izmrvljen sir, 2-3 kašike susama i brašno pomešano sa praškom za pecivo. Masu izmešati varjačom i sipati u podmazan pleh. Testo posuti susamom.
+  - U posudi za mešenje umutiti viljuškom jaja, dodati ulje, kiselo mleko, so, izmrvljen sir, 2-3 kašike susama i brašno pomešano sa praškom za pecivo. Masu izmešati varjačom i sipati u podmazan pleh. Testo posuti susamom.
   - Projaru peći oko 40 minuta u pećnici zagrejanoj na 220 stepeni, da dobije zlatno rumenu boju.
   - Pečenu projaru izvaditi iz pećnice i pokriti platnenom salvetom. Kada se projara malo prohladi, iseći je na kocke. Poslužiti, dok je još topla, uz jogurt, kiselo mleko ili sir.
 image: /wp-content/uploads/2012/11/projara.sa.susamom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje umutiti viljuškom jaja, dodati ulje, kiselo mleko, so, izmrvljen sir, 2-3 kašike susama i brašno pomešano sa praškom za pecivo. Masu izmešati varjačom i sipati u podmazan pleh. Testo posuti susamom.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje umutiti viljuškom jaja, dodati ulje, kiselo mleko, so, izmrvljen sir, 2-3 kašike susama i brašno pomešano sa praškom za pecivo. Masu izmešati varjačom i sipati u podmazan pleh. Testo posuti susamom.
 
 ![Korak 1 — projara sa susamom](/wp-content/uploads/2012/11/projara.sa.susamom.korak1.jpg)
 

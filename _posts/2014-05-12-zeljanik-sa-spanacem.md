@@ -1,6 +1,6 @@
 ---
 id: 9139
-title: ZELjANIK SA SPANAĆEM
+title: ZELJANIK SA SPANAĆEM
 date: 2014-05-12T06:11:21+00:00
 author: mila
 layout: post
@@ -22,7 +22,7 @@ ingredients:
   - spanać (200 grama)
   - so
 instructions:
-  - umutiti žumanca viljuškom, pa dodati ulje i jogurt i dobro izmešati. Zatim dodati brašno pomešano sa praškom za pecivo i solju. Testo izmešati varjačom, pa dodati izmrvljen sir i spanać iseckan na rezance. Belanca umutiti u čvrst sneg i lagano umešati u testo.
+  - Umutiti žumanca viljuškom, pa dodati ulje i jogurt i dobro izmešati. Zatim dodati brašno pomešano sa praškom za pecivo i solju. Testo izmešati varjačom, pa dodati izmrvljen sir i spanać iseckan na rezance. Belanca umutiti u čvrst sneg i lagano umešati u testo.
   - Testo za zeljanik sipati u manji podmazan pleh ili tepsiju i staviti u zagrejanu pećnicu. Peći na 200 stepeni oko 45 minuta, da zeljanik dobije zlatno smeđu koricu.
   - Zeljanik služiti topao sa kiselim mlekom ili jogurtom.
 image: /wp-content/uploads/2014/05/zeljanik.sa.spanacem.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti žumanca viljuškom, pa dodati ulje i jogurt i dobro izmešati. Zatim dodati brašno pomešano sa praškom za pecivo i solju. Testo izmešati varjačom, pa dodati izmrvljen sir i spanać iseckan na rezance. Belanca umutiti u čvrst sneg i lagano umešati u testo.
+<span id="step-1"></span>**Korak 1.** Umutiti žumanca viljuškom, pa dodati ulje i jogurt i dobro izmešati. Zatim dodati brašno pomešano sa praškom za pecivo i solju. Testo izmešati varjačom, pa dodati izmrvljen sir i spanać iseckan na rezance. Belanca umutiti u čvrst sneg i lagano umešati u testo.
 
 ![Korak 1 — zeljanik sa spanaćem](/wp-content/uploads/2014/05/zeljanik.sa.spanacem.korak1.jpg)
 

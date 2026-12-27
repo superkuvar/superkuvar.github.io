@@ -14,7 +14,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT1H20M
 total_time: PT1H50M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 420 kalorija po porciji
 ingredients:
   - 500 grama mlevenog junećeg mesa
@@ -29,7 +29,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - crni luk očistiti, iseckati na rebarca pa dinstati na ulju, uz dolivanje po malo vode. Kada luk dobije staklast izgled, dodati mleveno meso. Sve još malo propržiti, pa dodati kašičicu crvene sitne paprike, kašiku iseckanog peršunovog lista, posoliti i pobiberiti po ukusu.
+  - Crni luk očistiti, iseckati na rebarca pa dinstati na ulju, uz dolivanje po malo vode. Kada luk dobije staklast izgled, dodati mleveno meso. Sve još malo propržiti, pa dodati kašičicu crvene sitne paprike, kašiku iseckanog peršunovog lista, posoliti i pobiberiti po ukusu.
   - Krompir oprati, oljuštiti i iseći na tanje kolutove. U podmazan sud prvo staviti dva reda kolutova krompira, a zatim naizmenično ređati proprženo meso i krompir. Završiti slojem krompira.
   - Jaja dobro umutiti, dodati malo suvog biljnog začina i sipati mleko, pa preliti musaku. Peći u prethodno zagrejanoj pećnici na 200 stepeni, oko 60-70 minuta.
 categories:
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, iseckati na rebarca pa dinstati na ulju, uz dolivanje po malo vode. Kada luk dobije staklast izgled, dodati mleveno meso. Sve još malo propržiti, pa dodati kašičicu crvene sitne paprike, kašiku iseckanog peršunovog lista, posoliti i pobiberiti po ukusu.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, iseckati na rebarca pa dinstati na ulju, uz dolivanje po malo vode. Kada luk dobije staklast izgled, dodati mleveno meso. Sve još malo propržiti, pa dodati kašičicu crvene sitne paprike, kašiku iseckanog peršunovog lista, posoliti i pobiberiti po ukusu.
 
 <span id="step-2"></span>**Korak 2.** Krompir oprati, oljuštiti i iseći na tanje kolutove. U podmazan sud prvo staviti dva reda kolutova krompira, a zatim naizmenično ređati proprženo meso i krompir. Završiti slojem krompira.
 

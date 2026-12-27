@@ -26,7 +26,7 @@ ingredients:
   - žumance
   - šećer u prahu
 instructions:
-  - jabuke oprati, oljuštiti, narendati na krupno rende i prodinstati na margarinu sa malo šećera i sokom od limuna. U prohlađene jabuke dodati suvo grožđe, cimet, mleveni keks i pola kašičice đumbira u prahu.
+  - Jabuke oprati, oljuštiti, narendati na krupno rende i prodinstati na margarinu sa malo šećera i sokom od limuna. U prohlađene jabuke dodati suvo grožđe, cimet, mleveni keks i pola kašičice đumbira u prahu.
   - Lisnato testo ostaviti oko 30 minuta na sobnoj temperaturi da se odmrzne. Kada omekša, razviti ga oklagijom u pravougaonu koru debljine oko pola santimetra, poprskati sa malo ulja i premazati nadevom.
   - Uviti testo sa obe strane prema sredini kore, u obliku dve štrudle. Premazati žumancetom umućenim sa malo ulja ili mleka. Staviti u pleh obložen papirom za pečenje i peći oko 30 minuta na 220 stepeni, u prethodno dobro zagrejanoj pećnici.
   - Pečenu pitu, kada se ohladi, iseći na komade i posuti šećerom u prahu.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jabuke oprati, oljuštiti, narendati na krupno rende i prodinstati na margarinu sa malo šećera i sokom od limuna. U prohlađene jabuke dodati suvo grožđe, cimet, mleveni keks i pola kašičice đumbira u prahu.
+<span id="step-1"></span>**Korak 1.** Jabuke oprati, oljuštiti, narendati na krupno rende i prodinstati na margarinu sa malo šećera i sokom od limuna. U prohlađene jabuke dodati suvo grožđe, cimet, mleveni keks i pola kašičice đumbira u prahu.
 
 ![Korak 1 — pita od lisnatog testa sa jabukama](/wp-content/uploads/2013/07/pita.od.lisnatog.testa.sa.jabukama.korak1.jpg)
 

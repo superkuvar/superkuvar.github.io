@@ -1,6 +1,6 @@
 ---
 id: 317
-title: "KROMPIR PIRE SA KAČKAVALjEM"
+title: "KROMPIR PIRE SA KAČKAVALJEM"
 date: "2011-03-29T09:43:45+00:00"
 author: mila
 layout: post
@@ -24,7 +24,7 @@ ingredients:
   - "50 grama margarina"
   - "ulje"
 instructions:
-  - "krompir oprati, oljuštiti, iseći na manje komade, naliti hladnom vodom da ogrezne, malo posoliti i staviti da se kuva."
+  - "Krompir oprati, oljuštiti, iseći na manje komade, naliti hladnom vodom da ogrezne, malo posoliti i staviti da se kuva."
   - "U izgnječen krompir dodati margarin ili maslac, malo mleka, so, jaje, narendani kačkavalj i muskatni oraščić."
   - "Dobro umutiti, najbolje mikserom."
   - "Vatrostalnu posudu namazati uljem i sipati pripremljeni pire krompir."
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti, iseći na manje komade, naliti hladnom vodom da ogrezne, malo posoliti i staviti da se kuva.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti, iseći na manje komade, naliti hladnom vodom da ogrezne, malo posoliti i staviti da se kuva.
 
 <span id="step-2"></span>**Korak 2.** U izgnječen krompir dodati margarin ili maslac, malo mleka, so, jaje, narendani kačkavalj i muskatni oraščić.
 

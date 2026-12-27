@@ -29,7 +29,7 @@ ingredients:
   - 2 kašičice ruma
   - 1 kesica vanilin šećera
 instructions:
-  - umutiti maslac sa šećerom i žumancima.
+  - Umutiti maslac sa šećerom i žumancima.
   - Dodati brašno i zamesiti testo.
   - Pleh podmazati maslacem i posuti brašnom, a zatim staviti testo.
   - Testo premazati marmeladom, a preko marmelade staviti krem.
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti maslac sa šećerom i žumancima.
+<span id="step-1"></span>**Korak 1.** Umutiti maslac sa šećerom i žumancima.
 
 <span id="step-2"></span>**Korak 2.** Dodati brašno i zamesiti testo.
 

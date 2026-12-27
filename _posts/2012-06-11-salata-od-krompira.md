@@ -25,7 +25,7 @@ ingredients:
   - biber
   - so
 instructions:
-  - neoljušten krompir oprati, naliti hladnom vodom da ogrezne, malo posoliti i kuvati dok ne omekša. Voditi računa da se krompir ne raskuva. Kada je krompir kuvan ocediti ga od vode, ostaviti da se malo prohladi, oljuštiti i iseći na kolutove.
+  - Neoljušten krompir oprati, naliti hladnom vodom da ogrezne, malo posoliti i kuvati dok ne omekša. Voditi računa da se krompir ne raskuva. Kada je krompir kuvan ocediti ga od vode, ostaviti da se malo prohladi, oljuštiti i iseći na kolutove.
   - Crni luk oljuštiti, iseći na rebarca ili tanke kolutove, posoliti i malo izgnječiti rukom. U luk dodati sirće i malo soli, promešati i sipati u krompir. U krompir salatu dodati biber i ulje, pa sve pažljivo izmešati da se krompir ne bi izlomio.
   - Pripremljenu salatu držati u frižideru oko jedan sat pre služenja, da bi krompir upio začine. Ukrasiti seckanim peršunovim listom i služiti uz prženu ili pečenu ribu.
 image: /wp-content/uploads/2012/06/salata.od.krompira.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** neoljušten krompir oprati, naliti hladnom vodom da ogrezne, malo posoliti i kuvati dok ne omekša. Voditi računa da se krompir ne raskuva. Kada je krompir kuvan ocediti ga od vode, ostaviti da se malo prohladi, oljuštiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Neoljušten krompir oprati, naliti hladnom vodom da ogrezne, malo posoliti i kuvati dok ne omekša. Voditi računa da se krompir ne raskuva. Kada je krompir kuvan ocediti ga od vode, ostaviti da se malo prohladi, oljuštiti i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Crni luk oljuštiti, iseći na rebarca ili tanke kolutove, posoliti i malo izgnječiti rukom. U luk dodati sirće i malo soli, promešati i sipati u krompir. U krompir salatu dodati biber i ulje, pa sve pažljivo izmešati da se krompir ne bi izlomio.
 

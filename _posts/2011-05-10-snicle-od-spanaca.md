@@ -24,7 +24,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - očišćen i opran spanać obariti u posoljenoj vodi. Spanać ocediti, sitno iseckati i dodati jaja, kašiku parmezana, iseckani beli luk, prezle i brašno, onoliko koliko je potrebno da se dobije čvršća masa.
+  - Očišćen i opran spanać obariti u posoljenoj vodi. Spanać ocediti, sitno iseckati i dodati jaja, kašiku parmezana, iseckani beli luk, prezle i brašno, onoliko koliko je potrebno da se dobije čvršća masa.
   - Od pripremljenog spanaća oblikovati šnicle, svaku uvaljati u brašno i pržiti na vrelom ulju, na umerenoj temperaturi, sa obe strane.
   - Ispržene šnicle staviti na papirni ubrus da upije suvišnu masnoću.
 image: /wp-content/uploads/2011/05/snicle.od.spanaca.hero.jpg
@@ -41,12 +41,12 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćen i opran spanać obariti u posoljenoj vodi. Spanać ocediti, sitno iseckati i dodati jaja, kašiku parmezana, iseckani beli luk, prezle i brašno, onoliko koliko je potrebno da se dobije čvršća masa.
+<span id="step-1"></span>**Korak 1.** Očišćen i opran spanać obariti u posoljenoj vodi. Spanać ocediti, sitno iseckati i dodati jaja, kašiku parmezana, iseckani beli luk, prezle i brašno, onoliko koliko je potrebno da se dobije čvršća masa.
 
 <span id="step-2"></span>**Korak 2.** Od pripremljenog spanaća oblikovati šnicle, svaku uvaljati u brašno i pržiti na vrelom ulju, na umerenoj temperaturi, sa obe strane.
 
 <span id="step-3"></span>**Korak 3.** Ispržene šnicle staviti na papirni ubrus da upije suvišnu masnoću.
 
- nicle od spanaća služiti uz pire od krompira ili bareni pirinač.
+Šnicle od spanaća služiti uz pire od krompira ili bareni pirinač.
 
 **Savet**: pre pripreme spanać treba oprati u hladnoj vodi i ukloniti drške. Hrskava kora i blagi ukus spanaća čine ih pogodnim i za porodični obrok i za laganiji jelovnik bez mesa.

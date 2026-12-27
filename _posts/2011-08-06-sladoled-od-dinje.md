@@ -1,6 +1,6 @@
 ---
 id: 1633
-title: SLADOLED OD DINjE
+title: SLADOLED OD DINJE
 date: 2011-08-06T13:45:08+00:00
 author: mila
 layout: post
@@ -21,7 +21,7 @@ ingredients:
   - 300 grama šećera
   - 400 ml vode
 instructions:
-  - očistiti dinju od kore i semena, iseckati je na komadiće i izmiksati, da se dobije pire. Od vode i šećera skuvati sirup srednje gustine. U ohlađen sirup dodati pire od dinje i dobro izmešati.
+  - Očistiti dinju od kore i semena, iseckati je na komadiće i izmiksati, da se dobije pire. Od vode i šećera skuvati sirup srednje gustine. U ohlađen sirup dodati pire od dinje i dobro izmešati.
   - Gotovu smesu za sladoled sipati u pogodnu posudu i staviti u zamrzivač. Na svakih 20-30 minuta promešati, da se ne bi stvorili krupni kristali, već da sladoled bude kremast.
   - Gotov sladoled sipati u čaše i po želji ukrasiti listićima sveže nane ili komadićima dinje.
 image: /wp-content/uploads/2011/08/sladoled.od.dinje.hero.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očistiti dinju od kore i semena, iseckati je na komadiće i izmiksati, da se dobije pire. Od vode i šećera skuvati sirup srednje gustine. U ohlađen sirup dodati pire od dinje i dobro izmešati.
+<span id="step-1"></span>**Korak 1.** Očistiti dinju od kore i semena, iseckati je na komadiće i izmiksati, da se dobije pire. Od vode i šećera skuvati sirup srednje gustine. U ohlađen sirup dodati pire od dinje i dobro izmešati.
 
 <span id="step-2"></span>**Korak 2.** Gotovu smesu za sladoled sipati u pogodnu posudu i staviti u zamrzivač. Na svakih 20-30 minuta promešati, da se ne bi stvorili krupni kristali, već da sladoled bude kremast.
 

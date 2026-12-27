@@ -24,7 +24,7 @@ ingredients:
   - muskatni oraščić
   - ulje
 instructions:
-  - krompir oprati, oljuštiti i iseći na kriške. Poređati ga u podmazan pleh, posoliti, pobiberiti i dodati malo narendanog muskatnog oraščića. Krompir preliti uljem, staviti u pećnicu zagrejanu na 200 stepeni i peći dok ne omekša.
+  - Krompir oprati, oljuštiti i iseći na kriške. Poređati ga u podmazan pleh, posoliti, pobiberiti i dodati malo narendanog muskatnog oraščića. Krompir preliti uljem, staviti u pećnicu zagrejanu na 200 stepeni i peći dok ne omekša.
   - Razmutiti jaja viljuškom, dodati kiselu pavlaku, mleko i strugani kačkavalj, pa ovim preliti krompir. Jelo vratiti u pećnicu i još malo zapeći.
 image: /wp-content/uploads/2012/06/krompir.sa.pavlakom.i.sirom.hero.jpg
 og_image: /wp-content/uploads/2012/06/krompir.sa.pavlakom.i.sirom.og.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti i iseći na kriške. Poređati ga u podmazan pleh, posoliti, pobiberiti i dodati malo narendanog muskatnog oraščića. Krompir preliti uljem, staviti u pećnicu zagrejanu na 200 stepeni i peći dok ne omekša.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti i iseći na kriške. Poređati ga u podmazan pleh, posoliti, pobiberiti i dodati malo narendanog muskatnog oraščića. Krompir preliti uljem, staviti u pećnicu zagrejanu na 200 stepeni i peći dok ne omekša.
 
 <span id="step-2"></span>**Korak 2.** Razmutiti jaja viljuškom, dodati kiselu pavlaku, mleko i strugani kačkavalj, pa ovim preliti krompir. Jelo vratiti u pećnicu i još malo zapeći.
 

@@ -25,7 +25,7 @@ ingredients:
   - 3 decilitra belog sirćeta
   - 1,5 litar vode
 instructions:
-  - feferone oprati, ispeći na ploči štednjaka ili roštilju i ostaviti da se ohlade.  argerepu oprati, oljuštiti i obariti u slanoj vodi. Kada se šargarepa ohladi iseći je na kolutove. Peršun oprati i sitno iseckati. Beli luk oljuštiti i iseckati.
+  - Feferone oprati, ispeći na ploči štednjaka ili roštilju i ostaviti da se ohlade.  argerepu oprati, oljuštiti i obariti u slanoj vodi. Kada se šargarepa ohladi iseći je na kolutove. Peršun oprati i sitno iseckati. Beli luk oljuštiti i iseckati.
   - U manje tegle slagati kolutove šargarepe, iseckan beli luk i peršunov list, pa feferone, sve dok se tegle ne napune.
   - U međuvremenu, od vode, soli i sirćeta skuvati presolac, ohladiti ga i preliti salatu u teglama. Tegle sa salatom povezati celofanom i smestiti u ostavu.
 image: /wp-content/uploads/2012/09/salata.od.sargarepe.i.feferona.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** feferone oprati, ispeći na ploči štednjaka ili roštilju i ostaviti da se ohlade.  argerepu oprati, oljuštiti i obariti u slanoj vodi. Kada se šargarepa ohladi iseći je na kolutove. Peršun oprati i sitno iseckati. Beli luk oljuštiti i iseckati.
+<span id="step-1"></span>**Korak 1.** Feferone oprati, ispeći na ploči štednjaka ili roštilju i ostaviti da se ohlade.  argerepu oprati, oljuštiti i obariti u slanoj vodi. Kada se šargarepa ohladi iseći je na kolutove. Peršun oprati i sitno iseckati. Beli luk oljuštiti i iseckati.
 
 <span id="step-2"></span>**Korak 2.** U manje tegle slagati kolutove šargarepe, iseckan beli luk i peršunov list, pa feferone, sve dok se tegle ne napune.
 

@@ -24,7 +24,7 @@ ingredients:
   - 6 kašika šećera
   - 500 grama voća (jagode, maline, višnje, kupine …)
 instructions:
-  - voće oprati i izgnječiti viljuškom.
+  - Voće oprati i izgnječiti viljuškom.
   - Umutiti šlag sa mlekom i šećerom, prema uputstvu na kesici.
   - U umućen šlag dodati izgnječeno voće. Mutiti mikserom još dva-tri minuta, da se masa ujednači.
   - Umućen šlag sipati u pogodnu posudu i staviti u zamrzivač da se stegne.
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** voće oprati i izgnječiti viljuškom.
+<span id="step-1"></span>**Korak 1.** Voće oprati i izgnječiti viljuškom.
 
 <span id="step-2"></span>**Korak 2.** Umutiti šlag sa mlekom i šećerom, prema uputstvu na kesici.
 

@@ -27,8 +27,8 @@ ingredients:
   - pola kašičice šećera
   - ulje
 instructions:
-  - na ulju propržiti sitno seckani crni luk, da postane staklast.
-  - šargarepu oprati, očistiti, iseći na kolutove i pomešati sa lukom. Varivo dinstati poklopljeno na umerenoj temperaturi, uz dolivanje po malo vode. Povremeno promešati da šargarepa ne zagori.
+  - Na ulju propržiti sitno seckani crni luk, da postane staklast.
+  - Šargarepu oprati, očistiti, iseći na kolutove i pomešati sa lukom. Varivo dinstati poklopljeno na umerenoj temperaturi, uz dolivanje po malo vode. Povremeno promešati da šargarepa ne zagori.
   - Kada šargarepa napola omekša, posoliti je, pobiberiti, dodati seckani beli luk, brašno i šećer. Nastaviti sa dinstanjem dok potpuno ne omekša.
 image: /wp-content/uploads/2013/08/varivo.od.sargarepe.hero.jpg
 og_image: /wp-content/uploads/2013/08/varivo.od.sargarepe.og.jpg
@@ -42,9 +42,9 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju propržiti sitno seckani crni luk, da postane staklast.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti sitno seckani crni luk, da postane staklast.
 
-<span id="step-2"></span>**Korak 2.** šargarepu oprati, očistiti, iseći na kolutove i pomešati sa lukom. Varivo dinstati poklopljeno na umerenoj temperaturi, uz dolivanje po malo vode. Povremeno promešati da šargarepa ne zagori.
+<span id="step-2"></span>**Korak 2.** Šargarepu oprati, očistiti, iseći na kolutove i pomešati sa lukom. Varivo dinstati poklopljeno na umerenoj temperaturi, uz dolivanje po malo vode. Povremeno promešati da šargarepa ne zagori.
 
 <span id="step-3"></span>**Korak 3.** Kada šargarepa napola omekša, posoliti je, pobiberiti, dodati seckani beli luk, brašno i šećer. Nastaviti sa dinstanjem dok potpuno ne omekša.
 

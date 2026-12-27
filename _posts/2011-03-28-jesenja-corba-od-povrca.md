@@ -1,6 +1,6 @@
 ---
 id: 288
-title: "JESENjA ČORBA OD POVRĆA"
+title: "JESENJA ČORBA OD POVRĆA"
 date: "2011-03-28T09:32:52+00:00"
 author: mila
 layout: post
@@ -34,13 +34,13 @@ ingredients:
   - "biber"
   - "ulje"
 instructions:
-  - "na malo ulja propržiti sitno seckani crni luk."
+  - "Na malo ulja propržiti sitno seckani crni luk."
   - "Povrće oprati, očistiti i iseći na kockice, pa dodati u luk i zajedno kratko propržiti."
   - "Zatim naliti supom od kocke ili toplom vodom, ubaciti lovorov list i ostaviti da se kuva još dvadesetak minuta, dok povrće ne omekša."
   - "Pri kraju kuvanja čorbu posoliti i pobiberiti."
   - "U gotovu čorbu dodati kiselu pavlaku u kojoj je razmućeno jaje i kašičica gustina. Ostaviti na tihoj vatri još minut-dva."
   - "Po želji može se dodati i sok od limuna."
-  - "Jesenja čorba od povrća može se poslužiti sa kockicama prepečenog hleba. &nbsp;"
+  - "Jesenja čorba od povrća može se poslužiti sa kockicama prepečenog hleba."
 categories:
   - "supe i čorbe"
 tags:
@@ -53,7 +53,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na malo ulja propržiti sitno seckani crni luk.
+<span id="step-1"></span>**Korak 1.** Na malo ulja propržiti sitno seckani crni luk.
 
 <span id="step-2"></span>**Korak 2.** Povrće oprati, očistiti i iseći na kockice, pa dodati u luk i zajedno kratko propržiti.
 
@@ -65,7 +65,7 @@ tags:
 
 <span id="step-6"></span>**Korak 6.** Po želji može se dodati i sok od limuna.
 
-<span id="step-7"></span>**Korak 7.** Jesenja čorba od povrća može se poslužiti sa kockicama prepečenog hleba. &nbsp;
+<span id="step-7"></span>**Korak 7.** Jesenja čorba od povrća može se poslužiti sa kockicama prepečenog hleba.
 
 Jesenja čorba od povrća najbolje se poslužuje vruća, kao lagan i zasitan obrok za četiri osobe u hladnijim danima.
 

@@ -26,7 +26,7 @@ ingredients:
   - so
   - suvi biljni začin
 instructions:
-  - tikvice oprati, oljuštiti, očistiti od semena, a zatim izrendati na krupne rezance. Poprskati ih sirćetom i ostaviti da odstoje dvadesetak minuta.
+  - Tikvice oprati, oljuštiti, očistiti od semena, a zatim izrendati na krupne rezance. Poprskati ih sirćetom i ostaviti da odstoje dvadesetak minuta.
   - Na ulju propržiti crni luk isečen na rebarca, pa kad postane staklast, dodati brašno i još malo pržiti. Nakon toga dodati iseckanu mirođiju i naliti čašom vode.
   - Umešati oceđene tikvice, posoliti i pirjaniti oko pola sata.
 image: /wp-content/uploads/2011/06/jelo.od.rendanih.tikvica.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, očistiti od semena, a zatim izrendati na krupne rezance. Poprskati ih sirćetom i ostaviti da odstoje dvadesetak minuta.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, očistiti od semena, a zatim izrendati na krupne rezance. Poprskati ih sirćetom i ostaviti da odstoje dvadesetak minuta.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti crni luk isečen na rebarca, pa kad postane staklast, dodati brašno i još malo pržiti. Nakon toga dodati iseckanu mirođiju i naliti čašom vode.
 

@@ -1,6 +1,6 @@
 ---
 id: 9679
-title: TIKVICE PUNjENE KROMPIROM
+title: TIKVICE PUNJENE KROMPIROM
 date: 2015-07-13T14:09:48+00:00
 author: mila
 layout: post
@@ -27,7 +27,7 @@ ingredients:
   - kašika brašna
   - crvena mlevena paprika
 instructions:
-  - tikvice oprati, oljuštiti, ukoliko su veće iseći popreko na pola, pa svaku polovinu pomoću kašičice pažljivo izdubiti. Crni luk oljuštiti, iseći na rebarca i propržiti na ulju. šargarepu i krompir očistiti, oprati, narendati na trenici, pa dodati u propržen luk i još kratko pržiti. Posoliti, pobiberiti i dodati sitno isečen beli luk i peršunov list.
+  - Tikvice oprati, oljuštiti, ukoliko su veće iseći popreko na pola, pa svaku polovinu pomoću kašičice pažljivo izdubiti. Crni luk oljuštiti, iseći na rebarca i propržiti na ulju. šargarepu i krompir očistiti, oprati, narendati na trenici, pa dodati u propržen luk i još kratko pržiti. Posoliti, pobiberiti i dodati sitno isečen beli luk i peršunov list.
   - Pripremljenom masom od krompira puniti izdubljene tikvice i svaku zatvoriti kolutom paradajza ili krompira.
   - Na dno dublje šerpe rasporediti izdubljenu sredinu od tikvica, a odozgo staviti napunjene tikvice. Poređati ih uspravno. Naliti vodom da ogreznu, poklopiti i kuvati na umerenoj temperaturi.
   - Brašno i crvenu mlevenu papriku razmutiti u malo hladne vode i pred kraj kuvanja sipati u tikvice. Kuvati na laganoj vatri još desetak minuta.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti, ukoliko su veće iseći popreko na pola, pa svaku polovinu pomoću kašičice pažljivo izdubiti. Crni luk oljuštiti, iseći na rebarca i propržiti na ulju. šargarepu i krompir očistiti, oprati, narendati na trenici, pa dodati u propržen luk i još kratko pržiti. Posoliti, pobiberiti i dodati sitno isečen beli luk i peršunov list.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti, ukoliko su veće iseći popreko na pola, pa svaku polovinu pomoću kašičice pažljivo izdubiti. Crni luk oljuštiti, iseći na rebarca i propržiti na ulju. šargarepu i krompir očistiti, oprati, narendati na trenici, pa dodati u propržen luk i još kratko pržiti. Posoliti, pobiberiti i dodati sitno isečen beli luk i peršunov list.
 
 <span id="step-2"></span>**Korak 2.** Pripremljenom masom od krompira puniti izdubljene tikvice i svaku zatvoriti kolutom paradajza ili krompira.
 

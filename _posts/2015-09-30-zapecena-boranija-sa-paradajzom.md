@@ -26,7 +26,7 @@ ingredients:
   - čaša kisele pavlake
   - 2 jajeta
 instructions:
-  - boraniju očistiti, iseći na manje komade, oprati i obariti u posoljenoj vodi. Kada je boranija kuvana ocediti je.
+  - Boraniju očistiti, iseći na manje komade, oprati i obariti u posoljenoj vodi. Kada je boranija kuvana ocediti je.
   - Očišćen crni luk iseckati i propržiti na ulju. Paradajz oljuštiti, sitno iseći i dodati u luk. Pržiti dok sok skoro ne uvri. Posoliti, dodati suvi biljni začin, biber i majčinu dušicu.
   - U podmazanu posudu za pečenje sipati boraniju i preliti je isprženim lukom i paradajzom. Umutiti kiselu pavlaku i jaja, pa sipati preko paradajza. Staviti jelo u pećnicu zagrejanu na 220 stepeni i peći oko 45 minuta.
 image: /wp-content/uploads/2015/09/zapecena.boranija.sa.paradajzom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** boraniju očistiti, iseći na manje komade, oprati i obariti u posoljenoj vodi. Kada je boranija kuvana ocediti je.
+<span id="step-1"></span>**Korak 1.** Boraniju očistiti, iseći na manje komade, oprati i obariti u posoljenoj vodi. Kada je boranija kuvana ocediti je.
 
 <span id="step-2"></span>**Korak 2.** Očišćen crni luk iseckati i propržiti na ulju. Paradajz oljuštiti, sitno iseći i dodati u luk. Pržiti dok sok skoro ne uvri. Posoliti, dodati suvi biljni začin, biber i majčinu dušicu.
 

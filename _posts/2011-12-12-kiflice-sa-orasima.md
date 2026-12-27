@@ -24,7 +24,7 @@ ingredients:
   - 450 g brašna
   - pola kesice praška za pecivo
 instructions:
-  - umutiti penasto margarin sa šećerom, pa dodati jaja, mlevene orahe, brašno i prašak za pecivo.
+  - Umutiti penasto margarin sa šećerom, pa dodati jaja, mlevene orahe, brašno i prašak za pecivo.
   - Testo dobro  umesiti, otkidati komadiće, oblikovati ih rukama u valjčiće i praviti kiflice u obliku potkovice. Ukoliko imate modlice, testo možete stavljati u njih.
   - Nepečene kiflice uvaljati u mlevene orahe i ređati u pleh prekriven papirom za pečenje. Peći na 200 stepeni 10-15 minuta, dok kiflice ne porumene.
 image: /wp-content/uploads/2011/12/kiflice.sa.orasima.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti penasto margarin sa šećerom, pa dodati jaja, mlevene orahe, brašno i prašak za pecivo.
+<span id="step-1"></span>**Korak 1.** Umutiti penasto margarin sa šećerom, pa dodati jaja, mlevene orahe, brašno i prašak za pecivo.
 
 <span id="step-2"></span>**Korak 2.** Testo dobro  umesiti, otkidati komadiće, oblikovati ih rukama u valjčiće i praviti kiflice u obliku potkovice. Ukoliko imate modlice, testo možete stavljati u njih.
 

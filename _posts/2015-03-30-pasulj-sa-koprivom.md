@@ -1,6 +1,6 @@
 ---
 id: 9524
-title: PASULj SA KOPRIVOM
+title: PASULJ SA KOPRIVOM
 date: 2015-03-30T06:22:09+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - 2 kašike brašna
   - ulje
 instructions:
-  - pasulj oprati i preko noći ostaviti potopljen u vodi. Ujutru ga ocediti, naliti hladnom vodom i staviti da se kuva. Kada pasulj proključa ocediti vodu, naliti drugu i nastaviti sa kuvanjem.
+  - Pasulj oprati i preko noći ostaviti potopljen u vodi. Ujutru ga ocediti, naliti hladnom vodom i staviti da se kuva. Kada pasulj proključa ocediti vodu, naliti drugu i nastaviti sa kuvanjem.
   - U pasulj dodati sitno iseckan crni luk i šargarepu isečenu na kolutove. Na polovini kuvanja dodati iseckane koprive, prethodno prelivene ključalom vodom i oceđene.
   - Kada pasulj omekša dodati mu zapršku pripremljenu od ulja, brašna, sitno iseckanog belog luka i crvene sitne paprike. Ostaviti da se pasulj kuva još desetak minuta.
 image: /wp-content/uploads/2015/03/pasulj.sa.koprivom.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** pasulj oprati i preko noći ostaviti potopljen u vodi. Ujutru ga ocediti, naliti hladnom vodom i staviti da se kuva. Kada pasulj proključa ocediti vodu, naliti drugu i nastaviti sa kuvanjem.
+<span id="step-1"></span>**Korak 1.** Pasulj oprati i preko noći ostaviti potopljen u vodi. Ujutru ga ocediti, naliti hladnom vodom i staviti da se kuva. Kada pasulj proključa ocediti vodu, naliti drugu i nastaviti sa kuvanjem.
 
 <span id="step-2"></span>**Korak 2.** U pasulj dodati sitno iseckan crni luk i šargarepu isečenu na kolutove. Na polovini kuvanja dodati iseckane koprive, prethodno prelivene ključalom vodom i oceđene.
 

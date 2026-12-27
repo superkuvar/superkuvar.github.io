@@ -24,7 +24,7 @@ ingredients:
   - ulje
   - 1 kašika skroba
 instructions:
-  - bundevu oljuštiti, oprati i iseći na kockice. Crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati isitnjenu bundevu i kuvani paradajz, pa naliti sasvim malo tople vode.
+  - Bundevu oljuštiti, oprati i iseći na kockice. Crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati isitnjenu bundevu i kuvani paradajz, pa naliti sasvim malo tople vode.
   - Dinstati na umerenoj temperaturi, uz povremeno mešanje, dok bundeva ne omekša. Posoliti, dodati bosiljak, a pri kraju dinstanja sipati skrob rastvoren u malo hladne vode. Promešati i dinstati još nekoliko minuta.
   - U gotovo jelo dodati sitno iseckan peršunov list.
 image: /wp-content/uploads/2012/12/dinstana.bundeva.sa.paradajzom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu oljuštiti, oprati i iseći na kockice. Crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati isitnjenu bundevu i kuvani paradajz, pa naliti sasvim malo tople vode.
+<span id="step-1"></span>**Korak 1.** Bundevu oljuštiti, oprati i iseći na kockice. Crni luk očistiti, sitno iseckati i propržiti na malo ulja. U propržen luk dodati isitnjenu bundevu i kuvani paradajz, pa naliti sasvim malo tople vode.
 
 <span id="step-2"></span>**Korak 2.** Dinstati na umerenoj temperaturi, uz povremeno mešanje, dok bundeva ne omekša. Posoliti, dodati bosiljak, a pri kraju dinstanja sipati skrob rastvoren u malo hladne vode. Promešati i dinstati još nekoliko minuta.
 

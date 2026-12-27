@@ -1,6 +1,6 @@
 ---
 id: 350
-title: POHOVANI PLAVI PATLIDžAN
+title: POHOVANI PLAVI PATLIDŽAN
 date: 2011-03-30T09:48:53+00:00
 author: mila
 layout: post
@@ -20,7 +20,7 @@ ingredients:
   - so
   - ulje za prženje
 instructions:
-  - plavi patlidžan oprati, oljuštiti, iseći na režnjeve ili kolutove debljine oko pola santimetra, posoliti i ostaviti da stoji 20 minuta. Nakon toga patlidžan ocediti od soka koji je pustio, blago pritiskajući između dlanova svaki režanj.
+  - Plavi patlidžan oprati, oljuštiti, iseći na režnjeve ili kolutove debljine oko pola santimetra, posoliti i ostaviti da stoji 20 minuta. Nakon toga patlidžan ocediti od soka koji je pustio, blago pritiskajući između dlanova svaki režanj.
   - U međuvremenu, napraviti testo od piva, jajeta i brašna.
   - U pripremljeno testo umakati režnjeve patlidžana, a zatim ih pržiti na zagrejanom ulju, sa obe strane dok ne porumene.
   - Ispržen patlidžan staviti na papirni ubrus da upije višak masnoće.
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, iseći na režnjeve ili kolutove debljine oko pola santimetra, posoliti i ostaviti da stoji 20 minuta. Nakon toga patlidžan ocediti od soka koji je pustio, blago pritiskajući između dlanova svaki režanj.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, iseći na režnjeve ili kolutove debljine oko pola santimetra, posoliti i ostaviti da stoji 20 minuta. Nakon toga patlidžan ocediti od soka koji je pustio, blago pritiskajući između dlanova svaki režanj.
 
 ![Korak 1 — pohovani plavi patlidžan](/wp-content/uploads/2011/03/pohovani.plavi.patlidzan.korak1.jpg)
 

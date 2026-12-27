@@ -20,7 +20,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - mesnate, veće crvene paprike oprati, posušiti ubrusom, poređati u pleh prekriven papirom za pečenje i peći u pećnici zagrejanoj na 220 stepeni, dok se na ljusci ne počnu stvarati tamni mehurići.
+  - Mesnate, veće crvene paprike oprati, posušiti ubrusom, poređati u pleh prekriven papirom za pečenje i peći u pećnici zagrejanoj na 220 stepeni, dok se na ljusci ne počnu stvarati tamni mehurići.
   - Pečene paprike staviti u plastičnu kesu ili u lonac i poklopiti ga. Tako treba da odstoje dok se ne ohlade, da bi se kasnije lakše oljuštile. Ohlađene paprike oljuštiti i očistiti od peteljki i semena.
   - Unutrašnjost svake paprike malo posoliti a zatim ih uvaljati u brašno, razmućena malo posoljena jaja, pa u prezle.
   - Paprike staviti u tiganj sa zagrejanim uljem i pržiti dok ne dobiju zlatno smeđu boju sa obe strane. Pohovane paprike zatim staviti na papirni ubrus da se ocede od suvišne masnoće.
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** mesnate, veće crvene paprike oprati, posušiti ubrusom, poređati u pleh prekriven papirom za pečenje i peći u pećnici zagrejanoj na 220 stepeni, dok se na ljusci ne počnu stvarati tamni mehurići.
+<span id="step-1"></span>**Korak 1.** Mesnate, veće crvene paprike oprati, posušiti ubrusom, poređati u pleh prekriven papirom za pečenje i peći u pećnici zagrejanoj na 220 stepeni, dok se na ljusci ne počnu stvarati tamni mehurići.
 
 ![Korak 1 — pohovane paprike](/wp-content/uploads/2011/03/pohovane.paprike.korak1.jpg)
 

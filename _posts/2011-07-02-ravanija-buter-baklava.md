@@ -1,6 +1,6 @@
 ---
 id: 1335
-title: 'RAVANIJA &#8211; BUTER BAKLAVA'
+title: 'RAVANIJA – BUTER BAKLAVA'
 date: 2011-07-02T13:03:41+00:00
 author: mila
 layout: post
@@ -24,7 +24,7 @@ ingredients:
   - 350 g šećera (za šerbet)
   - 2 kesice vanilin šećera
 instructions:
-  - umutiti jaja sa šećerom, pa dodati ulje, mleko, griz, brašno, prašak za pecivo i suvo grožđe, prethodno oprano.
+  - Umutiti jaja sa šećerom, pa dodati ulje, mleko, griz, brašno, prašak za pecivo i suvo grožđe, prethodno oprano.
   - Masu lagano izmešati i sipati u podmazan i brašnom posut pleh. Ravaniju peći oko pola sata, u prethodno zagrejanoj rerni, na 180 stepeni, dok kolač ne dobije zlatno žutu boju.
   - Od šećera i čaše i po vode skuvati šerbet, koji ne treba da bude previše gust. Pri kraju kuvanja, dodati vanilin šećer.
   - Kada se ravanija ohladi iseći je na kocke i preliti vrelim šerbetom.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, pa dodati ulje, mleko, griz, brašno, prašak za pecivo i suvo grožđe, prethodno oprano.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, pa dodati ulje, mleko, griz, brašno, prašak za pecivo i suvo grožđe, prethodno oprano.
 
 <span id="step-2"></span>**Korak 2.** Masu lagano izmešati i sipati u podmazan i brašnom posut pleh. Ravaniju peći oko pola sata, u prethodno zagrejanoj rerni, na 180 stepeni, dok kolač ne dobije zlatno žutu boju.
 

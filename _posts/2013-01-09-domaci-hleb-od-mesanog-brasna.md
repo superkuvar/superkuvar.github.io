@@ -27,7 +27,7 @@ ingredients:
   - voda
   - ulje
 instructions:
-  - u malo tople vode razmutiti izmrvljen kvasac, zajedno sa kašičicom šećera i dve kašičice mekog brašna. Ostaviti na toplom mestu da odstoji 15-20 minuta, da kvasac naraste.
+  - U malo tople vode razmutiti izmrvljen kvasac, zajedno sa kašičicom šećera i dve kašičice mekog brašna. Ostaviti na toplom mestu da odstoji 15-20 minuta, da kvasac naraste.
   - U veću posudu za mešenje staviti brašno, dodati so, napraviti udubljenje u sredini i u njega sipati nadošli kvasac. Uz postepeno dolivanje po malo mlake vode mešati varjačom da se testo ujednači. Izraditi ga rukama, uz dodavanje po malo brašna, dok ne počne da se odvaja od zidova posude. Testo treba da bude mekše. Posudu sa umešenim testom prekriti kuhinjskom salvetom. Ostaviti da testo odstoji 30 minuta.
   - Uz povremeno posipanje brašnom, premesiti testo. Pokriti posudu kuhinjskom salvetom i ostaviti da testo narasta oko 1-1,5 sat odnosno da udvostruči svoju zapreminu.
   - Izručiti naraslo testo na pobrašnjenu radnu površinu, podeliti ga na dva dela, oblikovati dve vekne (ili okrugla hleba) i staviti u pleh podmazan uljem. Prekriti opet kuhinjskim ubrusom i ostaviti da odstoji još dvadeset minuta. Pre pečenja površinu hleba premazati uljem ili vodom.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u malo tople vode razmutiti izmrvljen kvasac, zajedno sa kašičicom šećera i dve kašičice mekog brašna. Ostaviti na toplom mestu da odstoji 15-20 minuta, da kvasac naraste.
+<span id="step-1"></span>**Korak 1.** U malo tople vode razmutiti izmrvljen kvasac, zajedno sa kašičicom šećera i dve kašičice mekog brašna. Ostaviti na toplom mestu da odstoji 15-20 minuta, da kvasac naraste.
 
 <span id="step-2"></span>**Korak 2.** U veću posudu za mešenje staviti brašno, dodati so, napraviti udubljenje u sredini i u njega sipati nadošli kvasac. Uz postepeno dolivanje po malo mlake vode mešati varjačom da se testo ujednači. Izraditi ga rukama, uz dodavanje po malo brašna, dok ne počne da se odvaja od zidova posude. Testo treba da bude mekše. Posudu sa umešenim testom prekriti kuhinjskom salvetom. Ostaviti da testo odstoji 30 minuta.
 

@@ -1,6 +1,6 @@
 ---
 id: 10838
-title: KROMPIR SA PLAVIM PATLIDžANOM
+title: KROMPIR SA PLAVIM PATLIDŽANOM
 date: 2016-01-28T07:34:19+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - brašno
   - ulje
 instructions:
-  - plavi patlidžan oprati, oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji dok ne pusti sok. Zatim kolutove patlidžana pritiskanjem između dlanova ocediti.
+  - Plavi patlidžan oprati, oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji dok ne pusti sok. Zatim kolutove patlidžana pritiskanjem između dlanova ocediti.
   - Krompir u ljusci skuvati u posoljenoj vodi, ali da se ne prekuva. Kada se krompir prohladi, oljuštiti ga i iseći na kolutove.
   - Praziluk očistiti, iseći na sitnije komade i propržiti na ulju. Posoliti, pobiberiti i dodati bosiljak.
   - U podmazanu posudu za pečenje ređati naizmenično propržen praziluk, plavi patlidžan prethodno uvaljan u brašno, pa krompir. Tako uraditi dok se ne utroši sav materijal. Odozgo treba da bude plavi patlidžan.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji dok ne pusti sok. Zatim kolutove patlidžana pritiskanjem između dlanova ocediti.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji dok ne pusti sok. Zatim kolutove patlidžana pritiskanjem između dlanova ocediti.
 
 <span id="step-2"></span>**Korak 2.** Krompir u ljusci skuvati u posoljenoj vodi, ali da se ne prekuva. Kada se krompir prohladi, oljuštiti ga i iseći na kolutove.
 

@@ -26,7 +26,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - kupus očistiti, oprati i sitno iseći, kao za slatu ili narendati na trenici.
+  - Kupus očistiti, oprati i sitno iseći, kao za slatu ili narendati na trenici.
   - Luk očistiti, sitno iseći i propržiti na ulju. U propržen luk dodati kupus, šećer, lovor i na umerenoj temperaturi pržiti dok kupus ne dobije zlatno žutu boju. Posoliti i pobiberiti po ukusu. U toku prženja dolivati po malo tople vode.
   - Kada se kupus ohladi dodati izmrvljen sir i seckane orahe.
   - Uzeti dve kore, staviti jednu preko druge i svaku poprskati mešavinom ulja i vode. Preko druge kore premazati deo fila od kupusa i sira, pa staviti treću i četvrtu koru, koje takođe poprskati vodom i uljem. Preko četvrte kore premazati fil i uviti kao rolat. Na isti način postupiti sa ostatkom kora i fila.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti, oprati i sitno iseći, kao za slatu ili narendati na trenici.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti, oprati i sitno iseći, kao za slatu ili narendati na trenici.
 
 <span id="step-2"></span>**Korak 2.** Luk očistiti, sitno iseći i propržiti na ulju. U propržen luk dodati kupus, šećer, lovor i na umerenoj temperaturi pržiti dok kupus ne dobije zlatno žutu boju. Posoliti i pobiberiti po ukusu. U toku prženja dolivati po malo tople vode.
 

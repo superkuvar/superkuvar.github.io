@@ -14,7 +14,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT30M
 total_time: PT50M
-servings: 10 porcije
+servings: 10 porcija
 nutrition: oko 350 kalorija po porciji
 ingredients:
   - 4 jajeta
@@ -25,7 +25,7 @@ ingredients:
   - 300 grama jagoda
   - šećer u prahu
 instructions:
-  - umutiti jaja sa šećerom, pa dodati ulje i brašno pomešano sa praškom za pecivo. Testo lagano izmešati.
+  - Umutiti jaja sa šećerom, pa dodati ulje i brašno pomešano sa praškom za pecivo. Testo lagano izmešati.
   - U podmazan i brašnom posut pleh sipati pripremljeno testo, a odozgo poređati jagode isečene na polovine ili četvrtine (ukoliko su krupnije). Kolač peći 30 minuta u pećnici zagrejanoj na 200 stpeni.
   - Pečen kolač, kada se ohladi, iseći na kocke i posuti šećerom u prahu.
 image: /wp-content/uploads/2013/06/lagani.kolac.sa.jagodama.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, pa dodati ulje i brašno pomešano sa praškom za pecivo. Testo lagano izmešati.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, pa dodati ulje i brašno pomešano sa praškom za pecivo. Testo lagano izmešati.
 
 <span id="step-2"></span>**Korak 2.** U podmazan i brašnom posut pleh sipati pripremljeno testo, a odozgo poređati jagode isečene na polovine ili četvrtine (ukoliko su krupnije). Kolač peći 30 minuta u pećnici zagrejanoj na 200 stpeni.
 

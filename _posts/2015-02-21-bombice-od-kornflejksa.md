@@ -22,7 +22,7 @@ ingredients:
   - 50 grama oraha
   - 50 grama suvog grožđa
 instructions:
-  - u šerpi, na tihoj vatri, otopiti margarin, izlomljenu čokoladu, šećer i med.  erpu zatim skloniti sa ringle, pa dodati kornflejks, iseckane orahe i iseckano suvo grožđe. Masu izmešati, pritiskajući kašikom da se kornflejks ljuspice malo izlome.
+  - U šerpi, na tihoj vatri, otopiti margarin, izlomljenu čokoladu, šećer i med. Šerpu zatim skloniti sa ringle, pa dodati kornflejks, iseckane orahe i iseckano suvo grožđe. Masu izmešati, pritiskajući kašikom da se kornflejks ljuspice malo izlome.
   - Pustiti da se smesa prohladi, a zatim je kašičicom vaditi i stavljati u papirne korpice ili na aluminijumsku foliju. Ostaviti da se bombice stegnu i prosuše, a zatim služiti.
 image: /wp-content/uploads/2015/02/bombice.od.kornflejksa.hero.jpg
 og_image: /wp-content/uploads/2015/02/bombice.od.kornflejksa.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpi, na tihoj vatri, otopiti margarin, izlomljenu čokoladu, šećer i med.  erpu zatim skloniti sa ringle, pa dodati kornflejks, iseckane orahe i iseckano suvo grožđe. Masu izmešati, pritiskajući kašikom da se kornflejks ljuspice malo izlome.
+<span id="step-1"></span>**Korak 1.** U šerpi, na tihoj vatri, otopiti margarin, izlomljenu čokoladu, šećer i med. Šerpu zatim skloniti sa ringle, pa dodati kornflejks, iseckane orahe i iseckano suvo grožđe. Masu izmešati, pritiskajući kašikom da se kornflejks ljuspice malo izlome.
 
 <span id="step-2"></span>**Korak 2.** Pustiti da se smesa prohladi, a zatim je kašičicom vaditi i stavljati u papirne korpice ili na aluminijumsku foliju. Ostaviti da se bombice stegnu i prosuše, a zatim služiti.
 

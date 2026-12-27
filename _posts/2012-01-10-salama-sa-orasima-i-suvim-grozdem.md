@@ -27,7 +27,7 @@ ingredients:
   - 3 štangle čokolade za kuvanje
   - šećer u prahu
 instructions:
-  - sipati šećer u šerpu, preliti ga sa dva decilitra vode, staviti na štednjak i ušpinovati, ređe nego za slatko. Gotov sirup skloniti sa vatre, pa u njega dodati mlevene i seckane orahe, izrendanu čokoladu, seckane žele bombone i suvo gožđe, prethodno natopljeno u rumu.
+  - Sipati šećer u šerpu, preliti ga sa dva decilitra vode, staviti na štednjak i ušpinovati, ređe nego za slatko. Gotov sirup skloniti sa vatre, pa u njega dodati mlevene i seckane orahe, izrendanu čokoladu, seckane žele bombone i suvo gožđe, prethodno natopljeno u rumu.
   - Masu dobro izmešati, sačekati da se prohladi a zatim oblikovati u salamu. Salamu uvaljati u šećer u prahu, ostaviti da se ohladi i stegne, a zatim seći.
 categories:
   - kolači
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sipati šećer u šerpu, preliti ga sa dva decilitra vode, staviti na štednjak i ušpinovati, ređe nego za slatko. Gotov sirup skloniti sa vatre, pa u njega dodati mlevene i seckane orahe, izrendanu čokoladu, seckane žele bombone i suvo gožđe, prethodno natopljeno u rumu.
+<span id="step-1"></span>**Korak 1.** Sipati šećer u šerpu, preliti ga sa dva decilitra vode, staviti na štednjak i ušpinovati, ređe nego za slatko. Gotov sirup skloniti sa vatre, pa u njega dodati mlevene i seckane orahe, izrendanu čokoladu, seckane žele bombone i suvo gožđe, prethodno natopljeno u rumu.
 
 <span id="step-2"></span>**Korak 2.** Masu dobro izmešati, sačekati da se prohladi a zatim oblikovati u salamu. Salamu uvaljati u šećer u prahu, ostaviti da se ohladi i stegne, a zatim seći.
 

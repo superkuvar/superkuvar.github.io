@@ -26,7 +26,7 @@ ingredients:
   - kokosovo brašno
   - ulje
 instructions:
-  - umutiti jaja viljuškom, a zatim dodati brašno i prašak za pecivo. Masu dobro izmešati, da se dobije testo gustine kao za palačinke.
+  - Umutiti jaja viljuškom, a zatim dodati brašno i prašak za pecivo. Masu dobro izmešati, da se dobije testo gustine kao za palačinke.
   - Oljuštiti banane, svaku iseći na tri dela, uvaljati u brašno, umočiti u testo i pržiti na vrelom ulju.
   - Komade banana, kada porumene sa svih strana, izvaditi iz ulja i staviti na papirni ubrus, da upije suvišnu masnoću. Zatim poređati na tanjir i posuti šećerom u prahu pomešanim sa vanilom i kokosovim brašnom.
 image: /wp-content/uploads/2013/02/banane.u.testu.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja viljuškom, a zatim dodati brašno i prašak za pecivo. Masu dobro izmešati, da se dobije testo gustine kao za palačinke.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja viljuškom, a zatim dodati brašno i prašak za pecivo. Masu dobro izmešati, da se dobije testo gustine kao za palačinke.
 
 <span id="step-2"></span>**Korak 2.** Oljuštiti banane, svaku iseći na tri dela, uvaljati u brašno, umočiti u testo i pržiti na vrelom ulju.
 

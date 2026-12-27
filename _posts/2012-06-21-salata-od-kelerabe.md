@@ -26,7 +26,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - kelerabu oprati, oljuštiti, iseći na tanke štapiće ili komade i obariti u posoljenoj vodi kojoj je dodato pola kašičice šećera.
+  - Kelerabu oprati, oljuštiti, iseći na tanke štapiće ili komade i obariti u posoljenoj vodi kojoj je dodato pola kašičice šećera.
   - Pomešati ulje, senf, sirće, luk isečen na rebarca i sitno seckani peršunov list, pa preliti oceđenu i ohlađenu kelerabu. Salatu dobro izmešati, staviti u frižider da se ohladi, a zatim služiti.
 image: /wp-content/uploads/2012/06/salata.od.kelerabe.hero.jpg
 og_image: /wp-content/uploads/2012/06/salata.od.kelerabe.og.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelerabu oprati, oljuštiti, iseći na tanke štapiće ili komade i obariti u posoljenoj vodi kojoj je dodato pola kašičice šećera.
+<span id="step-1"></span>**Korak 1.** Kelerabu oprati, oljuštiti, iseći na tanke štapiće ili komade i obariti u posoljenoj vodi kojoj je dodato pola kašičice šećera.
 
 <span id="step-2"></span>**Korak 2.** Pomešati ulje, senf, sirće, luk isečen na rebarca i sitno seckani peršunov list, pa preliti oceđenu i ohlađenu kelerabu. Salatu dobro izmešati, staviti u frižider da se ohladi, a zatim služiti.
 

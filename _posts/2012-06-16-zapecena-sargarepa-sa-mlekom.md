@@ -29,7 +29,7 @@ ingredients:
   - malo prezli
   - strugani morski oraščić
 instructions:
-  - šargarepu oprati, očistiti, iseći na štapiće, staviti u ključalu malo posoljenu vodu i kratko obariti. Pirinač oprati i skuvati u posoljenoj vodi. Kada omekša, ocediti ga.
+  - Šargarepu oprati, očistiti, iseći na štapiće, staviti u ključalu malo posoljenu vodu i kratko obariti. Pirinač oprati i skuvati u posoljenoj vodi. Kada omekša, ocediti ga.
   - U podmazanu posudu staviti pirinač i šargarepu, preliti šoljicom ulja i izmešati.
   - Umutiti jaja sa mlekom, dodati so, šećer, muskatni oraščić i ovu smesu sipati preko pirinča i šargarepe. Posuti prezlom i zapeći u pećnici zagrejanoj na 180 stepeni.
 image: /wp-content/uploads/2012/06/zapecena.sargarepa.sa.mlekom.hero.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu oprati, očistiti, iseći na štapiće, staviti u ključalu malo posoljenu vodu i kratko obariti. Pirinač oprati i skuvati u posoljenoj vodi. Kada omekša, ocediti ga.
+<span id="step-1"></span>**Korak 1.** Šargarepu oprati, očistiti, iseći na štapiće, staviti u ključalu malo posoljenu vodu i kratko obariti. Pirinač oprati i skuvati u posoljenoj vodi. Kada omekša, ocediti ga.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu posudu staviti pirinač i šargarepu, preliti šoljicom ulja i izmešati.
 

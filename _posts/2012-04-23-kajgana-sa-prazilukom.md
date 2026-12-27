@@ -20,7 +20,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - praziluk očistiti, oprati i iseći na kolutove. Staviti ga u tiganj sa umereno zagrejanim uljem. Pržiti dva-tri minuta, da praziluk malo omekša, ali da ne promeni boju.
+  - Praziluk očistiti, oprati i iseći na kolutove. Staviti ga u tiganj sa umereno zagrejanim uljem. Pržiti dva-tri minuta, da praziluk malo omekša, ali da ne promeni boju.
   - Iseći sir na kockice i dodati u praziluk.
   - Jaja umutiti, posoliti, pobiberiti i sipati preko praziluka. Promešati dva-tri puta i čim jaja počnu da se stežu kajganu skloniti sa vatre.
 image: /wp-content/uploads/2012/04/kajgana.sa.prazilukom.hero.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk očistiti, oprati i iseći na kolutove. Staviti ga u tiganj sa umereno zagrejanim uljem. Pržiti dva-tri minuta, da praziluk malo omekša, ali da ne promeni boju.
+<span id="step-1"></span>**Korak 1.** Praziluk očistiti, oprati i iseći na kolutove. Staviti ga u tiganj sa umereno zagrejanim uljem. Pržiti dva-tri minuta, da praziluk malo omekša, ali da ne promeni boju.
 
 ![Korak 1 — kajgana sa prazilukom](/wp-content/uploads/2012/04/kajgana.sa.prazilukom.korak1.jpg)
 

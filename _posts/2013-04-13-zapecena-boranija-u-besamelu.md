@@ -30,9 +30,9 @@ ingredients:
   - 4 dl mleka
   - 3 kašike milerama ili kisele pavlake
 instructions:
-  - crni luk očistiti, isitniti i propržiti na  ulju, da postane staklast. U propržen luk dodati boraniju, sipati malo tople vode i dinstati dvadesetak minuta. Posoliti, dodati suvi biljni začin i majčinu dušicu.
+  - Crni luk očistiti, isitniti i propržiti na  ulju, da postane staklast. U propržen luk dodati boraniju, sipati malo tople vode i dinstati dvadesetak minuta. Posoliti, dodati suvi biljni začin i majčinu dušicu.
   - U podmazanu posudu za pečenje sipati sloj boranije, preko posuti prezle, pa poređati kolutove tvrdo kuvanih  jaja. Preko kolutova jaja rasporediti ostatak boranije.
-  - Pripremiti bešamel sos na sledeći način: istopiti margarin na umerenoj temperaturi, dodati brašno i pržiti dva-tri minuta, da ostane svetlo. Postepeno dolivati  mleko  i mešati žicom za mućenje, da se brašno ne zgrudva. Sos kuvati oko pet minuta, uz neprekidno mešanje žicom. Gotov bešamel sos skloniti sa vatre, posoliti, pobiberiti i dodati kiselu pavlaku ili mileram.
+  - "Pripremiti bešamel sos na sledeći način: istopiti margarin na umerenoj temperaturi, dodati brašno i pržiti dva-tri minuta, da ostane svetlo. Postepeno dolivati  mleko  i mešati žicom za mućenje, da se brašno ne zgrudva. Sos kuvati oko pet minuta, uz neprekidno mešanje žicom. Gotov bešamel sos skloniti sa vatre, posoliti, pobiberiti i dodati kiselu pavlaku ili mileram."
   - Pripremljenim bešamelom preliti boraniju. Peći na 200 stepeni oko 40 minuta.
 image: /wp-content/uploads/2013/04/zapecena.boranija.u.besamelu.hero.jpg
 og_image: /wp-content/uploads/2013/04/zapecena.boranija.u.besamelu.og.jpg
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, isitniti i propržiti na  ulju, da postane staklast. U propržen luk dodati boraniju, sipati malo tople vode i dinstati dvadesetak minuta. Posoliti, dodati suvi biljni začin i majčinu dušicu.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, isitniti i propržiti na  ulju, da postane staklast. U propržen luk dodati boraniju, sipati malo tople vode i dinstati dvadesetak minuta. Posoliti, dodati suvi biljni začin i majčinu dušicu.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu posudu za pečenje sipati sloj boranije, preko posuti prezle, pa poređati kolutove tvrdo kuvanih  jaja. Preko kolutova jaja rasporediti ostatak boranije.
 

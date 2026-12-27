@@ -25,7 +25,7 @@ ingredients:
   - suvi biljni začin
   - biber
 instructions:
-  - boraniju očistiti, oprati, pa je preseći na pola. Na masnoći propržiti iseckan crni luk, dodati boraniju, naliti vodom i dinstati. U toku dinstanja, po potrebi dolivati po malo tople vode. Pred kraj posoliti, pobiberiti i poklopiti da se još malo pirjani. Kada je boranija mekana, ocediti je.
+  - Boraniju očistiti, oprati, pa je preseći na pola. Na masnoći propržiti iseckan crni luk, dodati boraniju, naliti vodom i dinstati. U toku dinstanja, po potrebi dolivati po malo tople vode. Pred kraj posoliti, pobiberiti i poklopiti da se još malo pirjani. Kada je boranija mekana, ocediti je.
   - U podmazan sud za pečenje ređati boraniju, posipati je seckanim belim lukom i peršunom, prezlom, rastopljenom masnoćom (najbolje margarinom), biberom i umućenom pavlakom sa jajima u koju je dodato malo suvog biljnog začina. Musaku posuti prezlom, preliti ostatkom otopljenog margarina, staviti u pećnicu zagrejanu na 180 stepeni i peći oko 30 minuta.
 image: /wp-content/uploads/2011/05/musaka.od.boranije.hero.jpg
 og_image: /wp-content/uploads/2011/05/musaka.od.boranije.og.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** boraniju očistiti, oprati, pa je preseći na pola. Na masnoći propržiti iseckan crni luk, dodati boraniju, naliti vodom i dinstati. U toku dinstanja, po potrebi dolivati po malo tople vode. Pred kraj posoliti, pobiberiti i poklopiti da se još malo pirjani. Kada je boranija mekana, ocediti je.
+<span id="step-1"></span>**Korak 1.** Boraniju očistiti, oprati, pa je preseći na pola. Na masnoći propržiti iseckan crni luk, dodati boraniju, naliti vodom i dinstati. U toku dinstanja, po potrebi dolivati po malo tople vode. Pred kraj posoliti, pobiberiti i poklopiti da se još malo pirjani. Kada je boranija mekana, ocediti je.
 
 ![Korak 1 — musaka od boranije](/wp-content/uploads/2011/05/musaka.od.boranije.korak1.jpg)
 

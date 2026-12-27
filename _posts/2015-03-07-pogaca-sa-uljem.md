@@ -1,6 +1,6 @@
 ---
 id: 9492
-title: POGAČA SA ULjEM
+title: POGAČA SA ULJEM
 date: 2015-03-07T12:40:23+00:00
 author: mila
 layout: post
@@ -13,7 +13,7 @@ description: >-
 prep_time: PT40M
 cook_time: PT30M
 total_time: PT1H10M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 450 kalorija po porciji
 ingredients:
   - brašno (oko 750 grama)
@@ -22,7 +22,7 @@ ingredients:
   - so
   - mlaka voda
 instructions:
-  - brašno prosejati u posudu za mešenje, dodati suvi kvasac, so i ulje. Uz dolivanje po malo mlake vode zamesiti testo, koje ne treba da bude ni suviše mekano ni previše tvrdo. Mesiti testo dok ne počne da se odvaja od ruku.
+  - Brašno prosejati u posudu za mešenje, dodati suvi kvasac, so i ulje. Uz dolivanje po malo mlake vode zamesiti testo, koje ne treba da bude ni suviše mekano ni previše tvrdo. Mesiti testo dok ne počne da se odvaja od ruku.
   - Pleh podmazati uljem, pa staviti testo prethodno oblikovano u okruglu pogaču. Pogaču prekriti platnenom salvetom i ostaviti da odstoji 15-20 minuta. Nakon toga pogaču izbosti na više mesta viljuškom i premazati uljem.
   - Pogaču staviti u pećnicu zagrejanu na 200 stepeni i peći dok ne bude rumeno ispečena.
 image: /wp-content/uploads/2015/03/pogaca.sa.uljem.hero.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** brašno prosejati u posudu za mešenje, dodati suvi kvasac, so i ulje. Uz dolivanje po malo mlake vode zamesiti testo, koje ne treba da bude ni suviše mekano ni previše tvrdo. Mesiti testo dok ne počne da se odvaja od ruku.
+<span id="step-1"></span>**Korak 1.** Brašno prosejati u posudu za mešenje, dodati suvi kvasac, so i ulje. Uz dolivanje po malo mlake vode zamesiti testo, koje ne treba da bude ni suviše mekano ni previše tvrdo. Mesiti testo dok ne počne da se odvaja od ruku.
 
 <span id="step-2"></span>**Korak 2.** Pleh podmazati uljem, pa staviti testo prethodno oblikovano u okruglu pogaču. Pogaču prekriti platnenom salvetom i ostaviti da odstoji 15-20 minuta. Nakon toga pogaču izbosti na više mesta viljuškom i premazati uljem.
 

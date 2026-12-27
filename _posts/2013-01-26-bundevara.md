@@ -21,7 +21,7 @@ ingredients:
   - ulje
   - šećer u prahu
 instructions:
-  - bundevu očistiti od semenki, oljuštiti i istrugati na krupnoj trenici, a zatim izmešati sa šećerom, vanilin šećerom i sokom od limuna.
+  - Bundevu očistiti od semenki, oljuštiti i istrugati na krupnoj trenici, a zatim izmešati sa šećerom, vanilin šećerom i sokom od limuna.
   - Šoljicu ulja izmešati s pola šoljice vrele vode. Po četiri kore ređati jednu na drugu i svaku poprskati mešavinom ulja i vode. Na četvrtu staviti izrendanu bundevu, rasporediti po kori, uviti kao štrudlu i staviti u podmazan pleh. Tako postupiti sa ostatkom kora i fila. Odozgo pitu poprskati uljem.
   - Pripremljenu pitu staviti u pećnicu zagrejanu na 200 stepeni i peći dok ne porumeni (oko 30 minuta).
   - Kada je pita pečena izvaditi je iz pećnice, prekriti čistom platnenom salvetom i kad se ohladi seći na parčiće. Po želji, pitu posuti šećerom u prahu zamirisanim vanilin šećerom.
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu očistiti od semenki, oljuštiti i istrugati na krupnoj trenici, a zatim izmešati sa šećerom, vanilin šećerom i sokom od limuna.
+<span id="step-1"></span>**Korak 1.** Bundevu očistiti od semenki, oljuštiti i istrugati na krupnoj trenici, a zatim izmešati sa šećerom, vanilin šećerom i sokom od limuna.
 
 ![Korak 1 — bundevara](/wp-content/uploads/2013/01/bundevara.korak1.jpg)
 

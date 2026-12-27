@@ -31,7 +31,7 @@ ingredients:
   - kašika brašna
   - ulje
 instructions:
-  - boraniju očistiti, oprati i iseći na komade dužine 3-4 santimetra. U šerpu staviti pripremljenu boraniju, dodati sitno seckani crni luk, šargarepu isečenu na štapiće, papriku isečenu na rezance i paradajz pire ili oljušten paradajz isečen na komade. Boraniju naliti vodom da ogrezne, pa kuvati na umerenoj temperaturi dok ne omekša. Pri kraju kuvanja posoliti i pobiberiti.
+  - Boraniju očistiti, oprati i iseći na komade dužine 3-4 santimetra. U šerpu staviti pripremljenu boraniju, dodati sitno seckani crni luk, šargarepu isečenu na štapiće, papriku isečenu na rezance i paradajz pire ili oljušten paradajz isečen na komade. Boraniju naliti vodom da ogrezne, pa kuvati na umerenoj temperaturi dok ne omekša. Pri kraju kuvanja posoliti i pobiberiti.
   - Obarenu boraniju izručiti u podmazanu posudu, preliti je sa malo ulja i posuti seckanim peršunovim listom. U mleku razmutiti kašiku brašna i jaja, dodati suvi biljni začin, pa dobijenom smesom preliti boraniju. Jelo staviti u prethodno zagrejanu pećnicu i peći dvadesetak minuta na 200 stepeni.
 image: /wp-content/uploads/2012/zapecena.mamina.boranija.hero.jpg
 og_image: /wp-content/uploads/2012/zapecena.mamina.boranija.og.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** boraniju očistiti, oprati i iseći na komade dužine 3-4 santimetra. U šerpu staviti pripremljenu boraniju, dodati sitno seckani crni luk, šargarepu isečenu na štapiće, papriku isečenu na rezance i paradajz pire ili oljušten paradajz isečen na komade. Boraniju naliti vodom da ogrezne, pa kuvati na umerenoj temperaturi dok ne omekša. Pri kraju kuvanja posoliti i pobiberiti.
+<span id="step-1"></span>**Korak 1.** Boraniju očistiti, oprati i iseći na komade dužine 3-4 santimetra. U šerpu staviti pripremljenu boraniju, dodati sitno seckani crni luk, šargarepu isečenu na štapiće, papriku isečenu na rezance i paradajz pire ili oljušten paradajz isečen na komade. Boraniju naliti vodom da ogrezne, pa kuvati na umerenoj temperaturi dok ne omekša. Pri kraju kuvanja posoliti i pobiberiti.
 
 <span id="step-2"></span>**Korak 2.** Obarenu boraniju izručiti u podmazanu posudu, preliti je sa malo ulja i posuti seckanim peršunovim listom. U mleku razmutiti kašiku brašna i jaja, dodati suvi biljni začin, pa dobijenom smesom preliti boraniju. Jelo staviti u prethodno zagrejanu pećnicu i peći dvadesetak minuta na 200 stepeni.
 

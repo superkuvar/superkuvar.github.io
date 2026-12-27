@@ -1,6 +1,6 @@
 ---
 id: 6087
-title: ŠARENI LETNjI ĐUVEČ
+title: ŠARENI LETNJI ĐUVEČ
 date: 2013-09-02T15:18:37+00:00
 author: mila
 layout: post
@@ -33,7 +33,7 @@ ingredients:
   - pola kašičice karija
   - ulje
 instructions:
-  - na ulju propržiti iseckan crni luk, dodati oljušten paradajz isečen na komadiće i još malo pržiti.
+  - Na ulju propržiti iseckan crni luk, dodati oljušten paradajz isečen na komadiće i još malo pržiti.
   - U propržen luk i paradajz dodati šargarepu isečenu na kolutove, papriku isečenu na komadiće, grašak i pirinač, naliti vodom da ogrezne i ostaviti na štednjaku da proključa. Posoliti, pobiberiti, dodati suvi biljni začin, crvenu mlevenu papriku, iseckan peršunov list i kari.
   - U podmazanu dublju posudu za pečenje (najbolje pekač) sipati izdinstano povrće i pomešati ga sa oljuštenim krompirom i patlidžanom isečenim na kockice. Đuveč dobro izmešati, doliti još malo tople vode ukoliko je potrebno, poklopiti i staviti u zagrejanu pećnicu.
   - Đuveč peći na 250 stepeni oko jedan sat. Pri kraju pečenja skloniti poklopac, da se jelo malo zapeče.
@@ -55,7 +55,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju propržiti iseckan crni luk, dodati oljušten paradajz isečen na komadiće i još malo pržiti.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti iseckan crni luk, dodati oljušten paradajz isečen na komadiće i još malo pržiti.
 
 <span id="step-2"></span>**Korak 2.** U propržen luk i paradajz dodati šargarepu isečenu na kolutove, papriku isečenu na komadiće, grašak i pirinač, naliti vodom da ogrezne i ostaviti na štednjaku da proključa. Posoliti, pobiberiti, dodati suvi biljni začin, crvenu mlevenu papriku, iseckan peršunov list i kari.
 

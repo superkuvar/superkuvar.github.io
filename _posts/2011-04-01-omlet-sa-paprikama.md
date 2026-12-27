@@ -19,7 +19,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - paprike oprati, ispeći, oljuštiti i iseckati na krupnije rezance. Jaja umutiti sa solju i biberom.
+  - Paprike oprati, ispeći, oljuštiti i iseckati na krupnije rezance. Jaja umutiti sa solju i biberom.
   - U tiganju zagrejati ulje, staviti polovinu paprika i kratko propržiti, a zatim preliti polovinom umućenih jaja i ispržiti omlet. Potom na isti način ispržiti i drugi omlet. Kada je omlet skoro gotov, skloniti ga sa vatre i presaviti na pola.
   - Omlet poslužiti topao, uz sir i jogurt.
 image: /wp-content/uploads/2011/04/omlet.sa.paprikama.hero.jpg
@@ -33,7 +33,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, ispeći, oljuštiti i iseckati na krupnije rezance. Jaja umutiti sa solju i biberom.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, ispeći, oljuštiti i iseckati na krupnije rezance. Jaja umutiti sa solju i biberom.
 
 ![Korak 1 — omlet sa paprikama](/wp-content/uploads/2011/04/omlet.sa.paprikama.korak1.jpg)
 

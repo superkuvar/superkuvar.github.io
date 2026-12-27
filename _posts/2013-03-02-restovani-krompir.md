@@ -24,7 +24,7 @@ ingredients:
   - peršunov list
   - ulje ili mast
 instructions:
-  - oprati krompir, naliti hladnom vodom, posoliti i kuvati. Kada se skuva, ocediti vodu i ostaviti ga poklopljen u posudi da malo odstoji. Zatim krompir, dok je još vruć, oljuštiti.
+  - Oprati krompir, naliti hladnom vodom, posoliti i kuvati. Kada se skuva, ocediti vodu i ostaviti ga poklopljen u posudi da malo odstoji. Zatim krompir, dok je još vruć, oljuštiti.
   - U međuvremenu, očititi crni luk, iseći sitno ili na kolutove, pa propržiti na vreloj masnoći, da blago porumeni. Dodati crvenu mlevenu papriku, so , biber i sitno seckani peršunov list.
   - Oljušten krompir, po želji, grubo isitniti viljuškom ili iseći na kockice ili kolutove.
   - Sjediniti krompir i propržen luk, pa na tihoj vatri, uz lagano mešanje propržiti još nekoliko minuta.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprati krompir, naliti hladnom vodom, posoliti i kuvati. Kada se skuva, ocediti vodu i ostaviti ga poklopljen u posudi da malo odstoji. Zatim krompir, dok je još vruć, oljuštiti.
+<span id="step-1"></span>**Korak 1.** Oprati krompir, naliti hladnom vodom, posoliti i kuvati. Kada se skuva, ocediti vodu i ostaviti ga poklopljen u posudi da malo odstoji. Zatim krompir, dok je još vruć, oljuštiti.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, očititi crni luk, iseći sitno ili na kolutove, pa propržiti na vreloj masnoći, da blago porumeni. Dodati crvenu mlevenu papriku, so , biber i sitno seckani peršunov list.
 

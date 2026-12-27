@@ -21,7 +21,7 @@ ingredients:
   - 2 dl kisele pavlake ili milerama
   - so
 instructions:
-  - šargarepu oprati, oljuštiti i kuvati u slanoj vodi. Kada je šargarepa skoro gotova, dodati oljušten krompir isečen na kocke, pa nastaviti sa kuvanjem dok povrće ne omekša.
+  - Šargarepu oprati, oljuštiti i kuvati u slanoj vodi. Kada je šargarepa skoro gotova, dodati oljušten krompir isečen na kocke, pa nastaviti sa kuvanjem dok povrće ne omekša.
   - Obarenu šargarepu i krompir ocediti od vode, ispasirati, dodati margarin i kiselu pavlaku i ulupati žicom ili umutiti mikserom.
 image: /wp-content/uploads/2011/04/pire.od.sargarepe.i.krompira.hero.jpg
 og_image: /wp-content/uploads/2011/04/pire.od.sargarepe.i.krompira.og.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu oprati, oljuštiti i kuvati u slanoj vodi. Kada je šargarepa skoro gotova, dodati oljušten krompir isečen na kocke, pa nastaviti sa kuvanjem dok povrće ne omekša.
+<span id="step-1"></span>**Korak 1.** Šargarepu oprati, oljuštiti i kuvati u slanoj vodi. Kada je šargarepa skoro gotova, dodati oljušten krompir isečen na kocke, pa nastaviti sa kuvanjem dok povrće ne omekša.
 
 ![Korak 1 — pire od šargarepe i krompira](/wp-content/uploads/2011/04/pire.od.sargarepe.i.krompira.korak1.jpg)
 

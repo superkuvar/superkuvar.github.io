@@ -30,8 +30,8 @@ ingredients:
   - 100 g kačkavalja
   - ulje
 instructions:
-  - brokoli oprati, razdeliti na cvetiće, kratko obariti u slanoj vodi i ocediti.
-  - U međuvremenu, pripremiti bešamel sos na sledći način: u posudu staviti puter ili margarin, otopiti ga na blagoj vatri, pa dodati brašno i dobro promešati žicom za mućenje. Uz stalno mešanje, da se ne naprave grudvice, postepeno dolivati vrelo mleko, pa kuvati 10-15 minuta do željene gustine. Skloniti bešamel sa vatre, pa dodati so, biber i malo muskatnog oraščića. U prohlađen bešamel sos sipati pavlaku sa umućenim jajetom i izmešati.
+  - Brokoli oprati, razdeliti na cvetiće, kratko obariti u slanoj vodi i ocediti.
+  - "U međuvremenu, pripremiti bešamel sos na sledći način: u posudu staviti puter ili margarin, otopiti ga na blagoj vatri, pa dodati brašno i dobro promešati žicom za mućenje. Uz stalno mešanje, da se ne naprave grudvice, postepeno dolivati vrelo mleko, pa kuvati 10-15 minuta do željene gustine. Skloniti bešamel sa vatre, pa dodati so, biber i malo muskatnog oraščića. U prohlađen bešamel sos sipati pavlaku sa umućenim jajetom i izmešati."
   - Obarene cvetiće brokola poređati u podmazan vatrostalni sud. Preko posuti malo prezle, pa preliti pripremljenim bešamelom. Brokoli odozgo posuti izrendanim kačkavaljem. Peći na 180 stepeni oko 35 minuta.
 image: /wp-content/uploads/2012/05/brokoli.u.besamelu.hero.jpg
 og_image: /wp-content/uploads/2012/05/brokoli.u.besamelu.og.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** brokoli oprati, razdeliti na cvetiće, kratko obariti u slanoj vodi i ocediti.
+<span id="step-1"></span>**Korak 1.** Brokoli oprati, razdeliti na cvetiće, kratko obariti u slanoj vodi i ocediti.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, pripremiti bešamel sos na sledći način: u posudu staviti puter ili margarin, otopiti ga na blagoj vatri, pa dodati brašno i dobro promešati žicom za mućenje. Uz stalno mešanje, da se ne naprave grudvice, postepeno dolivati vrelo mleko, pa kuvati 10-15 minuta do željene gustine. Skloniti bešamel sa vatre, pa dodati so, biber i malo muskatnog oraščića. U prohlađen bešamel sos sipati pavlaku sa umućenim jajetom i izmešati.
 

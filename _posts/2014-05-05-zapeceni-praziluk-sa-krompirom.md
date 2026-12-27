@@ -26,7 +26,7 @@ ingredients:
   - 200 grama milerama
   - 1 jaje
 instructions:
-  - praziluk očistiti, oprati i iseći na komade dužine oko 2 santimetra. Krompir oprati, oljuštiti i iseći na kolutove.
+  - Praziluk očistiti, oprati i iseći na komade dužine oko 2 santimetra. Krompir oprati, oljuštiti i iseći na kolutove.
   - U pogodnu podmazanu posudu ređati red krompira, red praziluka i svaki posoliti i pobiberiti. Odozgo treba da bude praziluk. Naliti supom od kocke, da ogrezne, poklopiti i pirjaniti oko 30 minuta.
   - U međuvremenu, pomešati jaje razmućeno viljuškom, crvenu mlevenu papriku, brašno, mileram i malo supe. Ovom masom preliti izdinstano povrće, staviti u pećnicu zagrejanu na 200 stepeni i zapeći.
 image: /wp-content/uploads/2014/05/zapeceni.praziluk.sa.krompirom.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk očistiti, oprati i iseći na komade dužine oko 2 santimetra. Krompir oprati, oljuštiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Praziluk očistiti, oprati i iseći na komade dužine oko 2 santimetra. Krompir oprati, oljuštiti i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** U pogodnu podmazanu posudu ređati red krompira, red praziluka i svaki posoliti i pobiberiti. Odozgo treba da bude praziluk. Naliti supom od kocke, da ogrezne, poklopiti i pirjaniti oko 30 minuta.
 

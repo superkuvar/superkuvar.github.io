@@ -1,6 +1,6 @@
 ---
 id: 4597
-title: KNEDLE SA ŠLjIVAMA ILI KAJSIJAMA
+title: KNEDLE SA ŠLJIVAMA ILI KAJSIJAMA
 date: 2012-11-03T15:26:24+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - 1 kesica vanilin šećera
   - cimet
 instructions:
-  - u šerpu sipati pola litra vode, malo soli i kašičicu margarina i staviti na štednjak. Kada voda proključa, postepeno, uz neprestano mešanje sipati brašno. Skloniti sa ringle i varjačom dobro umutiti da masa postane glatka.
+  - U šerpu sipati pola litra vode, malo soli i kašičicu margarina i staviti na štednjak. Kada voda proključa, postepeno, uz neprestano mešanje sipati brašno. Skloniti sa ringle i varjačom dobro umutiti da masa postane glatka.
   - Kada se testo prohladi dodati jaja, pa ga rukama dobro izraditi. Ukoliko je potrebno, u testo dodati još malo brašna.
   - Dok je testo još toplo, otkidati komade jednake veličine, praviti loptice, rastanjiti ih na dlanu, u svaku staviti šljivu ili kajsiju očišćenu od koštice, pa formirati knedle.
   - U drugu šerpu sipati oko dva litra vode i staviti na štednjak. Kada voda proključa spuštati knedle da se kuvaju. Knedle su gotove kada počnu da isplivavaju na površinu. Ostaviti da se kuvaju još dva-tri minuta, a zatim ih vaditi rešetkastom kašikom i staviti u cediljku da se ocede.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpu sipati pola litra vode, malo soli i kašičicu margarina i staviti na štednjak. Kada voda proključa, postepeno, uz neprestano mešanje sipati brašno. Skloniti sa ringle i varjačom dobro umutiti da masa postane glatka.
+<span id="step-1"></span>**Korak 1.** U šerpu sipati pola litra vode, malo soli i kašičicu margarina i staviti na štednjak. Kada voda proključa, postepeno, uz neprestano mešanje sipati brašno. Skloniti sa ringle i varjačom dobro umutiti da masa postane glatka.
 
 <span id="step-2"></span>**Korak 2.** Kada se testo prohladi dodati jaja, pa ga rukama dobro izraditi. Ukoliko je potrebno, u testo dodati još malo brašna.
 

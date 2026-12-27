@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mešenje staviti jaja i šećer, dobro umutiti mikserom, pa dodati brašno, ulje i malo strugane kore od limuna. Sve lagano izmešati i sipati u četvrtasti pleh obložen pek papirom. Ispeći u pećnici zagrejanoj na 200 stepeni. Pečenu koru, kada se malo prohladi, preseći na pola.
+<span id="step-1"></span>**Korak 1.** U posudu za mešenje staviti jaja i šećer, dobro umutiti mikserom, pa dodati brašno, ulje i malo strugane kore od limuna. Sve lagano izmešati i sipati u četvrtasti pleh obložen pek papirom. Ispeći u pećnici zagrejanoj na 200 stepeni. Pečenu koru, kada se malo prohladi, preseći na pola.
 
 ![Korak 1 — jednostavna voćna torta](/wp-content/uploads/2011/12/jednostavna.vocna.torta.korak1.jpg)
 

@@ -1,6 +1,6 @@
 ---
 id: 1059
-title: DžIGERICA SA PAVLAKOM
+title: DŽIGERICA SA PAVLAKOM
 date: 2011-06-10T12:26:34+00:00
 author: mila
 layout: post
@@ -24,7 +24,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - crni luk očistiti, iseckati, staviti na zagrejano ulje i dinstati na tihoj vatri desetak minuta. Posoliti ga, i skloniti sa štednjaka.
+  - Crni luk očistiti, iseckati, staviti na zagrejano ulje i dinstati na tihoj vatri desetak minuta. Posoliti ga, i skloniti sa štednjaka.
   - Džigericu iseći na tanje šnicle, uvaljati ih u brašno i pržiti na ulju, da porumene s obe strane.
   - Džigericu staviti u sud sa izdinstanim lukom, vratiti na štednjak i naliti vodom da ogrezne. Dinstati na tihoj vatri još petanestak minuta. Posoliti, preliti kiselom pavlakom i kad provri, skloniti sa štednjaka.
 image: /wp-content/uploads/2011/06/dzigerica.sa.pavlakom.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, iseckati, staviti na zagrejano ulje i dinstati na tihoj vatri desetak minuta. Posoliti ga, i skloniti sa štednjaka.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, iseckati, staviti na zagrejano ulje i dinstati na tihoj vatri desetak minuta. Posoliti ga, i skloniti sa štednjaka.
 
 <span id="step-2"></span>**Korak 2.** Džigericu iseći na tanje šnicle, uvaljati ih u brašno i pržiti na ulju, da porumene s obe strane.
 

@@ -23,7 +23,7 @@ ingredients:
   - 400 grama mleka u prahu
   - pakovanje oblandi
 instructions:
-  - sipati u šerpu šećer, preliti ga sa dva decilitra vode i staviti na štednjak da provri. Posle pet minuta sirup skloniti sa vatre i ubaciti margarin. Kada se margarin istopi dodati mleko u prahu i vanilin šećer.
+  - Sipati u šerpu šećer, preliti ga sa dva decilitra vode i staviti na štednjak da provri. Posle pet minuta sirup skloniti sa vatre i ubaciti margarin. Kada se margarin istopi dodati mleko u prahu i vanilin šećer.
   - Pripremljeni fil dobro umutiti. Toplim filom premazivati listove oblande. Svaki sledeći list dobro pritisnuti dlanovima po celoj površini da se prilepi za prethodni sloj fila, pa zatim nastaviti sa premazivanjem.
   - Gotovu oblandu prekriti čistom salvetom, pritisnuti nekim težim predmetom i ostaviti neko vreme (4-5 sati), da se listovi oblande i fil dobro spoje. Kada se oblanda ohladi seći na štanglice.
 image: /wp-content/uploads/2012/bele.oblande.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sipati u šerpu šećer, preliti ga sa dva decilitra vode i staviti na štednjak da provri. Posle pet minuta sirup skloniti sa vatre i ubaciti margarin. Kada se margarin istopi dodati mleko u prahu i vanilin šećer.
+<span id="step-1"></span>**Korak 1.** Sipati u šerpu šećer, preliti ga sa dva decilitra vode i staviti na štednjak da provri. Posle pet minuta sirup skloniti sa vatre i ubaciti margarin. Kada se margarin istopi dodati mleko u prahu i vanilin šećer.
 
 <span id="step-2"></span>**Korak 2.** Pripremljeni fil dobro umutiti. Toplim filom premazivati listove oblande. Svaki sledeći list dobro pritisnuti dlanovima po celoj površini da se prilepi za prethodni sloj fila, pa zatim nastaviti sa premazivanjem.
 

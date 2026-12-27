@@ -31,7 +31,7 @@ ingredients:
   - "suvi biljni začin"
   - "seckani peršunov list"
 instructions:
-  - "crni luk iseći na listiće i propržiti na malo ulja."
+  - "Crni luk iseći na listiće i propržiti na malo ulja."
   - "Krompir, šargarepu, tikvice i beli luk očistiti, sitno iseći, pa dodati u propržen crni luk, zaliti supom i kuvati 30 minuta."
   - "Čorbu skloniti sa ringle i umutiti mikserom ili blenderom, začiniti i vratiti na štednjak da ponovo provri."
   - "U gotovu čorbu dodati kiselu pavlaku i posuti je seckanim peršunovim listom."
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk iseći na listiće i propržiti na malo ulja.
+<span id="step-1"></span>**Korak 1.** Crni luk iseći na listiće i propržiti na malo ulja.
 
 <span id="step-2"></span>**Korak 2.** Krompir, šargarepu, tikvice i beli luk očistiti, sitno iseći, pa dodati u propržen crni luk, zaliti supom i kuvati 30 minuta.
 

@@ -27,7 +27,7 @@ ingredients:
   - kesica vanilin šećera
   - ulje za prženje
 instructions:
-  - zamesiti brašno i žumanca sa malo vode, da se dobije testo kao za rezance za supu. Belanca umutiti sa šećerom i vanilom u čvrst sneg, kao za puslice.
+  - Zamesiti brašno i žumanca sa malo vode, da se dobije testo kao za rezance za supu. Belanca umutiti sa šećerom i vanilom u čvrst sneg, kao za puslice.
   - Rastanjiti testo, da bude debljine kore za rezance i iseći na kvadrate. Svaki kvadrat malo razvući rukama i na sredinu staviti po kašičicu snega od belanaca. Spojiti krajeve testa kao kod ružica. Krajeve spojiti čvršće, da se mafiši ne bi prilikom prženja otvarali.
   - Mafiše pržiti u prethodno zagrejanom ulju, na umerenoj temperaturi. Pržene mafiše posuti šećerom u prahu i ređati na tanjir.
 image: /wp-content/uploads/2011/07/baka.verini.mafisi.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** zamesiti brašno i žumanca sa malo vode, da se dobije testo kao za rezance za supu. Belanca umutiti sa šećerom i vanilom u čvrst sneg, kao za puslice.
+<span id="step-1"></span>**Korak 1.** Zamesiti brašno i žumanca sa malo vode, da se dobije testo kao za rezance za supu. Belanca umutiti sa šećerom i vanilom u čvrst sneg, kao za puslice.
 
 <span id="step-2"></span>**Korak 2.** Rastanjiti testo, da bude debljine kore za rezance i iseći na kvadrate. Svaki kvadrat malo razvući rukama i na sredinu staviti po kašičicu snega od belanaca. Spojiti krajeve testa kao kod ružica. Krajeve spojiti čvršće, da se mafiši ne bi prilikom prženja otvarali.
 

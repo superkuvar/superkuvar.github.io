@@ -30,7 +30,7 @@ ingredients:
   - senf, majonez, kečap (po izboru)
   - narendani sir ili kačkavalj (po želji)
 instructions:
-  - u litar supe od kocke (ili ključale slane vode) staviti odreske od soje i lovorov list. Posle desetak minuta kuvanja, izvaditi ih iz supe (vode) i ocediti, pritiskajući svaku šniclu između dlanova, da se oslobodi suvišne vode.
+  - U litar supe od kocke (ili ključale slane vode) staviti odreske od soje i lovorov list. Posle desetak minuta kuvanja, izvaditi ih iz supe (vode) i ocediti, pritiskajući svaku šniclu između dlanova, da se oslobodi suvišne vode.
   - Oceđene odreske uvaljati u brašno, jaja i prezlu i pržiti na prethodno zagrejanom ulju.
 categories:
   - jela bez mesa
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u litar supe od kocke (ili ključale slane vode) staviti odreske od soje i lovorov list. Posle desetak minuta kuvanja, izvaditi ih iz supe (vode) i ocediti, pritiskajući svaku šniclu između dlanova, da se oslobodi suvišne vode.
+<span id="step-1"></span>**Korak 1.** U litar supe od kocke (ili ključale slane vode) staviti odreske od soje i lovorov list. Posle desetak minuta kuvanja, izvaditi ih iz supe (vode) i ocediti, pritiskajući svaku šniclu između dlanova, da se oslobodi suvišne vode.
 
 <span id="step-2"></span>**Korak 2.** Oceđene odreske uvaljati u brašno, jaja i prezlu i pržiti na prethodno zagrejanom ulju.
 

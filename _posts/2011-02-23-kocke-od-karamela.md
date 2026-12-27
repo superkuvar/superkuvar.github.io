@@ -21,7 +21,7 @@ ingredients:
   - šipka vanile
   - šolja i po skuvane crne kafe
 instructions:
-  - u šerpu sipati slatku pavlaku i šećer, dodati vanilu i staviti na štednjak.
+  - U šerpu sipati slatku pavlaku i šećer, dodati vanilu i staviti na štednjak.
   - Kuvati na umerenoj temperaturi, uz stalno mešanje.
   - Kada se karamel masa skuva dodati proceđenu crnu kafu. Zatim nastaviti sa kuvanjem.
   - "Da je masa za kocke-bombone gotova proveriti na sledeći način: uzeti šoljicu hladne vode, kašičicom zahvatiti kuvanu karamel masu, staviti je u vodu, pa ako se masa stvrdne znači da je dovoljno kuvana."
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpu sipati slatku pavlaku i šećer, dodati vanilu i staviti na štednjak.
+<span id="step-1"></span>**Korak 1.** U šerpu sipati slatku pavlaku i šećer, dodati vanilu i staviti na štednjak.
 
 <span id="step-2"></span>**Korak 2.** Kuvati na umerenoj temperaturi, uz stalno mešanje.
 

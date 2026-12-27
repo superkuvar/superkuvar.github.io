@@ -31,7 +31,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - tikvice oprati, oljuštiti i iseći na kocke. Paradajz oljuštiti i iseći na kolutove ili kriške.
+  - Tikvice oprati, oljuštiti i iseći na kocke. Paradajz oljuštiti i iseći na kolutove ili kriške.
   - U podmazanu posudu za pečenje staviti tikvice, posoliti ih, dodati suvi biljni začin i preko sipati prethodno na malo ulja propržen sitno seckani crni luk. Preko tikvica poređati kolutove ili kriške paradajza, malo posoliti, pobiberiti, dodati origano, sitno seckani peršunov list i beli luk.
   - Na ulju propržiti prezle i sipati preko paradajza. Jelo staviti u zagrejanu pećnicu i peći na umeranoj temperaturi, dok ne ukrčka tečnost koju je povrće pustilo.
 image: /wp-content/uploads/2012/povrce.iz.rerne.hero.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice oprati, oljuštiti i iseći na kocke. Paradajz oljuštiti i iseći na kolutove ili kriške.
+<span id="step-1"></span>**Korak 1.** Tikvice oprati, oljuštiti i iseći na kocke. Paradajz oljuštiti i iseći na kolutove ili kriške.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu posudu za pečenje staviti tikvice, posoliti ih, dodati suvi biljni začin i preko sipati prethodno na malo ulja propržen sitno seckani crni luk. Preko tikvica poređati kolutove ili kriške paradajza, malo posoliti, pobiberiti, dodati origano, sitno seckani peršunov list i beli luk.
 

@@ -21,7 +21,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - krompiriće ostrugati ili, ukoliko su sitniji, posoliti šakom krupne morske soli, dobro istrljati rukama i oprati. Očišćene krompiriće posušiti čistom platnenom salvetom.
+  - Krompiriće ostrugati ili, ukoliko su sitniji, posoliti šakom krupne morske soli, dobro istrljati rukama i oprati. Očišćene krompiriće posušiti čistom platnenom salvetom.
   - U sud sipati ulje, pa kada se dobro zagreje, staviti krompiriće i pržiti ih dok ne postanu mekani i dok ne dobiju svetlo braon boju i hrskavu koricu.
   - Pržene krompiriće posoliti i izvaditi iz ulja rešetkastom kašikom.
 categories:
@@ -32,7 +32,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompiriće ostrugati ili, ukoliko su sitniji, posoliti šakom krupne morske soli, dobro istrljati rukama i oprati. Očišćene krompiriće posušiti čistom platnenom salvetom.
+<span id="step-1"></span>**Korak 1.** Krompiriće ostrugati ili, ukoliko su sitniji, posoliti šakom krupne morske soli, dobro istrljati rukama i oprati. Očišćene krompiriće posušiti čistom platnenom salvetom.
 
 <span id="step-2"></span>**Korak 2.** U sud sipati ulje, pa kada se dobro zagreje, staviti krompiriće i pržiti ih dok ne postanu mekani i dok ne dobiju svetlo braon boju i hrskavu koricu.
 

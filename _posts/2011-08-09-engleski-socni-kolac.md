@@ -26,7 +26,7 @@ ingredients:
   - 250 grama šećera (za sirup)
   - kesica vanilin šećera
 instructions:
-  - umutiti jaja sa šećerom, pa dodati ulje, mleko, griz, mlevene orahe, brašno i prašak za pecivo. Sve lagano izmešati. Pripremljeno testo sipati u podmazan i brašnom posut pleh.
+  - Umutiti jaja sa šećerom, pa dodati ulje, mleko, griz, mlevene orahe, brašno i prašak za pecivo. Sve lagano izmešati. Pripremljeno testo sipati u podmazan i brašnom posut pleh.
   - Kolač peći 30 minuta na 200 stepeni, u prethodno zagrejanoj pećnici.
   - U međuvremenu, dok se kolač peče, napraviti sirup od 250 grama šećera, kesice vanilin šećera i 5 decilitara vode. Sirup kuvati desetak minuta.
   - Gotov kolač, kada se malo ohladi, iseći na kocke i preliti vrelim sirupom.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, pa dodati ulje, mleko, griz, mlevene orahe, brašno i prašak za pecivo. Sve lagano izmešati. Pripremljeno testo sipati u podmazan i brašnom posut pleh.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, pa dodati ulje, mleko, griz, mlevene orahe, brašno i prašak za pecivo. Sve lagano izmešati. Pripremljeno testo sipati u podmazan i brašnom posut pleh.
 
 <span id="step-2"></span>**Korak 2.** Kolač peći 30 minuta na 200 stepeni, u prethodno zagrejanoj pećnici.
 

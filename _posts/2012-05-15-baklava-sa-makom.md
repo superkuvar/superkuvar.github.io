@@ -25,7 +25,7 @@ ingredients:
   - 3,5 čaše šećera (preliv)
   - 3 čaše vode (preliv)
 instructions:
-  - umutiti jaja sa šećerom, pa dodati ulje, mileram, vanilin šećer i mak pomešan sa praškom za pecivo. Lagano varjačom izmešati da se dobije ujednačena masa.
+  - Umutiti jaja sa šećerom, pa dodati ulje, mileram, vanilin šećer i mak pomešan sa praškom za pecivo. Lagano varjačom izmešati da se dobije ujednačena masa.
   - U pleh podmazan uljem staviti tri kore, svaku preliti sa malo ulja, pa preko treće premazati fil od maka. Zatim ređati po jednu koru, poprskati je sa malo ulja i premazati filom. Tako raditi sve dok se ne utroši fil. Odozgo baklavu prekriti sa dve kore, koje takođe poprskati uljem, a zatim iseći na kocke.
   - Baklavu prvih dvadeset minuta peći na 200 stepeni, a zatim smanjiti temperaturu na 150 stepeni i peći još tridesetak minuta.
   - Skuvati sirup od šećera i vode (kuvati na tihoj vatri petnaest minuta). Po želji u sirup se mogu dodati kolutovi dobro opranog limuna.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, pa dodati ulje, mileram, vanilin šećer i mak pomešan sa praškom za pecivo. Lagano varjačom izmešati da se dobije ujednačena masa.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, pa dodati ulje, mileram, vanilin šećer i mak pomešan sa praškom za pecivo. Lagano varjačom izmešati da se dobije ujednačena masa.
 
 ![Korak 1 — baklava sa makom](/wp-content/uploads/2012/05/baklava.sa.makom.korak1.jpg)
 

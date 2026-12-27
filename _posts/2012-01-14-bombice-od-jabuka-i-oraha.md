@@ -21,7 +21,7 @@ ingredients:
   - 150 grama mlevenih oraha
   - jedna pomorandža
 instructions:
-  - sipati šećer u šerpu, preliti ga šoljom vode i staviti na štednjak. Kuvati dok se ne dobije gust sirup, kao za slatko.
+  - Sipati šećer u šerpu, preliti ga šoljom vode i staviti na štednjak. Kuvati dok se ne dobije gust sirup, kao za slatko.
   - U međuvremenu, oprati, oljuštiti i na krupno rende istrugati jabuke. U skuvan sirup dodati narendane jabuke, prethodno malo oceđene od soka, i vratiti na štednjak. Kuvati na tihoj vatri, uz stalno mešanje, da masa ne bi zagorela. Pred kraj dodati vanilin šećer i sok od isceđene pomorandže. Kuvati još malo. Kada jabuke dobiju staklast izgled i masa postane gusta, sklonti sa vatre i dodati mlevene orahe.
   - Od prohlađene mase kašičicom uzimati komade i vlažnim rukama praviti kuglice (bombice). Svaku uvaljati u kristal šećer i ređati na poslužavnik.
   - Kada se bombice ohlade, stegnu i prosuše, stavljati ih u papirne korpice i služiti.
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sipati šećer u šerpu, preliti ga šoljom vode i staviti na štednjak. Kuvati dok se ne dobije gust sirup, kao za slatko.
+<span id="step-1"></span>**Korak 1.** Sipati šećer u šerpu, preliti ga šoljom vode i staviti na štednjak. Kuvati dok se ne dobije gust sirup, kao za slatko.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, oprati, oljuštiti i na krupno rende istrugati jabuke. U skuvan sirup dodati narendane jabuke, prethodno malo oceđene od soka, i vratiti na štednjak. Kuvati na tihoj vatri, uz stalno mešanje, da masa ne bi zagorela. Pred kraj dodati vanilin šećer i sok od isceđene pomorandže. Kuvati još malo. Kada jabuke dobiju staklast izgled i masa postane gusta, sklonti sa vatre i dodati mlevene orahe.
 

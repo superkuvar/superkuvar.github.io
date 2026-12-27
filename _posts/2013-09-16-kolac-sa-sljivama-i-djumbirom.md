@@ -1,6 +1,6 @@
 ---
 id: 6108
-title: KOLAČ SA ŠLjIVAMA I ĐUMBIROM
+title: KOLAČ SA ŠLJIVAMA I ĐUMBIROM
 date: 2013-09-16T05:57:21+00:00
 author: mila
 layout: post
@@ -30,7 +30,7 @@ ingredients:
   - 50 g suvog grožđa
   - šećer u prahu
 instructions:
-  - šljive oprati, očistiti od koštica i iseći na šire rezance.
+  - Šljive oprati, očistiti od koštica i iseći na šire rezance.
   - Penasto umutiti jaja sa šećerom. Sipati ulje i jogurt i dobro izmešati. Dodati brašno pomešano sa praškom za pecivo, sodom bikarbonom, cimetom i đumbirom. Ubaciti i prethodno oprano suvo grožđe.
   - Testo lagano izmešati varjačom i sipati u dugačak uži pleh (35 cm h 12 cm) obložen papirom za pečenje. Odozgo, po testu poređati isečene šljive.
   - Kolač staviti u pećnicu zagrejanu na 200 stepeni i peći 45 minuta. Ukoliko se kolač peče u aluminijumskom plehu vreme pečenja će biti oko 60 minuta.
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šljive oprati, očistiti od koštica i iseći na šire rezance.
+<span id="step-1"></span>**Korak 1.** Šljive oprati, očistiti od koštica i iseći na šire rezance.
 
 <span id="step-2"></span>**Korak 2.** Penasto umutiti jaja sa šećerom. Sipati ulje i jogurt i dobro izmešati. Dodati brašno pomešano sa praškom za pecivo, sodom bikarbonom, cimetom i đumbirom. Ubaciti i prethodno oprano suvo grožđe.
 

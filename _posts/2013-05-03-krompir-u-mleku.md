@@ -26,7 +26,7 @@ ingredients:
   - peršunov list
   - 4 kašike ulja
 instructions:
-  - krompir oprati, oljuštiti i iseći na krupnije kocke.
+  - Krompir oprati, oljuštiti i iseći na krupnije kocke.
   - Od ulja i brašna napraviti bledu zapršku, pa dodati mleko i čašu vode. Mešati da se ne zgrudva, a kada proključa dodati isečen krompir i list lovora. Krompir kuvati na tihoj vatri, uz povremeno mešanje. Voditi računa da krompir ne zagori.
   - Kada je krompir skoro gotov posoliti ga, pobiberiti i posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2013/05/krompir.u.mleku.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, oljuštiti i iseći na krupnije kocke.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, oljuštiti i iseći na krupnije kocke.
 
 <span id="step-2"></span>**Korak 2.** Od ulja i brašna napraviti bledu zapršku, pa dodati mleko i čašu vode. Mešati da se ne zgrudva, a kada proključa dodati isečen krompir i list lovora. Krompir kuvati na tihoj vatri, uz povremeno mešanje. Voditi računa da krompir ne zagori.
 

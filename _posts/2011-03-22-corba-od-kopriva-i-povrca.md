@@ -29,7 +29,7 @@ ingredients:
   - so
   - kisela pavlaka
 instructions:
-  - koprivu očistiti, oprati, posoliti, ostaviti da odstoji desetak minuta, a zatim isitniti.
+  - Koprivu očistiti, oprati, posoliti, ostaviti da odstoji desetak minuta, a zatim isitniti.
   - Povrće (mladi crni luk, šargarepu i paškanat) isitniti i propržiti na ulju.
   - U proprženo povrće dodati crvenu mlevenu papriku i šoljicu pirinča, pa naliti sa 7 šolja vode (oko 1,5 litar).
   - Kada voda provri dodati isitnjenu koprivu.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** koprivu očistiti, oprati, posoliti, ostaviti da odstoji desetak minuta, a zatim isitniti.
+<span id="step-1"></span>**Korak 1.** Koprivu očistiti, oprati, posoliti, ostaviti da odstoji desetak minuta, a zatim isitniti.
 
 <span id="step-2"></span>**Korak 2.** Povrće (mladi crni luk, šargarepu i paškanat) isitniti i propržiti na ulju.
 

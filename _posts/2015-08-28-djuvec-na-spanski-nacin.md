@@ -25,7 +25,7 @@ ingredients:
   - bosiljak
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseći i propržiti na ulju da postane mekan. Zatim naliti čašu vode i ostaviti da proključa. Posoliti i dodati biber.
+  - Crni luk očistiti, sitno iseći i propržiti na ulju da postane mekan. Zatim naliti čašu vode i ostaviti da proključa. Posoliti i dodati biber.
   - Tikvice oprati i neoljuštene iseći na kolutove. Krompir i plavi patlidžan oljuštiti, oprati i iseći na tanje kolutove. Paprike oprati, očistiti od semena i iseći na šire komade.
   - U podmazanu posudu za pečenje ređati naizmenično tikvice, paprike, krompir, plavi patlidžan, a između redova stavljati propržen crni luk. Svaki red povrća posuti sa malo isitnjenog suvog bosiljka. Odozgo treba da bude krompir, koji preliti ostatkom isprženog luka. Naliti još malo vode, poklopiti posudu i staviti u pećnicu zagrejanu na 250 stepni. Đuveč peći oko sat – do sat i po, dok ne uvri voda.
 image: /wp-content/uploads/2015/08/djuvec.na.spanski.nacin.hero.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseći i propržiti na ulju da postane mekan. Zatim naliti čašu vode i ostaviti da proključa. Posoliti i dodati biber.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseći i propržiti na ulju da postane mekan. Zatim naliti čašu vode i ostaviti da proključa. Posoliti i dodati biber.
 
 <span id="step-2"></span>**Korak 2.** Tikvice oprati i neoljuštene iseći na kolutove. Krompir i plavi patlidžan oljuštiti, oprati i iseći na tanje kolutove. Paprike oprati, očistiti od semena i iseći na šire komade.
 

@@ -30,7 +30,7 @@ ingredients:
   - origano
   - peršunov list
 instructions:
-  - na ulju prodinstati boraniju i iseckan crni i beli luk. U to dodati sojine komadiće (koji su prethodno obareni u slanoj vodi a zatim oceđeni), pirinač prethodno napola obaren, oljušten i izrendan paradajz, crvenu mlevenu papriku, suvi biljni začin, origano i sitno seckani peršunov list.
+  - Na ulju prodinstati boraniju i iseckan crni i beli luk. U to dodati sojine komadiće (koji su prethodno obareni u slanoj vodi a zatim oceđeni), pirinač prethodno napola obaren, oljušten i izrendan paradajz, crvenu mlevenu papriku, suvi biljni začin, origano i sitno seckani peršunov list.
   - U podmazanu posudu za pečenje sipati pripremljenu boraniju. Peći oko 30 minuta u pećnici zagrejanoj na 220 stepeni.
   - Jelo izvaditi iz pećnice, preliti masom od jaja umućenih sa mlekom i peći još dvadesetak minuta.
 image: /wp-content/uploads/2011/06/zapecena.boranija.sa.sojinim.komadicima.hero.jpg
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju prodinstati boraniju i iseckan crni i beli luk. U to dodati sojine komadiće (koji su prethodno obareni u slanoj vodi a zatim oceđeni), pirinač prethodno napola obaren, oljušten i izrendan paradajz, crvenu mlevenu papriku, suvi biljni začin, origano i sitno seckani peršunov list.
+<span id="step-1"></span>**Korak 1.** Na ulju prodinstati boraniju i iseckan crni i beli luk. U to dodati sojine komadiće (koji su prethodno obareni u slanoj vodi a zatim oceđeni), pirinač prethodno napola obaren, oljušten i izrendan paradajz, crvenu mlevenu papriku, suvi biljni začin, origano i sitno seckani peršunov list.
 
 <span id="step-2"></span>**Korak 2.** U podmazanu posudu za pečenje sipati pripremljenu boraniju. Peći oko 30 minuta u pećnici zagrejanoj na 220 stepeni.
 

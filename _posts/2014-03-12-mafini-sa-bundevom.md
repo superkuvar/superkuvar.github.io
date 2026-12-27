@@ -31,7 +31,7 @@ ingredients:
   - bundeva (150 grama)
   - malo suvog grožđa
 instructions:
-  - umutiti žumanca sa šećerom i medom, dodati ulje, mleko i kiselu pavlaku. Izmešati, a zatim dodati brašno pomešano sa praškom za pecivo, cimetom i mlevenim đumbirom (ili narendanim ukoliko imate svež koren). Testo izmešati, pa dodati čvrst sneg od belanaca, iseckano suvo grožđe i narendanu bundevu.
+  - Umutiti žumanca sa šećerom i medom, dodati ulje, mleko i kiselu pavlaku. Izmešati, a zatim dodati brašno pomešano sa praškom za pecivo, cimetom i mlevenim đumbirom (ili narendanim ukoliko imate svež koren). Testo izmešati, pa dodati čvrst sneg od belanaca, iseckano suvo grožđe i narendanu bundevu.
   - Kalup za mafine obložiti papirnim korpicama. U svaku korpicu sipati testo do 2/3 visine kalupa.
   - Mafine staviti u pećnicu zagrejanu na 200 stepeni i peći 30 minuta. Kada su mafini pečeni ostaviti ih dva-tri minuta u kalupu a zatim izvaditi iz papirnih korpica. Po želji posuti šećerom u prahu.
 categories:
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti žumanca sa šećerom i medom, dodati ulje, mleko i kiselu pavlaku. Izmešati, a zatim dodati brašno pomešano sa praškom za pecivo, cimetom i mlevenim đumbirom (ili narendanim ukoliko imate svež koren). Testo izmešati, pa dodati čvrst sneg od belanaca, iseckano suvo grožđe i narendanu bundevu.
+<span id="step-1"></span>**Korak 1.** Umutiti žumanca sa šećerom i medom, dodati ulje, mleko i kiselu pavlaku. Izmešati, a zatim dodati brašno pomešano sa praškom za pecivo, cimetom i mlevenim đumbirom (ili narendanim ukoliko imate svež koren). Testo izmešati, pa dodati čvrst sneg od belanaca, iseckano suvo grožđe i narendanu bundevu.
 
 <span id="step-2"></span>**Korak 2.** Kalup za mafine obložiti papirnim korpicama. U svaku korpicu sipati testo do 2/3 visine kalupa.
 

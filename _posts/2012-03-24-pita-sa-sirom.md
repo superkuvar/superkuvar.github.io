@@ -24,7 +24,7 @@ ingredients:
   - mineralna voda
   - čaša ulja
 instructions:
-  - dobro izmešati žumanca, izmrvljen sir, kajmak, čvrst sneg od belanaca, pa dodati ulje i malo mineralne vode.
+  - Dobro izmešati žumanca, izmrvljen sir, kajmak, čvrst sneg od belanaca, pa dodati ulje i malo mineralne vode.
   - Dublju, malo veću šerpu podmazati uljem i na dno staviti dve kore, a zatim ređati ovlaš nagužvane kore, prelivati ih filom od sira i jaja, pa opet kore pa fil, dok se ne utroši sav materijal.
   - Poslednjom korom prekriti pitu i poprskati je mešavinom vode i ulja.
   - Šerpu sa pitom staviti u zagrejanu pećnicu. Prvih 10-15 minuta pitu peći na 250 stepeni. Zatim smanjiti temperaturu i peći još 20 minuta na 220 stepeni.
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** dobro izmešati žumanca, izmrvljen sir, kajmak, čvrst sneg od belanaca, pa dodati ulje i malo mineralne vode.
+<span id="step-1"></span>**Korak 1.** Dobro izmešati žumanca, izmrvljen sir, kajmak, čvrst sneg od belanaca, pa dodati ulje i malo mineralne vode.
 
 <span id="step-2"></span>**Korak 2.** Dublju, malo veću šerpu podmazati uljem i na dno staviti dve kore, a zatim ređati ovlaš nagužvane kore, prelivati ih filom od sira i jaja, pa opet kore pa fil, dok se ne utroši sav materijal.
 

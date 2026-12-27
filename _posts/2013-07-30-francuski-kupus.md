@@ -30,7 +30,7 @@ ingredients:
   - ulje
   - 1 kašičica skroba
 instructions:
-  - meso iseći na kockice, a crni luk na rebarca. Luk kratko propržiti,  posoliti, pobiberiti, dodati crvenu mlevenu papriku, kim i lovorov list. Izmešati, sjediniti sa mesom, naliti sa malo tople vode i dinstati oko 20 minuta.
+  - Meso iseći na kockice, a crni luk na rebarca. Luk kratko propržiti,  posoliti, pobiberiti, dodati crvenu mlevenu papriku, kim i lovorov list. Izmešati, sjediniti sa mesom, naliti sa malo tople vode i dinstati oko 20 minuta.
   - U međuvremenu, očistiti kupus i šargarepu. Kupus iseći na kriške, a šargarepu na kolutove i dodati u meso. Naliti sa još malo tople vode i po potrebi još malo posoliti.
   - Preko kupusa poređati slaninu isečenu na režnjeve. Kuvati još oko 40 minuta, dok povrće ne omekša. U kupus dodati skrob razmućen u malo hladne vode i još jednom prokuvati.
 image: /wp-content/uploads/2013/07/francuski.kupus.hero.jpg
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** meso iseći na kockice, a crni luk na rebarca. Luk kratko propržiti,  posoliti, pobiberiti, dodati crvenu mlevenu papriku, kim i lovorov list. Izmešati, sjediniti sa mesom, naliti sa malo tople vode i dinstati oko 20 minuta.
+<span id="step-1"></span>**Korak 1.** Meso iseći na kockice, a crni luk na rebarca. Luk kratko propržiti,  posoliti, pobiberiti, dodati crvenu mlevenu papriku, kim i lovorov list. Izmešati, sjediniti sa mesom, naliti sa malo tople vode i dinstati oko 20 minuta.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, očistiti kupus i šargarepu. Kupus iseći na kriške, a šargarepu na kolutove i dodati u meso. Naliti sa još malo tople vode i po potrebi još malo posoliti.
 

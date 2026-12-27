@@ -1,6 +1,6 @@
 ---
 id: 1730
-title: KRALjEVSKE KOCKE
+title: KRALJEVSKE KOCKE
 date: 2011-08-16T10:04:51+00:00
 author: mila
 layout: post
@@ -32,7 +32,7 @@ ingredients:
   - kašika margarina
   - 3 kašike mleka
 instructions:
-  - ulupati čvrst sneg od belanaca, dodati šećer, brašno, rendanu čokoladu, seckane orahe i kašiku ulja. Testo lagano izmešati i sipati u veći podmazan i brašnom posut pleh. Peći 15-20 minuta na 180 stepeni. Kora treba da bude veličine oblande. Ispečeno testo izručiti na radnu površinu.
+  - Ulupati čvrst sneg od belanaca, dodati šećer, brašno, rendanu čokoladu, seckane orahe i kašiku ulja. Testo lagano izmešati i sipati u veći podmazan i brašnom posut pleh. Peći 15-20 minuta na 180 stepeni. Kora treba da bude veličine oblande. Ispečeno testo izručiti na radnu površinu.
   - "U međuvremenu, skuvati krem na sledeći način: devet žumanaca, jedno celo jaje i 250 grama šećera staviti u metalni sud, pa kuvati na pari, dok se masa ne zgusne. Dodati vanilin šećer i ostaviti da se ohladi. U ohlađen krem umešati omekšali margarin."
   - Na jedan list oblande, na reljefni deo, sipati polovinu krema i razmazati širim nožem, da bude ujednačene debljine. Odozgo staviti ipečeno testo, preko njega ostatak krema i sve prekriti drugom oblandom, tako da ravna strana bude odozgo a reljefna do krema. Lagano pritisnuti rukama, da se kora i oblande slepe sa filom.
   - Na tihoj vatri istopiti čokoladu sa margarinom i mlekom, pa ovom glazurom preliti kolač. Ostaviti da se kolač potpuno ohladi i stegne, a zatim ga iseći na kocke.
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** ulupati čvrst sneg od belanaca, dodati šećer, brašno, rendanu čokoladu, seckane orahe i kašiku ulja. Testo lagano izmešati i sipati u veći podmazan i brašnom posut pleh. Peći 15-20 minuta na 180 stepeni. Kora treba da bude veličine oblande. Ispečeno testo izručiti na radnu površinu.
+<span id="step-1"></span>**Korak 1.** Ulupati čvrst sneg od belanaca, dodati šećer, brašno, rendanu čokoladu, seckane orahe i kašiku ulja. Testo lagano izmešati i sipati u veći podmazan i brašnom posut pleh. Peći 15-20 minuta na 180 stepeni. Kora treba da bude veličine oblande. Ispečeno testo izručiti na radnu površinu.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, skuvati krem na sledeći način: devet žumanaca, jedno celo jaje i 250 grama šećera staviti u metalni sud, pa kuvati na pari, dok se masa ne zgusne. Dodati vanilin šećer i ostaviti da se ohladi. U ohlađen krem umešati omekšali margarin.
 

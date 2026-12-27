@@ -25,7 +25,7 @@ ingredients:
   - šećer u prahu
   - kesica vanilin šećera
 instructions:
-  - izvaditi margarin iz frižidera i kad malo omekša, utrljati ga sa brašnom. Zatim dodati šećer, kokosovo brašno i brašno pomešano sa praškom za pecivo. Uz dolivanje po malo mlake vode zamesiti glatko mekše testo.
+  - Izvaditi margarin iz frižidera i kad malo omekša, utrljati ga sa brašnom. Zatim dodati šećer, kokosovo brašno i brašno pomešano sa praškom za pecivo. Uz dolivanje po malo mlake vode zamesiti glatko mekše testo.
   - Otkidati komade testa, od svakog napraviti lopticu i na pobrašnjenoj radnoj površini razvući oklagijom u obliku kruga, a zatim seći na trouglove. Uvijati kiflice i ređati ih u pleh obložen papirom za pečenje.
   - Kiflice peći oko 25 minuta u pećnici zagrejanoj na 180 stepeni. Treba da ostanu blede.
   - Pečene kiflice uvaljati u šećer u prahu pomešan sa vanilin šećerom
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** izvaditi margarin iz frižidera i kad malo omekša, utrljati ga sa brašnom. Zatim dodati šećer, kokosovo brašno i brašno pomešano sa praškom za pecivo. Uz dolivanje po malo mlake vode zamesiti glatko mekše testo.
+<span id="step-1"></span>**Korak 1.** Izvaditi margarin iz frižidera i kad malo omekša, utrljati ga sa brašnom. Zatim dodati šećer, kokosovo brašno i brašno pomešano sa praškom za pecivo. Uz dolivanje po malo mlake vode zamesiti glatko mekše testo.
 
 <span id="step-2"></span>**Korak 2.** Otkidati komade testa, od svakog napraviti lopticu i na pobrašnjenoj radnoj površini razvući oklagijom u obliku kruga, a zatim seći na trouglove. Uvijati kiflice i ređati ih u pleh obložen papirom za pečenje.
 

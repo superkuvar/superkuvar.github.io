@@ -26,7 +26,7 @@ ingredients:
   - 100 grama šećera u prahu
   - 100 grama kokosovog brašna
 instructions:
-  - vrelu kafu izmešati sa šećerom i margarinom, dodati mleveni keks i istopljenu čokoladu, pa sve dobro sjediniti. Masu podeliti na dva dela i svaki deo razvući preko parčeta aluminijumske folije u tanke, pravougaone kore.
+  - Vrelu kafu izmešati sa šećerom i margarinom, dodati mleveni keks i istopljenu čokoladu, pa sve dobro sjediniti. Masu podeliti na dva dela i svaki deo razvući preko parčeta aluminijumske folije u tanke, pravougaone kore.
   - Zamesiti svetlo testo od istopljenog margarina, šećera u prahu i kokosa. Testo sa kokosom podeliti na dva dela i premazati preko tamnog testa. Zatim uviti oba rolata.
   - Rolate staviti u frižider, da se pre sečenja stegnu.
 image: /wp-content/uploads/2011/08/rolat.sa.kokosom.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** vrelu kafu izmešati sa šećerom i margarinom, dodati mleveni keks i istopljenu čokoladu, pa sve dobro sjediniti. Masu podeliti na dva dela i svaki deo razvući preko parčeta aluminijumske folije u tanke, pravougaone kore.
+<span id="step-1"></span>**Korak 1.** Vrelu kafu izmešati sa šećerom i margarinom, dodati mleveni keks i istopljenu čokoladu, pa sve dobro sjediniti. Masu podeliti na dva dela i svaki deo razvući preko parčeta aluminijumske folije u tanke, pravougaone kore.
 
 <span id="step-2"></span>**Korak 2.** Zamesiti svetlo testo od istopljenog margarina, šećera u prahu i kokosa. Testo sa kokosom podeliti na dva dela i premazati preko tamnog testa. Zatim uviti oba rolata.
 

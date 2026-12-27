@@ -25,7 +25,7 @@ ingredients:
   - sirće
   - biber
 instructions:
-  - kupus očistiti od spoljnih listova, oprati i iseći na pola ili četvrtine, uzduž po korenu. Ukloniti koren, pa kupus iseći nožem na tanke rezance ili izrendati pomoću rendeta, a može se isitniti i u ”secku”.
+  - Kupus očistiti od spoljnih listova, oprati i iseći na pola ili četvrtine, uzduž po korenu. Ukloniti koren, pa kupus iseći nožem na tanke rezance ili izrendati pomoću rendeta, a može se isitniti i u ”secku”.
   - Iseckan kupus posoliti, izmešati pa dodati sirće, ulje i biber, ponovo izmešati i ostaviti da kratko odstoji. Najbolje je čistom rukom izgnječiti ovlaš rezance kupusa, da malo omeknu.
 image: /wp-content/uploads/2012/06/salata.od.svezeg.kupusa.hero.jpg
 og_image: /wp-content/uploads/2012/06/salata.od.svezeg.kupusa.og.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti od spoljnih listova, oprati i iseći na pola ili četvrtine, uzduž po korenu. Ukloniti koren, pa kupus iseći nožem na tanke rezance ili izrendati pomoću rendeta, a može se isitniti i u ”secku”.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti od spoljnih listova, oprati i iseći na pola ili četvrtine, uzduž po korenu. Ukloniti koren, pa kupus iseći nožem na tanke rezance ili izrendati pomoću rendeta, a može se isitniti i u ”secku”.
 
 <span id="step-2"></span>**Korak 2.** Iseckan kupus posoliti, izmešati pa dodati sirće, ulje i biber, ponovo izmešati i ostaviti da kratko odstoji. Najbolje je čistom rukom izgnječiti ovlaš rezance kupusa, da malo omeknu.
 

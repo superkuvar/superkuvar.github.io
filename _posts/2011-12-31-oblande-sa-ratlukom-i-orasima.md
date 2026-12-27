@@ -14,7 +14,7 @@ description: >-
 prep_time: PT15M
 cook_time: PT15M
 total_time: PT2H
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 330 kalorija po porciji
 ingredients:
   - pakovanje oblandi
@@ -24,7 +24,7 @@ ingredients:
   - rendana kora od limuna
   - malo vode
 instructions:
-  - sipati šećer u šerpu, preliti sa malo vode i staviti na štednjak. Ušpinovati da sirup bude malo ređi nego za slatko.
+  - Sipati šećer u šerpu, preliti sa malo vode i staviti na štednjak. Ušpinovati da sirup bude malo ređi nego za slatko.
   - U ušpinovan šećer dodati iseckan ratluk i neprestano mešati dok se ne rastopi. Zatim dodati mlevene orahe i malo dobro oprane narendane kore od limuna.
   - Mlakim filom premazati listove oblande. Prilikom stavljanja sledećeg lista oblande, dobro ga pritisnuti dlanovima po celoj površini, pa zatim filovati.
   - Gotovu oblandu prekriti folijom ili platnenom salvetom, pritisnuti nekim težim predmetom i tako ostaviti nekoliko sati ili do sutradan, da se listovi dobro spoje sa filom.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sipati šećer u šerpu, preliti sa malo vode i staviti na štednjak. Ušpinovati da sirup bude malo ređi nego za slatko.
+<span id="step-1"></span>**Korak 1.** Sipati šećer u šerpu, preliti sa malo vode i staviti na štednjak. Ušpinovati da sirup bude malo ređi nego za slatko.
 
 <span id="step-2"></span>**Korak 2.** U ušpinovan šećer dodati iseckan ratluk i neprestano mešati dok se ne rastopi. Zatim dodati mlevene orahe i malo dobro oprane narendane kore od limuna.
 

@@ -29,7 +29,7 @@ ingredients:
   - 4 litra vode
   - kesica vinobrana
 instructions:
-  - krastavčićima ukloniti peteljke i osušeni ostatak cveta, a zatim dobro oprati, obrisati i ređati u tegle. U svaku teglu sa kornišonima staviti lovorov list, biber u zrnu i polovine očišćenog rena.
+  - Krastavčićima ukloniti peteljke i osušeni ostatak cveta, a zatim dobro oprati, obrisati i ređati u tegle. U svaku teglu sa kornišonima staviti lovorov list, biber u zrnu i polovine očišćenog rena.
   - Od vode, sirćeta, šećera i soli skuvati presolac. U ohlađen presolac dodati kesicu vinobrana, pa preliti krastavčiće. Tegle povezati ili zatvoriti poklopcima i odložiti u ostavu.
 image: /wp-content/uploads/2012/09/kiseli.krastavcici.hero.jpg
 og_image: /wp-content/uploads/2012/09/kiseli.krastavcici.og.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krastavčićima ukloniti peteljke i osušeni ostatak cveta, a zatim dobro oprati, obrisati i ređati u tegle. U svaku teglu sa kornišonima staviti lovorov list, biber u zrnu i polovine očišćenog rena.
+<span id="step-1"></span>**Korak 1.** Krastavčićima ukloniti peteljke i osušeni ostatak cveta, a zatim dobro oprati, obrisati i ređati u tegle. U svaku teglu sa kornišonima staviti lovorov list, biber u zrnu i polovine očišćenog rena.
 
 <span id="step-2"></span>**Korak 2.** Od vode, sirćeta, šećera i soli skuvati presolac. U ohlađen presolac dodati kesicu vinobrana, pa preliti krastavčiće. Tegle povezati ili zatvoriti poklopcima i odložiti u ostavu.
 

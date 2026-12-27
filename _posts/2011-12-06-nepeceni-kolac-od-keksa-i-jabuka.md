@@ -26,7 +26,7 @@ ingredients:
   - kesica cimeta (po želji)
   - 2 kesice šlaga
 instructions:
-  - jabuke oprati, oljuštiti i iseći na komadiće. Staviti ih u šerpu, dodati šećer, preliti litrom vode i kuvati dok ne omekšaju.
+  - Jabuke oprati, oljuštiti i iseći na komadiće. Staviti ih u šerpu, dodati šećer, preliti litrom vode i kuvati dok ne omekšaju.
   - U drugi sud odliti 4 decilitra tečnosti u kojoj su se jabuke kuvale (za potapanje keksa). Kuvane jabuke dobro izgnječiti viljuškom ili izmiksati.
   - Razmutiti puding sa malo hladne vode, sipati ga u izmiksane jabuke i kuvati 2-3 minuta, dok se masa ne zgusne. Ko voli, može dodati kesicu cimeta.
   - Na veći poslužavnik ređati red keksa prethodno umočenog u sirup u kom su se jabuke kuvale, preko staviti fil od jabuka i pudinga, poravnati nožem, pa opet ređati keks, a zatim jabuke sa pudingom, dok se sve ne utroši. Odozgo treba da bude fil.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jabuke oprati, oljuštiti i iseći na komadiće. Staviti ih u šerpu, dodati šećer, preliti litrom vode i kuvati dok ne omekšaju.
+<span id="step-1"></span>**Korak 1.** Jabuke oprati, oljuštiti i iseći na komadiće. Staviti ih u šerpu, dodati šećer, preliti litrom vode i kuvati dok ne omekšaju.
 
 <span id="step-2"></span>**Korak 2.** U drugi sud odliti 4 decilitra tečnosti u kojoj su se jabuke kuvale (za potapanje keksa). Kuvane jabuke dobro izgnječiti viljuškom ili izmiksati.
 

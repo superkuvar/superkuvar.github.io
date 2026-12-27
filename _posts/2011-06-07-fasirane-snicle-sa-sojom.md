@@ -31,7 +31,7 @@ ingredients:
   - 2 čena belog luka – po ukusu
   - ulje
 instructions:
-  - sojine ljuspice preliti mlakom vodom i ostaviti da odstoje dvadeset minuta, a zatim ih dobro ocediti.
+  - Sojine ljuspice preliti mlakom vodom i ostaviti da odstoje dvadeset minuta, a zatim ih dobro ocediti.
   - Crni luk očistiti, sitno iseckati i propržiti na ulju, da postane staklast.
   - U propržen luk dodati meso, oceđene sojine ljuspice, jaja, so, biber, kašičicu seckanog peršunovog lista i seckani beli luk.
   - Masu dobro umesiti rukom, ostaviti u frižideru da odstoji 15 minuta, pa oblikovati šnicle i pržiti ih na prethodno zagrejanom ulju.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sojine ljuspice preliti mlakom vodom i ostaviti da odstoje dvadeset minuta, a zatim ih dobro ocediti.
+<span id="step-1"></span>**Korak 1.** Sojine ljuspice preliti mlakom vodom i ostaviti da odstoje dvadeset minuta, a zatim ih dobro ocediti.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseckati i propržiti na ulju, da postane staklast.
 

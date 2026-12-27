@@ -23,7 +23,7 @@ ingredients:
   - jabukovo sirće (3 kašike)
   - ulje
 instructions:
-  - šargarepu i ren oprati, oljuštiti i sitno narendati na trenici.
+  - Šargarepu i ren oprati, oljuštiti i sitno narendati na trenici.
   - U činiju za salatu staviti narendanu šargarepu i ren, posoliti po ukusu, dodati sirće i ulje i izmešati.
 image: /wp-content/uploads/2015/02/salata.od.sargarepe.rena.hero.jpg
 og_image: /wp-content/uploads/2015/02/salata.od.sargarepe.rena.og.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu i ren oprati, oljuštiti i sitno narendati na trenici.
+<span id="step-1"></span>**Korak 1.** Šargarepu i ren oprati, oljuštiti i sitno narendati na trenici.
 
 <span id="step-2"></span>**Korak 2.** U činiju za salatu staviti narendanu šargarepu i ren, posoliti po ukusu, dodati sirće i ulje i izmešati.
 

@@ -29,7 +29,7 @@ ingredients:
   - 1 limun
   - ulje
 instructions:
-  - kupus očistiti, oprati i sitno iseckati (kao za ribanac). Iseckan kupus staviti na zagrejano ulje, pa dodati izrendanu šargarepu i oljuštene izrendane jabuke. Naliti šoljom tople vode, poklopiti i dinstati na slabijoj vatri.
+  - Kupus očistiti, oprati i sitno iseckati (kao za ribanac). Iseckan kupus staviti na zagrejano ulje, pa dodati izrendanu šargarepu i oljuštene izrendane jabuke. Naliti šoljom tople vode, poklopiti i dinstati na slabijoj vatri.
   - Posle tridesetak minuta u kupus dodati oljušten i izrendan krompir, posoliti, dodati suvi biljni začin, malo bibera i kim. Promešati i doliti još malo tople vode, ukoliko je potrebno. Dinstati dok kupus ne omekša. Pri kraju dinstanja dodati kašiku šećera i sok od jednog limuna.
 image: /wp-content/uploads/2012/neobican.kupus.hero.jpg
 og_image: /wp-content/uploads/2012/neobican.kupus.og.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti, oprati i sitno iseckati (kao za ribanac). Iseckan kupus staviti na zagrejano ulje, pa dodati izrendanu šargarepu i oljuštene izrendane jabuke. Naliti šoljom tople vode, poklopiti i dinstati na slabijoj vatri.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti, oprati i sitno iseckati (kao za ribanac). Iseckan kupus staviti na zagrejano ulje, pa dodati izrendanu šargarepu i oljuštene izrendane jabuke. Naliti šoljom tople vode, poklopiti i dinstati na slabijoj vatri.
 
 <span id="step-2"></span>**Korak 2.** Posle tridesetak minuta u kupus dodati oljušten i izrendan krompir, posoliti, dodati suvi biljni začin, malo bibera i kim. Promešati i doliti još malo tople vode, ukoliko je potrebno. Dinstati dok kupus ne omekša. Pri kraju dinstanja dodati kašiku šećera i sok od jednog limuna.
 

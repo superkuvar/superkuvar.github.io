@@ -28,7 +28,7 @@ ingredients:
   - biber
   - muskatni oraščić
 instructions:
-  - bundevu očistiti, oljuštiti, iseći na kockice, naliti vodom, da ogrezne, posoliti, dodati lovorov list i kuvati. U toku kuvanja dolivati po malo tople vode. Kada je bundeva kuvana, ocediti je od vode i ispasirati.
+  - Bundevu očistiti, oljuštiti, iseći na kockice, naliti vodom, da ogrezne, posoliti, dodati lovorov list i kuvati. U toku kuvanja dolivati po malo tople vode. Kada je bundeva kuvana, ocediti je od vode i ispasirati.
   - Na tihoj vatri rastopiti margarin, dodati brašno i uz mešanje varjačom pržiti minut-dva, vodeći računa da brašno ne požuti. Zatim postepeno, uz stalno mešanje žicom za mućenje, sipati vruće mleko i kuvati 3-4 minuta. U gotov bešamel sos dodati so, biber, muskatni oraščić i narendani kačkavalj.
   - Ispasiranu bundevu dodati u bešamel sos, izmešati i sipati u podmazanu posudu za pečenje. Pire zapeći 15 minuta na 180 stepeni, u prethodno zagrejanoj pećnici.
   - Gotov pire posuti ostatkom narendanog kačkavalja.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu očistiti, oljuštiti, iseći na kockice, naliti vodom, da ogrezne, posoliti, dodati lovorov list i kuvati. U toku kuvanja dolivati po malo tople vode. Kada je bundeva kuvana, ocediti je od vode i ispasirati.
+<span id="step-1"></span>**Korak 1.** Bundevu očistiti, oljuštiti, iseći na kockice, naliti vodom, da ogrezne, posoliti, dodati lovorov list i kuvati. U toku kuvanja dolivati po malo tople vode. Kada je bundeva kuvana, ocediti je od vode i ispasirati.
 
 <span id="step-2"></span>**Korak 2.** Na tihoj vatri rastopiti margarin, dodati brašno i uz mešanje varjačom pržiti minut-dva, vodeći računa da brašno ne požuti. Zatim postepeno, uz stalno mešanje žicom za mućenje, sipati vruće mleko i kuvati 3-4 minuta. U gotov bešamel sos dodati so, biber, muskatni oraščić i narendani kačkavalj.
 

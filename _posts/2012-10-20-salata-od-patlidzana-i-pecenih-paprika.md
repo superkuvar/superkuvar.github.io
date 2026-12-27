@@ -1,6 +1,6 @@
 ---
 id: 4522
-title: SALATA OD PATLIDžANA I PEČENIH PAPRIKA
+title: SALATA OD PATLIDŽANA I PEČENIH PAPRIKA
 date: 2012-10-20T11:59:26+00:00
 author: mila
 layout: post
@@ -29,7 +29,7 @@ ingredients:
   - biber
   - peršunov list
 instructions:
-  - plavi patlidžan oprati, oljuštiti, iseći na režnjeve, posoliti i ostaviti dvadesetak minuta da odstoji. Nakon toga patlidžan ocediti od vode koju je pustio i ispržiti na ulju. Kada se ohladi iseći ga na trakice.
+  - Plavi patlidžan oprati, oljuštiti, iseći na režnjeve, posoliti i ostaviti dvadesetak minuta da odstoji. Nakon toga patlidžan ocediti od vode koju je pustio i ispržiti na ulju. Kada se ohladi iseći ga na trakice.
   - Paprike oprati, ispeći, oljuštiti, očistiti od semena, takođe iseći na trake i propržiti na ulju.
   - U činiji za salatu pomešati patlidžan, paprike i izmrvljen sir. Posoliti, pobiberiti, dodati sirće, iseckan beli luk i peršunov list, pa dobro izmešati. Odozgo salatu posuti izmrvljenim sirom.
 image: /wp-content/uploads/2012/10/salata.od.patlidzana.i.pecenih.paprika.hero.jpg
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, iseći na režnjeve, posoliti i ostaviti dvadesetak minuta da odstoji. Nakon toga patlidžan ocediti od vode koju je pustio i ispržiti na ulju. Kada se ohladi iseći ga na trakice.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, iseći na režnjeve, posoliti i ostaviti dvadesetak minuta da odstoji. Nakon toga patlidžan ocediti od vode koju je pustio i ispržiti na ulju. Kada se ohladi iseći ga na trakice.
 
 <span id="step-2"></span>**Korak 2.** Paprike oprati, ispeći, oljuštiti, očistiti od semena, takođe iseći na trake i propržiti na ulju.
 

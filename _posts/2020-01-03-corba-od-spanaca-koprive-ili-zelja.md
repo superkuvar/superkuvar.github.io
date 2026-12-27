@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: ČORBA OD SPANAĆA, KOPRIVE ILI ZELjA
+title: ČORBA OD SPANAĆA, KOPRIVE ILI ZELJA
 date: 2020-01-03
 author: sneki
 layout: post

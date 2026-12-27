@@ -31,7 +31,7 @@ ingredients:
   - 100 grama čokolade za kuvanje (za preliv)
   - 50 grama margarina (za preliv)
 instructions:
-  - umutiti jaja sa šećerom, pa dodati ulje, mleko, griz pomešan sa praškom za pecivo, izrendane jabuke i suvo grožđe ili seckane orahe. Testo izmešati i sipati u pleh prekriven papirom za pečenje.
+  - Umutiti jaja sa šećerom, pa dodati ulje, mleko, griz pomešan sa praškom za pecivo, izrendane jabuke i suvo grožđe ili seckane orahe. Testo izmešati i sipati u pleh prekriven papirom za pečenje.
   - Kolač peći na umeranoj temperaturi oko 45 minuta.
   - Pečen kolač malo prohladiti, pa odozgo sipati vreo preliv skuvan od mleka, šećera, margarina i čokolade.
   - Kada se preliv ohladi i stegne, kolač iseći na kocke ili modlom vaditi željene oblike.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, pa dodati ulje, mleko, griz pomešan sa praškom za pecivo, izrendane jabuke i suvo grožđe ili seckane orahe. Testo izmešati i sipati u pleh prekriven papirom za pečenje.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, pa dodati ulje, mleko, griz pomešan sa praškom za pecivo, izrendane jabuke i suvo grožđe ili seckane orahe. Testo izmešati i sipati u pleh prekriven papirom za pečenje.
 
 <span id="step-2"></span>**Korak 2.** Kolač peći na umeranoj temperaturi oko 45 minuta.
 

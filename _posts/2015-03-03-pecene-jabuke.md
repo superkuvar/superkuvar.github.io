@@ -14,7 +14,7 @@ description: >-
 prep_time: PT25M
 cook_time: PT40M
 total_time: PT1H5M
-servings: 8 porcije
+servings: 8 porcija
 nutrition: oko 220 kalorija po porciji
 ingredients:
   - kisele jabuke (8 većih ili količina po želji)
@@ -23,7 +23,7 @@ ingredients:
   - šećer
   - mleveni orasi (3 kašike)
 instructions:
-  - jabuke oprati i oljuštiti. Nožem ili kašičicom izdubiti jabuke, vodeći računa da se ne probije dno, da donji deo ostane čitav.
+  - Jabuke oprati i oljuštiti. Nožem ili kašičicom izdubiti jabuke, vodeći računa da se ne probije dno, da donji deo ostane čitav.
   - Pomešati pekmez i mlevene orahe.
   - U podmazan pleh poređati jabuke, prethodno dok su još vlažne, uvaljati ih u kristal šećer. Svaku izdubljenu jabuku puniti kašičicom smese od mlevenih oraha i pekmeza, a odozgo staviti po komadić margarina.
   - Zagrejati pećnicu na 200 stepeni, staviti jabuke i peći dok ne omekšaju i dobiju smeđu boju. Pred kraj pečenja, ukoliko je potrebno, jabuke prekriti aluminijumskom folijom da ne bi pregorele.
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** jabuke oprati i oljuštiti. Nožem ili kašičicom izdubiti jabuke, vodeći računa da se ne probije dno, da donji deo ostane čitav.
+<span id="step-1"></span>**Korak 1.** Jabuke oprati i oljuštiti. Nožem ili kašičicom izdubiti jabuke, vodeći računa da se ne probije dno, da donji deo ostane čitav.
 
 <span id="step-2"></span>**Korak 2.** Pomešati pekmez i mlevene orahe.
 

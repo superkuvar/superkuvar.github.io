@@ -26,7 +26,7 @@ ingredients:
   - kim
   - ulje
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na malo ulja. Paradajz oljuštiti, iseći na sitnije komade i sjediniti sa lukom. Kuvati na tihoj vatri, dok se paradajz malo ne zgusne a zatim posoliti, pobiberiti i dodati seckani peršunov list.
+  - Crni luk očistiti, sitno iseckati i propržiti na malo ulja. Paradajz oljuštiti, iseći na sitnije komade i sjediniti sa lukom. Kuvati na tihoj vatri, dok se paradajz malo ne zgusne a zatim posoliti, pobiberiti i dodati seckani peršunov list.
   - U međuvremenu, kupus očistiti, oprati, iseći na osmine i skuvati u posoljenoj vodi u koju je dodat kim. Kada je kupus kuvan, ocediti ga od vode, sipati u sos od paradajza i kuvati još dvadesetak minuta.
 image: /wp-content/uploads/2012/11/kupus.u.paradajz.sosu.hero.jpg
 og_image: /wp-content/uploads/2012/11/kupus.u.paradajz.sosu.og.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na malo ulja. Paradajz oljuštiti, iseći na sitnije komade i sjediniti sa lukom. Kuvati na tihoj vatri, dok se paradajz malo ne zgusne a zatim posoliti, pobiberiti i dodati seckani peršunov list.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na malo ulja. Paradajz oljuštiti, iseći na sitnije komade i sjediniti sa lukom. Kuvati na tihoj vatri, dok se paradajz malo ne zgusne a zatim posoliti, pobiberiti i dodati seckani peršunov list.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, kupus očistiti, oprati, iseći na osmine i skuvati u posoljenoj vodi u koju je dodat kim. Kada je kupus kuvan, ocediti ga od vode, sipati u sos od paradajza i kuvati još dvadesetak minuta.
 

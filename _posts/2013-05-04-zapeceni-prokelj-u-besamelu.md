@@ -1,6 +1,6 @@
 ---
 id: 5653
-title: ZAPEČENI PROKELj U BEŠAMELU
+title: ZAPEČENI PROKELJ U BEŠAMELU
 date: 2013-05-04T12:07:37+00:00
 author: mila
 layout: post
@@ -31,7 +31,7 @@ ingredients:
   - 2 kašike prezli
   - ulje
 instructions:
-  - očistiti krompir i šargarepu, isitniti (krompir na kockice, a šargarepu na kolutove) i obariti u slanoj vodi. Prokelj takođe obariti. Povrće zatim ocediti.
+  - Očistiti krompir i šargarepu, isitniti (krompir na kockice, a šargarepu na kolutove) i obariti u slanoj vodi. Prokelj takođe obariti. Povrće zatim ocediti.
   - Na margarinu propržiti brašno, ali da ne požuti, a onda postepeno sipati mleko, vodeći računa da se ne stvore grudvice. Kuvati na tihoj vatri nekoliko minuta, mešajući žicom za mućenje. Bešamel sos treba da ostane ređi. Posoliti i pobiberiti. U prohlađen sos umešati umućena jaja i narendani kačkavalj.
   - U posudu za pečenje, podmazanu uljem i posutu prezlom, sipati krompir, šargarepu i prokelj. Dodati seckani peršunov list, izmešati, a zatim preliti bešamel sosom.
   - Posudu sa jelom staviti u zagrejanu pećnicu i peći oko 30 minuta na 200 stepeni.
@@ -53,7 +53,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očistiti krompir i šargarepu, isitniti (krompir na kockice, a šargarepu na kolutove) i obariti u slanoj vodi. Prokelj takođe obariti. Povrće zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Očistiti krompir i šargarepu, isitniti (krompir na kockice, a šargarepu na kolutove) i obariti u slanoj vodi. Prokelj takođe obariti. Povrće zatim ocediti.
 
 <span id="step-2"></span>**Korak 2.** Na margarinu propržiti brašno, ali da ne požuti, a onda postepeno sipati mleko, vodeći računa da se ne stvore grudvice. Kuvati na tihoj vatri nekoliko minuta, mešajući žicom za mućenje. Bešamel sos treba da ostane ređi. Posoliti i pobiberiti. U prohlađen sos umešati umućena jaja i narendani kačkavalj.
 

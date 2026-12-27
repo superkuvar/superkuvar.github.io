@@ -25,7 +25,7 @@ ingredients:
   - 2 jajeta
   - ulje
 instructions:
-  - opran, neoljušten krompir obariti u malo posoljenoj vodi. Kada se krompir malo ohladi oljuštiti ga i iseći na kolutove.
+  - Opran, neoljušten krompir obariti u malo posoljenoj vodi. Kada se krompir malo ohladi oljuštiti ga i iseći na kolutove.
   - Makarone skuvati u posoljenoj vodi, a zatim ocediti.
   - U podmazanu posudu za pečenje poređati sloj krompira, odozgo staviti narendani sir ili kačkavalj, zatim red makarona, posuti ih narendanim sirom, pa red krompira i sira i tako dok se ne utroši materijal. Odozgo preliti sa malo ulja.
   - Razmutiti jaja sa mlekom, dodati biber, muskatni oraščić i malo soli, pa ovom masom preliti makarone i krompir. Zapeći na umerenoj temperaturi, u prethodno zagrejanoj pećnici.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** opran, neoljušten krompir obariti u malo posoljenoj vodi. Kada se krompir malo ohladi oljuštiti ga i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Opran, neoljušten krompir obariti u malo posoljenoj vodi. Kada se krompir malo ohladi oljuštiti ga i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Makarone skuvati u posoljenoj vodi, a zatim ocediti.
 

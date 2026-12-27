@@ -1,6 +1,6 @@
 ---
 id: 105
-title: PITA SA PRAZILUKOM I ŠAMPINjONIMA
+title: PITA SA PRAZILUKOM I ŠAMPINJONIMA
 date: 2011-03-16T11:21:29+00:00
 author: mila
 layout: post

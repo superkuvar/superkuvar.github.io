@@ -22,7 +22,7 @@ ingredients:
   - so
   - brašno
 instructions:
-  - krompir oprati i neoljušten obariti u posoljenoj vodi. Kada se ohladi, oljuštiti ga i propasirati ili izgnječiti viljuškom.
+  - Krompir oprati i neoljušten obariti u posoljenoj vodi. Kada se ohladi, oljuštiti ga i propasirati ili izgnječiti viljuškom.
   - Očišćen i opran praziluk iseći na kolutove, obariti u ključaloj posoljenoj vodi, a zatim ocediti i još malo isitniti nožem. Isitnjen praziluk i krompir pomešati, pobiberiti, po potrebi još malo posoliti, dodati jaja i seckani peršunov list. Sve dobro izmešati i praviti ćufte.
   - Svaku ćuftu uvaljati u brašno i pržiti na zagrejanom ulju, na umerenoj temperaturi. Ispržene ćufte staviti na papirni ubrus da upije višak masnoće.
 image: /wp-content/uploads/2011/05/cufte.od.praziluka.i.krompira.hero.jpg
@@ -38,7 +38,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati i neoljušten obariti u posoljenoj vodi. Kada se ohladi, oljuštiti ga i propasirati ili izgnječiti viljuškom.
+<span id="step-1"></span>**Korak 1.** Krompir oprati i neoljušten obariti u posoljenoj vodi. Kada se ohladi, oljuštiti ga i propasirati ili izgnječiti viljuškom.
 
 ![Korak 1 — ćufte od praziluka i krompira](/wp-content/uploads/2011/05/cufte.od.praziluka.i.krompira.korak1.jpg)
 

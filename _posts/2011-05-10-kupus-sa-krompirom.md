@@ -26,7 +26,7 @@ ingredients:
   - 1 kašika brašna
   - ulje
 instructions:
-  - na malo ulja propržiti sitno iseckan crni luk. Očišćen i opran kupus iseći na sitnije komade, a oljušten krompir na četvrtine. Isitnjeno povrće dodati u propržen luk, preliti toplom vodom da ogrezne i staviti da se kuva. Posoliti, dodati suvi biljni začin, lovorov list i kašičicu kima.
+  - Na malo ulja propržiti sitno iseckan crni luk. Očišćen i opran kupus iseći na sitnije komade, a oljušten krompir na četvrtine. Isitnjeno povrće dodati u propržen luk, preliti toplom vodom da ogrezne i staviti da se kuva. Posoliti, dodati suvi biljni začin, lovorov list i kašičicu kima.
   - Kuvati na tihoj vatri dok kupus ne omekša. U malo vode razmutiti kašiku brašna i kašičicu crvene sitne paprike pa sipati u kupus. Lagano promešati i ostaviti da se kuva još pet-šest minuta.
 image: /wp-content/uploads/2011/05/kupus.sa.krompirom.hero.jpg
 og_image: /wp-content/uploads/2011/05/kupus.sa.krompirom.og.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na malo ulja propržiti sitno iseckan crni luk. Očišćen i opran kupus iseći na sitnije komade, a oljušten krompir na četvrtine. Isitnjeno povrće dodati u propržen luk, preliti toplom vodom da ogrezne i staviti da se kuva. Posoliti, dodati suvi biljni začin, lovorov list i kašičicu kima.
+<span id="step-1"></span>**Korak 1.** Na malo ulja propržiti sitno iseckan crni luk. Očišćen i opran kupus iseći na sitnije komade, a oljušten krompir na četvrtine. Isitnjeno povrće dodati u propržen luk, preliti toplom vodom da ogrezne i staviti da se kuva. Posoliti, dodati suvi biljni začin, lovorov list i kašičicu kima.
 
 <span id="step-2"></span>**Korak 2.** Kuvati na tihoj vatri dok kupus ne omekša. U malo vode razmutiti kašiku brašna i kašičicu crvene sitne paprike pa sipati u kupus. Lagano promešati i ostaviti da se kuva još pet-šest minuta.
 

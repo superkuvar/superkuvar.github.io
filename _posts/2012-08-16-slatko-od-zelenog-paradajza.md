@@ -22,7 +22,7 @@ ingredients:
   - 2 limuna
   - šipka vanile
 instructions:
-  - paradajz treba da bude što sitniji. Oprati ga i iglom za pletenje ili čačkalicom izbosti, staviti u šerpu, preliti vodom i kuvati dok ne provri. Paradajz zatim ocediti i naliti drugom vodom i ponovo kuvati do vrenja. Tako uraditi još dva puta. Zatim paradajz oljuštiti i staviti u cediljku da se ocedi.
+  - Paradajz treba da bude što sitniji. Oprati ga i iglom za pletenje ili čačkalicom izbosti, staviti u šerpu, preliti vodom i kuvati dok ne provri. Paradajz zatim ocediti i naliti drugom vodom i ponovo kuvati do vrenja. Tako uraditi još dva puta. Zatim paradajz oljuštiti i staviti u cediljku da se ocedi.
   - Skuvati gust sirup od šećera i čaše vode, spustiti paradajz i kuvati. Kašikom skidati penu i povremeno protresti šerpu, pošto slatko ne sme da se meša. Na polovini kuvanja u slatko dodati sok od limuna i šipku vanile.
   - Gotovo slatko skloniti sa štednjaka, prekriti mokrom krpom i ostaviti da se ohladi. Sutradan slatko sipati u suve, sterilisane tegle i povezati celofanom.
 image: /wp-content/uploads/2012/08/slatko.od.zelenog.paradajza.hero.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paradajz treba da bude što sitniji. Oprati ga i iglom za pletenje ili čačkalicom izbosti, staviti u šerpu, preliti vodom i kuvati dok ne provri. Paradajz zatim ocediti i naliti drugom vodom i ponovo kuvati do vrenja. Tako uraditi još dva puta. Zatim paradajz oljuštiti i staviti u cediljku da se ocedi.
+<span id="step-1"></span>**Korak 1.** Paradajz treba da bude što sitniji. Oprati ga i iglom za pletenje ili čačkalicom izbosti, staviti u šerpu, preliti vodom i kuvati dok ne provri. Paradajz zatim ocediti i naliti drugom vodom i ponovo kuvati do vrenja. Tako uraditi još dva puta. Zatim paradajz oljuštiti i staviti u cediljku da se ocedi.
 
 <span id="step-2"></span>**Korak 2.** Skuvati gust sirup od šećera i čaše vode, spustiti paradajz i kuvati. Kašikom skidati penu i povremeno protresti šerpu, pošto slatko ne sme da se meša. Na polovini kuvanja u slatko dodati sok od limuna i šipku vanile.
 

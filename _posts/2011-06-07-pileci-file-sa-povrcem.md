@@ -29,7 +29,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - očišćenu i opranu šargarepu, tikvicu i paprike iseći na rezance ili štapiće.
+  - Očišćenu i opranu šargarepu, tikvicu i paprike iseći na rezance ili štapiće.
   - Svaki komad pilećeg filea izlupati tučkom za meso, malo posoliti i pobiberiti, uvaljati u brašno i pržiti na zagrejanom ulju, zajedno sa listićima svežeg bosiljka. Meso pržiti kratko, oko jedan minut, kako bi se uhvatila korica, pa okrenuti drugu stranu.
   - U propržen file dodati isitnjeno povrće, sipati šolju tople vode ili pileće supe od kocke. Dodati paradajz pire, so, suvi biljni začin i biber. Dinstati poklopljeno dok povrće ne omekša.
 categories:
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćenu i opranu šargarepu, tikvicu i paprike iseći na rezance ili štapiće.
+<span id="step-1"></span>**Korak 1.** Očišćenu i opranu šargarepu, tikvicu i paprike iseći na rezance ili štapiće.
 
 <span id="step-2"></span>**Korak 2.** Svaki komad pilećeg filea izlupati tučkom za meso, malo posoliti i pobiberiti, uvaljati u brašno i pržiti na zagrejanom ulju, zajedno sa listićima svežeg bosiljka. Meso pržiti kratko, oko jedan minut, kako bi se uhvatila korica, pa okrenuti drugu stranu.
 

@@ -24,7 +24,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - krompir oprati, neoljušten naliti hladnom vodom i skuvati. Ohlađen krompir oljuštiti i iseći na kolutove.
+  - Krompir oprati, neoljušten naliti hladnom vodom i skuvati. Ohlađen krompir oljuštiti i iseći na kolutove.
   - Pleh dobro podmazati uljem, pa u njega naređati kolutove krompira, jedan preko drugog.
   - U mešavinu pavlake i mleka dodati izgnječen beli luk, posoliti, pobiberiti i dodati malo rendanog muskatnog oraščića (ko voli). Krompir preliti ovom smesom i peći u zagrejanoj rerni na 200 stepeni oko pola sata.
   - Pri kraju pečenja, krompir posuti rendanim kačkavaljem ili sirom i vratiti u rernu da se sir zapeče.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, neoljušten naliti hladnom vodom i skuvati. Ohlađen krompir oljuštiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, neoljušten naliti hladnom vodom i skuvati. Ohlađen krompir oljuštiti i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Pleh dobro podmazati uljem, pa u njega naređati kolutove krompira, jedan preko drugog.
 

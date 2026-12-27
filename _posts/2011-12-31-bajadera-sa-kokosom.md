@@ -24,9 +24,9 @@ ingredients:
   - 100 g čokolade za jelo i kuvanje
   - 2 kašike mleka (za glazuru)
 instructions:
-  - u šerpu sipati šećer i čašu vode, staviti na štednjak i ušpinovati malo ređe nego za slatko. Dodati margarin, promešati da se istopi i skloniti sa vatre.
+  - U šerpu sipati šećer i čašu vode, staviti na štednjak i ušpinovati malo ređe nego za slatko. Dodati margarin, promešati da se istopi i skloniti sa vatre.
   - U vreli sirup sipati mleveni keks i kokos. Masu dobro izmešati, da se ujednači, i razliti u plići pleh obložen aluminijumskom folijom. Rastanjiti na debljinu od oko jedan i po santimetar.
-  - u šerpicu staviti izlomljenu čokoladu, dodati kašičicu margarina, kašiku šećera i dve kašike mleka, pa kuvati na laganoj vatri, da se čokolada istopi i masa ujednači.
+  - U šerpicu staviti izlomljenu čokoladu, dodati kašičicu margarina, kašiku šećera i dve kašike mleka, pa kuvati na laganoj vatri, da se čokolada istopi i masa ujednači.
   - Bajaderu preliti glazurom od čokolade, staviti u frižider da se stegne, a zatim seći na štangle.
 image: /wp-content/uploads/2011/bajadera.sa.kokosom.hero.jpg
 og_image: /wp-content/uploads/2011/bajadera.sa.kokosom.og.jpg
@@ -42,11 +42,11 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpu sipati šećer i čašu vode, staviti na štednjak i ušpinovati malo ređe nego za slatko. Dodati margarin, promešati da se istopi i skloniti sa vatre.
+<span id="step-1"></span>**Korak 1.** U šerpu sipati šećer i čašu vode, staviti na štednjak i ušpinovati malo ređe nego za slatko. Dodati margarin, promešati da se istopi i skloniti sa vatre.
 
 <span id="step-2"></span>**Korak 2.** U vreli sirup sipati mleveni keks i kokos. Masu dobro izmešati, da se ujednači, i razliti u plići pleh obložen aluminijumskom folijom. Rastanjiti na debljinu od oko jedan i po santimetar.
 
-<span id="step-3"></span>**Korak 3.** u šerpicu staviti izlomljenu čokoladu, dodati kašičicu margarina, kašiku šećera i dve kašike mleka, pa kuvati na laganoj vatri, da se čokolada istopi i masa ujednači.
+<span id="step-3"></span>**Korak 3.** U šerpicu staviti izlomljenu čokoladu, dodati kašičicu margarina, kašiku šećera i dve kašike mleka, pa kuvati na laganoj vatri, da se čokolada istopi i masa ujednači.
 
 <span id="step-4"></span>**Korak 4.** Bajaderu preliti glazurom od čokolade, staviti u frižider da se stegne, a zatim seći na štangle.
 

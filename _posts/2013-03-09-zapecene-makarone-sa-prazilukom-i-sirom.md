@@ -29,7 +29,7 @@ ingredients:
   - 2 manja praziluka
   - 200 grama tvrdog žutog sira-kačkavalja
 instructions:
-  - opran i očišćen praziluk iseći na kolutove i obariti u manjoj količini slane vode, a zatim ocediti.
+  - Opran i očišćen praziluk iseći na kolutove i obariti u manjoj količini slane vode, a zatim ocediti.
   - Makarone skuvati prema uputstvu na ambalaži i ocediti.
   - U dubljoj posudi, na slabijoj vatri, rastopiti maslac, dodati brašno i pržiti 2-3 minuta. Skloniti posudu sa vatre, sipati mleko, a zatim vratiti na ringlu. Žicom za mućenje neprestano mešati masu i kuvati dok se ne dobije glatki sos. Sos skloniti sa vatre, posoliti, pobiberiti, pa dodati narendani muskatni oraščić i kačkavalj.
   - U pripremljen bešamel sos dodati skuvane makarone i praziluk, izmešati i sipati u podmazanu posudu za pečenje. Odozgo makarone posuti narendanim kačkavaljem i listićima maslaca ili margarina.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** opran i očišćen praziluk iseći na kolutove i obariti u manjoj količini slane vode, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Opran i očišćen praziluk iseći na kolutove i obariti u manjoj količini slane vode, a zatim ocediti.
 
 <span id="step-2"></span>**Korak 2.** Makarone skuvati prema uputstvu na ambalaži i ocediti.
 

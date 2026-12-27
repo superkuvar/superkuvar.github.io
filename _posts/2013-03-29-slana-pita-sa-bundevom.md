@@ -12,7 +12,7 @@ description: >-
 prep_time: PT40M
 cook_time: PT40M
 total_time: PT1H20M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 320 kalorija po porciji
 ingredients:
   - 500 grama tankih kora za pitu
@@ -24,7 +24,7 @@ ingredients:
   - muskatni oraščić
   - ulje
 instructions:
-  - bundevu oprati, oljuštiti i izrendati. Zatim je izdinstati na ulju, posoliti, pobiberiti i dodati muskatni oraščić po ukusu. Kada se bundeva ohladi, pomešati je sa umućenim žumancima, kiselom pavlakom i snegom od belanaca.
+  - Bundevu oprati, oljuštiti i izrendati. Zatim je izdinstati na ulju, posoliti, pobiberiti i dodati muskatni oraščić po ukusu. Kada se bundeva ohladi, pomešati je sa umućenim žumancima, kiselom pavlakom i snegom od belanaca.
   - Uzeti četiri kore, svaku poprskati mešavinom ulja i vode i slagati jednu preko druge. Preko četvrte kore premazati nadev, pa uviti u rolnu kao štrudlu. Tako postupiti sa ostatkom kora i nadeva.
   - Rolne pite nasložiti u podmazan pleh, poprskati mešavinom vode i ulja i staviti u pećnicu zagrejanu na 220 stepeni. Peći oko 40 minuta.
   - Kada pita porumeni izvaditi je iz pećnice, prekriti platnenom salvetom i ostaviti da se malo ohladi, a zatim iseći na parčiće.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** bundevu oprati, oljuštiti i izrendati. Zatim je izdinstati na ulju, posoliti, pobiberiti i dodati muskatni oraščić po ukusu. Kada se bundeva ohladi, pomešati je sa umućenim žumancima, kiselom pavlakom i snegom od belanaca.
+<span id="step-1"></span>**Korak 1.** Bundevu oprati, oljuštiti i izrendati. Zatim je izdinstati na ulju, posoliti, pobiberiti i dodati muskatni oraščić po ukusu. Kada se bundeva ohladi, pomešati je sa umućenim žumancima, kiselom pavlakom i snegom od belanaca.
 
 <span id="step-2"></span>**Korak 2.** Uzeti četiri kore, svaku poprskati mešavinom ulja i vode i slagati jednu preko druge. Preko četvrte kore premazati nadev, pa uviti u rolnu kao štrudlu. Tako postupiti sa ostatkom kora i nadeva.
 

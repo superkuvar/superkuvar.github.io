@@ -25,7 +25,7 @@ ingredients:
   - sirće
   - so
 instructions:
-  - paprike oprati, očistiti od semena i obariti u slanoj vodi kojoj je dodato alkoholno sirće. Plavi patlidžan i šargarepu oprati, oljuštiti i obariti u istoj vodi u kojoj su se barile paprike.
+  - Paprike oprati, očistiti od semena i obariti u slanoj vodi kojoj je dodato alkoholno sirće. Plavi patlidžan i šargarepu oprati, oljuštiti i obariti u istoj vodi u kojoj su se barile paprike.
   - Kad se povrće ohladi, samleti ga na mašini za mlevenje mesa. U veću šerpu sipati litar zejtina, dodati mleveno povrće i pržiti dok sok ne uvri.
   - Topao ajvar sipati u zagrejane tegle, pa pokriti čistom krpom i ćebetom.
   - Tegle sa ajvarom ostaviti do sutradan da se ohlade, a zatim ih povezati celofanom.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** paprike oprati, očistiti od semena i obariti u slanoj vodi kojoj je dodato alkoholno sirće. Plavi patlidžan i šargarepu oprati, oljuštiti i obariti u istoj vodi u kojoj su se barile paprike.
+<span id="step-1"></span>**Korak 1.** Paprike oprati, očistiti od semena i obariti u slanoj vodi kojoj je dodato alkoholno sirće. Plavi patlidžan i šargarepu oprati, oljuštiti i obariti u istoj vodi u kojoj su se barile paprike.
 
 <span id="step-2"></span>**Korak 2.** Kad se povrće ohladi, samleti ga na mašini za mlevenje mesa. U veću šerpu sipati litar zejtina, dodati mleveno povrće i pržiti dok sok ne uvri.
 

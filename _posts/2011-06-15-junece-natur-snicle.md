@@ -23,7 +23,7 @@ ingredients:
   - so
   - biber
 instructions:
-  - šnicle malo zaseći nožem po ivicama, da se ne bi skupile prilikom prženja, istanjiti tučkom, posoliti i pobiberiti. Svaku šniclu umočiti u brašno samo sa jedne strane i tom stranom je spustiti u zagrejano ulje. Okrenuti i pržiti dok i druga strana ne porumeni.  nicle izvaditi iz šerpe.
+  - Šnicle malo zaseći nožem po ivicama, da se ne bi skupile prilikom prženja, istanjiti tučkom, posoliti i pobiberiti. Svaku šniclu umočiti u brašno samo sa jedne strane i tom stranom je spustiti u zagrejano ulje. Okrenuti i pržiti dok i druga strana ne porumeni. Šnicle izvaditi iz šerpe.
   - U ulje od prženja dodati dve kašike brašna i pržiti, uz mešanje, dok ne porumeni. Doliti malo vode, prokuvati nekoliko minuta, pa u taj sos vratiti šnicle. Ostaviti da se još malo na tihoj vatri prokrčkaju i omekšaju.
 categories:
   - jela od mesa
@@ -33,7 +33,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šnicle malo zaseći nožem po ivicama, da se ne bi skupile prilikom prženja, istanjiti tučkom, posoliti i pobiberiti. Svaku šniclu umočiti u brašno samo sa jedne strane i tom stranom je spustiti u zagrejano ulje. Okrenuti i pržiti dok i druga strana ne porumeni.  nicle izvaditi iz šerpe.
+<span id="step-1"></span>**Korak 1.** Šnicle malo zaseći nožem po ivicama, da se ne bi skupile prilikom prženja, istanjiti tučkom, posoliti i pobiberiti. Svaku šniclu umočiti u brašno samo sa jedne strane i tom stranom je spustiti u zagrejano ulje. Okrenuti i pržiti dok i druga strana ne porumeni. Šnicle izvaditi iz šerpe.
 
 <span id="step-2"></span>**Korak 2.** U ulje od prženja dodati dve kašike brašna i pržiti, uz mešanje, dok ne porumeni. Doliti malo vode, prokuvati nekoliko minuta, pa u taj sos vratiti šnicle. Ostaviti da se još malo na tihoj vatri prokrčkaju i omekšaju.
 

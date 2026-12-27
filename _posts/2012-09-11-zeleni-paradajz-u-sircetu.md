@@ -21,7 +21,7 @@ ingredients:
   - 4 decilitra sirćeta
   - voda
 instructions:
-  - sitniji zeleni paradajz oprati, skloniti peteljke, ostaviti ga da se osuši od vode, a zatim ređati u tegle.
+  - Sitniji zeleni paradajz oprati, skloniti peteljke, ostaviti ga da se osuši od vode, a zatim ređati u tegle.
   - Od vode, sirćeta i soli skuvati presolac. Ohlađenim presolcem preliti paradajz da ogrezne. Ostaviti preko noći da paradajz upije presolac, a zatim povezati tegle.
 image: /wp-content/uploads/2012/09/zeleni.paradajz.u.sircetu.hero.jpg
 og_image: /wp-content/uploads/2012/09/zeleni.paradajz.u.sircetu.og.jpg
@@ -34,7 +34,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sitniji zeleni paradajz oprati, skloniti peteljke, ostaviti ga da se osuši od vode, a zatim ređati u tegle.
+<span id="step-1"></span>**Korak 1.** Sitniji zeleni paradajz oprati, skloniti peteljke, ostaviti ga da se osuši od vode, a zatim ređati u tegle.
 
 <span id="step-2"></span>**Korak 2.** Od vode, sirćeta i soli skuvati presolac. Ohlađenim presolcem preliti paradajz da ogrezne. Ostaviti preko noći da paradajz upije presolac, a zatim povezati tegle.
 

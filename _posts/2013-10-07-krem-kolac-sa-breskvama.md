@@ -28,7 +28,7 @@ ingredients:
   - 1 kesica vanilin šećera
   - 50 grama margarina
 instructions:
-  - oprane i od koštica očišćene breskve odvojiti na polovine i kuvati 5 minuta u sirupu od vode i šećera (2 dl vode i 4 kašike šećera). Zatim breskve izvaditi iz sirupa i ostaviti da se ocede.
+  - Oprane i od koštica očišćene breskve odvojiti na polovine i kuvati 5 minuta u sirupu od vode i šećera (2 dl vode i 4 kašike šećera). Zatim breskve izvaditi iz sirupa i ostaviti da se ocede.
   - Umutiti žumanca sa 6 kašika šećera, dodati brašno, dobro izmešati i sipati malo hladnog mleka. Masu dobro izjednačiti, da ne bude grudvica. Ostatak mleka staviti na štednjak i kada provri, sipati lagano pripremljenu masu od brašna i jaja. Krem kuvati na tihoj vatri nekoliko minuta, dok se ne zgusne, uz stalno mešanje.
   - Gotov krem sipati u podmazanu vatrostalnu posudu. Oceđene breskve poređati jednu do druge po površini krema, preliti rastopljenim margarinom i posuti orasima. Pripremljen kolač staviti u pećnicu zagrejanu na 180 stepeni i peći oko 15 minuta.
   - U međuvremenu, umutiti belanca sa 3 kašike šećera i vanilin šećerom. Izvaditi kolač iz pećnice, premazati ga belancetom i vratiti da se zapeče na 150 stepeni, dok belance ne dobije zlatno smeđu boju.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprane i od koštica očišćene breskve odvojiti na polovine i kuvati 5 minuta u sirupu od vode i šećera (2 dl vode i 4 kašike šećera). Zatim breskve izvaditi iz sirupa i ostaviti da se ocede.
+<span id="step-1"></span>**Korak 1.** Oprane i od koštica očišćene breskve odvojiti na polovine i kuvati 5 minuta u sirupu od vode i šećera (2 dl vode i 4 kašike šećera). Zatim breskve izvaditi iz sirupa i ostaviti da se ocede.
 
 <span id="step-2"></span>**Korak 2.** Umutiti žumanca sa 6 kašika šećera, dodati brašno, dobro izmešati i sipati malo hladnog mleka. Masu dobro izjednačiti, da ne bude grudvica. Ostatak mleka staviti na štednjak i kada provri, sipati lagano pripremljenu masu od brašna i jaja. Krem kuvati na tihoj vatri nekoliko minuta, dok se ne zgusne, uz stalno mešanje.
 

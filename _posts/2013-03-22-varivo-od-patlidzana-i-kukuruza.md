@@ -1,6 +1,6 @@
 ---
 id: 5500
-title: VARIVO OD PATLIDžANA I KUKURUZA
+title: VARIVO OD PATLIDŽANA I KUKURUZA
 date: 2013-03-22T07:14:43+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - plavi patlidžan oprati, oljuštiti, obariti, a zatim ocediti i kada se ohladi iseći na rezance. Kukuruz takođe obariti.
+  - Plavi patlidžan oprati, oljuštiti, obariti, a zatim ocediti i kada se ohladi iseći na rezance. Kukuruz takođe obariti.
   - Sitno iseckan crni luk propržiti na ulju, da omekša, a zatim dodati isitnjen patlidžan. Posoliti, pobiberiti, dodati bosiljak i sipati šoljicu tople vode. Patlidžan dinstati desetak minuta, a zatim dodati kukuruz. Promešati varivo i nastaviti sa dinstanjem još pet minuta.
   - Gotovo varivo posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2013/03/varivo.od.patlidzana.i.kukuruza.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, obariti, a zatim ocediti i kada se ohladi iseći na rezance. Kukuruz takođe obariti.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, obariti, a zatim ocediti i kada se ohladi iseći na rezance. Kukuruz takođe obariti.
 
 <span id="step-2"></span>**Korak 2.** Sitno iseckan crni luk propržiti na ulju, da omekša, a zatim dodati isitnjen patlidžan. Posoliti, pobiberiti, dodati bosiljak i sipati šoljicu tople vode. Patlidžan dinstati desetak minuta, a zatim dodati kukuruz. Promešati varivo i nastaviti sa dinstanjem još pet minuta.
 

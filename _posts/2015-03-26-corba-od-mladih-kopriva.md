@@ -26,7 +26,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - koprive očistiti, dobro oprati i preliti ključalom vodom. Kada se koprive ohlade iseckati ih na rezance. Očistiti crni luk i šargarepu, pa luk isecakti na rebarca a šargarepu izrendati. Krompir oljuštiti, oprati i iseći na kockice.
+  - Koprive očistiti, dobro oprati i preliti ključalom vodom. Kada se koprive ohlade iseckati ih na rezance. Očistiti crni luk i šargarepu, pa luk isecakti na rebarca a šargarepu izrendati. Krompir oljuštiti, oprati i iseći na kockice.
   - Na malo ulja propržiti crni luk i šargarepu, dodati brašno i još malo pržiti. Spustiti isečene koprive, naliti supom od kocke ili toplom vodom i dodati krompir. Čorbu kuvati na umerenoj vatri, dok krompir ne omekša. Pri kraju kuvanja posoliti, pobiberiti i dodati limunov sok ili sirće.
 image: /wp-content/uploads/2015/03/corba.od.mladih.kopriva.hero.jpg
 og_image: /wp-content/uploads/2015/03/corba.od.mladih.kopriva.og.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** koprive očistiti, dobro oprati i preliti ključalom vodom. Kada se koprive ohlade iseckati ih na rezance. Očistiti crni luk i šargarepu, pa luk isecakti na rebarca a šargarepu izrendati. Krompir oljuštiti, oprati i iseći na kockice.
+<span id="step-1"></span>**Korak 1.** Koprive očistiti, dobro oprati i preliti ključalom vodom. Kada se koprive ohlade iseckati ih na rezance. Očistiti crni luk i šargarepu, pa luk isecakti na rebarca a šargarepu izrendati. Krompir oljuštiti, oprati i iseći na kockice.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti crni luk i šargarepu, dodati brašno i još malo pržiti. Spustiti isečene koprive, naliti supom od kocke ili toplom vodom i dodati krompir. Čorbu kuvati na umerenoj vatri, dok krompir ne omekša. Pri kraju kuvanja posoliti, pobiberiti i dodati limunov sok ili sirće.
 

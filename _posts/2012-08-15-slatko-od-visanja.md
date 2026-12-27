@@ -1,6 +1,6 @@
 ---
 id: 3986
-title: SLATKO OD VIŠANjA
+title: SLATKO OD VIŠANJA
 date: 2012-08-15T15:15:55+00:00
 author: mila
 layout: post
@@ -23,7 +23,7 @@ ingredients:
   - 1,25 kg šećera
   - šolja vode
 instructions:
-  - višnje oprati i očistiti od peteljki i koštica. Koštice vaditi specijalnom spravom, a ukoliko je nemate, može poslužiti tupa strana male ukosnice. U veću šerpu ređati red višanja, red šećera, dok se ne utroši materijal. Odozgo treba da bude šećer.  erpu prekriti salvetom i ostaviti da prenoći.
+  - Višnje oprati i očistiti od peteljki i koštica. Koštice vaditi specijalnom spravom, a ukoliko je nemate, može poslužiti tupa strana male ukosnice. U veću šerpu ređati red višanja, red šećera, dok se ne utroši materijal. Odozgo treba da bude šećer. Šerpu prekriti salvetom i ostaviti da prenoći.
   - Sutradan višnje preliti šoljom vode, staviti na štednjak i kuvati oko 20 minuta na jačoj vatri. Stalno skidati penu. Slatko ne mešati, već povremeno protresti šerpu. Kuvano je kada sa kašike umočene u slatko budu padale po dve kapi gustog soka.
   - Slatko skloniti sa štednjaka, odstraniti kašikom penu, šerpu pokriti mokrom krpom i ostaviti da prenoći. Sutradan, slatko kašikom sipati u pripremljene sterilisane tegle i povezati celofanom.
 image: /wp-content/uploads/2012/08/slatko.od.visanja.hero.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** višnje oprati i očistiti od peteljki i koštica. Koštice vaditi specijalnom spravom, a ukoliko je nemate, može poslužiti tupa strana male ukosnice. U veću šerpu ređati red višanja, red šećera, dok se ne utroši materijal. Odozgo treba da bude šećer.  erpu prekriti salvetom i ostaviti da prenoći.
+<span id="step-1"></span>**Korak 1.** Višnje oprati i očistiti od peteljki i koštica. Koštice vaditi specijalnom spravom, a ukoliko je nemate, može poslužiti tupa strana male ukosnice. U veću šerpu ređati red višanja, red šećera, dok se ne utroši materijal. Odozgo treba da bude šećer. Šerpu prekriti salvetom i ostaviti da prenoći.
 
 <span id="step-2"></span>**Korak 2.** Sutradan višnje preliti šoljom vode, staviti na štednjak i kuvati oko 20 minuta na jačoj vatri. Stalno skidati penu. Slatko ne mešati, već povremeno protresti šerpu. Kuvano je kada sa kašike umočene u slatko budu padale po dve kapi gustog soka.
 

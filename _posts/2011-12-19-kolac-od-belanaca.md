@@ -14,7 +14,7 @@ description: >-
 prep_time: PT20M
 cook_time: PT30M
 total_time: PT50M
-servings: 10 porcije
+servings: 10 porcija
 nutrition: oko 220 kalorija po porciji
 ingredients:
   - 6 belanaca
@@ -25,7 +25,7 @@ ingredients:
   - malo suvog grožđa
   - žele bombone ili ratluk
 instructions:
-  - umutiti čvrst sneg od belanaca i šećera. U umućena belanca dodati sok i koru od prethodno dobro opranog limuna, iseckane orahe, suvo grožđe, iseckane žele bombone ili ratluk i brašno.
+  - Umutiti čvrst sneg od belanaca i šećera. U umućena belanca dodati sok i koru od prethodno dobro opranog limuna, iseckane orahe, suvo grožđe, iseckane žele bombone ili ratluk i brašno.
   - Testo lagano izmešati varjačom, sipati u podmazan i brašnom posut uski pleh i peći na umerenoj temperaturi oko 30 minuta.
   - Pečen kolač izvaditi iz pleha i kad se potpuno ohladi seći na užu parčad.
 image: /wp-content/uploads/2011/12/kolac.od.belanaca.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti čvrst sneg od belanaca i šećera. U umućena belanca dodati sok i koru od prethodno dobro opranog limuna, iseckane orahe, suvo grožđe, iseckane žele bombone ili ratluk i brašno.
+<span id="step-1"></span>**Korak 1.** Umutiti čvrst sneg od belanaca i šećera. U umućena belanca dodati sok i koru od prethodno dobro opranog limuna, iseckane orahe, suvo grožđe, iseckane žele bombone ili ratluk i brašno.
 
 <span id="step-2"></span>**Korak 2.** Testo lagano izmešati varjačom, sipati u podmazan i brašnom posut uski pleh i peći na umerenoj temperaturi oko 30 minuta.
 

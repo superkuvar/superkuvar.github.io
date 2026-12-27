@@ -27,7 +27,7 @@ ingredients:
   - prezle
   - so
 instructions:
-  - krompir oprati i skuvati u ljusci. Kuvan krompir ocediti od vode i kada se malo prohladi oljuštiti i iseći na tanke kolutove.
+  - Krompir oprati i skuvati u ljusci. Kuvan krompir ocediti od vode i kada se malo prohladi oljuštiti i iseći na tanke kolutove.
   - Jaja tvrdo skuvati, oljuštiti i takođe iseći na kolutove.
   - Vatrostalnu posudu dobro namazati margarinom, posuti prezlom, pa u nju ređati, naizmenično, red krompira, red jaja. U poslednjem redu treba da bude krompir.
   - Pre pečenja, krompir preliti mileramom, posuti alevom paprikom i komadićima margarina.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati i skuvati u ljusci. Kuvan krompir ocediti od vode i kada se malo prohladi oljuštiti i iseći na tanke kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir oprati i skuvati u ljusci. Kuvan krompir ocediti od vode i kada se malo prohladi oljuštiti i iseći na tanke kolutove.
 
 <span id="step-2"></span>**Korak 2.** Jaja tvrdo skuvati, oljuštiti i takođe iseći na kolutove.
 

@@ -1,6 +1,6 @@
 ---
 id: 4088
-title: PITA SA PLAVIM PATLIDžANOM
+title: PITA SA PLAVIM PATLIDŽANOM
 date: 2012-08-23T12:12:28+00:00
 author: mila
 layout: post
@@ -27,7 +27,7 @@ ingredients:
   - 2 decilitra kisele pavlake
   - 1 šolja mleka
 instructions:
-  - plavi patlidžan oljuštiti, oprati i obariti u posoljenoj vodi. Bariti desetak minuta, a zatim ga staviti u cediljku da se ocedi. Oceđen patlidžan iseći na kockice, staviti u zagrejano ulje i malo propržiti. Posoliti, pobiberiti i dodati origano. Kada se patlidžan prohladi, dodati razmućeno jaje i kiselu pavlaku i dobro izmešati.
+  - Plavi patlidžan oljuštiti, oprati i obariti u posoljenoj vodi. Bariti desetak minuta, a zatim ga staviti u cediljku da se ocedi. Oceđen patlidžan iseći na kockice, staviti u zagrejano ulje i malo propržiti. Posoliti, pobiberiti i dodati origano. Kada se patlidžan prohladi, dodati razmućeno jaje i kiselu pavlaku i dobro izmešati.
   - Po četiri-pet kora ređati jednu preko druge, svaku poprskati mešavinom ulja i vode, pa preko pete staviti pripremljeni nadev. Uviti ih u rolnu, kao štrudlu i složiti u podmazan pleh. Ovako postupiti sa ostatkom kora i fila. Pitu odozgo premazati uljem.
   - Preostala dva jajeta razmutiti u mleku, pa preliti pitu. Ostaviti da odstoji dvadesetak minuta, da kore upiju mleko i jaja, a zatim peći na 200 stepeni oko 35 minuta, u prethodno zagrejanoj pećnici.
 image: /wp-content/uploads/2012/08/pita.sa.plavim.patlidzanom.2.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oljuštiti, oprati i obariti u posoljenoj vodi. Bariti desetak minuta, a zatim ga staviti u cediljku da se ocedi. Oceđen patlidžan iseći na kockice, staviti u zagrejano ulje i malo propržiti. Posoliti, pobiberiti i dodati origano. Kada se patlidžan prohladi, dodati razmućeno jaje i kiselu pavlaku i dobro izmešati.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oljuštiti, oprati i obariti u posoljenoj vodi. Bariti desetak minuta, a zatim ga staviti u cediljku da se ocedi. Oceđen patlidžan iseći na kockice, staviti u zagrejano ulje i malo propržiti. Posoliti, pobiberiti i dodati origano. Kada se patlidžan prohladi, dodati razmućeno jaje i kiselu pavlaku i dobro izmešati.
 
 <span id="step-2"></span>**Korak 2.** Po četiri-pet kora ređati jednu preko druge, svaku poprskati mešavinom ulja i vode, pa preko pete staviti pripremljeni nadev. Uviti ih u rolnu, kao štrudlu i složiti u podmazan pleh. Ovako postupiti sa ostatkom kora i fila. Pitu odozgo premazati uljem.
 

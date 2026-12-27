@@ -23,7 +23,7 @@ ingredients:
   - malo margarina
   - 3 kašike slatkog mleka
 instructions:
-  - u šerpu sipati šećer, preliti ga čašom vode i kuvati na tihoj vatri dok ne dobije gustinu sirupa za slatko. Zatim dodati mlevene orahe, mleveni keks i mleko u prahu i dobro izmešati. Prohlađenu masu rastanjiti na pomešćenoj hartiji, da bude debljine oko dva santimetra.
+  - U šerpu sipati šećer, preliti ga čašom vode i kuvati na tihoj vatri dok ne dobije gustinu sirupa za slatko. Zatim dodati mlevene orahe, mleveni keks i mleko u prahu i dobro izmešati. Prohlađenu masu rastanjiti na pomešćenoj hartiji, da bude debljine oko dva santimetra.
   - Izlomljenu čokoladu staviti u šerpicu, dodati komadić margarina ili kašiku ulja i tri kašike mleka, pa je na laganoj vatri istopiti. Ovom glazurom, dok je vrela, preliti kolač.
   - Kada se glazura potpuno ohladi, oštrim nožem kolač iseći na štanglice.
 image: /wp-content/uploads/2011/07/nadine.stanglice.hero.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpu sipati šećer, preliti ga čašom vode i kuvati na tihoj vatri dok ne dobije gustinu sirupa za slatko. Zatim dodati mlevene orahe, mleveni keks i mleko u prahu i dobro izmešati. Prohlađenu masu rastanjiti na pomešćenoj hartiji, da bude debljine oko dva santimetra.
+<span id="step-1"></span>**Korak 1.** U šerpu sipati šećer, preliti ga čašom vode i kuvati na tihoj vatri dok ne dobije gustinu sirupa za slatko. Zatim dodati mlevene orahe, mleveni keks i mleko u prahu i dobro izmešati. Prohlađenu masu rastanjiti na pomešćenoj hartiji, da bude debljine oko dva santimetra.
 
 <span id="step-2"></span>**Korak 2.** Izlomljenu čokoladu staviti u šerpicu, dodati komadić margarina ili kašiku ulja i tri kašike mleka, pa je na laganoj vatri istopiti. Ovom glazurom, dok je vrela, preliti kolač.
 

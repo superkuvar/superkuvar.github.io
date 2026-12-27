@@ -26,7 +26,7 @@ ingredients:
   - ulje
   - kuvani pirinač
 instructions:
-  - praziluk oprati, iseckati i izdinstati na ulju. Pri kraju dodati belo pileće meso isečeno na kockice i pečurke isečene na listiće. Doliti malo tople vode i dinstati na umerenoj temperaturi.
+  - Praziluk oprati, iseckati i izdinstati na ulju. Pri kraju dodati belo pileće meso isečeno na kockice i pečurke isečene na listiće. Doliti malo tople vode i dinstati na umerenoj temperaturi.
   - Na kraju dinstanja u meso i pečurke sipati mleko u kome je razmućen gustin. Posoliti, dodati malo suvog biljnog začina i bosiljka. Jelo lagano promešati i poklopljeno ostaviti na štednjaku još nekoliko minuta minuta.
 image: /wp-content/uploads/2012/02/pirinac.sa.belim.mesom.i.pecurkama.hero.jpg
 og_image: /wp-content/uploads/2012/02/pirinac.sa.belim.mesom.i.pecurkama.og.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** praziluk oprati, iseckati i izdinstati na ulju. Pri kraju dodati belo pileće meso isečeno na kockice i pečurke isečene na listiće. Doliti malo tople vode i dinstati na umerenoj temperaturi.
+<span id="step-1"></span>**Korak 1.** Praziluk oprati, iseckati i izdinstati na ulju. Pri kraju dodati belo pileće meso isečeno na kockice i pečurke isečene na listiće. Doliti malo tople vode i dinstati na umerenoj temperaturi.
 
 <span id="step-2"></span>**Korak 2.** Na kraju dinstanja u meso i pečurke sipati mleko u kome je razmućen gustin. Posoliti, dodati malo suvog biljnog začina i bosiljka. Jelo lagano promešati i poklopljeno ostaviti na štednjaku još nekoliko minuta minuta.
 

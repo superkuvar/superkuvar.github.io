@@ -29,7 +29,7 @@ ingredients:
   - čaša milerama
   - ulje
 instructions:
-  - očistiti crni i beli luk, sitno iseckati i propržiti na malo ulja. Posoliti, dodati suvi biljni začin, majoran i seckani peršunov list. Krompir oprati, oljuštiti, iseći na kolutove i preliti hladnom vodom da ogrezne. Krompir posoliti i kuvati deset minuta, a zatim ocediti.
+  - Očistiti crni i beli luk, sitno iseckati i propržiti na malo ulja. Posoliti, dodati suvi biljni začin, majoran i seckani peršunov list. Krompir oprati, oljuštiti, iseći na kolutove i preliti hladnom vodom da ogrezne. Krompir posoliti i kuvati deset minuta, a zatim ocediti.
   - Tikvice oprati, oljuštiti, iseći na kolutove i jedan deo poređati na dno podmazane posude. Preko tikvica sipati prženi luk. Odozgo staviti sloj krompira, posuti rendanim kačkavaljem i preliti sa malo ulja.
   - Preko krompira poređati sloj tikvica, a preko njih sipati prženi luk. Ređati slojeve dok ima sastojaka. Odozgo poređati tikvice, preliti ih sa malo ulja i mileramom u koji je umešan ostatak kačkavalja.
   - Pripremljene tikvice staviti u prethodno zagrejanu pećnicu i peći na 200 stepeni oko 35 minuta, da gornji sloj porumeni.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očistiti crni i beli luk, sitno iseckati i propržiti na malo ulja. Posoliti, dodati suvi biljni začin, majoran i seckani peršunov list. Krompir oprati, oljuštiti, iseći na kolutove i preliti hladnom vodom da ogrezne. Krompir posoliti i kuvati deset minuta, a zatim ocediti.
+<span id="step-1"></span>**Korak 1.** Očistiti crni i beli luk, sitno iseckati i propržiti na malo ulja. Posoliti, dodati suvi biljni začin, majoran i seckani peršunov list. Krompir oprati, oljuštiti, iseći na kolutove i preliti hladnom vodom da ogrezne. Krompir posoliti i kuvati deset minuta, a zatim ocediti.
 
 <span id="step-2"></span>**Korak 2.** Tikvice oprati, oljuštiti, iseći na kolutove i jedan deo poređati na dno podmazane posude. Preko tikvica sipati prženi luk. Odozgo staviti sloj krompira, posuti rendanim kačkavaljem i preliti sa malo ulja.
 

@@ -30,7 +30,7 @@ ingredients:
   - ulje
   - kisela pavlaka
 instructions:
-  - krompir, šargarepu, praziluk i kupus oprati, očistiti, sitno iseći i staviti u jedan i po litar ključale vode. Povrće posoliti, dodati suvi biljni začin, biber u zrnu i lovorov list. Kuvati na umerenoj temperaturi dok povrće ne omekša, a zatim ga ispasirati.
+  - Krompir, šargarepu, praziluk i kupus oprati, očistiti, sitno iseći i staviti u jedan i po litar ključale vode. Povrće posoliti, dodati suvi biljni začin, biber u zrnu i lovorov list. Kuvati na umerenoj temperaturi dok povrće ne omekša, a zatim ga ispasirati.
   - Na malo ulja propržiti brašno i zapržiti čorbu. Ostaviti da se kuva na tihoj vatri još 2-3 minuta i pobiberiti po ukusu.
 image: /wp-content/uploads/2014/12/corba.od.pasiranog.povrca.hero.jpg
 og_image: /wp-content/uploads/2014/12/corba.od.pasiranog.povrca.og.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir, šargarepu, praziluk i kupus oprati, očistiti, sitno iseći i staviti u jedan i po litar ključale vode. Povrće posoliti, dodati suvi biljni začin, biber u zrnu i lovorov list. Kuvati na umerenoj temperaturi dok povrće ne omekša, a zatim ga ispasirati.
+<span id="step-1"></span>**Korak 1.** Krompir, šargarepu, praziluk i kupus oprati, očistiti, sitno iseći i staviti u jedan i po litar ključale vode. Povrće posoliti, dodati suvi biljni začin, biber u zrnu i lovorov list. Kuvati na umerenoj temperaturi dok povrće ne omekša, a zatim ga ispasirati.
 
 <span id="step-2"></span>**Korak 2.** Na malo ulja propržiti brašno i zapržiti čorbu. Ostaviti da se kuva na tihoj vatri još 2-3 minuta i pobiberiti po ukusu.
 

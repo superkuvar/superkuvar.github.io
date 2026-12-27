@@ -29,7 +29,7 @@ ingredients:
   - "suvi biljni začin"
   - "peršunov list"
 instructions:
-  - "šargarepu očistiti, oprati i narendati na trenici."
+  - "Šargarepu očistiti, oprati i narendati na trenici."
   - "U lonac sipati malo ulja, dodati šargarepu i kašiku brašna i kratko pržiti."
   - "Kada čorba provri dodati nekoliko zrna bibera, so i suvi biljni začin i kuvati oko 30 minuta, dok šargarepa ne omekša."
   - "Gotovu čorbu skloniti sa štednjaka i začiniti jajetom razmućenim u mešavini pavlake i mleka."
@@ -47,7 +47,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu očistiti, oprati i narendati na trenici.
+<span id="step-1"></span>**Korak 1.** Šargarepu očistiti, oprati i narendati na trenici.
 
 <span id="step-2"></span>**Korak 2.** U lonac sipati malo ulja, dodati šargarepu i kašiku brašna i kratko pržiti.
 

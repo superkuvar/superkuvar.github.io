@@ -32,7 +32,7 @@ ingredients:
   - "ulje"
   - "2 dl kisele pavlake"
 instructions:
-  - "crni luk očistiti, sitno iseckati i dinstati na malo ulja dok ne postane staklast."
+  - "Crni luk očistiti, sitno iseckati i dinstati na malo ulja dok ne postane staklast."
   - "U proprženi luk dodati šargarepu isečenu na kockice i ostalo povrće izrendano na sitno rende."
   - "Zatim dodati juneće meso iseckano na kockice, malo paradajz pirea, list lovora i nekoliko zrna bibera."
   - "Čorbu kuvati dok meso ne omekša."
@@ -51,7 +51,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i dinstati na malo ulja dok ne postane staklast.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i dinstati na malo ulja dok ne postane staklast.
 
 <span id="step-2"></span>**Korak 2.** U proprženi luk dodati šargarepu isečenu na kockice i ostalo povrće izrendano na sitno rende.
 

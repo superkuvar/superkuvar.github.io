@@ -1,6 +1,6 @@
 ---
 id: 3751
-title: LETNjI KOLAČ SA BRESKVAMA
+title: LETNJI KOLAČ SA BRESKVAMA
 date: 2012-07-19T10:29:47+00:00
 author: mila
 layout: post
@@ -25,7 +25,7 @@ ingredients:
   - vanilin šećer
   - cimet
 instructions:
-  - očišćen i opran pirinač staviti u ključalo mleko, dodati šećer i kuvati na tihoj vatri, uz povremeno mešanje. Pri kraju kuvanja u pirinač dodati kašiku griza, izmešati i kuvati još dva-tri minuta. Skloniti sa vatre, pa kad se malo prohladi dodati žumanca i izmešati kašikom.
+  - Očišćen i opran pirinač staviti u ključalo mleko, dodati šećer i kuvati na tihoj vatri, uz povremeno mešanje. Pri kraju kuvanja u pirinač dodati kašiku griza, izmešati i kuvati još dva-tri minuta. Skloniti sa vatre, pa kad se malo prohladi dodati žumanca i izmešati kašikom.
   - U podmazan i brašnom posut pleh sipati pirinač, preko njega poređati neoljuštene breskve isečene na kriške, posuti ih sa malo šećera i cimeta i kolač staviti u zagrejanu pećnicu. Kolač peći na 180 stepeni oko dvadeset minuta.
   - U međuvremenu, umutiti belanca sa šećerom u prahu i vanilom. Izvaditi pleh iz pećnice, pa breskve premazati snegom od belanaca. Kolač vratiti u pećnicu na desetak minuta, da se belance zapeče na tihoj vatri, dok ne dobije zlatno žutu boju.
 image: /wp-content/uploads/2012/letnji.kolac.sa.breskvama.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćen i opran pirinač staviti u ključalo mleko, dodati šećer i kuvati na tihoj vatri, uz povremeno mešanje. Pri kraju kuvanja u pirinač dodati kašiku griza, izmešati i kuvati još dva-tri minuta. Skloniti sa vatre, pa kad se malo prohladi dodati žumanca i izmešati kašikom.
+<span id="step-1"></span>**Korak 1.** Očišćen i opran pirinač staviti u ključalo mleko, dodati šećer i kuvati na tihoj vatri, uz povremeno mešanje. Pri kraju kuvanja u pirinač dodati kašiku griza, izmešati i kuvati još dva-tri minuta. Skloniti sa vatre, pa kad se malo prohladi dodati žumanca i izmešati kašikom.
 
 <span id="step-2"></span>**Korak 2.** U podmazan i brašnom posut pleh sipati pirinač, preko njega poređati neoljuštene breskve isečene na kriške, posuti ih sa malo šećera i cimeta i kolač staviti u zagrejanu pećnicu. Kolač peći na 180 stepeni oko dvadeset minuta.
 

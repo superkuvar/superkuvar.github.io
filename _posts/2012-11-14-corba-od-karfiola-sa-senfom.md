@@ -30,8 +30,8 @@ ingredients:
   - so
   - ulje
 instructions:
-  - karfiol oprati, očistiti, razdeliti na cvetiće i obariti u slanoj vodi.
-  - šargarepu očistiti, izrendati i propržiti na malo ulja. U proprženu šargarepu umešati kašiku brašna i naliti litrom i po tople vode.
+  - Karfiol oprati, očistiti, razdeliti na cvetiće i obariti u slanoj vodi.
+  - Šargarepu očistiti, izrendati i propržiti na malo ulja. U proprženu šargarepu umešati kašiku brašna i naliti litrom i po tople vode.
   - Kada voda provri, dodati nekoliko zrna kima i karfiol izgnječen viljuškom. Čorbu posoliti i kuvati oko 15 minuta.
   - Kada je čorba gotova skloniti je sa vatre, pa umešati kiselu pavlaku pomešanu sa senfom. Čorbu posuti seckanim peršunovim listom. Po želji, sipati i malo soka od limuna.
 image: /wp-content/uploads/2012/11/corba.od.karfiola.sa.senfom.hero.jpg
@@ -48,9 +48,9 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol oprati, očistiti, razdeliti na cvetiće i obariti u slanoj vodi.
+<span id="step-1"></span>**Korak 1.** Karfiol oprati, očistiti, razdeliti na cvetiće i obariti u slanoj vodi.
 
-<span id="step-2"></span>**Korak 2.** šargarepu očistiti, izrendati i propržiti na malo ulja. U proprženu šargarepu umešati kašiku brašna i naliti litrom i po tople vode.
+<span id="step-2"></span>**Korak 2.** Šargarepu očistiti, izrendati i propržiti na malo ulja. U proprženu šargarepu umešati kašiku brašna i naliti litrom i po tople vode.
 
 <span id="step-3"></span>**Korak 3.** Kada voda provri, dodati nekoliko zrna kima i karfiol izgnječen viljuškom. Čorbu posoliti i kuvati oko 15 minuta.
 

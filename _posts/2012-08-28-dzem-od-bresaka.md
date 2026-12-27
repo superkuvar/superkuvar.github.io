@@ -1,6 +1,6 @@
 ---
 id: 4120
-title: DžEM OD BRESAKA
+title: DŽEM OD BRESAKA
 date: 2012-08-28T15:05:31+00:00
 author: mila
 layout: post
@@ -22,7 +22,7 @@ ingredients:
   - 2 kilograma breskvi
   - 900 grama šećera
 instructions:
-  - breskve oprati, očistiti i iseći na komade ili kriške. Isitnjene breskve staviti u veću šerpu, pa na umerenoj temperaturi kuvati dok ne omekšaju.
+  - Breskve oprati, očistiti i iseći na komade ili kriške. Isitnjene breskve staviti u veću šerpu, pa na umerenoj temperaturi kuvati dok ne omekšaju.
   - Tada u džem dodati šećer, pojačati vatru i uz neprekidno mešanje kuvati oko 45 minuta.
   - Kuvan džem skloniti sa štednjaka i vreo sipati u čiste, zagrejane tegle. Tegle sa džemom staviti u toplu pećnicu da se uhvati korica. Sutradan povezati celofanom ili zatvoriti hermetički.
 image: /wp-content/uploads/2012/08/dzem.od.bresaka.hero.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** breskve oprati, očistiti i iseći na komade ili kriške. Isitnjene breskve staviti u veću šerpu, pa na umerenoj temperaturi kuvati dok ne omekšaju.
+<span id="step-1"></span>**Korak 1.** Breskve oprati, očistiti i iseći na komade ili kriške. Isitnjene breskve staviti u veću šerpu, pa na umerenoj temperaturi kuvati dok ne omekšaju.
 
 <span id="step-2"></span>**Korak 2.** Tada u džem dodati šećer, pojačati vatru i uz neprekidno mešanje kuvati oko 45 minuta.
 

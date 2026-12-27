@@ -27,8 +27,8 @@ ingredients:
   - kašika šećera
   - 2 kašike mleka
 instructions:
-  - u šerpu sipati šećer i mleko i staviti na štednjak da se kuva. Kada provri, dodati margarin, keks i kokosovo brašno, pa kratko prokuvati. Sipati u pleh obložen aluminijumskom folijom i rastanjiti na debljinu od oko dva santimetra.
-  - Pripremiti glazuru na sledeći način: u šerpicu staviti izlomljenu čokoladu, dodati kašičicu margarina, kašiku šećera i dve kašike mleka, pa kuvati na laganoj vatri, da se čokolada istopi i masa ujednači.
+  - U šerpu sipati šećer i mleko i staviti na štednjak da se kuva. Kada provri, dodati margarin, keks i kokosovo brašno, pa kratko prokuvati. Sipati u pleh obložen aluminijumskom folijom i rastanjiti na debljinu od oko dva santimetra.
+  - "Pripremiti glazuru na sledeći način: u šerpicu staviti izlomljenu čokoladu, dodati kašičicu margarina, kašiku šećera i dve kašike mleka, pa kuvati na laganoj vatri, da se čokolada istopi i masa ujednači."
   - Preliti kolač i ostaviti da se potpuno ohladi, a glazura stegne. Seći na štanglice.
 image: /wp-content/uploads/2011/12/kokos.stanglice.hero.jpg
 og_image: /wp-content/uploads/2011/12/kokos.stanglice.og.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpu sipati šećer i mleko i staviti na štednjak da se kuva. Kada provri, dodati margarin, keks i kokosovo brašno, pa kratko prokuvati. Sipati u pleh obložen aluminijumskom folijom i rastanjiti na debljinu od oko dva santimetra.
+<span id="step-1"></span>**Korak 1.** U šerpu sipati šećer i mleko i staviti na štednjak da se kuva. Kada provri, dodati margarin, keks i kokosovo brašno, pa kratko prokuvati. Sipati u pleh obložen aluminijumskom folijom i rastanjiti na debljinu od oko dva santimetra.
 
 <span id="step-2"></span>**Korak 2.** Pripremiti glazuru na sledeći način: u šerpicu staviti izlomljenu čokoladu, dodati kašičicu margarina, kašiku šećera i dve kašike mleka, pa kuvati na laganoj vatri, da se čokolada istopi i masa ujednači.
 

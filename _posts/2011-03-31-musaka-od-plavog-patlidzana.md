@@ -1,6 +1,6 @@
 ---
 id: 360
-title: MUSAKA OD PLAVOG PATLIDžANA
+title: MUSAKA OD PLAVOG PATLIDŽANA
 date: 2011-03-31T06:57:45+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - biber
   - peršunov list
 instructions:
-  - patlidžan očistiti, oprati, iseći na tanke kriške ili kolutove i posoliti. Nakon dvadesetak minuta ocediti ga od soka koji je pustio, uvaljati svaku krišku u brašno i kratko propržiti na ulju.
+  - Patlidžan očistiti, oprati, iseći na tanke kriške ili kolutove i posoliti. Nakon dvadesetak minuta ocediti ga od soka koji je pustio, uvaljati svaku krišku u brašno i kratko propržiti na ulju.
   - Na ulju u kom se patlidžan pržio propržiti sitno isečen crni luk, dodati pirinač, dva iseckana paradajza prethodno oljuštena, so, biber, iseckani peršunov list i čašu vode. Ostaviti da se kuva dok pirinač ne nabubri.
   - U podmazan pleh ređati red patlidžana, red mase sa pirinčem, red patlidžana, pa red mase sa pirinčem. Odozgo staviti red kolutova paradajza, prethodno oljuštenog, i preliti sa malo ulja.
   - Ovako pripremljenu musaku peći oko 35 minuta na 200 stepeni. Pred kraj pečenja preliti je masom od jaja umućenih sa mlekom i malo suvog biljnog začina.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** patlidžan očistiti, oprati, iseći na tanke kriške ili kolutove i posoliti. Nakon dvadesetak minuta ocediti ga od soka koji je pustio, uvaljati svaku krišku u brašno i kratko propržiti na ulju.
+<span id="step-1"></span>**Korak 1.** Patlidžan očistiti, oprati, iseći na tanke kriške ili kolutove i posoliti. Nakon dvadesetak minuta ocediti ga od soka koji je pustio, uvaljati svaku krišku u brašno i kratko propržiti na ulju.
 
 ![Korak 1 — musaka od plavog patlidžana](/wp-content/uploads/2011/03/musaka.od.plavog.patlidzana.korak1.jpg)
 

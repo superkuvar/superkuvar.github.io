@@ -25,7 +25,7 @@ ingredients:
   - 250 g margarina
   - oblande -- veće pakovanje
 instructions:
-  - u metalnom sudu umutiti varjačom jaja sa šećerom, a zatim kuvati na pari, uz stalno mešanje. Kada se krem zgusne dodati čokoladu. Znaćemo da je dovoljno gust, ako zagrebemo varjačom po dnu posude i pojavi se beli trag na njemu.
+  - U metalnom sudu umutiti varjačom jaja sa šećerom, a zatim kuvati na pari, uz stalno mešanje. Kada se krem zgusne dodati čokoladu. Znaćemo da je dovoljno gust, ako zagrebemo varjačom po dnu posude i pojavi se beli trag na njemu.
   - U malo prohlađen krem dodati margarin. Dobro izmešati da se margarin istopi i krem ujednači, pa filovati listove oblande. Namazane listove oblande pritisnuti da se dobro slepe.
   - Oblande seći na štangle ili rombove, tek kad se fil dobro stegne.
 image: /wp-content/uploads/2011/07/oblanda.sa.cokoladnim.filom.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u metalnom sudu umutiti varjačom jaja sa šećerom, a zatim kuvati na pari, uz stalno mešanje. Kada se krem zgusne dodati čokoladu. Znaćemo da je dovoljno gust, ako zagrebemo varjačom po dnu posude i pojavi se beli trag na njemu.
+<span id="step-1"></span>**Korak 1.** U metalnom sudu umutiti varjačom jaja sa šećerom, a zatim kuvati na pari, uz stalno mešanje. Kada se krem zgusne dodati čokoladu. Znaćemo da je dovoljno gust, ako zagrebemo varjačom po dnu posude i pojavi se beli trag na njemu.
 
 <span id="step-2"></span>**Korak 2.** U malo prohlađen krem dodati margarin. Dobro izmešati da se margarin istopi i krem ujednači, pa filovati listove oblande. Namazane listove oblande pritisnuti da se dobro slepe.
 

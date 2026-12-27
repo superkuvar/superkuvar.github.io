@@ -24,7 +24,7 @@ ingredients:
   - malo soli
   - ruska salata
 instructions:
-  - u sud sipati vodu i ulje i staviti na štednjak. Kada provri, dodati brašno, skloniti sa štednjaka i mešati varjačom, da se dobije masa bez grudvica. Vratiti na tihu vatru, nastaviti sa mešanjem dok se testo ne odvoji od suda i ne formira loptu.
+  - U sud sipati vodu i ulje i staviti na štednjak. Kada provri, dodati brašno, skloniti sa štednjaka i mešati varjačom, da se dobije masa bez grudvica. Vratiti na tihu vatru, nastaviti sa mešanjem dok se testo ne odvoji od suda i ne formira loptu.
   - Testo skloniti sa vatre i kada se prohladi dodati jaja, jedno po jedno. Posle dodavanja svakog jajeta masu mutiti tri-četiri minuta, da se dobije sjajno i glatko testo.
   - Kašičicom vaditi krofne i ređati ih u podmazan pleh. Ostaviti dovoljno slobodnog mesta između, jer prilokom pečenja krofne narastu.
   - Pleh sa princes krofnama staviti u pećnicu zagrejanu na 250 stepeni i peći dvadesetak minuta, dok ne porumene.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sud sipati vodu i ulje i staviti na štednjak. Kada provri, dodati brašno, skloniti sa štednjaka i mešati varjačom, da se dobije masa bez grudvica. Vratiti na tihu vatru, nastaviti sa mešanjem dok se testo ne odvoji od suda i ne formira loptu.
+<span id="step-1"></span>**Korak 1.** U sud sipati vodu i ulje i staviti na štednjak. Kada provri, dodati brašno, skloniti sa štednjaka i mešati varjačom, da se dobije masa bez grudvica. Vratiti na tihu vatru, nastaviti sa mešanjem dok se testo ne odvoji od suda i ne formira loptu.
 
 <span id="step-2"></span>**Korak 2.** Testo skloniti sa vatre i kada se prohladi dodati jaja, jedno po jedno. Posle dodavanja svakog jajeta masu mutiti tri-četiri minuta, da se dobije sjajno i glatko testo.
 

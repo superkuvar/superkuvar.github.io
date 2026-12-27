@@ -1,6 +1,6 @@
 ---
 id: 4132
-title: REZANCI SA PLAVIM PATLIDžANOM
+title: REZANCI SA PLAVIM PATLIDŽANOM
 date: 2012-08-31T13:25:08+00:00
 author: mila
 layout: post
@@ -33,7 +33,7 @@ ingredients:
   - 400 grama testenine (rezanci)
   - kesica parmezana (po želji)
 instructions:
-  - plavi patlidžan oprati, oljuštiti, iseći na kockice, posoliti i ostaviti da odstoji 20 minuta. Patlidžan nakon toga ocediti od soka koji je pustio.
+  - Plavi patlidžan oprati, oljuštiti, iseći na kockice, posoliti i ostaviti da odstoji 20 minuta. Patlidžan nakon toga ocediti od soka koji je pustio.
   - Crni i beli luk očistiti, sitno iseckati i propržiti na malo ulja.
   - Slaninu isitniti na kockice, paradajz oljuštiti, iseći na sitnije komade, pa zajedno sa patlidžanom dodati u proprženi luk. Začiniti solju, suvim biljnim začinom, biberom i bosiljkom, dodati kašičicu šećera, pa dinstati, uz mešanje, dok povrće ne omekša i uvri sok koji je pustilo.
   - Skuvati rezance ili neku drugu testeninu prema uputstvu na ambalaži, ocediti i pomešati sa izdinstanim povrćem. Po želji, rezanci se mogu posuti struganim parmezanom.
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, iseći na kockice, posoliti i ostaviti da odstoji 20 minuta. Patlidžan nakon toga ocediti od soka koji je pustio.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, iseći na kockice, posoliti i ostaviti da odstoji 20 minuta. Patlidžan nakon toga ocediti od soka koji je pustio.
 
 <span id="step-2"></span>**Korak 2.** Crni i beli luk očistiti, sitno iseckati i propržiti na malo ulja.
 

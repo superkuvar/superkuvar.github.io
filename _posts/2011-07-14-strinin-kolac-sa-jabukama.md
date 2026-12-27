@@ -16,7 +16,7 @@ description: >-
 prep_time: PT30M
 cook_time: PT45M
 total_time: PT1H15M
-servings: 12 porcije
+servings: 12 porcija
 nutrition: oko 380 kalorija po porciji
 ingredients:
   - 3 jajeta
@@ -31,7 +31,7 @@ ingredients:
   - 1 kesica vanilin šećera
   - 8 kašika šećera
 instructions:
-  - umutiti žumanca sa 6 šoljica šećera. Tome dodati ulje, mleko, brašno, prašak za pecivo, sok i koru od limuna i dobro izmešati. U pleh prekriven papirom za pečenje sipati pripremljenu masu. Zagrejati rernu na 200 stepeni i staviti kolač da se peče.
+  - Umutiti žumanca sa 6 šoljica šećera. Tome dodati ulje, mleko, brašno, prašak za pecivo, sok i koru od limuna i dobro izmešati. U pleh prekriven papirom za pečenje sipati pripremljenu masu. Zagrejati rernu na 200 stepeni i staviti kolač da se peče.
   - U međuvremenu, oprati, oljuštiti i izrendati jabuke. Dodati kašiku ulja i 4-5 kašika šećera, pa pržiti jabuke dok sok ne uvri.
   - Kada je testo napola pečeno, izvaditi ga iz rerne, pa preko premazati jabuke i vratiti nazad da se zapeku.
   - Umutiti šne od belanaca, 3 kašike šećera i vanilin šećera. Premazati preko jabuka, pa kolač opet zapeći na tihoj vatri, da belance dobije zlatastu boju.
@@ -56,7 +56,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti žumanca sa 6 šoljica šećera. Tome dodati ulje, mleko, brašno, prašak za pecivo, sok i koru od limuna i dobro izmešati. U pleh prekriven papirom za pečenje sipati pripremljenu masu. Zagrejati rernu na 200 stepeni i staviti kolač da se peče.
+<span id="step-1"></span>**Korak 1.** Umutiti žumanca sa 6 šoljica šećera. Tome dodati ulje, mleko, brašno, prašak za pecivo, sok i koru od limuna i dobro izmešati. U pleh prekriven papirom za pečenje sipati pripremljenu masu. Zagrejati rernu na 200 stepeni i staviti kolač da se peče.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, oprati, oljuštiti i izrendati jabuke. Dodati kašiku ulja i 4-5 kašika šećera, pa pržiti jabuke dok sok ne uvri.
 

@@ -30,7 +30,7 @@ ingredients:
   - kesica vanilin šećera
   - 1 limun
 instructions:
-  - umutiti margarin sa šećerom i jajima, pa dodati mleko, kokos i brašno pomešano sa praškom za pecivo. Sve dobro izmesiti, otkidati kuglice, razvaljati ih u valjčiće i odozgo pritisnuti na rende, da ostanu šare.
+  - Umutiti margarin sa šećerom i jajima, pa dodati mleko, kokos i brašno pomešano sa praškom za pecivo. Sve dobro izmesiti, otkidati kuglice, razvaljati ih u valjčiće i odozgo pritisnuti na rende, da ostanu šare.
   - Pripremljene urmašice ređati u podmazan pleh, sa malo razmaka, jer u toku pečenja narastu. Peći u umereno zagrejanoj rerni, desetak minuta, dok ne porumene.
   - U međuvremenu, skuvati ređi sirup od 500 grama šećera i 2 čaše vode (od 2 decilitra). Treba da vri pet-šest minuta. Zatim u sirup dodati kesicu vanilin šećera i sok od limuna.
   - Vrele urmašice preliti hladnim sirupom ili obratno. Najbolje je urmašice ostaviti do sutradan, da dobro upiju sirup.
@@ -54,7 +54,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti margarin sa šećerom i jajima, pa dodati mleko, kokos i brašno pomešano sa praškom za pecivo. Sve dobro izmesiti, otkidati kuglice, razvaljati ih u valjčiće i odozgo pritisnuti na rende, da ostanu šare.
+<span id="step-1"></span>**Korak 1.** Umutiti margarin sa šećerom i jajima, pa dodati mleko, kokos i brašno pomešano sa praškom za pecivo. Sve dobro izmesiti, otkidati kuglice, razvaljati ih u valjčiće i odozgo pritisnuti na rende, da ostanu šare.
 
 <span id="step-2"></span>**Korak 2.** Pripremljene urmašice ređati u podmazan pleh, sa malo razmaka, jer u toku pečenja narastu. Peći u umereno zagrejanoj rerni, desetak minuta, dok ne porumene.
 

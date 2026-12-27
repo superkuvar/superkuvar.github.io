@@ -1,6 +1,6 @@
 ---
 id: 6214
-title: SALATA OD PATLIDžANA SA SIROM
+title: SALATA OD PATLIDŽANA SA SIROM
 date: 2013-10-31T07:27:49+00:00
 author: mila
 layout: post
@@ -27,7 +27,7 @@ ingredients:
   - peršunov list
   - so
 instructions:
-  - plavi patlidžan i paprike oprati i ispeći u pećnici, a kada se ohlade oljuštiti i sitno iseckati.
+  - Plavi patlidžan i paprike oprati i ispeći u pećnici, a kada se ohlade oljuštiti i sitno iseckati.
   - U isitnjen patlidžan i paprike dodati sir izmrvljen viljuškom, majonez, senf, sitno seckani peršunov list i malo posoliti, ukoliko je potrebno.
   - Salatu sipati u činiju i staviti u frižider. Kada se salata ohladi poslužiti je kao lagan obrok.
 image: /wp-content/uploads/2013/10/salata.od.patlidzana.sa.sirom.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan i paprike oprati i ispeći u pećnici, a kada se ohlade oljuštiti i sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan i paprike oprati i ispeći u pećnici, a kada se ohlade oljuštiti i sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** U isitnjen patlidžan i paprike dodati sir izmrvljen viljuškom, majonez, senf, sitno seckani peršunov list i malo posoliti, ukoliko je potrebno.
 

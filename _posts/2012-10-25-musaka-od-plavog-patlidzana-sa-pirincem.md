@@ -1,6 +1,6 @@
 ---
 id: 4548
-title: MUSAKA OD PLAVOG PATLIDžANA SA PIRINČEM
+title: MUSAKA OD PLAVOG PATLIDŽANA SA PIRINČEM
 date: 2012-10-25T12:13:12+00:00
 author: mila
 layout: post
@@ -31,7 +31,7 @@ ingredients:
   - bosiljak
   - ulje
 instructions:
-  - plavi patlidžan oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji dvadesetak minuta. Nakon toga patlidžan ocediti od vode koju je pustio, uvaljati u brašno i kratko propržiti na ulju.
+  - Plavi patlidžan oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji dvadesetak minuta. Nakon toga patlidžan ocediti od vode koju je pustio, uvaljati u brašno i kratko propržiti na ulju.
   - Pirinač oprati i obariti u posoljenoj vodi. Obaren pirinač ocediti i pomešati sa margarinom ili dve kašike ulja i narendanim kačkavaljem.
   - Paradajz oljuštiti, iseći na komadiće i propržiti na ulju sa sitno iseckanom glavicom crnog luka. Posoliti, pobiberiti i dodati malo bosiljka.
   - U posudu podmazanu uljem poređati red kolutova proprženog patlidžana, preko staviti polovinu količine pirinča, pa polovinu količine proprženog paradajza. Preko toga staviti opet patlidžan, pa pirinač, a odozgo ostatak paradajza. Površinu musake preliti sa malo ulja.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji dvadesetak minuta. Nakon toga patlidžan ocediti od vode koju je pustio, uvaljati u brašno i kratko propržiti na ulju.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oljuštiti, iseći na kolutove, posoliti i ostaviti da odstoji dvadesetak minuta. Nakon toga patlidžan ocediti od vode koju je pustio, uvaljati u brašno i kratko propržiti na ulju.
 
 <span id="step-2"></span>**Korak 2.** Pirinač oprati i obariti u posoljenoj vodi. Obaren pirinač ocediti i pomešati sa margarinom ili dve kašike ulja i narendanim kačkavaljem.
 

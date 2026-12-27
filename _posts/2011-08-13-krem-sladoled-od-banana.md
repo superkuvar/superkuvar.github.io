@@ -22,7 +22,7 @@ ingredients:
   - 400 grama šećera
   - 500 ml slatke pavlake
 instructions:
-  - od šećera i pola litra vode skuvati gust sirup, kao za slatko. Banane oljuštiti, viljuškom dobro izgnječiti, pa u njih sipati ohlađen sirup, sok od limuna i slatku pavlaku. Mutiti mikserom da se masa ujednači.
+  - Od šećera i pola litra vode skuvati gust sirup, kao za slatko. Banane oljuštiti, viljuškom dobro izgnječiti, pa u njih sipati ohlađen sirup, sok od limuna i slatku pavlaku. Mutiti mikserom da se masa ujednači.
   - Umućenu masu sipati u odgovarajuću posudu i staviti u zamrzivač, da se stegne.
 image: /wp-content/uploads/2011/08/krem.sladoled.od.banana.hero.jpg
 og_image: /wp-content/uploads/2011/08/krem.sladoled.od.banana.og.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** od šećera i pola litra vode skuvati gust sirup, kao za slatko. Banane oljuštiti, viljuškom dobro izgnječiti, pa u njih sipati ohlađen sirup, sok od limuna i slatku pavlaku. Mutiti mikserom da se masa ujednači.
+<span id="step-1"></span>**Korak 1.** Od šećera i pola litra vode skuvati gust sirup, kao za slatko. Banane oljuštiti, viljuškom dobro izgnječiti, pa u njih sipati ohlađen sirup, sok od limuna i slatku pavlaku. Mutiti mikserom da se masa ujednači.
 
 <span id="step-2"></span>**Korak 2.** Umućenu masu sipati u odgovarajuću posudu i staviti u zamrzivač, da se stegne.
 

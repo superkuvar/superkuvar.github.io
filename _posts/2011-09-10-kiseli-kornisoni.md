@@ -26,7 +26,7 @@ ingredients:
   - vezica mirođije
   - list lovora (po želji)
 instructions:
-  - u šerpu sipati tri i po litra vode, dodati sirće, so i šećer i staviti da provri. Pri kraju dodati kesicu vinobrana.
+  - U šerpu sipati tri i po litra vode, dodati sirće, so i šećer i staviti da provri. Pri kraju dodati kesicu vinobrana.
   - U tegle poređati oprane i salvetom posušene kornišone, po želji dodati list lorbera, biber u zrnu, mirođiju, pa preliti vrelim presolcem. Presolac treba da prekrije kornišone.
   - Kada se presolac i kornišoni ohlade, tegle povezati i smestiti sa ostalom zimnicom.
 image: /wp-content/uploads/2011/09/kiseli.kornisoni.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u šerpu sipati tri i po litra vode, dodati sirće, so i šećer i staviti da provri. Pri kraju dodati kesicu vinobrana.
+<span id="step-1"></span>**Korak 1.** U šerpu sipati tri i po litra vode, dodati sirće, so i šećer i staviti da provri. Pri kraju dodati kesicu vinobrana.
 
 <span id="step-2"></span>**Korak 2.** U tegle poređati oprane i salvetom posušene kornišone, po želji dodati list lorbera, biber u zrnu, mirođiju, pa preliti vrelim presolcem. Presolac treba da prekrije kornišone.
 

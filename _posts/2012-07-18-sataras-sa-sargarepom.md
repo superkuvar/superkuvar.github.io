@@ -14,7 +14,7 @@ description: >-
 prep_time: PT25M
 cook_time: PT30M
 total_time: PT55M
-servings: 6 porcije
+servings: 6 porcija
 nutrition: oko 180 kalorija po porciji
 ingredients:
   - 10-12 paprika
@@ -27,7 +27,7 @@ ingredients:
   - bosiljak
   - 2 jajeta
 instructions:
-  - u vrelo ulje dodati sitno isečen crni luk i pržiti da postane staklast. šargarepu oprati, oljuštiti, iseći na kolutove, dodati u luk, promešati i zajedno malo propržiti.
+  - U vrelo ulje dodati sitno isečen crni luk i pržiti da postane staklast. šargarepu oprati, oljuštiti, iseći na kolutove, dodati u luk, promešati i zajedno malo propržiti.
   - Paprike očišćene od semena iseći na komade i sjediniti sa šargarepom i lukom. Dinstati desetak minuta, pa dodati so, suvi biljni začin, biber, malo bosiljka (po želji) i paradajz isečen na kriške, prethodno oljušten.
   - Sataraš dinstati i dalje na umerenoj temperaturi, uz povremeno mešanje, dok tečnost ne uvri. Zatim dodati jaja, prethodno malo razmućena viljuškom, i uz stalno mešanje pržiti još dva-tri minuta, pa skloniti sa vatre.
 image: /wp-content/uploads/2012/sataras.sa.sargarepom.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u vrelo ulje dodati sitno isečen crni luk i pržiti da postane staklast. šargarepu oprati, oljuštiti, iseći na kolutove, dodati u luk, promešati i zajedno malo propržiti.
+<span id="step-1"></span>**Korak 1.** U vrelo ulje dodati sitno isečen crni luk i pržiti da postane staklast. šargarepu oprati, oljuštiti, iseći na kolutove, dodati u luk, promešati i zajedno malo propržiti.
 
 <span id="step-2"></span>**Korak 2.** Paprike očišćene od semena iseći na komade i sjediniti sa šargarepom i lukom. Dinstati desetak minuta, pa dodati so, suvi biljni začin, biber, malo bosiljka (po želji) i paradajz isečen na kriške, prethodno oljušten.
 

@@ -27,7 +27,7 @@ ingredients:
   - so
   - biber
 instructions:
-  - blitvu očistiti, oprati, ukloniti beli deo, kratko obariti i ocediti. Kada se blitva ohladi sitno je iseckati.
+  - Blitvu očistiti, oprati, ukloniti beli deo, kratko obariti i ocediti. Kada se blitva ohladi sitno je iseckati.
   - Umutiti jaja, dodati sir, sitno iseckanu šunku, ajvar, biber i blitvu. Masu za nadev lagano izmešati.
   - Lisnato testo odmrznuti i na radnoj površini posutoj brašnom oklagijom rastanjiti u pravougaoni oblik debljine 1 santimetar.
   - Premazati nadev preko cele kore i uviti kao rolat. Rolat pažljivo premestiti u pleh prekriven papirom za pečenje i odozgo premazati umućenim žumancetom. Pitu peći oko 40 minuta na 220 stepeni.
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** blitvu očistiti, oprati, ukloniti beli deo, kratko obariti i ocediti. Kada se blitva ohladi sitno je iseckati.
+<span id="step-1"></span>**Korak 1.** Blitvu očistiti, oprati, ukloniti beli deo, kratko obariti i ocediti. Kada se blitva ohladi sitno je iseckati.
 
 <span id="step-2"></span>**Korak 2.** Umutiti jaja, dodati sir, sitno iseckanu šunku, ajvar, biber i blitvu. Masu za nadev lagano izmešati.
 

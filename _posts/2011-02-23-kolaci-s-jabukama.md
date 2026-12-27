@@ -27,7 +27,7 @@ ingredients:
   - 2 belanceta
   - kesica vanilin šećera
 instructions:
-  - umutiti jaja sa šećerom, a zatim ih kuvati na pari dok se masa ne zgusne.
+  - Umutiti jaja sa šećerom, a zatim ih kuvati na pari dok se masa ne zgusne.
   - U ohlađen krem dodati brašno, narendanu koricu dobro opranog limuna i rastopljeni maslac.
   - Testo dobro izmešati.
   - Pleh namazati maslacem, posuti brašnom pa sipati testo.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, a zatim ih kuvati na pari dok se masa ne zgusne.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, a zatim ih kuvati na pari dok se masa ne zgusne.
 
 <span id="step-2"></span>**Korak 2.** U ohlađen krem dodati brašno, narendanu koricu dobro opranog limuna i rastopljeni maslac.
 

@@ -29,7 +29,7 @@ ingredients:
   - 50 g seckanih oraha
   - šećer u prahu
 instructions:
-  - umutiti penasto margarin sa šećerom i žumanacima. U umućenu masu dodati mleko, kesicu vanilin šećera, rum, malo strugane kore od limuna, polovinu količine brašna i prašak za pecivo. Sve umutiti varjačom, pa potom umešati ostatak brašna, čvrsto ulupan sneg od belanaca, suvo grožđe i seckane orahe.
+  - Umutiti penasto margarin sa šećerom i žumanacima. U umućenu masu dodati mleko, kesicu vanilin šećera, rum, malo strugane kore od limuna, polovinu količine brašna i prašak za pecivo. Sve umutiti varjačom, pa potom umešati ostatak brašna, čvrsto ulupan sneg od belanaca, suvo grožđe i seckane orahe.
   - Pripremljeno testo lagano izmešati i sipati u podmazan i brašnom posut kalup za kuglof.
   - Kuglof peći oko 50 minuta u pećnici zagrejanoj na 200 stepeni.
   - Pečen kuglof malo prohladiti, izručiti na tanjir i posuti šećerom u prahu zamirisanim vanilom.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti penasto margarin sa šećerom i žumanacima. U umućenu masu dodati mleko, kesicu vanilin šećera, rum, malo strugane kore od limuna, polovinu količine brašna i prašak za pecivo. Sve umutiti varjačom, pa potom umešati ostatak brašna, čvrsto ulupan sneg od belanaca, suvo grožđe i seckane orahe.
+<span id="step-1"></span>**Korak 1.** Umutiti penasto margarin sa šećerom i žumanacima. U umućenu masu dodati mleko, kesicu vanilin šećera, rum, malo strugane kore od limuna, polovinu količine brašna i prašak za pecivo. Sve umutiti varjačom, pa potom umešati ostatak brašna, čvrsto ulupan sneg od belanaca, suvo grožđe i seckane orahe.
 
 <span id="step-2"></span>**Korak 2.** Pripremljeno testo lagano izmešati i sipati u podmazan i brašnom posut kalup za kuglof.
 

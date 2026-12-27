@@ -28,7 +28,7 @@ ingredients:
   - kašičica sode bikarbone
   - kašičica đumbira u prahu
 instructions:
-  - umutiti jaja sa šećerom, pa dodati ulje, sok od limuna, pekmez, đumbir i integralno brašno pomešano sa sodom bikarbonom. Dobro izmešati varjačom. Testo treba da bude gušće.
+  - Umutiti jaja sa šećerom, pa dodati ulje, sok od limuna, pekmez, đumbir i integralno brašno pomešano sa sodom bikarbonom. Dobro izmešati varjačom. Testo treba da bude gušće.
   - Kašičicom vaditi testo, stavljati na pobrašnjen dlan i oblikovati loptice. Loptice testa poređati u podmazan pleh, pa svaku pritisnuti prstom po sredini, da se napravi udubljenje. Kolačiće peći 20 minuta u pećnici zagrejanoj na 180 stepeni.
   - Pečene kolačiće, po želji, posuti šećerom u prahu. Ovo je mera za oko 40 komada.
 image: /wp-content/uploads/2013/03/cajni.integralni.kolacici.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, pa dodati ulje, sok od limuna, pekmez, đumbir i integralno brašno pomešano sa sodom bikarbonom. Dobro izmešati varjačom. Testo treba da bude gušće.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, pa dodati ulje, sok od limuna, pekmez, đumbir i integralno brašno pomešano sa sodom bikarbonom. Dobro izmešati varjačom. Testo treba da bude gušće.
 
 <span id="step-2"></span>**Korak 2.** Kašičicom vaditi testo, stavljati na pobrašnjen dlan i oblikovati loptice. Loptice testa poređati u podmazan pleh, pa svaku pritisnuti prstom po sredini, da se napravi udubljenje. Kolačiće peći 20 minuta u pećnici zagrejanoj na 180 stepeni.
 

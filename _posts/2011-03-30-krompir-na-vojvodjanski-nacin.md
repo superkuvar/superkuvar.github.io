@@ -23,7 +23,7 @@ ingredients:
   - crvena mlevena paprika
   - ulje
 instructions:
-  - oprati krompir, oljuštiti ga, iseći na tanke kolutove, posoliti i ostaviti da stoji.
+  - Oprati krompir, oljuštiti ga, iseći na tanke kolutove, posoliti i ostaviti da stoji.
   - Crni luk iseći na rebarca i propržiti na ulju, u većem sudu u kojem će se krompir peći, da malo omekša.
   - Kada je luk gotov dodati isečen krompir i izmešati.
   - U sok koji je krompir pustio dodati dve kašike brašna i vodu, dobro promešati da ne bude grudvica, pa time preliti krompir.
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** oprati krompir, oljuštiti ga, iseći na tanke kolutove, posoliti i ostaviti da stoji.
+<span id="step-1"></span>**Korak 1.** Oprati krompir, oljuštiti ga, iseći na tanke kolutove, posoliti i ostaviti da stoji.
 
 ![Korak 1 — krompir na vojvođanski način](/wp-content/uploads/2011/03/krompir.na.vojvodjanski.nacin.korak1.jpg)
 

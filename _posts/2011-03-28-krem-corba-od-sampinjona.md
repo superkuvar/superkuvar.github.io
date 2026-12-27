@@ -1,6 +1,6 @@
 ---
 id: 278
-title: "KREM ČORBA OD ŠAMPINjONA"
+title: "KREM ČORBA OD ŠAMPINJONA"
 date: "2011-03-28T07:54:24+00:00"
 author: mila
 layout: post
@@ -27,7 +27,7 @@ ingredients:
   - "čaša kisele pavlake"
   - "pola veze svežeg peršuna"
 instructions:
-  - "luk očistiti, iseći na rebarca i propržiti na ulju, a zatim dodati šampinjone i šargarepu (iseckanu na krupnije kockice a šampinjone na listiće)."
+  - "Luk očistiti, iseći na rebarca i propržiti na ulju, a zatim dodati šampinjone i šargarepu (iseckanu na krupnije kockice a šampinjone na listiće)."
   - "Sve zajedno kratko propržiti, dodati malo vode, da ogrezne, i poklopljeno dinstati 5-6 minuta."
   - "Ovu smesu usitniti u blenderu, vratiti u lonac, sipati litar i po vode, dodati biber i suvi biljni začin."
   - "Čorbu kuvati na tihoj vatri još 5-6 minuta."
@@ -47,7 +47,7 @@ fb_social_plugin_settings_box_send:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** luk očistiti, iseći na rebarca i propržiti na ulju, a zatim dodati šampinjone i šargarepu (iseckanu na krupnije kockice a šampinjone na listiće).
+<span id="step-1"></span>**Korak 1.** Luk očistiti, iseći na rebarca i propržiti na ulju, a zatim dodati šampinjone i šargarepu (iseckanu na krupnije kockice a šampinjone na listiće).
 
 <span id="step-2"></span>**Korak 2.** Sve zajedno kratko propržiti, dodati malo vode, da ogrezne, i poklopljeno dinstati 5-6 minuta.
 

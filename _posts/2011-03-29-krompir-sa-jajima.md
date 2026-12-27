@@ -26,7 +26,7 @@ ingredients:
   - "so"
   - "ulje"
 instructions:
-  - "krompir oprati, neoljušten skuvati u posoljenoj vodi i ocediti."
+  - "Krompir oprati, neoljušten skuvati u posoljenoj vodi i ocediti."
   - "Kada se krompir prohladi, oljuštiti ga i iseći na kolutove ili kockice."
   - "Za to vreme tvrdo skuvati jaja, a na ulju propržiti iseckani crni luk."
   - "U propržen luk dodati izdrobljena žumanca i naseckana belanca, krompir, iseckani peršunov list, biber, muskatni oraščić i so."
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati, neoljušten skuvati u posoljenoj vodi i ocediti.
+<span id="step-1"></span>**Korak 1.** Krompir oprati, neoljušten skuvati u posoljenoj vodi i ocediti.
 
 <span id="step-2"></span>**Korak 2.** Kada se krompir prohladi, oljuštiti ga i iseći na kolutove ili kockice.
 

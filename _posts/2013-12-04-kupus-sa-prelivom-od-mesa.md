@@ -29,7 +29,7 @@ ingredients:
   - kašika brašna
   - 3 kašike jabukovog sirćeta
 instructions:
-  - kupus očistiti, oprati i isitniti na rezance, takođe i papriku. Krompir oprati, oljuštiti i iseći na kocke.
+  - Kupus očistiti, oprati i isitniti na rezance, takođe i papriku. Krompir oprati, oljuštiti i iseći na kocke.
   - Na ulju propržiti šećer, da porumeni, dodati kupus, krompir i papriku, naliti malo vode, poklopiti i dinstati na umerenoj temperaturi. Posoliti, pobiberiti, dodati suvi biljni začin, sirće i lovorov list. U toku dinstanja dolivati po malo tople vode i povremeno promešati. Nastaviti sa dinstanjem dok povrće ne omekša.
   - Crni luk očistiti, iseckati na rebarca i propržiti na ulju, a zatim dodati meso isečeno na kocke. Kada meso porumeni, uz povremeno dolivanje po malo vode dinstati dok ne omekša. Posoliti, pobiberiti, umešati kašiku brašna i crvenu mlevenu papriku. Još malo propržiti.
   - Izdinstan kupus sipati u tanjire, a preko njega staviti meso.
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kupus očistiti, oprati i isitniti na rezance, takođe i papriku. Krompir oprati, oljuštiti i iseći na kocke.
+<span id="step-1"></span>**Korak 1.** Kupus očistiti, oprati i isitniti na rezance, takođe i papriku. Krompir oprati, oljuštiti i iseći na kocke.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti šećer, da porumeni, dodati kupus, krompir i papriku, naliti malo vode, poklopiti i dinstati na umerenoj temperaturi. Posoliti, pobiberiti, dodati suvi biljni začin, sirće i lovorov list. U toku dinstanja dolivati po malo tople vode i povremeno promešati. Nastaviti sa dinstanjem dok povrće ne omekša.
 

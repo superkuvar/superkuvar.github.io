@@ -27,7 +27,7 @@ ingredients:
   - ulje
   - 50 grama margarina
 instructions:
-  - koprivu oprati, preliti vrelom vodom, ocediti a zatim iseckati. Sir izmrviti viljuškom, pomešati sa umućenim jajima, kiselom pavlakom i mlekom, pa dodati koprivu i malo ulja. Ukoliko sir nije dovoljno slan, posoliti. Masu dobro izmešati.
+  - Koprivu oprati, preliti vrelom vodom, ocediti a zatim iseckati. Sir izmrviti viljuškom, pomešati sa umućenim jajima, kiselom pavlakom i mlekom, pa dodati koprivu i malo ulja. Ukoliko sir nije dovoljno slan, posoliti. Masu dobro izmešati.
   - Po tri-četiri kore ređati jednu preko druge, svaku poprskati mešavinom ulja i vode, pa preko četvrte premazati pripremljeni fil. Nafilovane kore uviti u rolnu i ređati u podmazan pleh. Na isti način postupiti sa ostatkom kora i fila.
   - Pre pečenja pitu premazati rastopljenim margarinom. Pitu staviti u pećnicu zagrejanu na 200 stepeni i peći 40 minuta, dok ne porumeni.
   - Kada je pita pečena, izvaditi je iz pećnice, pokriti platnenom salvetom i ostaviti da se malo ohladi, a zatim seći na parčiće. Poslužiti sa jogurtom ili kiselim mlekom.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** koprivu oprati, preliti vrelom vodom, ocediti a zatim iseckati. Sir izmrviti viljuškom, pomešati sa umućenim jajima, kiselom pavlakom i mlekom, pa dodati koprivu i malo ulja. Ukoliko sir nije dovoljno slan, posoliti. Masu dobro izmešati.
+<span id="step-1"></span>**Korak 1.** Koprivu oprati, preliti vrelom vodom, ocediti a zatim iseckati. Sir izmrviti viljuškom, pomešati sa umućenim jajima, kiselom pavlakom i mlekom, pa dodati koprivu i malo ulja. Ukoliko sir nije dovoljno slan, posoliti. Masu dobro izmešati.
 
 <span id="step-2"></span>**Korak 2.** Po tri-četiri kore ređati jednu preko druge, svaku poprskati mešavinom ulja i vode, pa preko četvrte premazati pripremljeni fil. Nafilovane kore uviti u rolnu i ređati u podmazan pleh. Na isti način postupiti sa ostatkom kora i fila.
 

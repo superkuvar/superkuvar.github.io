@@ -24,7 +24,7 @@ ingredients:
   - crvena mlevena paprika
   - ulje
 instructions:
-  - od glavice kupusa odvojiti cele listove. Ako se sarma pravi od slatkog kupusa listove treba preliti vrelom vodom, da malo omekšaju.
+  - Od glavice kupusa odvojiti cele listove. Ako se sarma pravi od slatkog kupusa listove treba preliti vrelom vodom, da malo omekšaju.
   - Posebno na ulju propržiti iseckan crni luk, dodati opran pirinač i kratko propržiti. Posoliti, pobiberiti i skloniti sa vatre.
   - Sa listova odseći koren i na sredinu svakog stavljati kašiku nadeva od pirinča, uvijati sarme i ređati ih u podmazan sud, na čije dno je stavljeno malo sitno iseckanog kupusa.
   - Sarme preliti vodom u kojoj je razmućena crvena mlevena paprika, da ogreznu, i staviti u rernu da se peku.
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** od glavice kupusa odvojiti cele listove. Ako se sarma pravi od slatkog kupusa listove treba preliti vrelom vodom, da malo omekšaju.
+<span id="step-1"></span>**Korak 1.** Od glavice kupusa odvojiti cele listove. Ako se sarma pravi od slatkog kupusa listove treba preliti vrelom vodom, da malo omekšaju.
 
 <span id="step-2"></span>**Korak 2.** Posebno na ulju propržiti iseckan crni luk, dodati opran pirinač i kratko propržiti. Posoliti, pobiberiti i skloniti sa vatre.
 

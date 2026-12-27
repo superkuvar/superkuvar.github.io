@@ -1,6 +1,6 @@
 ---
 id: 12971
-title: PALAČINKE PUNjENE TIKVICAMA
+title: PALAČINKE PUNJENE TIKVICAMA
 date: 2020-01-03
 author: sneki
 layout: post

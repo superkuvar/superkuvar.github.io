@@ -23,7 +23,7 @@ ingredients:
   - so
   - šećer (pola kašičice)
 instructions:
-  - ren oprati, oljuštiti i istrugati sitno na trenici.
+  - Ren oprati, oljuštiti i istrugati sitno na trenici.
   - Dodati malo soli, šećer, sirće i malo ulja. Dobro izmešati.
 image: /wp-content/uploads/2015/02/preliv.od.rena.hero.jpg
 og_image: /wp-content/uploads/2015/02/preliv.od.rena.og.jpg
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** ren oprati, oljuštiti i istrugati sitno na trenici.
+<span id="step-1"></span>**Korak 1.** Ren oprati, oljuštiti i istrugati sitno na trenici.
 
 <span id="step-2"></span>**Korak 2.** Dodati malo soli, šećer, sirće i malo ulja. Dobro izmešati.
 

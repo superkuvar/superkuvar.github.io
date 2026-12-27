@@ -29,7 +29,7 @@ ingredients:
   - 2 kesice konzervansa
   - 8 litara vode
 instructions:
-  - povrće oprati, a karfiol odvojiti na cvetiće. U posudu-bure ređati paradajz, paprike, krastavce i na kraju šargarepu. Između njih stavljati cvetiće karfiola i komadiće isečenog rena.
+  - Povrće oprati, a karfiol odvojiti na cvetiće. U posudu-bure ređati paradajz, paprike, krastavce i na kraju šargarepu. Između njih stavljati cvetiće karfiola i komadiće isečenog rena.
   - Od ukupne količine vode odvojiti litar, pa dodati so i esenciju i kratko prokuvati. Kada se so istopila, dodati vinobran i konzervans, naliti ostatkom vode,  pa tim rastvorom preliti povrće. Bure sa turšijom poklopiti i ostaviti na određeno mesto.
 image: /wp-content/uploads/2011/12/ziva.tursija.hero.jpg
 og_image: /wp-content/uploads/2011/12/ziva.tursija.og.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** povrće oprati, a karfiol odvojiti na cvetiće. U posudu-bure ređati paradajz, paprike, krastavce i na kraju šargarepu. Između njih stavljati cvetiće karfiola i komadiće isečenog rena.
+<span id="step-1"></span>**Korak 1.** Povrće oprati, a karfiol odvojiti na cvetiće. U posudu-bure ređati paradajz, paprike, krastavce i na kraju šargarepu. Između njih stavljati cvetiće karfiola i komadiće isečenog rena.
 
 <span id="step-2"></span>**Korak 2.** Od ukupne količine vode odvojiti litar, pa dodati so i esenciju i kratko prokuvati. Kada se so istopila, dodati vinobran i konzervans, naliti ostatkom vode,  pa tim rastvorom preliti povrće. Bure sa turšijom poklopiti i ostaviti na određeno mesto.
 

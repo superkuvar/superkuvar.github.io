@@ -1,6 +1,6 @@
 ---
 id: 3029
-title: ŠARGAREPA SA ŠAMPINjONIMA
+title: ŠARGAREPA SA ŠAMPINJONIMA
 date: 2012-04-23T11:25:51+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - kašika skroba ili brašna
   - peršunov list
 instructions:
-  - šargarepu oprati, očistiti i iseći na kraće štapiće.  ampinjone oprati i iseći na listiće.
+  - Šargarepu oprati, očistiti i iseći na kraće štapiće. Šampinjone oprati i iseći na listiće.
   - Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati šargarepu i nastaviti sa dinstanjem. Po potrebi dolivati po malo tople vode.
   - Kada je šargarepa napola izdinstana, dodati isečene šampinjone. Nastaviti sa dinstanjem dok šargarepa ne omekša. Posoliti, dodati suvi biljni začin, malo origana i mlevenog bibera. Dodati kašiku skroba i promešati. Dinstati još nekoliko minuta.
   - Kada je jelo gotovo, umešati kiselu pavlaku i sitno seckani peršunov list. Ukrasiti kiselom pavlakom.
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu oprati, očistiti i iseći na kraće štapiće.  ampinjone oprati i iseći na listiće.
+<span id="step-1"></span>**Korak 1.** Šargarepu oprati, očistiti i iseći na kraće štapiće. Šampinjone oprati i iseći na listiće.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, sitno iseckati i propržiti na ulju. Dodati šargarepu i nastaviti sa dinstanjem. Po potrebi dolivati po malo tople vode.
 

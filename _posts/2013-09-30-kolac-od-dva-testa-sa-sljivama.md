@@ -1,6 +1,6 @@
 ---
 id: 6142
-title: KOLAČ OD DVA TESTA SA ŠLjIVAMA
+title: KOLAČ OD DVA TESTA SA ŠLJIVAMA
 date: 2013-09-30T06:35:25+00:00
 author: mila
 layout: post
@@ -29,7 +29,7 @@ ingredients:
   - 1 kesica vanilin šećera
   - 4 kašike mlevenih oraha
 instructions:
-  - šljive oprati, očistiti od koštica i iseći na krupnije rezance.
+  - Šljive oprati, očistiti od koštica i iseći na krupnije rezance.
   - Za prvo testo umutiti žumanca sa šećerom, pa dodati ulje, griz i brašno pomešano sa praškom za pecivo. Na kraju umešati sneg od belanaca. Testo sipati u pleh pokriven papirom za pečenje i rastanjiti kao koru. Preko poređati isitnjene šljive.
   - U drugoj posudi, za drugo testo, umutiti žumanca sa šećerom i kesicom vanilin šećera. U umućena žumanca dodati brašno, ulupan sneg od belanaca i orahe. Testo dobro izmešati i preliti preko šljiva. Kolač peći 45 minuta u pećnici zagrejanoj na 180 stepeni.
   - Ohlađen kolač iseći na kocke i posuti šećerom u prahu.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šljive oprati, očistiti od koštica i iseći na krupnije rezance.
+<span id="step-1"></span>**Korak 1.** Šljive oprati, očistiti od koštica i iseći na krupnije rezance.
 
 <span id="step-2"></span>**Korak 2.** Za prvo testo umutiti žumanca sa šećerom, pa dodati ulje, griz i brašno pomešano sa praškom za pecivo. Na kraju umešati sneg od belanaca. Testo sipati u pleh pokriven papirom za pečenje i rastanjiti kao koru. Preko poređati isitnjene šljive.
 

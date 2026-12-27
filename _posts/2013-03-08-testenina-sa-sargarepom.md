@@ -29,7 +29,7 @@ ingredients:
   - so
   - biber
 instructions:
-  - šargarepu oprati, oljuštiti, iseći na kolutove, pa skuvati u manjoj količini posoljene vode, kojoj je dodat bosiljak. Kada je šargarepa kuvana ocediti je.
+  - Šargarepu oprati, oljuštiti, iseći na kolutove, pa skuvati u manjoj količini posoljene vode, kojoj je dodat bosiljak. Kada je šargarepa kuvana ocediti je.
   - Na ulju prodinstati sitno isečen crni luk, a zatim dodati kuvanu šargarepu i izmešati. Posoliti i pobiberiti.
   - Testeninu skuvati prema uputstvu na ambalaži, ocediti i pomešati sa šargarepom. Sipati u nauljenu posudu za pečenje, pa preliti jajetom umućenim sa mlekom i brašnom. Preko testenine sipati malo ulja. Zapeći oko 15 minuta u pećnici zagrejanoj na 180 stepeni.
 image: /wp-content/uploads/2013/03/testenina.sa.sargarepom.hero.jpg
@@ -46,7 +46,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu oprati, oljuštiti, iseći na kolutove, pa skuvati u manjoj količini posoljene vode, kojoj je dodat bosiljak. Kada je šargarepa kuvana ocediti je.
+<span id="step-1"></span>**Korak 1.** Šargarepu oprati, oljuštiti, iseći na kolutove, pa skuvati u manjoj količini posoljene vode, kojoj je dodat bosiljak. Kada je šargarepa kuvana ocediti je.
 
 <span id="step-2"></span>**Korak 2.** Na ulju prodinstati sitno isečen crni luk, a zatim dodati kuvanu šargarepu i izmešati. Posoliti i pobiberiti.
 

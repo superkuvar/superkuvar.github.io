@@ -31,9 +31,9 @@ ingredients:
   - 2 kašike ulja
   - 2 kašike šećera
 instructions:
-  - u posudu za mešenje staviti žumanca sa šećerom, dobro ih umutiti, dodati mlevene orahe i brašno, pa na kraju lagano umešati čvrst sneg od belanaca.
+  - U posudu za mešenje staviti žumanca sa šećerom, dobro ih umutiti, dodati mlevene orahe i brašno, pa na kraju lagano umešati čvrst sneg od belanaca.
   - Testo sipati u pleh prekriven papirom za pečenje ili masnom hartijom i peći na 180 stepeni 15 minuta.
-  - orahe popariti sa malo vrelog mleka. Umutiti penasto margarin sa šećerom u prahu, dodati kašiku ruma, pa pomešati sa prohlađenim orasima.
+  - Orahe popariti sa malo vrelog mleka. Umutiti penasto margarin sa šećerom u prahu, dodati kašiku ruma, pa pomešati sa prohlađenim orasima.
   - Ohlađeno testo ravnomerno premazati filom i uviti u rolat. Rolat preliti glazurom od čokolade.
   - Ostaviti da se glazura na rolatu stegne pa onda seći.
   - "Glazuru pripremiti na sledeći način: u šerpici, na tihoj vatri, istopiti čokoladu kojoj su dodati mleko, ulje i šećer."
@@ -51,11 +51,11 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mešenje staviti žumanca sa šećerom, dobro ih umutiti, dodati mlevene orahe i brašno, pa na kraju lagano umešati čvrst sneg od belanaca.
+<span id="step-1"></span>**Korak 1.** U posudu za mešenje staviti žumanca sa šećerom, dobro ih umutiti, dodati mlevene orahe i brašno, pa na kraju lagano umešati čvrst sneg od belanaca.
 
 <span id="step-2"></span>**Korak 2.** Testo sipati u pleh prekriven papirom za pečenje ili masnom hartijom i peći na 180 stepeni 15 minuta.
 
-<span id="step-3"></span>**Korak 3.** orahe popariti sa malo vrelog mleka. Umutiti penasto margarin sa šećerom u prahu, dodati kašiku ruma, pa pomešati sa prohlađenim orasima.
+<span id="step-3"></span>**Korak 3.** Orahe popariti sa malo vrelog mleka. Umutiti penasto margarin sa šećerom u prahu, dodati kašiku ruma, pa pomešati sa prohlađenim orasima.
 
 <span id="step-4"></span>**Korak 4.** Ohlađeno testo ravnomerno premazati filom i uviti u rolat. Rolat preliti glazurom od čokolade.
 

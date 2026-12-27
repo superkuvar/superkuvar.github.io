@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** dno tanjira za tortu obložiti piškotama poređanim ukrug, poprskanim sa malo slatkog mleka. Umutiti slatku pavlaku, dodati maline i još malo umutiti. Ostaviti malo malina za ukrašavanje kolača.
+<span id="step-1"></span>**Korak 1.** Dno tanjira za tortu obložiti piškotama poređanim ukrug, poprskanim sa malo slatkog mleka. Umutiti slatku pavlaku, dodati maline i još malo umutiti. Ostaviti malo malina za ukrašavanje kolača.
 
 ![Korak 1 — šarlota sa malinama](/wp-content/uploads/2011/12/sarlota.sa.malinama.korak1.jpg)
 

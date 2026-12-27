@@ -1,6 +1,6 @@
 ---
 id: 6223
-title: SALATA OD PATLIDžANA SA PAVLAKOM
+title: SALATA OD PATLIDŽANA SA PAVLAKOM
 date: 2013-11-01T16:06:49+00:00
 author: mila
 layout: post
@@ -28,7 +28,7 @@ ingredients:
   - 1 čen belog luka
   - peršunov list
 instructions:
-  - plavi patlidžan i paprike oprati i ispeći u pećnici. Kada se ohlade, oljuštiti ih, iseći na rezance i pomešati.
+  - Plavi patlidžan i paprike oprati i ispeći u pećnici. Kada se ohlade, oljuštiti ih, iseći na rezance i pomešati.
   - U isitnjeni patlidžan i paprike dodati so, biber, iseckan beli luk, 3-4 kašike ulja, sitno seckan peršunov list i kiselu pavlaku ili mileram. Dobro izmešati, staviti u frižider da se salata ohladi, a zatim poslužiti.
 image: /wp-content/uploads/2013/10/salata.od.patlidzana.sa.pavlakom.hero.jpg
 og_image: /wp-content/uploads/2013/10/salata.od.patlidzana.sa.pavlakom.og.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan i paprike oprati i ispeći u pećnici. Kada se ohlade, oljuštiti ih, iseći na rezance i pomešati.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan i paprike oprati i ispeći u pećnici. Kada se ohlade, oljuštiti ih, iseći na rezance i pomešati.
 
 <span id="step-2"></span>**Korak 2.** U isitnjeni patlidžan i paprike dodati so, biber, iseckan beli luk, 3-4 kašike ulja, sitno seckan peršunov list i kiselu pavlaku ili mileram. Dobro izmešati, staviti u frižider da se salata ohladi, a zatim poslužiti.
 

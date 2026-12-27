@@ -27,7 +27,7 @@ ingredients:
   - breskve (500 grama)
   - šećer u prahu
 instructions:
-  - penasto umutiti jaja sa šećerom, pa sipati ulje i jogurt. Izmešati, a zatim dodati brašno pomešano sa praškom za pecivo, griz, mlevene orahe i cimet. Testo dobro izmešati varjačom.
+  - Penasto umutiti jaja sa šećerom, pa sipati ulje i jogurt. Izmešati, a zatim dodati brašno pomešano sa praškom za pecivo, griz, mlevene orahe i cimet. Testo dobro izmešati varjačom.
   - Dno pleha prekriti papirom za pečenje i poređati breskve isečene ma uže kriške. Breskve preliti pripremljenim testom. Kolač staviti staviti u pećnicu zagrejanu na 200 stepeni i peći 40 minuta.
   - Pečen kolač ostaviti da se malo ohladi, a zatim ga prevrnuti da breskve budu odozgo.
   - Ohlađen kolač iseći na kocke i posuti šećerom u prahu.
@@ -47,7 +47,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti jaja sa šećerom, pa sipati ulje i jogurt. Izmešati, a zatim dodati brašno pomešano sa praškom za pecivo, griz, mlevene orahe i cimet. Testo dobro izmešati varjačom.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti jaja sa šećerom, pa sipati ulje i jogurt. Izmešati, a zatim dodati brašno pomešano sa praškom za pecivo, griz, mlevene orahe i cimet. Testo dobro izmešati varjačom.
 
 <span id="step-2"></span>**Korak 2.** Dno pleha prekriti papirom za pečenje i poređati breskve isečene ma uže kriške. Breskve preliti pripremljenim testom. Kolač staviti staviti u pećnicu zagrejanu na 200 stepeni i peći 40 minuta.
 

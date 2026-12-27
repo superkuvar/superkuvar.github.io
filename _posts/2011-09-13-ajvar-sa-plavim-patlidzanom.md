@@ -1,6 +1,6 @@
 ---
 id: 1916
-title: AJVAR SA PLAVIM PATLIDžANOM
+title: AJVAR SA PLAVIM PATLIDŽANOM
 date: 2011-09-13T09:58:23+00:00
 author: mila
 layout: post
@@ -24,7 +24,7 @@ ingredients:
   - 9 dl ulja
   - kesica konzervansa
 instructions:
-  - u veći sud sipati četiri litra vode, dodati so, šećer i sirće, pa staviti na štednjak da provri. U ovoj vodi obariti paprike i patlidžan, pa kad se ohlade samleti ih na mašini za mlevenje mesa.
+  - U veći sud sipati četiri litra vode, dodati so, šećer i sirće, pa staviti na štednjak da provri. U ovoj vodi obariti paprike i patlidžan, pa kad se ohlade samleti ih na mašini za mlevenje mesa.
   - U veću šerpu sipati ulje, staviti na vatru da se zagreje, pa dodati mleveno povrće i pržiti. U toku prženja ajvar neprekidno mešati, da ne zagori. Pri kraju prženja dodati soli po ukusu i konzervans.
   - Vrelim ajvarom puniti zagrejane tegle, staviti ih u toplu pećnicu, da se uhvati korica.
   - Ohlađene tegle sa ajvarom povezati celofanom ili zatvoriti poklopcima i smestiti u ostavu.
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u veći sud sipati četiri litra vode, dodati so, šećer i sirće, pa staviti na štednjak da provri. U ovoj vodi obariti paprike i patlidžan, pa kad se ohlade samleti ih na mašini za mlevenje mesa.
+<span id="step-1"></span>**Korak 1.** U veći sud sipati četiri litra vode, dodati so, šećer i sirće, pa staviti na štednjak da provri. U ovoj vodi obariti paprike i patlidžan, pa kad se ohlade samleti ih na mašini za mlevenje mesa.
 
 <span id="step-2"></span>**Korak 2.** U veću šerpu sipati ulje, staviti na vatru da se zagreje, pa dodati mleveno povrće i pržiti. U toku prženja ajvar neprekidno mešati, da ne zagori. Pri kraju prženja dodati soli po ukusu i konzervans.
 

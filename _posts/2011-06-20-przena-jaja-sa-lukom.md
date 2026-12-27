@@ -22,7 +22,7 @@ ingredients:
   - peršunov list ili mirođija
   - ulje
 instructions:
-  - luk očistiti, iseći na rebarca i propržiti na ulju, na umerenoj temperaturi. Luk treba da sasvim omekne i postane staklast.
+  - Luk očistiti, iseći na rebarca i propržiti na ulju, na umerenoj temperaturi. Luk treba da sasvim omekne i postane staklast.
   - U međuvremenu, umutiti jaja, posoliti ih, pobiberiti i dodati seckan peršunov list ili malo mirođije, pa sve sipati preko luka koji se prži. Mešati brzo i čim jaja počnu da se stežu, skloniti sa štednjaka.
   - Pržena jaja sa lukom poslužiti topla, uz sir, jogurt ili kiselo mleko. Ukusan su i hranljiv doručak.
 image: /wp-content/uploads/2011/06/przena.jaja.sa.lukom.hero.jpg
@@ -37,7 +37,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** luk očistiti, iseći na rebarca i propržiti na ulju, na umerenoj temperaturi. Luk treba da sasvim omekne i postane staklast.
+<span id="step-1"></span>**Korak 1.** Luk očistiti, iseći na rebarca i propržiti na ulju, na umerenoj temperaturi. Luk treba da sasvim omekne i postane staklast.
 
 ![Korak 1 — pržena jaja sa lukom](/wp-content/uploads/2011/06/przena.jaja.sa.lukom.korak1.jpg)
 

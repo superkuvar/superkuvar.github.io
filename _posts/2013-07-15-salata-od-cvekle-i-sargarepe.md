@@ -26,7 +26,7 @@ ingredients:
   - so
   - biber
 instructions:
-  - cveklu i šargarepu oprati, oljuštiti i sitno narendati.
+  - Cveklu i šargarepu oprati, oljuštiti i sitno narendati.
   - Posoliti, pobiberiti, preliti uljem i sirćetom i dobro izmešati.
 image: /wp-content/uploads/2013/07/salata.od.cvekle.i.sargarepe.hero.jpg
 og_image: /wp-content/uploads/2013/07/salata.od.cvekle.i.sargarepe.og.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** cveklu i šargarepu oprati, oljuštiti i sitno narendati.
+<span id="step-1"></span>**Korak 1.** Cveklu i šargarepu oprati, oljuštiti i sitno narendati.
 
 <span id="step-2"></span>**Korak 2.** Posoliti, pobiberiti, preliti uljem i sirćetom i dobro izmešati.
 

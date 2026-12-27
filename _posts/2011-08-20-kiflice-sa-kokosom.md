@@ -27,9 +27,9 @@ ingredients:
   - mleko (po potrebi)
   - 100 g čokolade za jelo i kuvanje
 instructions:
-  - umutiti margarin sa šećerom, pa dodati jaje, žumance, kokos, brašno i prašak za pecivo. Zamesiti testo, a ako ne može da se dobro sjedini dodati malo mleka.
+  - Umutiti margarin sa šećerom, pa dodati jaje, žumance, kokos, brašno i prašak za pecivo. Zamesiti testo, a ako ne može da se dobro sjedini dodati malo mleka.
   - Od umešenog testa otkidati loptice, razvaljati ih u valjčić, saviti u obliku potkovice i ređati u podmazan pleh. Kiflice peći na umerenoj temperaturi desetak minuta.
-  - Krajeve ohlađenih kiflica umakati u glazuru od čokolade. Glazuru pripremiti na sledeći način: u šerpici, na slaboj vatri, rastopiti izdrobljenu čokoladu sa kašikom margarina i dve kašike mleka. Krajeve ohlađenih kifilica umakati u istopljenu čokoladu i ređati na tanjir.
+  - "Krajeve ohlađenih kiflica umakati u glazuru od čokolade. Glazuru pripremiti na sledeći način: u šerpici, na slaboj vatri, rastopiti izdrobljenu čokoladu sa kašikom margarina i dve kašike mleka. Krajeve ohlađenih kifilica umakati u istopljenu čokoladu i ređati na tanjir."
 image: /wp-content/uploads/2011/08/kiflice.sa.kokosom.hero.jpg
 og_image: /wp-content/uploads/2011/08/kiflice.sa.kokosom.og.jpg
 card_image: /wp-content/uploads/2011/08/kiflice.sa.kokosom.kartica.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti margarin sa šećerom, pa dodati jaje, žumance, kokos, brašno i prašak za pecivo. Zamesiti testo, a ako ne može da se dobro sjedini dodati malo mleka.
+<span id="step-1"></span>**Korak 1.** Umutiti margarin sa šećerom, pa dodati jaje, žumance, kokos, brašno i prašak za pecivo. Zamesiti testo, a ako ne može da se dobro sjedini dodati malo mleka.
 
 <span id="step-2"></span>**Korak 2.** Od umešenog testa otkidati loptice, razvaljati ih u valjčić, saviti u obliku potkovice i ređati u podmazan pleh. Kiflice peći na umerenoj temperaturi desetak minuta.
 

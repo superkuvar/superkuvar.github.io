@@ -1,6 +1,6 @@
 ---
 id: 1090
-title: SVINjSKE ŠNICLE U SOSU
+title: SVINJSKE ŠNICLE U SOSU
 date: 2011-06-15T10:28:07+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - 1 dl belog vina
   - ulje
 instructions:
-  - šnicle dobro izlupati tučkom i posoliti. Uvaljati ih u brašno i pržiti na umerenoj temperaturi, da porumene sa obe strane.
+  - Šnicle dobro izlupati tučkom i posoliti. Uvaljati ih u brašno i pržiti na umerenoj temperaturi, da porumene sa obe strane.
   - U ulje u kom su se šnicle pržile staviti sitno iseckani beli luk i kašičicu crvene sitne paprike, pa naliti čašom vode. U tako pripremljen sos vratiti šnicle da se dinstaju, dok ne omekšaju.
   - Pri kraju dinstanja u šnicle dodati decilitar belog vina, malo soli i bibera. Kada su šnicle gotove, u sos dodati dve supene kašike pavlake.
 image: /wp-content/uploads/2011/06/svinjske.snicle.u.sosu.hero.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šnicle dobro izlupati tučkom i posoliti. Uvaljati ih u brašno i pržiti na umerenoj temperaturi, da porumene sa obe strane.
+<span id="step-1"></span>**Korak 1.** Šnicle dobro izlupati tučkom i posoliti. Uvaljati ih u brašno i pržiti na umerenoj temperaturi, da porumene sa obe strane.
 
 <span id="step-2"></span>**Korak 2.** U ulje u kom su se šnicle pržile staviti sitno iseckani beli luk i kašičicu crvene sitne paprike, pa naliti čašom vode. U tako pripremljen sos vratiti šnicle da se dinstaju, dok ne omekšaju.
 

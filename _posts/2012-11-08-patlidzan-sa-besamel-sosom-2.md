@@ -1,6 +1,6 @@
 ---
 id: 4649
-title: PATLIDžAN U BEŠAMEL SOSU
+title: PATLIDŽAN U BEŠAMEL SOSU
 date: 2012-11-08T06:41:45+00:00
 author: mila
 layout: post
@@ -33,7 +33,7 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - plavi patlidžan oprati, oljuštiti, iseći na kockice i prodinstati na malo ulja. Posoliti i pobiberiti.
+  - Plavi patlidžan oprati, oljuštiti, iseći na kockice i prodinstati na malo ulja. Posoliti i pobiberiti.
   - Crni luk očistiti, isitniti i propržiti na ulju. Dodati oljušten i na sitne komade isečen paradajz, posoliti, dodati bosiljak i pržiti desetak minuta. U propržen paradajz dodati iseckan peršunov list.
   - U podmazanu posudu za pečenje sipati patlidžan, preliti ga polovinom količine bešamel sosa, a preko rasporediti propržen paradajz. Odozgo preliti ostatkom bešamela i posuti rendanim kačkavaljem. Jelo staviti u pećnicu zagrejanu na 220 stepeni i peći oko pola sata.
   - "Bešamel sos pripremiti na sledeći način: na tihoj vari rastopiti margarin, dodati brašno i uz mešanje varjačom pržiti dva-tri minuta. Voditi računa da brašno ne požuti. Zatim postepeno, uz stalno mešanje, sipati mleko, pazeći da se ne stvore grudvice."
@@ -54,7 +54,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** plavi patlidžan oprati, oljuštiti, iseći na kockice i prodinstati na malo ulja. Posoliti i pobiberiti.
+<span id="step-1"></span>**Korak 1.** Plavi patlidžan oprati, oljuštiti, iseći na kockice i prodinstati na malo ulja. Posoliti i pobiberiti.
 
 <span id="step-2"></span>**Korak 2.** Crni luk očistiti, isitniti i propržiti na ulju. Dodati oljušten i na sitne komade isečen paradajz, posoliti, dodati bosiljak i pržiti desetak minuta. U propržen paradajz dodati iseckan peršunov list.
 

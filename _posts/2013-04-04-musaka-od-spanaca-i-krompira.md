@@ -29,7 +29,7 @@ ingredients:
   - muskatni oraščić
   - ulje
 instructions:
-  - spanać očistiti, oprati i obariti u ključaloj vodi, a zatim ocediti i iseći na rezance.
+  - Spanać očistiti, oprati i obariti u ključaloj vodi, a zatim ocediti i iseći na rezance.
   - Krompir i šargarepu oprati, oljuštiti i skuvati u posoljenoj vodi. Kada se ohlade iseći ih na kolutove.
   - Na ulju propržiti sitno seckani crni luk, da omekša. Dodati spanać i dinstati još nekoliko minuta. Posoliti, pobiberiti i dodati malo narendanog muskatnog oraščića.
   - Na dno podmazane posude za pečenje poređati krompir, odozgo staviti spanać, pa izmrvljen sir, a zatim kolutove šargarepe, sir i odozgo prekriti kolutovima krompira.
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati i obariti u ključaloj vodi, a zatim ocediti i iseći na rezance.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati i obariti u ključaloj vodi, a zatim ocediti i iseći na rezance.
 
 <span id="step-2"></span>**Korak 2.** Krompir i šargarepu oprati, oljuštiti i skuvati u posoljenoj vodi. Kada se ohlade iseći ih na kolutove.
 

@@ -28,7 +28,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - na ulju propržiti seckani crni luk, da blago porumeni. Dodati crvenu mlevenu papriku i promešati.
+  - Na ulju propržiti seckani crni luk, da blago porumeni. Dodati crvenu mlevenu papriku i promešati.
   - Krompir oprati, oljuštiti, iseći na kocke i dodati u proprženi luk. Naliti toplom vodom, da krompir ogrezne, i pustiti da proključa. Dodati spanać isečen na krupnije rezance, prethodno obaren. Kuvati dok krompir upola ne omekša (otprilike dvadesetak minuta). Zatim posoliti i dodati suvi biljni začin. Ukoliko je potrebno, doliti malo tople vode.
   - U malo hladne vode razmutiti brašno, da nema grudvica, i sipati u krompir i spanać. Jelo kuvati na tihoj vatri još dvadesetak minuta. Pri kraju kuvanja dodati biber, malo muskatnog oraščića i sitno seckani beli luk. Ukoliko je potrebno, dosoliti.
 image: /wp-content/uploads/2012/04/krompir.sa.spanacem.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju propržiti seckani crni luk, da blago porumeni. Dodati crvenu mlevenu papriku i promešati.
+<span id="step-1"></span>**Korak 1.** Na ulju propržiti seckani crni luk, da blago porumeni. Dodati crvenu mlevenu papriku i promešati.
 
 <span id="step-2"></span>**Korak 2.** Krompir oprati, oljuštiti, iseći na kocke i dodati u proprženi luk. Naliti toplom vodom, da krompir ogrezne, i pustiti da proključa. Dodati spanać isečen na krupnije rezance, prethodno obaren. Kuvati dok krompir upola ne omekša (otprilike dvadesetak minuta). Zatim posoliti i dodati suvi biljni začin. Ukoliko je potrebno, doliti malo tople vode.
 

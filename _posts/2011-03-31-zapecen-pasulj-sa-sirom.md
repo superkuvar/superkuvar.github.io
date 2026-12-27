@@ -1,6 +1,6 @@
 ---
 id: 378
-title: ZAPEČENI PASULj SA SIROM
+title: ZAPEČENI PASULJ SA SIROM
 date: 2011-03-31T08:57:32+00:00
 author: mila
 layout: post
@@ -24,7 +24,7 @@ ingredients:
   - iseckan peršunov list
   - ulje
 instructions:
-  - naliti pasulj hladnom vodom i ostaviti preko noći da nabubri.  Sutradan naliti novom hladnom vodom  i staviti da se kuva. Kada pasulj proključa, prosuti vodu, naliti drugom vodom i kuvati dok pasulj ne omekša. Pri kraju kuvanja dodati malo nane. Pasulj treba da bude gušći.
+  - Naliti pasulj hladnom vodom i ostaviti preko noći da nabubri.  Sutradan naliti novom hladnom vodom  i staviti da se kuva. Kada pasulj proključa, prosuti vodu, naliti drugom vodom i kuvati dok pasulj ne omekša. Pri kraju kuvanja dodati malo nane. Pasulj treba da bude gušći.
   - Na ulju propržiti sitno seckan crni luk, dodati crvenu mlevenu papriku, usitnjen sir, malo soli i iseckan peršunov list, pa pomešati sa skuvanim pasuljem.
   - U podmazan sud sipati ovu masu i zapeći u prethodno zagrejanoj pećnici.
 image: /wp-content/uploads/2011/03/zapecen.pasulj.sa.sirom.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** naliti pasulj hladnom vodom i ostaviti preko noći da nabubri.  Sutradan naliti novom hladnom vodom  i staviti da se kuva. Kada pasulj proključa, prosuti vodu, naliti drugom vodom i kuvati dok pasulj ne omekša. Pri kraju kuvanja dodati malo nane. Pasulj treba da bude gušći.
+<span id="step-1"></span>**Korak 1.** Naliti pasulj hladnom vodom i ostaviti preko noći da nabubri.  Sutradan naliti novom hladnom vodom  i staviti da se kuva. Kada pasulj proključa, prosuti vodu, naliti drugom vodom i kuvati dok pasulj ne omekša. Pri kraju kuvanja dodati malo nane. Pasulj treba da bude gušći.
 
 ![Korak 1 — zapečeni pasulj sa sirom](/wp-content/uploads/2011/03/zapecen.pasulj.sa.sirom.korak1.jpg)
 

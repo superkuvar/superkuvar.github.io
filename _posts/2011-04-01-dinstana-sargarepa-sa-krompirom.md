@@ -21,7 +21,7 @@ ingredients:
   - suvi biljni začin
   - malo majorana
 instructions:
-  - šargarepu očistiti, oprati i iseći na kolutove. Crni luk očistiti, iseckati i kratko propržiti na ulju samo da omekša. U propržen luk dodati šargarepu i uz povremeno dolivanje vode, poklopljeno dinstati.
+  - Šargarepu očistiti, oprati i iseći na kolutove. Crni luk očistiti, iseckati i kratko propržiti na ulju samo da omekša. U propržen luk dodati šargarepu i uz povremeno dolivanje vode, poklopljeno dinstati.
   - Kada je šargarepa upola mekana, dodati oljušten i na kockice isečen krompir, posoliti, dodati malo suvog biljnog začina, pa dalje dinstati, povremeno mešajući, dok sve ne omekša i sok uvri.
 image: /wp-content/uploads/2011/04/dinstana.sargarepa.sa.krompirom.hero.jpg
 og_image: /wp-content/uploads/2011/04/dinstana.sargarepa.sa.krompirom.og.jpg
@@ -35,7 +35,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šargarepu očistiti, oprati i iseći na kolutove. Crni luk očistiti, iseckati i kratko propržiti na ulju samo da omekša. U propržen luk dodati šargarepu i uz povremeno dolivanje vode, poklopljeno dinstati.
+<span id="step-1"></span>**Korak 1.** Šargarepu očistiti, oprati i iseći na kolutove. Crni luk očistiti, iseckati i kratko propržiti na ulju samo da omekša. U propržen luk dodati šargarepu i uz povremeno dolivanje vode, poklopljeno dinstati.
 
 ![Korak 1 — dinstana šargarepa sa krompirom](/wp-content/uploads/2011/04/dinstana.sargarepa.sa.krompirom.korak1.jpg)
 

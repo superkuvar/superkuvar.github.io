@@ -1,6 +1,6 @@
 ---
 id: 4993
-title: POMEŠANA MUSAKA OD KELjA
+title: POMEŠANA MUSAKA OD KELJA
 date: 2012-12-31T13:49:10+00:00
 author: mila
 layout: post
@@ -33,7 +33,7 @@ ingredients:
   - ulje
   - sirće
 instructions:
-  - kelj očistiti, iseći na četvrtine i obariti u slanoj vodi u koju je dodato malo sirćeta. Kelj zatim ocediti i ohlađen iseći na rezance.
+  - Kelj očistiti, iseći na četvrtine i obariti u slanoj vodi u koju je dodato malo sirćeta. Kelj zatim ocediti i ohlađen iseći na rezance.
   - Na ulju propržiti sitno seckani crni luk, da postane staklast, dodati mleveno meso i još malo pržiti. Začiniti suvim biljnim začinom, biberom i korijanderom.
   - U meso i luk dodati obaren pirinač, kelj, kiselu pavlaku, žumanca, prezle i sneg od belanaca. Lagano izmešati.
   - Posudu za pečenje podmazati uljem, posuti prezlom pa sipati pripremljenu smesu. Odozgo rasporediti komadiće margarina. Musaku peći 40 minuta u pećnici, prethodno zagrejanoj na 200 stepeni.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelj očistiti, iseći na četvrtine i obariti u slanoj vodi u koju je dodato malo sirćeta. Kelj zatim ocediti i ohlađen iseći na rezance.
+<span id="step-1"></span>**Korak 1.** Kelj očistiti, iseći na četvrtine i obariti u slanoj vodi u koju je dodato malo sirćeta. Kelj zatim ocediti i ohlađen iseći na rezance.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti sitno seckani crni luk, da postane staklast, dodati mleveno meso i još malo pržiti. Začiniti suvim biljnim začinom, biberom i korijanderom.
 

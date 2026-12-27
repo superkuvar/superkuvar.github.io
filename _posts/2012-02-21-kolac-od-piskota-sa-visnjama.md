@@ -1,6 +1,6 @@
 ---
 id: 2538
-title: KOLAČ OD PIŠKOTA SA VIŠNjAMA
+title: KOLAČ OD PIŠKOTA SA VIŠNJAMA
 date: 2012-02-21T13:17:07+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - 2 dl kisele pavlake
   - 2 kesice šlag krema sa ukusom slatke pavlake
 instructions:
-  - puding pomešati sa šećerom i gustinom, pa razmutiti u šolji hladnog mleka. Preostalo mleko staviti da se kuva, pa kada provri skloniti sa vatre, dodati komad margarina i sipati puding, uz neprekidno mešanje. Vratiti na štednjak i kuvati još minut-dva. Gotov puding prohladiti, pa dodati pavlaku. Masu mikserom kratko umutiti, da bi postala homogena i kremasta.
+  - Puding pomešati sa šećerom i gustinom, pa razmutiti u šolji hladnog mleka. Preostalo mleko staviti da se kuva, pa kada provri skloniti sa vatre, dodati komad margarina i sipati puding, uz neprekidno mešanje. Vratiti na štednjak i kuvati još minut-dva. Gotov puding prohladiti, pa dodati pavlaku. Masu mikserom kratko umutiti, da bi postala homogena i kremasta.
   - Piškote nakvasiti u mleku, pa polovinu poređati na tacnu, preko njih sipati deo prohlađenog pudinga, po pudingu rasporediti višnje, pa prekriti preostalim pudingom i odozgo staviti nakvašene piškote.
   - Gotov kolač premazati umućenim šlag kremom, staviti u frižider do sutradan, a zatim seći na parčad i služiti.
 image: /wp-content/uploads/2012/02/kolac.od.piskota.sa.visnjama.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** puding pomešati sa šećerom i gustinom, pa razmutiti u šolji hladnog mleka. Preostalo mleko staviti da se kuva, pa kada provri skloniti sa vatre, dodati komad margarina i sipati puding, uz neprekidno mešanje. Vratiti na štednjak i kuvati još minut-dva. Gotov puding prohladiti, pa dodati pavlaku. Masu mikserom kratko umutiti, da bi postala homogena i kremasta.
+<span id="step-1"></span>**Korak 1.** Puding pomešati sa šećerom i gustinom, pa razmutiti u šolji hladnog mleka. Preostalo mleko staviti da se kuva, pa kada provri skloniti sa vatre, dodati komad margarina i sipati puding, uz neprekidno mešanje. Vratiti na štednjak i kuvati još minut-dva. Gotov puding prohladiti, pa dodati pavlaku. Masu mikserom kratko umutiti, da bi postala homogena i kremasta.
 
 <span id="step-2"></span>**Korak 2.** Piškote nakvasiti u mleku, pa polovinu poređati na tacnu, preko njih sipati deo prohlađenog pudinga, po pudingu rasporediti višnje, pa prekriti preostalim pudingom i odozgo staviti nakvašene piškote.
 

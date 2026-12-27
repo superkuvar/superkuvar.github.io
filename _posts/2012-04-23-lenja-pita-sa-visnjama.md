@@ -1,6 +1,6 @@
 ---
 id: 3017
-title: LENjA PITA SA VIŠNjAMA
+title: LENJA PITA SA VIŠNJAMA
 date: 2012-04-23T10:01:32+00:00
 author: mila
 layout: post
@@ -32,7 +32,7 @@ ingredients:
   - šećer u prahu
   - 1 kesica vanilin šećera
 instructions:
-  - u sudu za mešenje penasto umutiti margarin sa šećerom i žumancima, dodati mleko, prašak za pecivo, brašno i sneg od belanaca. Zamesiti mekano testo.
+  - U sudu za mešenje penasto umutiti margarin sa šećerom i žumancima, dodati mleko, prašak za pecivo, brašno i sneg od belanaca. Zamesiti mekano testo.
   - Testo podeliti na dva jednaka dela i razviti u dve kore veličine pleha. Jednu staviti na dno podmazanog i brašnom posutog pleha, pa preko nje poređati očišćene i oceđene višnje. Preko višanja posuti mešavinu od šećera, griza i oraha, pa ih prekriti drugim delom razvijenog testa.
   - Lenju pitu peći oko 40 minuta u pećnici zagrejanoj na 200 stepeni.
   - Pečenu lenju pitu ostaviti da se ohladi, iseći na kocke i posuti prah šećerom pomešanim sa vanilin šećerom.
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sudu za mešenje penasto umutiti margarin sa šećerom i žumancima, dodati mleko, prašak za pecivo, brašno i sneg od belanaca. Zamesiti mekano testo.
+<span id="step-1"></span>**Korak 1.** U sudu za mešenje penasto umutiti margarin sa šećerom i žumancima, dodati mleko, prašak za pecivo, brašno i sneg od belanaca. Zamesiti mekano testo.
 
 <span id="step-2"></span>**Korak 2.** Testo podeliti na dva jednaka dela i razviti u dve kore veličine pleha. Jednu staviti na dno podmazanog i brašnom posutog pleha, pa preko nje poređati očišćene i oceđene višnje. Preko višanja posuti mešavinu od šećera, griza i oraha, pa ih prekriti drugim delom razvijenog testa.
 

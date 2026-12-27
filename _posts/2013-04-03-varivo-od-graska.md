@@ -27,7 +27,7 @@ ingredients:
   - mirođija ili peršunov list
   - ulje
 instructions:
-  - na malo zagrejanog ulja staviti sitno iseckan crni luk i pržiti da postane staklast. U propržen luk dodati grašak i narendanu šargarepu, pa sve zajedno dinstati, uz dolivanje po malo tople vode ili supe od povrća. Povremeno promešati.
+  - Na malo zagrejanog ulja staviti sitno iseckan crni luk i pržiti da postane staklast. U propržen luk dodati grašak i narendanu šargarepu, pa sve zajedno dinstati, uz dolivanje po malo tople vode ili supe od povrća. Povremeno promešati.
   - Kada grašak omekša, na malo ulja propržiti kašiku brašna i pola kašičice crvene sitne paprike. Sipati zapršku u grašak i promešati. Grašak odmah naliti vrelom vodom, da ogrezne. Posoliti, dodati suvi biljni začin i pola kašičice šećera. Dinstati još 15-20 minuta.
   - Na kraju dinstanja u grašak dodati sitno seckanu mirođiju ili peršunov list. Može se začiniti kiselom pavlakom i zapeći.
 image: /wp-content/uploads/2013/04/varivo.od.graska.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na malo zagrejanog ulja staviti sitno iseckan crni luk i pržiti da postane staklast. U propržen luk dodati grašak i narendanu šargarepu, pa sve zajedno dinstati, uz dolivanje po malo tople vode ili supe od povrća. Povremeno promešati.
+<span id="step-1"></span>**Korak 1.** Na malo zagrejanog ulja staviti sitno iseckan crni luk i pržiti da postane staklast. U propržen luk dodati grašak i narendanu šargarepu, pa sve zajedno dinstati, uz dolivanje po malo tople vode ili supe od povrća. Povremeno promešati.
 
 <span id="step-2"></span>**Korak 2.** Kada grašak omekša, na malo ulja propržiti kašiku brašna i pola kašičice crvene sitne paprike. Sipati zapršku u grašak i promešati. Grašak odmah naliti vrelom vodom, da ogrezne. Posoliti, dodati suvi biljni začin i pola kašičice šećera. Dinstati još 15-20 minuta.
 

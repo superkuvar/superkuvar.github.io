@@ -26,7 +26,7 @@ ingredients:
   - "mleveni biber"
   - "peršunov list"
 instructions:
-  - "kelerabu oprati, oljuštiti i narendati."
+  - "Kelerabu oprati, oljuštiti i narendati."
   - "Rendanu kelerabu staviti u lonac, preliti vrelom vodom (litar-litar i po) i kuvati 20 minuta na umerenoj temperaturi."
   - "Napraviti belu zapršku od brašna i malo ulja, pa sipati u čorbu."
   - "Pri kraju posoliti, dodati suvi biljni začin i biber po ukusu i kuvati još 5 minuta.."
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelerabu oprati, oljuštiti i narendati.
+<span id="step-1"></span>**Korak 1.** Kelerabu oprati, oljuštiti i narendati.
 
 <span id="step-2"></span>**Korak 2.** Rendanu kelerabu staviti u lonac, preliti vrelom vodom (litar-litar i po) i kuvati 20 minuta na umerenoj temperaturi.
 

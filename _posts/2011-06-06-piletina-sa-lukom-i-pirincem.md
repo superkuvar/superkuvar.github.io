@@ -29,7 +29,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - crni luk očistiti, iseckati na rebarca i staviti da se dinsta na ulju, dok ne postane staklast. Dodati pileće batake i dalje dinstati zajedno, uz dolivanje po malo tople vode. Posoliti i pobiberiti.
+  - Crni luk očistiti, iseckati na rebarca i staviti da se dinsta na ulju, dok ne postane staklast. Dodati pileće batake i dalje dinstati zajedno, uz dolivanje po malo tople vode. Posoliti i pobiberiti.
   - U posudu za pečenje sipati opran pirinač, poređati odozgo izdinstane batake sa crnim lukom, naliti toplom vodom da ogrezne, pa preliti pavlakom pomešanom sa mlekom i suvim biljnim začinom. Jelo staviti u pećnicu zagrejanu na 200 stepeni i peći oko 40 minuta, dok pirinač ne upije tečnost.
 categories:
   - jela od mesa
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, iseckati na rebarca i staviti da se dinsta na ulju, dok ne postane staklast. Dodati pileće batake i dalje dinstati zajedno, uz dolivanje po malo tople vode. Posoliti i pobiberiti.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, iseckati na rebarca i staviti da se dinsta na ulju, dok ne postane staklast. Dodati pileće batake i dalje dinstati zajedno, uz dolivanje po malo tople vode. Posoliti i pobiberiti.
 
 <span id="step-2"></span>**Korak 2.** U posudu za pečenje sipati opran pirinač, poređati odozgo izdinstane batake sa crnim lukom, naliti toplom vodom da ogrezne, pa preliti pavlakom pomešanom sa mlekom i suvim biljnim začinom. Jelo staviti u pećnicu zagrejanu na 200 stepeni i peći oko 40 minuta, dok pirinač ne upije tečnost.
 

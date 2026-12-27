@@ -27,7 +27,7 @@ ingredients:
   - čaša kisele pavlake
   - ulje
 instructions:
-  - očistiti i sitno iseckati beli i crni luk, pa ga propržiti na malo ulja. Tikvice oljuštiti, iseći na kockice i dodati u luk. Pirjaniti dok tikvice ne omekšaju. Posoliti, pobiberiti i dodati origano i sitno seckani peršunov list. Tikvice skloniti sa vatre, pa umešati kiselu pavlaku.
+  - Očistiti i sitno iseckati beli i crni luk, pa ga propržiti na malo ulja. Tikvice oljuštiti, iseći na kockice i dodati u luk. Pirjaniti dok tikvice ne omekšaju. Posoliti, pobiberiti i dodati origano i sitno seckani peršunov list. Tikvice skloniti sa vatre, pa umešati kiselu pavlaku.
   - Testeninu skuvati prema uputstvu na ambalaži, ocediti, sjediniti sa tikvicama, izmešati i poslužiti.
 image: /wp-content/uploads/2012/08/testenina.sa.tikvicama.hero.jpg
 og_image: /wp-content/uploads/2012/08/testenina.sa.tikvicama.og.jpg
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očistiti i sitno iseckati beli i crni luk, pa ga propržiti na malo ulja. Tikvice oljuštiti, iseći na kockice i dodati u luk. Pirjaniti dok tikvice ne omekšaju. Posoliti, pobiberiti i dodati origano i sitno seckani peršunov list. Tikvice skloniti sa vatre, pa umešati kiselu pavlaku.
+<span id="step-1"></span>**Korak 1.** Očistiti i sitno iseckati beli i crni luk, pa ga propržiti na malo ulja. Tikvice oljuštiti, iseći na kockice i dodati u luk. Pirjaniti dok tikvice ne omekšaju. Posoliti, pobiberiti i dodati origano i sitno seckani peršunov list. Tikvice skloniti sa vatre, pa umešati kiselu pavlaku.
 
 <span id="step-2"></span>**Korak 2.** Testeninu skuvati prema uputstvu na ambalaži, ocediti, sjediniti sa tikvicama, izmešati i poslužiti.
 

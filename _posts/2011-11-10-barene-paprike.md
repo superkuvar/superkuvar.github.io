@@ -25,7 +25,7 @@ ingredients:
   - 2 dl ulja
   - 3-4 korena rena
 instructions:
-  - sirće razblažiti vodom, dodati šećer, so, biber i ulje i staviti na šednjak da provri.
+  - Sirće razblažiti vodom, dodati šećer, so, biber i ulje i staviti na šednjak da provri.
   - Paprike oprati, skratiti im drške i svaku izbosti viljuškom na nekoliko mesta, da bi prilikom barenja tečnost ušla u paprike.
   - U kipući presolac spuštati paprike i uz okretanje bariti da omekšaju. Vaditi ih rešetkastom kašikom i ređati u tegle. Zaliti ih tečnošću u kojoj su se barile. Tečnost treba da prekrije paprike.
   - Preko paprika staviti komade očišćenog rena (unakrst), da se ne bi podizale iznad nivoa tečnosti.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sirće razblažiti vodom, dodati šećer, so, biber i ulje i staviti na šednjak da provri.
+<span id="step-1"></span>**Korak 1.** Sirće razblažiti vodom, dodati šećer, so, biber i ulje i staviti na šednjak da provri.
 
 <span id="step-2"></span>**Korak 2.** Paprike oprati, skratiti im drške i svaku izbosti viljuškom na nekoliko mesta, da bi prilikom barenja tečnost ušla u paprike.
 

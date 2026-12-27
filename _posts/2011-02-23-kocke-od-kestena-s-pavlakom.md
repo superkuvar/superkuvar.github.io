@@ -24,7 +24,7 @@ ingredients:
   - 6 kašika šećera (za pavlaku)
   - kesica vanilin šećera
 instructions:
-  - penasto umutiti maslac sa šećerom, pa dodati žumanca i još malo mutiti.
+  - Penasto umutiti maslac sa šećerom, pa dodati žumanca i još malo mutiti.
   - U umućenu masu dodati obaren, oljušten i propasiran kesten.
   - Umutiti belanca u čvrst sneg, pa u njih dodati testo sa kestenom.
   - Namazati pleh maslacem i posuti brašnom, pa sipati testo.
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** penasto umutiti maslac sa šećerom, pa dodati žumanca i još malo mutiti.
+<span id="step-1"></span>**Korak 1.** Penasto umutiti maslac sa šećerom, pa dodati žumanca i još malo mutiti.
 
 <span id="step-2"></span>**Korak 2.** U umućenu masu dodati obaren, oljušten i propasiran kesten.
 

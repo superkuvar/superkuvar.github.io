@@ -1,6 +1,6 @@
 ---
 id: 9743
-title: JEDNOSTAVNI KOLAČ SA ŠLjIVAMA
+title: JEDNOSTAVNI KOLAČ SA ŠLJIVAMA
 date: 2015-09-22T12:24:05+00:00
 author: mila
 layout: post
@@ -24,7 +24,7 @@ ingredients:
   - kesica šlag krema
   - kašičica cimeta
 instructions:
-  - šljive oprati i ukloniti koštice. Zatim šljive iseći na četvrtine i poređati u pleh prekriven papirom za pečenje. Odozgo šljive posuti šećerom pomešanim sa cimetom. Staviti pleh u pećnicu zagrejanu na 200 stepeni i peći desetak minuta.
+  - Šljive oprati i ukloniti koštice. Zatim šljive iseći na četvrtine i poređati u pleh prekriven papirom za pečenje. Odozgo šljive posuti šećerom pomešanim sa cimetom. Staviti pleh u pećnicu zagrejanu na 200 stepeni i peći desetak minuta.
   - U međuvremenu, umutiti jaja sa šećerom, dodati brašno, lagano izmešati i sipati preko šljiva. Vratiti pleh u pećnicu i peći dok se testo ne odvoji od ivica pleha.
   - Ohlađen kolač okrenuti tako da šljive budu odozgo. Umutiti šlag krem prema uputstvu na kesici i premazati kolač. Seći na kocke.
 categories:
@@ -36,7 +36,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** šljive oprati i ukloniti koštice. Zatim šljive iseći na četvrtine i poređati u pleh prekriven papirom za pečenje. Odozgo šljive posuti šećerom pomešanim sa cimetom. Staviti pleh u pećnicu zagrejanu na 200 stepeni i peći desetak minuta.
+<span id="step-1"></span>**Korak 1.** Šljive oprati i ukloniti koštice. Zatim šljive iseći na četvrtine i poređati u pleh prekriven papirom za pečenje. Odozgo šljive posuti šećerom pomešanim sa cimetom. Staviti pleh u pećnicu zagrejanu na 200 stepeni i peći desetak minuta.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, umutiti jaja sa šećerom, dodati brašno, lagano izmešati i sipati preko šljiva. Vratiti pleh u pećnicu i peći dok se testo ne odvoji od ivica pleha.
 

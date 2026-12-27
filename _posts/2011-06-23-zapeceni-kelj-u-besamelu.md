@@ -1,6 +1,6 @@
 ---
 id: 1250
-title: ZAPEČENI KELj U BEŠAMELU
+title: ZAPEČENI KELJ U BEŠAMELU
 date: 2011-06-23T12:05:42+00:00
 author: mila
 layout: post
@@ -28,8 +28,8 @@ ingredients:
   - so
   - ulje
 instructions:
-  - kelj očistiti, oprati, iseći na četvrtine i obariti u posoljenoj vodi u koju su dodata dva čena belog luka. Obaren kelj ocediti i iseći na krupnije režnjeve.
-  - U međuvremenu pripremiti bešamel sos: na ulju propržiti brašno, postepeno naliti toplim mlekom i kuvati, neprestano mešajući žicom za mućenje da se ne bi napravile grudvice. Skloniti sa vatre, malo prohladiti, a zatim dodati žumance, biber, muskatni oraščić i so. Bešamel sos dobro izmešati.
+  - Kelj očistiti, oprati, iseći na četvrtine i obariti u posoljenoj vodi u koju su dodata dva čena belog luka. Obaren kelj ocediti i iseći na krupnije režnjeve.
+  - "U međuvremenu pripremiti bešamel sos: na ulju propržiti brašno, postepeno naliti toplim mlekom i kuvati, neprestano mešajući žicom za mućenje da se ne bi napravile grudvice. Skloniti sa vatre, malo prohladiti, a zatim dodati žumance, biber, muskatni oraščić i so. Bešamel sos dobro izmešati."
   - U podmazanu vatrostalnu posudu poređati režnjeve kelja i preliti ih bešamelom. Odozgo posuti struganim kačkavaljem ili sirom i staviti u rernu zagrejanu na 200 stepeni. Peći oko 25 minuta.
 image: /wp-content/uploads/2011/06/zapeceni.kelj.u.besamelu.hero.jpg
 og_image: /wp-content/uploads/2011/06/zapeceni.kelj.u.besamelu.og.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kelj očistiti, oprati, iseći na četvrtine i obariti u posoljenoj vodi u koju su dodata dva čena belog luka. Obaren kelj ocediti i iseći na krupnije režnjeve.
+<span id="step-1"></span>**Korak 1.** Kelj očistiti, oprati, iseći na četvrtine i obariti u posoljenoj vodi u koju su dodata dva čena belog luka. Obaren kelj ocediti i iseći na krupnije režnjeve.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu pripremiti bešamel sos: na ulju propržiti brašno, postepeno naliti toplim mlekom i kuvati, neprestano mešajući žicom za mućenje da se ne bi napravile grudvice. Skloniti sa vatre, malo prohladiti, a zatim dodati žumance, biber, muskatni oraščić i so. Bešamel sos dobro izmešati.
 

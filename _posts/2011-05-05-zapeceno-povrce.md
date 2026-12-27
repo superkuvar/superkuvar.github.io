@@ -29,7 +29,7 @@ ingredients:
   - 5 kašika struganog sira
   - ulje
 instructions:
-  - tikvice, praziluk i šargarepu oprati, očistiti i iseći na kolutove. Isitnjeno povrće staviti u sud u kome je zagrejano ulje, dodati grašak i zajedno prodinstati dok malo ne omekša. Po potrebi dolivati po malo vode. Posoliti, pobiberiti i dodati suvi biljni začin i muskatni oraščić po ukusu.
+  - Tikvice, praziluk i šargarepu oprati, očistiti i iseći na kolutove. Isitnjeno povrće staviti u sud u kome je zagrejano ulje, dodati grašak i zajedno prodinstati dok malo ne omekša. Po potrebi dolivati po malo vode. Posoliti, pobiberiti i dodati suvi biljni začin i muskatni oraščić po ukusu.
   - Vatrostalnu posudu podmazati margarinom, sipati povrće sa malo tečnosti (vode ili supe od kocke) i preliti kiselom pavlakom u kojoj su razmućena jaja.
   - Preko povrća posuti strugani sir, rasporediti tanke listiće margarina i zapeći u pećnici na 180 stepeni.
 image: /wp-content/uploads/2011/05/zapeceno.povrce.hero.jpg
@@ -53,7 +53,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** tikvice, praziluk i šargarepu oprati, očistiti i iseći na kolutove. Isitnjeno povrće staviti u sud u kome je zagrejano ulje, dodati grašak i zajedno prodinstati dok malo ne omekša. Po potrebi dolivati po malo vode. Posoliti, pobiberiti i dodati suvi biljni začin i muskatni oraščić po ukusu.
+<span id="step-1"></span>**Korak 1.** Tikvice, praziluk i šargarepu oprati, očistiti i iseći na kolutove. Isitnjeno povrće staviti u sud u kome je zagrejano ulje, dodati grašak i zajedno prodinstati dok malo ne omekša. Po potrebi dolivati po malo vode. Posoliti, pobiberiti i dodati suvi biljni začin i muskatni oraščić po ukusu.
 
 ![Korak 1 — zapečeno povrće](/wp-content/uploads/2011/05/zapeceno.povrce.korak1.jpg)
 

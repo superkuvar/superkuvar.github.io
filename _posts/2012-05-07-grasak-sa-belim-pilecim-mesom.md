@@ -27,7 +27,7 @@ ingredients:
   - kašika gustina ili brašna
   - ulje
 instructions:
-  - na ulju izdinstati sitno seckani crni luk, šargarepu isečenu na kolutove i pileće belo meso isečeno na kockice. Dodati grašak i naliti toplom vodom, da ogrezne. Dinstati dok grašak i meso ne omekšaju. Pri kraju dinstanja grašak posoliti, dodati suvi biljni začin, mleveni biber i mirođiju.
+  - Na ulju izdinstati sitno seckani crni luk, šargarepu isečenu na kolutove i pileće belo meso isečeno na kockice. Dodati grašak i naliti toplom vodom, da ogrezne. Dinstati dok grašak i meso ne omekšaju. Pri kraju dinstanja grašak posoliti, dodati suvi biljni začin, mleveni biber i mirođiju.
   - U malo vode razmutiti kašičicu crvene sitne paprike i kašiku gustina ili brašna, pa sipati u grašak. Promešati i kuvati još nekoliko minuta.
 image: /wp-content/uploads/2012/05/grasak.sa.belim.pilecim.mesom.hero.jpg
 og_image: /wp-content/uploads/2012/05/grasak.sa.belim.pilecim.mesom.og.jpg
@@ -42,7 +42,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na ulju izdinstati sitno seckani crni luk, šargarepu isečenu na kolutove i pileće belo meso isečeno na kockice. Dodati grašak i naliti toplom vodom, da ogrezne. Dinstati dok grašak i meso ne omekšaju. Pri kraju dinstanja grašak posoliti, dodati suvi biljni začin, mleveni biber i mirođiju.
+<span id="step-1"></span>**Korak 1.** Na ulju izdinstati sitno seckani crni luk, šargarepu isečenu na kolutove i pileće belo meso isečeno na kockice. Dodati grašak i naliti toplom vodom, da ogrezne. Dinstati dok grašak i meso ne omekšaju. Pri kraju dinstanja grašak posoliti, dodati suvi biljni začin, mleveni biber i mirođiju.
 
 <span id="step-2"></span>**Korak 2.** U malo vode razmutiti kašičicu crvene sitne paprike i kašiku gustina ili brašna, pa sipati u grašak. Promešati i kuvati još nekoliko minuta.
 

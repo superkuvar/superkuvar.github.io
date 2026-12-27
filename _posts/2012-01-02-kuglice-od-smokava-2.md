@@ -23,7 +23,7 @@ ingredients:
   - 2 kašike ruma (ili nekoliko kapi ekstrakta ruma)
   - limun
 instructions:
-  - na mašini za mlevenje mesa samleti suve smokve dva puta. U posudi za mešenje penasto umutiti margarin, dodati samlevene smokve, mlevene orahe, kristal šećer, rum i malo rendane kore od limuna. Sve dobro izmešati i izmesiti rukama.
+  - Na mašini za mlevenje mesa samleti suve smokve dva puta. U posudi za mešenje penasto umutiti margarin, dodati samlevene smokve, mlevene orahe, kristal šećer, rum i malo rendane kore od limuna. Sve dobro izmešati i izmesiti rukama.
   - Kašičicom vaditi masu i vlažnim rukama praviti kuglice. Svaku kuglicu uvaljati u kristal šećer i staviti u korpicu od papira.
 image: /wp-content/uploads/2012/01/kuglice.od.smokava.2.hero.jpg
 og_image: /wp-content/uploads/2012/01/kuglice.od.smokava.2.og.jpg
@@ -39,7 +39,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** na mašini za mlevenje mesa samleti suve smokve dva puta. U posudi za mešenje penasto umutiti margarin, dodati samlevene smokve, mlevene orahe, kristal šećer, rum i malo rendane kore od limuna. Sve dobro izmešati i izmesiti rukama.
+<span id="step-1"></span>**Korak 1.** Na mašini za mlevenje mesa samleti suve smokve dva puta. U posudi za mešenje penasto umutiti margarin, dodati samlevene smokve, mlevene orahe, kristal šećer, rum i malo rendane kore od limuna. Sve dobro izmešati i izmesiti rukama.
 
 <span id="step-2"></span>**Korak 2.** Kašičicom vaditi masu i vlažnim rukama praviti kuglice. Svaku kuglicu uvaljati u kristal šećer i staviti u korpicu od papira.
 

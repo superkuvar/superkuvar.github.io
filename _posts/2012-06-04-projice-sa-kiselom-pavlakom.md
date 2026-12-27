@@ -28,7 +28,7 @@ ingredients:
   - 3 šoljice gazirane mineralne vode
   - susam (za posipanje)
 instructions:
-  - u posudi za mešenje izmešati umućena jaja, pavlaku, ulje, so i brašno pomešano sa praškom za pecivo. Uz dodavanje mineralne vode i mešanje varjačom, zamesiti ređe testo. Dodati izmrvljen sir i ponovo dobro izmešati.
+  - U posudi za mešenje izmešati umućena jaja, pavlaku, ulje, so i brašno pomešano sa praškom za pecivo. Uz dodavanje mineralne vode i mešanje varjačom, zamesiti ređe testo. Dodati izmrvljen sir i ponovo dobro izmešati.
   - Pripremljeno testo sipati u kalup za projice, obložen papirnim korpicama. Odozgo svaku projicu posuti sa malo susama.
   - Projice peći oko 35 minuta u pećnici zagrejanoj na 200 stepeni.
 image: /wp-content/uploads/2012/06/projice.sa.kiselom.pavlakom.hero.jpg
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudi za mešenje izmešati umućena jaja, pavlaku, ulje, so i brašno pomešano sa praškom za pecivo. Uz dodavanje mineralne vode i mešanje varjačom, zamesiti ređe testo. Dodati izmrvljen sir i ponovo dobro izmešati.
+<span id="step-1"></span>**Korak 1.** U posudi za mešenje izmešati umućena jaja, pavlaku, ulje, so i brašno pomešano sa praškom za pecivo. Uz dodavanje mineralne vode i mešanje varjačom, zamesiti ređe testo. Dodati izmrvljen sir i ponovo dobro izmešati.
 
 <span id="step-2"></span>**Korak 2.** Pripremljeno testo sipati u kalup za projice, obložen papirnim korpicama. Odozgo svaku projicu posuti sa malo susama.
 

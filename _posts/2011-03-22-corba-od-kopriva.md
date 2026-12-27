@@ -28,7 +28,7 @@ ingredients:
   - crvena mlevena paprika
   - kisela pavlaka
 instructions:
-  - koprive preliti vrelom vodom i dobro isprati pod mlazom hladne vode.
+  - Koprive preliti vrelom vodom i dobro isprati pod mlazom hladne vode.
   - Zatim ih staviti u lonac, naliti vodom i kratko kuvati.
   - Posebno na ulju propržiti mladi crni luk isečen na kolutove, dodati brašno i crvenu mlevenu papriku, a zatim koprive isečene na rezance.
   - Kada čorba provri, dodati opran pirinač i kuvati oko 30 minuta.
@@ -44,7 +44,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** koprive preliti vrelom vodom i dobro isprati pod mlazom hladne vode.
+<span id="step-1"></span>**Korak 1.** Koprive preliti vrelom vodom i dobro isprati pod mlazom hladne vode.
 
 <span id="step-2"></span>**Korak 2.** Zatim ih staviti u lonac, naliti vodom i kratko kuvati.
 

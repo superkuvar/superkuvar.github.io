@@ -24,7 +24,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - očišćen luk sitno iseckati i propržiti na malo ulja. Krompir oprati, oljuštiti i iseći na kriške.
+  - Očišćen luk sitno iseckati i propržiti na malo ulja. Krompir oprati, oljuštiti i iseći na kriške.
   - U propržen luk dodati krompir i paprike isečene na komade, naliti toplom vodom, da ogrezne, i kuvati na umerenoj vatri. Paprikaš posoliti, dodati suvi biljni začin i biber.
   - Razmutiti brašno i crvenu mlevenu papriku u malo hladne vode, pa pri kraju kuvanja sipati u paprikaš. Promešati i kuvati još desetak minuta, dok krompir ne bude mekan.
 image: /wp-content/uploads/2014/12/madjarski.paprikas.bez.mesa.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćen luk sitno iseckati i propržiti na malo ulja. Krompir oprati, oljuštiti i iseći na kriške.
+<span id="step-1"></span>**Korak 1.** Očišćen luk sitno iseckati i propržiti na malo ulja. Krompir oprati, oljuštiti i iseći na kriške.
 
 <span id="step-2"></span>**Korak 2.** U propržen luk dodati krompir i paprike isečene na komade, naliti toplom vodom, da ogrezne, i kuvati na umerenoj vatri. Paprikaš posoliti, dodati suvi biljni začin i biber.
 

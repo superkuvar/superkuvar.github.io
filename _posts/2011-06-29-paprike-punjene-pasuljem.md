@@ -1,6 +1,6 @@
 ---
 id: 1312
-title: PAPRIKE PUNjENE PASULjEM
+title: PAPRIKE PUNJENE PASULJEM
 date: 2011-06-29T11:17:09+00:00
 author: mila
 layout: post

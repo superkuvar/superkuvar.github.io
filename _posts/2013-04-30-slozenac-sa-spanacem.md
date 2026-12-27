@@ -28,7 +28,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - spanać očistiti, oprati i obariti u ključaloj vodi. Obaren spanać ocediti, a kada se ohladi isitniti.
+  - Spanać očistiti, oprati i obariti u ključaloj vodi. Obaren spanać ocediti, a kada se ohladi isitniti.
   - Krompir oprati, oljuštiti, iseći na kockice i skuvati u posoljenoj vodi. Ocediti ga i izgnječiti viljuškom.
   - Crni luk očistiti, sitno iseckati i propržiti na ulju, pa dodati šampinjone isečene na listiće. Pirjaniti dok pečurke ne omekšaju i ne uvri tečnost koju su pustile. Začiniti solju i biberom po ukusu.
   - Na dno podmazane posude za pečenje rasporediti krompir, posuti ga kačkavaljem i zaliti sa malo ulja, preko staviti spanać, pa izdinstane pečurke. Složenac preliti jajetom umućenim sa mlekom i posuti narendanim kačkavaljem. Peći oko 25 minuta u pećnici zagrejanoj na 200 stepeni.
@@ -48,7 +48,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** spanać očistiti, oprati i obariti u ključaloj vodi. Obaren spanać ocediti, a kada se ohladi isitniti.
+<span id="step-1"></span>**Korak 1.** Spanać očistiti, oprati i obariti u ključaloj vodi. Obaren spanać ocediti, a kada se ohladi isitniti.
 
 <span id="step-2"></span>**Korak 2.** Krompir oprati, oljuštiti, iseći na kockice i skuvati u posoljenoj vodi. Ocediti ga i izgnječiti viljuškom.
 

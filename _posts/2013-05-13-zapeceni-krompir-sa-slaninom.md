@@ -28,7 +28,7 @@ ingredients:
   - biber
   - ulje
 instructions:
-  - krompir oprati i neoljušten staviti da se kuva. Kada se krompir skuva ocediti ga, a kada se malo prohladi oljuštiti i iseći na kolutove.
+  - Krompir oprati i neoljušten staviti da se kuva. Kada se krompir skuva ocediti ga, a kada se malo prohladi oljuštiti i iseći na kolutove.
   - Praziluk oprati, očistiti, sitno iseckati i propržiti na ulju, a zatim dodati slaninu isečenu na kockice i još malo pržiti. Posoliti i pobiberiti.
   - U nauljenu posudu za pečenje staviti krompir, preko rasporediti propržen praziluk i slaninu, a odozgo prekriti kolutovima krompira. Krompir preliti sa malo ulja, a zatim jajima razmućenim u mleku.
   - Krompir peći 30 minuta u pećnici zagrejanoj na 200 stepeni, dok ne porumeni.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati i neoljušten staviti da se kuva. Kada se krompir skuva ocediti ga, a kada se malo prohladi oljuštiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir oprati i neoljušten staviti da se kuva. Kada se krompir skuva ocediti ga, a kada se malo prohladi oljuštiti i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Praziluk oprati, očistiti, sitno iseckati i propržiti na ulju, a zatim dodati slaninu isečenu na kockice i još malo pržiti. Posoliti i pobiberiti.
 

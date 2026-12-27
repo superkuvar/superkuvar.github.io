@@ -33,8 +33,8 @@ ingredients:
   - peršunov list
   - ulje
 instructions:
-  - očišćen crni luk iseckati i propržiti na ulju zajedno sa belim mesom isečenim na manje kocke.
-  - Povrće oprati, oljuštiti i iseći: šargarepu na kolutove, krompir i tikvice na kocke, a papriku na rezance.
+  - Očišćen crni luk iseckati i propržiti na ulju zajedno sa belim mesom isečenim na manje kocke.
+  - "Povrće oprati, oljuštiti i iseći: šargarepu na kolutove, krompir i tikvice na kocke, a papriku na rezance."
   - Pripremljeno povrće sjediniti sa mesom, dodati opran pirinač, posoliti, dodati suvi biljni začin, biber, seckani peršunov list i izmešati. Povrće izručiti u pouljenu dublju posudu i preliti toplom vodom da ogrezne.
   - Đuveč peći u prethodno zagrejanoj pećnici na 220 stepeni oko 45 minuta, dok ne uvri tečnost a meso i povrće budu mekani.
 image: /wp-content/uploads/2012/08/djuvec.sa.piletinom.hero.jpg
@@ -52,7 +52,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** očišćen crni luk iseckati i propržiti na ulju zajedno sa belim mesom isečenim na manje kocke.
+<span id="step-1"></span>**Korak 1.** Očišćen crni luk iseckati i propržiti na ulju zajedno sa belim mesom isečenim na manje kocke.
 
 <span id="step-2"></span>**Korak 2.** Povrće oprati, oljuštiti i iseći: šargarepu na kolutove, krompir i tikvice na kocke, a papriku na rezance.
 

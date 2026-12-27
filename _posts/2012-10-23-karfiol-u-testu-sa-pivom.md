@@ -24,7 +24,7 @@ ingredients:
   - ulje
   - so
 instructions:
-  - karfiol očistiti, oprati, razdvojiti na cvetiće (ali ne previše sitne) i obariti u slanoj vodi. Obaren karfiol ocediti od vode u kojoj se kuvao.
+  - Karfiol očistiti, oprati, razdvojiti na cvetiće (ali ne previše sitne) i obariti u slanoj vodi. Obaren karfiol ocediti od vode u kojoj se kuvao.
   - U međuvremenu, umutiti žumanca pa dodati kašiku ulja, pivo, brašno i so. Masu umutiti žicom za mućenje, da se dobije testo gušće nego za palačinke. U testo dodati čvrst sneg od belanaca i lagano izmešati.
   - Ohlađene cvetove karfiola umakati u testo i pržiti na vrelom ulju. Ispržen karfiol stavljati na papirni ubrus, da upije suvišnu masnoću.
 image: /wp-content/uploads/2012/10/karfiol.u.testu.sa.pivom.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** karfiol očistiti, oprati, razdvojiti na cvetiće (ali ne previše sitne) i obariti u slanoj vodi. Obaren karfiol ocediti od vode u kojoj se kuvao.
+<span id="step-1"></span>**Korak 1.** Karfiol očistiti, oprati, razdvojiti na cvetiće (ali ne previše sitne) i obariti u slanoj vodi. Obaren karfiol ocediti od vode u kojoj se kuvao.
 
 <span id="step-2"></span>**Korak 2.** U međuvremenu, umutiti žumanca pa dodati kašiku ulja, pivo, brašno i so. Masu umutiti žicom za mućenje, da se dobije testo gušće nego za palačinke. U testo dodati čvrst sneg od belanaca i lagano izmešati.
 

@@ -27,7 +27,7 @@ ingredients:
   - so
   - ulje
 instructions:
-  - crni luk očistiti i sitno iseckati. Paprike oprati, očistiti od semena i iseći na kolutove. Opran paradajz oljuštiti, ukloniti seme i sitno iseckati.
+  - Crni luk očistiti i sitno iseckati. Paprike oprati, očistiti od semena i iseći na kolutove. Opran paradajz oljuštiti, ukloniti seme i sitno iseckati.
   - Na ulju propržiti pileće meso, dodati iseckan luk i zajedno pržiti dok ne porumeni. Ubaciti isitnjeno povrće, poklopiti i dinstati dok meso ne omekša. Povremeno, ukoliko je potrebno, doliti po malo tople vode.
   - Na polovini dinstanja meso i povrće posoliti, pobiberiti i dodati pola kašičice crvene sitne paprike. Nastaviti sa dinstanjem dok meso ne omekša.
 image: /wp-content/uploads/2013/12/piletina.sa.povrcem.hero.jpg
@@ -45,7 +45,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti i sitno iseckati. Paprike oprati, očistiti od semena i iseći na kolutove. Opran paradajz oljuštiti, ukloniti seme i sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti i sitno iseckati. Paprike oprati, očistiti od semena i iseći na kolutove. Opran paradajz oljuštiti, ukloniti seme i sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** Na ulju propržiti pileće meso, dodati iseckan luk i zajedno pržiti dok ne porumeni. Ubaciti isitnjeno povrće, poklopiti i dinstati dok meso ne omekša. Povremeno, ukoliko je potrebno, doliti po malo tople vode.
 

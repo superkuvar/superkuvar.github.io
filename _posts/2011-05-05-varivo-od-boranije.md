@@ -24,7 +24,7 @@ ingredients:
   - suvi biljni začin
   - so
 instructions:
-  - sipati malo ulja u šerpu i propržiti sitno seckani crni luk da postane staklast, dolivajući po potrebi malo vode. U propržen luk odati očišćenu i isečenu boraniju, posoliti i dinstati dok ne omekša.
+  - Sipati malo ulja u šerpu i propržiti sitno seckani crni luk da postane staklast, dolivajući po potrebi malo vode. U propržen luk odati očišćenu i isečenu boraniju, posoliti i dinstati dok ne omekša.
   - Izdinstanu boraniju sipati u podmazan sud, posuti suvim biljnim začinom, dodati iseckan oljušten paradajz, iseckan peršunov list i izgnječen beli luk. Sve izmešati i preliti šoljom vode u kojoj je razmućeno brašno sa alevom paprikom. Odozgo preliti sa malo ulja.
   - Varivo peći u prethodno zagrejanoj rerni, na 200 stepeni, dok voda ne ispari.
 image: /wp-content/uploads/2011/05/varivo.od.boranije.hero.jpg
@@ -40,7 +40,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sipati malo ulja u šerpu i propržiti sitno seckani crni luk da postane staklast, dolivajući po potrebi malo vode. U propržen luk odati očišćenu i isečenu boraniju, posoliti i dinstati dok ne omekša.
+<span id="step-1"></span>**Korak 1.** Sipati malo ulja u šerpu i propržiti sitno seckani crni luk da postane staklast, dolivajući po potrebi malo vode. U propržen luk odati očišćenu i isečenu boraniju, posoliti i dinstati dok ne omekša.
 
 ![Korak 1 — varivo od boranije](/wp-content/uploads/2011/05/varivo.od.boranije.korak1.jpg)
 

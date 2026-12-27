@@ -54,7 +54,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u sudu za mešenje umutiti 5 jaja sa 5 kašika šećera, pa dodati 8 kašika mlevenih oraha i 2 kašike brašna. Masu lagano izmešati i sipati u pleh prekriven papirom za pečenje. Peći na 180 stepeni dvadesetak minuta. Na isti način pripremiti još jednu koru. Obe ohlađene kore preseći na pola, da bi se dobile četiri manje.
+<span id="step-1"></span>**Korak 1.** U sudu za mešenje umutiti 5 jaja sa 5 kašika šećera, pa dodati 8 kašika mlevenih oraha i 2 kašike brašna. Masu lagano izmešati i sipati u pleh prekriven papirom za pečenje. Peći na 180 stepeni dvadesetak minuta. Na isti način pripremiti još jednu koru. Obe ohlađene kore preseći na pola, da bi se dobile četiri manje.
 
 ![Korak 1 — jafa torta](/wp-content/uploads/2012/05/jafa.torta.korak1.jpg)
 

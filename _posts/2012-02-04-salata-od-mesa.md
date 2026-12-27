@@ -27,7 +27,7 @@ ingredients:
   - mleveni beli biber
   - seckani peršunov list
 instructions:
-  - kuvano meso i jaja sitno iseckati.
+  - Kuvano meso i jaja sitno iseckati.
   - Izmešati ulje, sirće, senf i majonez, pa preliti preko mesa i jaja.
   - Po ukusu posoliti, pobiberiti i dodati malo seckanog peršunovog lista. Sve dobro izmešati i sipati u staklenu činiju.
 image: /wp-content/uploads/2012/02/salata.od.mesa.hero.jpg
@@ -50,7 +50,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** kuvano meso i jaja sitno iseckati.
+<span id="step-1"></span>**Korak 1.** Kuvano meso i jaja sitno iseckati.
 
 <span id="step-2"></span>**Korak 2.** Izmešati ulje, sirće, senf i majonez, pa preliti preko mesa i jaja.
 

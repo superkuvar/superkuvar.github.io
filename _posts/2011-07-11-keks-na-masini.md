@@ -25,7 +25,7 @@ ingredients:
   - 2 kesice vanilin šećera
   - 1 kilogram brašna
 instructions:
-  - umutiti margarin sa šećerom i celim jajima. Kada je masa penasto umućena, dodati vanilin šećer i šoljicu od crne kafe mleka, u kom je rastvorena soda bikarbona.
+  - Umutiti margarin sa šećerom i celim jajima. Kada je masa penasto umućena, dodati vanilin šećer i šoljicu od crne kafe mleka, u kom je rastvorena soda bikarbona.
   - Kad je smesa dobro umućena, dodati kilogram brašna i zamesiti malo čvršće testo. Testo se može ostaviti preko noći u frižideru, pa sutradan praviti keks, biće ukusniji.
   - Na mašini za meso, pomoću specijalne modle praviti keks i ređati u pleh prekriven papirom za pečenje. Peći na 180 stepeni oko dvadeset minuta.
 image: /wp-content/uploads/2011/07/keks.na.masini.hero.jpg
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti margarin sa šećerom i celim jajima. Kada je masa penasto umućena, dodati vanilin šećer i šoljicu od crne kafe mleka, u kom je rastvorena soda bikarbona.
+<span id="step-1"></span>**Korak 1.** Umutiti margarin sa šećerom i celim jajima. Kada je masa penasto umućena, dodati vanilin šećer i šoljicu od crne kafe mleka, u kom je rastvorena soda bikarbona.
 
 <span id="step-2"></span>**Korak 2.** Kad je smesa dobro umućena, dodati kilogram brašna i zamesiti malo čvršće testo. Testo se može ostaviti preko noći u frižideru, pa sutradan praviti keks, biće ukusniji.
 

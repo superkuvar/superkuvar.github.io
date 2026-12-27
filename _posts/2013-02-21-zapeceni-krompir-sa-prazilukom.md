@@ -28,7 +28,7 @@ ingredients:
   - 3 dl mleka
   - ulje
 instructions:
-  - krompir oprati i neoljušten skuvati u posoljenoj vodi, a zatim ocediti. Krompir ostaviti u poklopljenoj posudi da se malo ohladi, a zatim oljuštiti i iseći na kolutove.
+  - Krompir oprati i neoljušten skuvati u posoljenoj vodi, a zatim ocediti. Krompir ostaviti u poklopljenoj posudi da se malo ohladi, a zatim oljuštiti i iseći na kolutove.
   - Praziluk oprati, očistiti, isitniti i propržiti na prethodno zagrejanom ulju. Posoliti i pobiberiti.
   - U podmazanu posudu za pečenje poređati sloj isečenog krompira, odozgo staviti ispržen praziluk, pa opet poređati krompir i tako dok se ne utroši materijal. Odozgo treba da bude krompir. Krompir preliti sa malo ulja.
   - Umutiti jaja sa mlekom, dodati strugani muskatni oraščić po ukusu, pa ovim preliti krompir. Jelo staviti u pećnicu zagrejanu na 200 stepeni i peći 30 minuta.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** krompir oprati i neoljušten skuvati u posoljenoj vodi, a zatim ocediti. Krompir ostaviti u poklopljenoj posudi da se malo ohladi, a zatim oljuštiti i iseći na kolutove.
+<span id="step-1"></span>**Korak 1.** Krompir oprati i neoljušten skuvati u posoljenoj vodi, a zatim ocediti. Krompir ostaviti u poklopljenoj posudi da se malo ohladi, a zatim oljuštiti i iseći na kolutove.
 
 <span id="step-2"></span>**Korak 2.** Praziluk oprati, očistiti, isitniti i propržiti na prethodno zagrejanom ulju. Posoliti i pobiberiti.
 

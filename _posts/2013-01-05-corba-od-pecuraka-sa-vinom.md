@@ -31,7 +31,7 @@ ingredients:
   - ulje
   - peršunov list
 instructions:
-  - crni luk očistiti, sitno iseckati i propržiti na ulju.  ampinjone oprati, iseći na listiće, dodati u luk i dinstati da omekšaju. Zatim šampinjone naliti litrom tople vode i vinom. Kada čorba provri, dodati kocku za supu i kuvati 30 minuta na umerenoj temperaturi.
+  - Crni luk očistiti, sitno iseckati i propržiti na ulju. Šampinjone oprati, iseći na listiće, dodati u luk i dinstati da omekšaju. Zatim šampinjone naliti litrom tople vode i vinom. Kada čorba provri, dodati kocku za supu i kuvati 30 minuta na umerenoj temperaturi.
   - Pred kraj kuvanja u čorbu sipati brašno razmućeno u malo hladne vode i ostaviti na tihoj vatri dok se čorba malo ne zgusne. U čorbu dodati biber po ukusu.
   - Umutiti jaje sa pavlakom i sipati u čorbu, uz stalno mešanje. Skloniti sa šporeta i posuti seckanim peršunovim listom.
 image: /wp-content/uploads/2013/01/corba.od.pecuraka.sa.vinom.hero.jpg
@@ -49,7 +49,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** crni luk očistiti, sitno iseckati i propržiti na ulju.  ampinjone oprati, iseći na listiće, dodati u luk i dinstati da omekšaju. Zatim šampinjone naliti litrom tople vode i vinom. Kada čorba provri, dodati kocku za supu i kuvati 30 minuta na umerenoj temperaturi.
+<span id="step-1"></span>**Korak 1.** Crni luk očistiti, sitno iseckati i propržiti na ulju. Šampinjone oprati, iseći na listiće, dodati u luk i dinstati da omekšaju. Zatim šampinjone naliti litrom tople vode i vinom. Kada čorba provri, dodati kocku za supu i kuvati 30 minuta na umerenoj temperaturi.
 
 <span id="step-2"></span>**Korak 2.** Pred kraj kuvanja u čorbu sipati brašno razmućeno u malo hladne vode i ostaviti na tihoj vatri dok se čorba malo ne zgusne. U čorbu dodati biber po ukusu.
 

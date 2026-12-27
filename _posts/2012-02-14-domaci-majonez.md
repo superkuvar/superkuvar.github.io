@@ -25,7 +25,7 @@ ingredients:
   - kašika senfa
   - kašika soka od limuna
 instructions:
-  - u posudu za mućenje staviti žumanca, senf i so i razmutiti mikserom.
+  - U posudu za mućenje staviti žumanca, senf i so i razmutiti mikserom.
   - Postepeno dodavati ulje, kap po kap, uz neprestano mućenje, dok masa ne postane homogena.
   - Zatim ulje sipati u tankom mlazu, uz neprestano mućenje, sve dok se ne potroši čitava količina.
   - Na kraju dodati sok od limuna i još malo mutiti. Gotov majonez čuvati u frižideru.
@@ -41,7 +41,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** u posudu za mućenje staviti žumanca, senf i so i razmutiti mikserom.
+<span id="step-1"></span>**Korak 1.** U posudu za mućenje staviti žumanca, senf i so i razmutiti mikserom.
 
 <span id="step-2"></span>**Korak 2.** Postepeno dodavati ulje, kap po kap, uz neprestano mućenje, dok masa ne postane homogena.
 

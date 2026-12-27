@@ -1,6 +1,6 @@
 ---
 id: 1691
-title: MEKI MEDENjACI
+title: MEKI MEDENJACI
 date: 2011-08-12T11:20:56+00:00
 author: mila
 layout: post
@@ -26,7 +26,7 @@ ingredients:
   - 800 g oštrog brašna
   - 200 g mekog brašna
 instructions:
-  - umutiti jaja sa šećerom, pa dodati med, razmekšali margarin, cimet, na vrh noža soli i brašno izmešano sa praškom za pecivo.
+  - Umutiti jaja sa šećerom, pa dodati med, razmekšali margarin, cimet, na vrh noža soli i brašno izmešano sa praškom za pecivo.
   - Testo dobro umesiti, pa od njega praviti kuglice veličine oraha i ređati ih u pleh, podmazan ili obložen papirom za pečenje.
   - Prilikom ređanja u pleh između kuglica praviti razmak, pošto medenjaci narastu u toku pečenja. Peći ih desetak minuta u pećnici zagrejanoj na 200 stepeni.
   - Vrele medenjake umakati u mlaku vodu u kojoj je rastvorena kašika meda, a zatim ređati na tanjir. Ostaviti da se medenjaci malo prosuše, a zatim ih služiti.
@@ -43,7 +43,7 @@ tags:
 ---
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** umutiti jaja sa šećerom, pa dodati med, razmekšali margarin, cimet, na vrh noža soli i brašno izmešano sa praškom za pecivo.
+<span id="step-1"></span>**Korak 1.** Umutiti jaja sa šećerom, pa dodati med, razmekšali margarin, cimet, na vrh noža soli i brašno izmešano sa praškom za pecivo.
 
 <span id="step-2"></span>**Korak 2.** Testo dobro umesiti, pa od njega praviti kuglice veličine oraha i ređati ih u pleh, podmazan ili obložen papirom za pečenje.
 
