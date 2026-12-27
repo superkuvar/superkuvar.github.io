@@ -63,7 +63,7 @@ Ovo nije strogo pravilo, niti znači da treba potpuno izbegavati namirnice van s
 Posle zimske pauze na korenastom povrću i suvom voću, proleće donosi prvo zeleno: **koprivu, mladi luk, šparoge i spanać**. Kopriva se bere najranije, obično od sredine marta, dok su šparoge i mladi luk u punom zamahu tokom aprila. Ovo je period kada telo najviše "traži" nešto lagano i zeleno posle meseci pasulja i kiselog kupusa.
 
 - [Čorba od koprive](/corba-od-koprive/) — najbrži način da iskoristite prvu koprivu
-- [Pita od kopriva](/pita-od-kopriva-2/)
+- [Pita od kopriva](/pita-od-kopriva/)
 - [Pasulj sa koprivom](/pasulj-sa-koprivom/) — prelaz između zimskog i prolećnog jelovnika
 - [Pire od mladih kopriva](/pire-od-mladih-kopriva/)
 - [Salata od špargli i jaja](/salata-od-spargli-i-jaja/) — kad šparoge dođu na pijacu, ne čekajte dugo, sezona je kratka

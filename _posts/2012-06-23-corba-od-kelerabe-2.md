@@ -5,7 +5,9 @@ date: 2012-06-23T15:28:32+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=3594
-permalink: /corba-od-kelerabe-2/
+permalink: /corba-od-kelerabe-sa-pirincem/
+redirect_from:
+  - /corba-od-kelerabe-2/
 published: true
 description: >-
   Čorba od kelerabe sa pirinčem je lagana, blaga čorba od rendane kelerabe,

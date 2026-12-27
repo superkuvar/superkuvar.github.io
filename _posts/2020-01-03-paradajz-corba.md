@@ -1,10 +1,10 @@
 ---
 id: 12971
-title: PARADAJZ ČORBA
+title: PARADAJZ ČORBA SA REZANCIMA
 date: 2020-01-03
 author: sneki
 layout: post
-permalink: /paradajz-corba/
+permalink: /paradajz-čorba-sa-rezancima/
 published: true
 description: >-
   Paradajz čorba je klasična, topla čorba od kuvanog paradajza ili koncentrata,

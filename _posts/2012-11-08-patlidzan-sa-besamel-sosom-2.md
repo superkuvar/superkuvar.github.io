@@ -5,9 +5,10 @@ date: 2012-11-08T06:41:45+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=4649
-permalink: /patlidžan-sa-bešamel-sosom-2/
+permalink: /patlidžan-u-bešamel-sosu/
 redirect_from:
   - /patlidzan-sa-besamel-sosom-2/
+  - /patlidžan-sa-bešamel-sosom-2/
 published: true
 description: >-
   Patlidžan u bešamel sosu je pečeno jelo od plavog patlidžana, paradajza i

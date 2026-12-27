@@ -120,7 +120,7 @@ Ako su probiotici „semena“, prebiotici su **đubrivo**. Bez njih čak i kval
 | Zob i ječam | Beta-glukan |
 | Jabuke sa ljuskom | Pektin |
 | Artičoke, cvekla | Vlakna koja favorizuju Bifidobacterium |
-| Topla čorba od povrća | Hidratacija + vlakna — npr. [corba od koprive](/corba-od-koprive/) ili [corba od pecuraka](/corba-od-pecuraka/) |
+| Topla čorba od povrća | Hidratacija + vlakna — npr. [corba od koprive](/corba-od-koprive/) ili [corba od pecuraka](/čorba-od-pečuraka/) |
 
 **Napomena:** Prebiotici i probiotici rade **zajedno** — zato tanjir sa kiselim kupusom i pasuljem ima smisla u istom obroku, a ne kao suprotstavljene „dijete“.
 

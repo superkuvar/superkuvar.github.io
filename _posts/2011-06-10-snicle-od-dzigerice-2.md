@@ -5,9 +5,10 @@ date: 2011-06-10T11:50:37+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=1051
-permalink: /šnicle-od-džigerice-2/
+permalink: /šnicle-od-džigerice/
 redirect_from:
   - /snicle-od-dzigerice-2/
+  - /šnicle-od-džigerice-2/
 image: /wp-content/uploads/2011/06/snicle.od.dzigerice.2.hero.jpg
 og_image: /wp-content/uploads/2011/06/snicle.od.dzigerice.2.og.jpg
 card_image: /wp-content/uploads/2011/06/snicle.od.dzigerice.2.kartica.jpg

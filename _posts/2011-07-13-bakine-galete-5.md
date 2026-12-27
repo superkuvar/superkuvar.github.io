@@ -5,7 +5,9 @@ date: 2011-07-13T10:24:54+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=1390
-permalink: /bakine-galete-5/
+permalink: /bakine-galete/
+redirect_from:
+  - /bakine-galete-5/
 published: true
 description: >-
   Bakine galete su domaće, mekane slatke galete od margarina, svinjske masti,

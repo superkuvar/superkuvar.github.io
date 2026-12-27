@@ -5,7 +5,9 @@ date: 2012-01-19T12:48:47+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=2275
-permalink: /kremasta-torta-2/
+permalink: /krem-torta/
+redirect_from:
+  - /kremasta-torta-2/
 description: Krem torta sa biskvitnom korom i četiri različita fila — keks, orahe, puding i šlag krem — slojevi bogatog ukusa koji zahtevaju malo truda, ali vredi svakog zalogaja.
 prep_time: PT1H
 cook_time: PT30M

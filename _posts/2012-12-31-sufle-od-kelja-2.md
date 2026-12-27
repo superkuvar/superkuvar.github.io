@@ -1,11 +1,13 @@
 ---
 id: 4998
-title: SUFLE OD KELJA
+title: SUFLE OD KELJA SA SUVIM VRATOM
 date: 2012-12-31T13:55:18+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=4998
-permalink: /sufle-od-kelja-2/
+permalink: /sufle-od-kelja-sa-suvim-vratom/
+redirect_from:
+  - /sufle-od-kelja-2/
 description: >-
   Sufle od kelja je pečeno, zasitno jelo od kelja, jaja i suvog vrata sa kiselom pavlakom. Odličan je za porodični ručak ili večeru u hladnijim danima.
 prep_time: PT25M

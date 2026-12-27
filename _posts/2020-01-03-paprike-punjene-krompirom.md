@@ -1,10 +1,12 @@
 ---
 id: 12971
-title: PAPRIKE PUNJENE KROMPIROM
+title: PAPRIKE PUNJENE KROMPIROM I NANOM
 date: 2020-01-03
 author: sneki
 layout: post
-permalink: /paprike-punjene-krompirom-3/
+permalink: /paprike-punjene-krompirom-i-nanom/
+redirect_from:
+  - /paprike-punjene-krompirom-3/
 published: true
 posno: true
 description: >-

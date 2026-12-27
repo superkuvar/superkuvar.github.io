@@ -5,7 +5,9 @@ date: 2015-02-09T07:44:26+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=9395
-permalink: /projice-sa-tikvom-2/
+permalink: /projice-sa-tikvom/
+redirect_from:
+  - /projice-sa-tikvom-2/
 description: Projice sa tikvom su pečene kukuruzne projice od brašna sa potočare, kuvane tikve i semenki. Pogodne su za predjelo ili lagani doručak, poslužene tople.
 prep_time: PT25M
 cook_time: PT40M

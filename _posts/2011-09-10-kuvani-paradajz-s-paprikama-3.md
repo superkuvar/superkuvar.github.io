@@ -5,7 +5,9 @@ date: 2011-09-10T10:20:49+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=1872
-permalink: /kuvani-paradajz-s-paprikama-3/
+permalink: /kuvani-paradajz-sa-paprikama/
+redirect_from:
+  - /kuvani-paradajz-s-paprikama-3/
 description: >-
   Kuvani paradajz sa paprikama je klasična slana zimnica od mlevenog paradajza,
   mesnatih paprika i feferona sa celerovim lišćem. Sprema se u jesen za flaše

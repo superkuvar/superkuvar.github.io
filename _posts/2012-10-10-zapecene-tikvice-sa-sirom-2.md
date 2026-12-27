@@ -5,9 +5,10 @@ date: 2012-10-10T06:57:19+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=4463
-permalink: /zapečene-tikvice-sa-sirom-2/
+permalink: /zapečene-tikvice-sa-paradajzom-i-sirom/
 redirect_from:
   - /zapecene-tikvice-sa-sirom-2/
+  - /zapečene-tikvice-sa-sirom-2/
 published: true
 description: >-
   Zapečene tikvice sa paradajzom i sirom su pečeno jelo od obarenih tikvica, sosa od paradajza sa crnim lukom i belog sira. Odlične su kao lagan ručak ili večera bez mesa, uz salatu ili hleb.

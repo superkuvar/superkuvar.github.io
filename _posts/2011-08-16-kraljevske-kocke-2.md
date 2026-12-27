@@ -5,7 +5,9 @@ date: 2011-08-16T10:04:51+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=1730
-permalink: /kraljevske-kocke-2/
+permalink: /kraljevske-kocke/
+redirect_from:
+  - /kraljevske-kocke-2/
 description: >-
   Kraljevske kocke su bogat kolač od belanaca, oraha i čokolade između
   listova oblande, sa kremom od žumanaca i čokoladnom glazurom. Odlične

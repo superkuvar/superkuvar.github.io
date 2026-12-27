@@ -5,7 +5,9 @@ date: 2015-04-01T07:07:06+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=9534
-permalink: /pita-od-kopriva-2/
+permalink: /pita-od-kopriva/
+redirect_from:
+  - /pita-od-kopriva-2/
 image: /wp-content/uploads/2015/04/pita.od.kopriva.2.hero.jpg
 og_image: /wp-content/uploads/2015/04/pita.od.kopriva.2.og.jpg
 card_image: /wp-content/uploads/2015/04/pita.od.kopriva.2.kartica.jpg

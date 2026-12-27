@@ -1,13 +1,14 @@
 ---
 id: 1770
-title: KOLAČ SA MAKOM
+title: KOLAČ SA MAKOM NA ČAŠE
 date: 2011-08-20T15:30:08+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=1770
-permalink: /kolač-sa-makom-2/
+permalink: /kolač-sa-makom-na-čaše/
 redirect_from:
   - /kolac-sa-makom-2/
+  - /kolač-sa-makom-2/
 published: true
 description: >-
   Kolač sa makom je mekan, aromatičan kolač od mlevenog maka, jaja i limunove

@@ -1,10 +1,10 @@
 ---
 id: 12971
-title: ČORBA OD PEČURAKA
+title: ČORBA OD VRGANJA SA DIMLJENIM MESOM
 date: 2020-01-03
 author: sneki
 layout: post
-permalink: /corba-od-pecuraka/
+permalink: /čorba-od-vrganja-sa-dimljenim-mesom/
 published: true
 description: >-
   Čorba od pečuraka je gusto, začinjeno jelo od vrganja, dimljenog mesa i

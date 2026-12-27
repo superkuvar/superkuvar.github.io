@@ -1,11 +1,13 @@
 ---
 id: 5966
-title: VARIVO OD TIKVICA SA PARADAJZOM
+title: VARIVO OD TIKVICA SA PARADAJZOM I PAVLAKOM
 date: 2013-08-08T06:35:08+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=5966
-permalink: /varivo-od-tikvica-sa-paradajzom-2/
+permalink: /varivo-od-tikvica-sa-paradajzom-i-pavlakom/
+redirect_from:
+  - /varivo-od-tikvica-sa-paradajzom-2/
 published: true
 description: >-
   Varivo od tikvica sa paradajzom je lagano dinstano jelo od tikvica, crnog luka i paradajz pirea sa limunom i origanom. Odlično je za letnji ručak, večeru ili kao prilog uz dinstano meso.

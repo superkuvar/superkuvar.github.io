@@ -5,7 +5,9 @@ date: 2011-12-17T15:46:02+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=2083
-permalink: /bombice-od-smokava-2/
+permalink: /bombice-od-smokava/
+redirect_from:
+  - /bombice-od-smokava-2/
 published: true
 description: >-
   Bombice od smokava su sitni, nepečeni kolači od suvih smokava, oraha,

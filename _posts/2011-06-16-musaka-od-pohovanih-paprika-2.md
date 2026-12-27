@@ -5,7 +5,9 @@ date: 2011-06-16T12:05:21+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=1112
-permalink: /musaka-od-pohovanih-paprika-2/
+permalink: /musaka-od-pohovanih-paprika/
+redirect_from:
+  - /musaka-od-pohovanih-paprika-2/
 published: true
 description: >-
   Musaka od pohovanih paprika je zasitno pečeno jelo od pečenih paprika, mlevenog mesa i rojal preliva od jaja i mleka. Odlična je za porodični ručak ili večeru, a može se jesti i topla i hladna.

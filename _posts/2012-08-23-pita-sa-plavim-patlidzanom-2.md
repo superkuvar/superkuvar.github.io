@@ -5,9 +5,10 @@ date: 2012-08-23T12:12:28+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=4088
-permalink: /pita-sa-plavim-patlidžanom-2/
+permalink: /pita-sa-plavim-patlidžanom/
 redirect_from:
   - /pita-sa-plavim-patlidzanom-2/
+  - /pita-sa-plavim-patlidžanom-2/
 published: true
 description: >-
   Pita sa plavim patlidžanom je sočna slana pita od tankih kora, pečenog patlidžana, jaja i kisele pavlake. Odlična je za ručak, večeru ili porodični obrok uz kiselo mleko.

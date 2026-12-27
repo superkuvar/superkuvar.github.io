@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=3766
 permalink: /čorba-od-pečuraka/
+redirect_from:
+  - /corba-od-pecuraka/
 description: >-
   Čorba od pečuraka je blaga, topla čorba od šampinjona, šargarepe i krompira
   sa začinom od pavlake i limuna. Odlična je za lagan ručak, večeru ili

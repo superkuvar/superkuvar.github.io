@@ -5,7 +5,9 @@ date: 2014-06-09T05:56:05+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=9172
-permalink: /zapeceni-spanac-sa-pirincem-2/
+permalink: /zapeceni-spanac-sa-pirincem/
+redirect_from:
+  - /zapeceni-spanac-sa-pirincem-2/
 published: true
 description: >-
   Zapečeni spanać sa pirinčem je toplo jelo od spanaća, pirinča, jaja i belog sira pečeno u rerni. Odličan je kao prilog uz meso ili lagan porodični ručak.

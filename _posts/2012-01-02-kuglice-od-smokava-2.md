@@ -1,11 +1,13 @@
 ---
 id: 2194
-title: KUGLICE OD SMOKAVA
+title: KUGLICE OD SMOKAVA SA MASLACEM
 date: 2012-01-02T15:18:42+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=2194
-permalink: /kuglice-od-smokava-2/
+permalink: /kuglice-od-smokava-sa-maslacem/
+redirect_from:
+  - /kuglice-od-smokava-2/
 published: true
 description: >-
   Kuglice od smokava su domaće slatke poslastice od suvih smokava, margarina,

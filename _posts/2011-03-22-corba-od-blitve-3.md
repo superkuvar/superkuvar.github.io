@@ -5,7 +5,9 @@ date: 2011-03-22T10:14:19+00:00
 author: admin
 layout: post
 guid: http://superkuvar.com/?p=187
-permalink: /corba-od-blitve-3/
+permalink: /corba-od-blitve/
+redirect_from:
+  - /corba-od-blitve-3/
 image: /wp-content/uploads/2011/03/corba.od.blitve.3.hero.jpg
 description: Čorba od blitve je lagana supa od blitve, crnog luka i brašna sa žumancem u mleku. Odlična je za hladnije dane, lagan ručak ili večeru uz domaći hleb.
 prep_time: PT15M

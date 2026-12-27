@@ -77,7 +77,7 @@ Primeri: [dinstani kupus](/dinstani-kupus/), [šareni đuveč sa mesom](/šareni
 3. Prelijte vodom ili supom — toplo, ne hladno iz frižidera.
 4. Skuvajte do mekoće; začine i bilje na kraju.
 
-Pogledajte: [domaća čorba](/domaca-corba/), [jagnjeća čorba](/jagnjeca-corba/), [čorba od pečuraka](/corba-od-pecuraka/), [paradajz čorba](/paradajz-corba/).
+Pogledajte: [domaća čorba](/domaca-corba/), [jagnjeća čorba](/jagnjeca-corba/), [čorba od pečuraka](/čorba-od-pečuraka/), [paradajz čorba](/paradajz-čorba/).
 
 ### Pečenje u rerni {#pecenje-u-rerni}
 

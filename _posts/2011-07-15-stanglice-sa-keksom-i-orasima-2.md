@@ -5,7 +5,9 @@ date: 2011-07-15T11:40:57+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=1470
-permalink: /stanglice-sa-keksom-i-orasima-2/
+permalink: /stanglice-sa-keksom-i-orasima/
+redirect_from:
+  - /stanglice-sa-keksom-i-orasima-2/
 published: true
 description: >-
   Štanglice sa keksom i orasima su slatki kolač od jaja, šećera, margarina,

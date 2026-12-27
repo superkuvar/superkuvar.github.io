@@ -5,7 +5,9 @@ date: 2013-01-04T16:13:02+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=5025
-permalink: /paprike-punjene-krompirom-2/
+permalink: /suve-paprike-punjene-krompirom/
+redirect_from:
+  - /paprike-punjene-krompirom-2/
 image: /wp-content/uploads/2013/01/paprike.punjene.krompirom.2.hero.jpg
 og_image: /wp-content/uploads/2013/01/paprike.punjene.krompirom.2.og.jpg
 card_image: /wp-content/uploads/2013/01/paprike.punjene.krompirom.2.kartica.jpg

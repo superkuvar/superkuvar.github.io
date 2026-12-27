@@ -69,7 +69,7 @@ Većina recepata na Superkuvaru ponavlja isti skelet: luk na ulju, paprika, lovo
 | Peršun | Skoro uvek na kraju — [čorba od koprive](/corba-od-koprive/) |
 | Majčina dušica | Jagnjetina, pečenje: [jagnjeća čorba](/jagnjeca-corba/) |
 | Mirođija | Supe, jela od jaja |
-| Bosiljak | Paradajz, letnja jela: [paradajz čorba](/paradajz-corba/) |
+| Bosiljak | Paradajz, letnja jela: [paradajz čorba](/paradajz-čorba/) |
 
 Suvo bilje je jače — koristite polovinu manje nego svežeg.
 

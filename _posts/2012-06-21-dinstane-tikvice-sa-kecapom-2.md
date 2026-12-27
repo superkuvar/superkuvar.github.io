@@ -5,7 +5,9 @@ date: 2012-06-21T07:16:15+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=3533
-permalink: /dinstane-tikvice-sa-kecapom-2/
+permalink: /dinstane-tikvice-sa-kecapom/
+redirect_from:
+  - /dinstane-tikvice-sa-kecapom-2/
 published: true
 description: >-
   Dinstane tikvice sa kečapom su kremasto, blago kiselo jelo od tikvica, crnog luka, kečapa i kisele pavlake. Odlične su kao lagan ručak, prilog uz meso ili porodični letnji obrok.

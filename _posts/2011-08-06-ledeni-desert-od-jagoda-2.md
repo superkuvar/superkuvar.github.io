@@ -5,7 +5,9 @@ date: 2011-08-06T12:14:01+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=1625
-permalink: /ledeni-desert-od-jagoda-2/
+permalink: /ledeni-desert-od-malina/
+redirect_from:
+  - /ledeni-desert-od-jagoda-2/
 published: true
 description: >-
   Ledeni desert od malina je osvežavajući domaći sorbe od ispasiranih malina,

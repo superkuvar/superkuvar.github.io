@@ -84,7 +84,7 @@ Frižider nije ormar — **svaka polica ima ulogu**. Gledano odozdo naviše:
 
 1. **Najniža polica i fioka za meso** — isključivo **sirovo meso i riba** u zatvorenim posudama ili čvrsto omotano, da sok ne kaplje na povrće. Piletina, mleveno meso i jagnjetina za [jagnjeću čorbu](/jagnjeca-corba/) ili [užičku kavurmu](/uzicka-kavurma/) idu ovde.
 2. **Srednje police** — mlečni proizvodi (mleko, pavlaka, sir, jogurt), jaja u originalnom pakovanju, gotovi proizvodi sa kratkim rokom.
-3. **Gornje police** — **gotova jela i ostatci** u poklopljim posudama: [paradajz čorba](/paradajz-corba/), [musaka](/musaka-od-krompira-sa-sirom/), pirinač iz juče.
+3. **Gornje police** — **gotova jela i ostatci** u poklopljim posudama: [paradajz čorba](/paradajz-čorba/), [musaka](/musaka-od-krompira-sa-sirom/), pirinač iz juče.
 4. **Fioke za povrće** — paradajz, paprika, korenasto povrće; operite pred upotrebu, ne skladištite mokro u kesama.
 
 **Rokovi:** „Najbolje upotrebiti do“ na pakovanju važi dok je proizvod zatvoren. Posle otvaranja — mleko i pavlaka obično 3–5 dana, otvoreni delikatesi kraće. Gotova jela kod kuće: **3–4 dana** ako su bila brzo ohlađena i poklopljena.

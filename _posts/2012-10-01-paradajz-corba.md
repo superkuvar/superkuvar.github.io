@@ -6,6 +6,8 @@ author: mila
 layout: post
 guid: http://superkuvar.com/?p=4405
 permalink: /paradajz-čorba/
+redirect_from:
+  - /paradajz-corba/
 published: true
 description: >-
   Paradajz čorba je lagana, topla čorba od paradajza, šargarepe i crnog luka

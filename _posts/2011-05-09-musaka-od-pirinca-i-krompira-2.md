@@ -1,11 +1,13 @@
 ---
 id: 488
-title: MUSAKA OD PIRINČA I KROMPIRA
+title: MUSAKA OD PIRINČA I KROMPIRA SA MILERAMOM
 date: 2011-05-09T10:30:20+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=488
-permalink: /musaka-od-pirinca-i-krompira-2/
+permalink: /musaka-od-pirinca-i-krompira-sa-mileramom/
+redirect_from:
+  - /musaka-od-pirinca-i-krompira-2/
 description: Musaka od pirinča i krompira je pečeno jelo bez mesa od krompira, pirinča, milerama i jaja. Pogodna za zasitan ručak ili večeru uz salatu.
 prep_time: PT30M
 cook_time: PT45M

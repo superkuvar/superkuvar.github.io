@@ -57,7 +57,7 @@ Pravila posta mogu se razlikovati po običaju i savetu duhovnika — ovaj tekst 
 
 Posno na tanjiru znači: **nema mesa, sireva, pavlake, putera, jaja**. Dozvoljeno je biljno ulje (suncokret, maslinovo, ulje semenki bundeve), povrće, žitarice, med, riba po tradiciji, začini i sirće.
 
-Primeri jela: [posna sarma od blitve](/posna-sarma-od-blitve/), [posna sarma od kupusa](/posna-sarma-od-slatkog-kupusa/), [čorba od pečuraka](/corba-od-pecuraka/), [tikvice sa kiselim mlekom](/tikvice-sa-kiselim-mlekom/) — posna varijanta koristi biljno mleko ili preskače mleko.
+Primeri jela: [posna sarma od blitve](/posna-sarma-od-blitve/), [posna sarma od kupusa](/posna-sarma-od-slatkog-kupusa/), [čorba od pečuraka](/čorba-od-pečuraka/), [tikvice sa kiselim mlekom](/tikvice-sa-kiselim-mlekom/) — posna varijanta koristi biljno mleko ili preskače mleko.
 
 ### Zamene za jaja {#zamene-za-jaja}
 

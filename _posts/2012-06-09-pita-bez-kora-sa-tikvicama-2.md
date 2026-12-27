@@ -5,7 +5,9 @@ date: 2012-06-09T12:51:25+00:00
 author: mila
 layout: post
 guid: http://superkuvar.com/?p=3411
-permalink: /pita-bez-kora-sa-tikvicama-2/
+permalink: /pita-bez-kora-sa-tikvicama/
+redirect_from:
+  - /pita-bez-kora-sa-tikvicama-2/
 image: /wp-content/uploads/2012/06/pita.bez.kora.sa.tikvicama.hero.jpg
 og_image: /wp-content/uploads/2012/06/pita.bez.kora.sa.tikvicama.og.jpg
 card_image: /wp-content/uploads/2012/06/pita.bez.kora.sa.tikvicama.kartica.jpg
