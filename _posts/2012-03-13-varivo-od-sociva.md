@@ -10,7 +10,9 @@ redirect_from:
   - /varivo-od-sociva/
 published: true
 description: >-
-  Varivo od sočiva je jednostavno, zasitno jelo od sočiva, crnog luka i zaprške sa belim lukom. Odlično je za porodični ručak, posne dane ili laganu večeru uz hleb.
+  Varivo od sočiva bez mesa: sočivo kuvano sa crnim lukom, zgusnuto zaprškom sa
+  belim lukom i začinjeno origanom. Posno, zasitno, gotovo za 45 minuta, uz
+  hleb.
 prep_time: PT15M
 cook_time: PT30M
 total_time: PT45M
@@ -26,8 +28,8 @@ ingredients:
   - 2 kašike brašna
   - malo ulja
 instructions:
-  - sočivo probrati, dobro oprati, staviti u dublji sud, naliti hladnom vodom i staviti da se kuva. Kada provri, prosuti vodu, naliti ga novom, toplom vodom, dodati sitno seckani crni luk i nastaviti sa kuvanjem.
-  - Kada sočivo omekša, zapržiti ga. U tiganju, na malo ulja, propržiti brašno. Kada brašno požuti, dodati seckani beli luk. Zapršku sipati u sud sa sočivom, promešati, posoliti, dodati malo origana i suvog biljnog začina. Kuvati još desetak minuta na tihoj vatri.
+  - Sočivo probrati, dobro oprati, staviti u dublji sud, naliti hladnom vodom i staviti da se kuva. Kada provri, prosuti vodu, naliti sočivo novom, toplom vodom, dodati sitno seckani crni luk i nastaviti sa kuvanjem.
+  - "Kada sočivo omekša, zapržiti ga: u tiganju, na malo ulja, propržiti brašno, a kada brašno požuti, dodati seckani beli luk. Zapršku sipati u sud sa sočivom, promešati, posoliti i dodati malo origana i suvog biljnog začina. Kuvati još desetak minuta na tihoj vatri."
 image: /wp-content/uploads/2012/varivo.od.sociva.hero.jpg
 og_image: /wp-content/uploads/2012/varivo.od.sociva.og.jpg
 card_image: /wp-content/uploads/2012/varivo.od.sociva.kartica.jpg
@@ -39,13 +41,15 @@ tags:
   - origano
   - sočivo
 ---
+Varivo od sočiva je jelo bez mesa: sočivo se kuva sa crnim lukom, pa se zgusne zaprškom od brašna i belog luka i začini origanom. Kuva se na ulju, bez mesa i mlečnih proizvoda, pa je dobro i za posne dane. Gotovo je za manje od sat vremena i dovoljno je zasitno kao glavno jelo.
+
 **Način pripreme:**
 
-<span id="step-1"></span>**Korak 1.** sočivo probrati, dobro oprati, staviti u dublji sud, naliti hladnom vodom i staviti da se kuva. Kada provri, prosuti vodu, naliti ga novom, toplom vodom, dodati sitno seckani crni luk i nastaviti sa kuvanjem.
+<span id="step-1"></span>**Korak 1.** Sočivo probrati, dobro oprati, staviti u dublji sud, naliti hladnom vodom i staviti da se kuva. Kada provri, prosuti vodu, naliti sočivo novom, toplom vodom, dodati sitno seckani crni luk i nastaviti sa kuvanjem.
 
-<span id="step-2"></span>**Korak 2.** Kada sočivo omekša, zapržiti ga. U tiganju, na malo ulja, propržiti brašno. Kada brašno požuti, dodati seckani beli luk. Zapršku sipati u sud sa sočivom, promešati, posoliti, dodati malo origana i suvog biljnog začina. Kuvati još desetak minuta na tihoj vatri.
+<span id="step-2"></span>**Korak 2.** Kada sočivo omekša, zapržiti ga: u tiganju, na malo ulja, propržiti brašno, a kada brašno požuti, dodati seckani beli luk. Zapršku sipati u sud sa sočivom, promešati, posoliti i dodati malo origana i suvog biljnog začina. Kuvati još desetak minuta na tihoj vatri.
 
-Sočivo (leća) se najčešće priprema kao varivo. Sadrži značajanu količinu belančevina (u 100 grama 26 grama). Belančevine iz sočiva sadrže esencijalne aminokiseline lizin i izoleucin.
+Sočivo (leća) se najčešće priprema kao varivo. Sadrži značajnu količinu belančevina (u 100 grama 26 grama). Belančevine iz sočiva sadrže esencijalne aminokiseline lizin i izoleucin.
 
 Pored belančevina sočivo sadrži ugljene hidrate, vitamine B1 i B6, minerale (gvožđe, magnezijum, fosfor, cink, kalijum) i dijetna vlakna.
 
@@ -58,3 +62,22 @@ Varivo od sočiva najbolje se poslužuje toplo, uz krišku hleba, kao zasitan ru
 **Objašnjenja kulinarskih termina:**
 
 **Zaprška** — brašno proprženo na malo masti ili ulja, koje se sipa u jelo da ga zgusne i zaokruži ukus; ovde se u nju dodaje i seckani beli luk pre mešanja sa sočivom.
+
+**Saveti:**
+
+- **Sočivo dobro proberite.** Između zrna se ponekad nađe kamenčić.
+- **Prvu vodu prospite,** kao u receptu, pa nastavite sa kuvanjem u novoj, toploj vodi.
+- **Beli luk dodajte tek kad brašno požuti,** da ne zagori i ne postane gorak.
+- **Ako varivo postane pregusto,** dolijte malo tople vode.
+- Od sočiva na sajtu imate i [sočivo sa krompirom](/sočivo-sa-krompirom/), [sočivo sa pirinčem](/sočivo-sa-pirinčem/) i [supu od sočiva](/supa-od-sociva/).
+
+**Pitanja i odgovori:**
+
+**Da li je varivo od sočiva posno?**
+Jeste. U receptu nema mesa, jaja ni mlečnih proizvoda, a zaprška se pravi na ulju.
+
+**Da li sočivo treba potopiti pre kuvanja?**
+Nije obavezno. Ako odstoji preko noći, kuva se još brže, ali se i bez toga skuva za oko 30 minuta.
+
+**Kako se zgušnjava varivo od sočiva?**
+Zaprškom: brašno se isprži na malo ulja, doda se beli luk, pa se sve sipa u sočivo i kuva još desetak minuta.
